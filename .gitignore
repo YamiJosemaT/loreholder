@@ -1,0 +1,24 @@
+# Notas privadas de trabajo con Claude (se quedan en local, no van a GitHub)
+CLAUDE.md
+.claude/
+
+# Material para elegir (lleva arte de Blizzard)
+Doc/
+
+# Guía privada para publicar
+Publicar en CurseForge.html
+
+# Paquetes generados para publicar
+.release/
+*.zip
+
+# Copia de la última generación, para comparar (la rehace herramientas/rutas.py)
+rutas/ultima_vez.json
+
+# Python
+__pycache__/
+.venv/
+
+# Sistema
+Thumbs.db
+desktop.ini

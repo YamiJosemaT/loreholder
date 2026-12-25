@@ -1,0 +1,304 @@
+# Ruta de lore: Costa Oscura y Cavernas de Brazanegra (Alianza).
+# Una línea por misión: «- número: etiqueta», o una ficha si lleva una nota.
+# Etiquetas: principal, secundaria, opcional, relleno, repetible y clase (solo la ve esa clase; no cuenta).
+# nivel: [de, a] = nivel recomendado de la mazmorra; antes, «Siguiente paso» no manda a ella.
+# paso: sale  = «Misión de paso»: termina en otra zona y abre las misiones de allí.
+# paso: entra = lo mismo, pero trae a esta zona.
+# Las misiones que QuestieDB archiva en otra zona salen como enlace y no cuentan en el progreso.
+# Los nombres del final de cada línea los pone «rutas.py --nombres». Ver herramientas\rutas.py.
+
+id: costa-oscura
+zona: 148
+faccion: alianza
+titulo: {es: Costa Oscura, en: Darkshore}
+
+capitulos:
+
+- id: auberdine
+  titulo: {es: Una aldea junto al mar, en: A village by the sea}
+  resumen:
+    es: >-
+      Auberdine vive del mar, a la sombra de las grandes ciudades élficas que se perdieron. Su anciano,
+      Thundris Tejevientos, busca apoyo en Ventormenta, pero el reino humano pasa apuros y poco puede
+      ofrecer. Hasta lo cotidiano deja preguntas: los peces crecen de forma extraña junto a Teldrassil. Y
+      algunas tienen respuesta: las cajas mecánicas de cierto gnomo servían sobre todo para destilar licor.
+    en: >-
+      Auberdine lives off the sea, in the shadow of the great elven cities that were lost. Its elder,
+      Thundris Windweaver, looks to Stormwind for support, but the human kingdom is struggling and has
+      little to give. Even everyday life raises questions: fish grow strangely large around Teldrassil. And
+      some have answers: a certain gnome's buzzboxes were mostly there to brew liquor.
+  orden: {por: criterio, nota: "Es un prólogo: presenta el pueblo antes de que empiece el conflicto. No tiene misiones principales."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1684: {peso: clase, nota: "Guerreros. Lleva a Darnassus, con Elanaria."}  # Elanaria (10)
+  - 6341: opcional  # La prodigalidad de Teldrassil (10)
+  - 6342: opcional  # Vuela a Auberdine (10)
+  - 6343: {peso: opcional, nota: "Laird sospecha que el árbol del mundo altera la fauna. Enlaza con el capítulo de la marea."}  # Vuelve con Nessa (10)
+  - 983: opcional  # La caja mecánica 827 (10)
+  - 1001: opcional  # La caja mecánica 411 (12)
+  - 1002: opcional  # La caja mecánica 323 (14)
+  - 1003: {peso: opcional, nota: "Aquí se descubre para qué servían las cajas. Por eso la cadena es opcional y no relleno."}  # La caja mecánica 525 (16)
+  - 1141: relleno  # La familia y la caña de pescar (14)
+  - 98025: {peso: relleno, nota: "Misión nueva de Forever. Un búho enloquecido; el texto no lo relaciona con la corrupción."}  # SE BUSCA: Jai'vhanel (13)
+  - 97914: {peso: secundaria, nota: "QuestieDB la archiva en Ventormenta, pero se coge en Auberdine y abre la siguiente."}  # Expansión de horizontes (17)
+  - 97926: {peso: secundaria, nota: "Misión nueva de Forever. Ventormenta contesta a Thundris."}  # A duras penas (17)
+
+- id: altonatos
+  titulo: {es: Las ruinas de los Altonatos, en: Ruins of the Highborne}
+  resumen:
+    es: >-
+      Entre las piedras de Bashal'Aran, el espectro de Asterion llevaba siglos preso. Con el sello
+      destruido en la llama azul de Ameth'Aran, vuelve a ser libre y ya solo piensa en vengarse de quien lo
+      encerró: su antiguo maestro, Athrikus, que sigue vivo. En las mismas ruinas vagaba Anaia, y
+      Cerellean, que la amó hace miles de años, no tuvo valor para liberarla él mismo.
+    en: >-
+      Among the stones of Bashal'Aran, the spectre of Asterion had been held for centuries. With the seal
+      destroyed in the blue flame of Ameth'Aran he is free again, and thinks only of revenge on the one who
+      locked him away: his old master, Athrikus, who still lives. In those same ruins wandered Anaya, and
+      Cerellean, who loved her thousands of years ago, could not bring himself to free her.
+  orden: {por: historia, nota: "953 y 958 van justo antes de 957 porque las tres se hacen en Ameth'Aran."}
+  confianza: alta
+  fuentes: [narracion, "wiki:Bashal'Aran quest chain", "wiki:Tower of Althalaxx"]
+  misiones:
+  - 954: principal  # Bashal'Aran (12)
+  - 955: principal  # Bashal'Aran (12)
+  - 956: principal  # Bashal'Aran (13)
+  - 953: secundaria  # La caída de Ameth'Aran (12)
+  - 958: secundaria  # Las herramientas de los altonatos (12)
+  - 957: {peso: principal, nota: "Asterion nombra a Athrikus: es el enemigo del último capítulo."}  # Bashal'Aran (13)
+  - 963: secundaria  # Un amor eterno (16)
+
+- id: corrupcion
+  titulo: {es: La tierra enferma, en: A sickened land}
+  resumen:
+    es: >-
+      Los fúrbolgs Bosque Negro atacan, los osos enloquecen y el río baja envenenado. El remedio de
+      Tharnariun fracasa y hay que sacrificar a los animales. Thundris sitúa el origen del mal en Frondavil,
+      al este, y descubre que un sátiro domina a los fúrbolgs con un talismán. Muerto el sátiro, Auberdine
+      gana una batalla, no la guerra. El cristal rojo de las montañas guarda huesos, y nadie sabe por qué.
+    en: >-
+      The Blackwood furbolgs attack, the bears go mad and the river runs foul. Tharnariun's cure fails and
+      the animals have to be put down. Thundris traces the blight to Felwood, in the east, and learns that a
+      satyr controls the furbolgs through a talisman. With the satyr dead, Auberdine has won a battle, not
+      the war. The red crystal in the mountains holds bones, and nobody knows why.
+  orden: {por: historia, nota: "4763 cierra el capítulo por ser el desenlace. Osos y cristal van en medio: la misma plaga, vista en otros sitios."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 984: principal  # La extensión de la amenaza (14)
+  - 985: principal  # La extensión de la amenaza (14)
+  - 2118: secundaria  # Tierras infestadas (14)
+  - 2138: secundaria  # La limpieza de la infección (16)
+  - 2139: secundaria  # La esperanza de Tharnariun (18)
+  - 4761: principal  # Thundris Tejevientos (15)
+  - 4762: principal  # El Río Fonroca (15)
+  - 6122: {peso: clase, nota: "Druidas. La misma plaga, vista por el Círculo Cenarion."}  # La fuente del envenenamiento (14)
+  - 6123: clase  # Reunir los ingredientes del remedio (14)
+  - 6124: clase  # Curar la dolencia (14)
+  - 4811: secundaria  # El cristal rojo (14)
+  - 4812: secundaria  # Agua en cascada (14)
+  - 4813: secundaria  # Los fragmentos del interior (14)
+  - 4763: principal  # La corrupción de los Bosque Negro (18)
+
+- id: marea
+  titulo: {es: Lo que trae la marea, en: What the tide brings in}
+  resumen:
+    es: >-
+      Tortugas y trilladores gigantes aparecen muertos en la playa. Al principio parece un misterio de la
+      naturaleza; luego se encuentran arneses y cajas con marcas de los naga. Los estaban sometiendo como
+      monturas y bestias de carga, y echaban por diversión a los que ya no servían. Mientras, los múrlocs
+      han hundido barcos y Auberdine recupera lo que quedó de sus capitanes.
+    en: >-
+      Giant turtles and threshers wash up dead on the beach. At first it looks like one of nature's
+      mysteries; then come harnesses and boxes bearing naga marks. The naga were breaking them in as mounts
+      and beasts of burden, and driving out for sport those no longer of use. Meanwhile, murlocs have sunk
+      ships, and Auberdine recovers what is left of their captains.
+  orden: {por: criterio, nota: "Las nueve criaturas varadas se pueden hacer en cualquier orden. Van por nivel, y las dos con cajas naga cierran cada tramo. Los naufragios y los múrlocs van antes por compartir costa."}
+  confianza: alta
+  fuentes: [narracion, "forever:87760"]
+  misiones:
+  - 3524: secundaria  # Varado (13)
+  - 4681: secundaria  # Varado (14)
+  - 4723: opcional  # Criatura marina varada (13)
+  - 4722: opcional  # Tortuga marina varada (13)
+  - 4728: opcional  # Criatura marina varada (14)
+  - 4727: opcional  # Tortuga marina varada (15)
+  - 4725: {peso: secundaria, nota: "Primera caja con marcas naga: cambia la explicación del misterio."}  # Tortuga marina varada (15)
+  - 97894: {peso: opcional, paso: entra, nota: "Misión nueva de Forever. Trae desde Ventormenta."}  # Asuntos en Auberdine (17)
+  - 982: secundaria  # Profundo océano, mar inmenso (17)
+  - 1138: relleno  # Rico marisco (17)
+  - 4740: {peso: opcional, nota: "El cartel culpa a Viscoso de hundir al menos dos cargueros."}  # SE BUSCA: ¡Viscoso! (18)
+  - 2098: opcional  # La búsqueda de Gyromast (20)
+  - 2078: opcional  # La venganza de Gyromast (20)
+  - 4730: opcional  # Criatura marina varada (16)
+  - 4732: opcional  # Tortuga marina varada (19)
+  - 4733: opcional  # Criatura marina varada (19)
+  - 4731: {peso: secundaria, nota: "Segunda caja naga; la criatura parecía ir hacia Vallefresno."}  # Tortuga marina varada (19)
+  - 87760: {peso: secundaria, nota: "Misión nueva de Forever. Resuelve el misterio que el juego original dejaba abierto. Exige las nueve anteriores."}  # Buceador sagrado (20)
+
+- id: prospector
+  titulo: {es: El prospector despistado, en: The absent-minded prospector}
+  resumen:
+    es: >-
+      Al sur, el prospector Tripirrem excava tan absorto que ni ve los gólems que han invadido su
+      yacimiento. El fósil que encuentra pasa de Darnassus al Puerto de Menethil, porque existe otro igual.
+      Con los dos y la Piedra de Relu, Gargavino espera descifrar qué poder esconden. La historia se queda
+      ahí: en esta zona nadie llega a saberlo.
+    en: >-
+      To the south, Prospector Remtravel digs so intently that he misses the golems overrunning his site.
+      The fossil he finds travels from Darnassus to Menethil Harbor, because there is another one just like
+      it. With both of them and the Stone of Relu, Flagongut hopes to work out what power they hold. The
+      story stops there: no one in this zone ever finds out.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion, "guardado:943"]
+  misiones:
+  - 730: {peso: secundaria, paso: entra, nota: "Trae desde Darnassus."}  # ¿Problemas en Costa Oscura? (14)
+  - 729: secundaria  # El prospector despistado (20)
+  - 731: secundaria  # El prospector despistado (20)
+  - 741: secundaria  # El prospector despistado (20)
+  - 942: secundaria  # El prospector despistado (20)
+  - 943: secundaria  # El prospector despistado (24)
+  - 98461: {peso: opcional, paso: sale, nota: "Misión nueva de Forever. Se la da Hollee y lleva a los Humedales."}  # Amor no correspondido (21)
+
+- id: martillo
+  titulo: {es: El Martillo Crepuscular, en: The Twilight's Hammer}
+  resumen:
+    es: >-
+      Una cueva llena de naga confirma los temores de los Ancianos. Onu manda mirar más al sur, donde un
+      antiguo señor de la tierra murió atravesado por una espada colosal. Allí acampa el Martillo Crepuscular,
+      que usa magia élfica maldita para traer de vuelta a sus amos. Las reliquias de Mathystra pueden
+      explicar cómo. Los naga guardan aquellas ruinas, y el culto deja pistas que apuntan aún más hondo.
+    en: >-
+      A cave full of naga confirms what the Ancients feared. Onu sends word to look further south, where an
+      old lord of the earth died run through by a colossal sword. The Twilight's Hammer has camped there,
+      using cursed elven magic to bring its masters back. The relics of Mathystra may explain how. Naga hold
+      those ruins, and the cult leaves clues that point deeper still.
+  orden: {por: historia, nota: "945, 98042 y 968 se hacen en la Espada del Maestro, al hilo de la cadena. 968 cierra porque lleva a Brazanegra."}
+  confianza: alta
+  fuentes: [narracion, "forever:98013", "forever:98028", "forever:98042", "wiki:Darkshore (Classic)"]
+  misiones:
+  - 952: {peso: opcional, nota: "Empieza en Darnassus y exige acabar una cadena de Teldrassil (940)."}  # El Páramo de los Ancianos (17)
+  - 947: principal  # La cueva de los champiñones (17)
+  - 948: principal  # Onus (17)
+  - 944: principal  # La Espada del Maestro (17)
+  - 960: {peso: repetible, nota: "No da reputación: solo sirve para que Onu reponga la ampolla de adivinación si se pierde."}  # Onus lo está meditando (1)
+  - 945: {peso: secundaria, paso: sale, nota: "Termina en Vallefresno."}  # La fuga de Therylune (18)
+  - 949: principal  # El campamento del Azote del Ocaso (17)
+  - 961: {peso: repetible, nota: "Igual que 960, un paso después."}  # Onus está meditando (1)
+  - 98042: {peso: secundaria, nota: "Misión nueva de Forever. Una voz habla al arrancar la página del tomo."}  # Todo son risas hasta que... (17)
+  - 950: principal  # Vuelve con Onus (17)
+  - 951: principal  # Las reliquias de Mathystra (20)
+  - 98013: {peso: secundaria, nota: "Misión nueva de Forever. Los naga de Mathystra y su posible trato con el culto."}  # Fuerzas henchidas (20)
+  - 98028: {peso: opcional, nota: "Misión nueva de Forever. Sale de un globo que suelta el barón Marinous; según ForeverChanges, se invoca con 20 fragmentos."}  # Barón Marinous (21)
+  - 968: {peso: secundaria, nota: "El libro lo sueltan los cultores. Quien lo recibe en Forjaz da después 971, de Brazanegra. Si se entrega antes 971, según Wowhead, el libro ya no cae."}  # Los Poderes Subyacentes (18)
+
+- id: camino-del-sur
+  titulo: {es: El camino de Vallefresno, en: The road to Ashenvale}
+  resumen:
+    es: >-
+      Volcor, el maestro desaparecido, estaba herido en una cueva de fúrbolgs, y su compañero Zarpadura
+      señaló el camino. Los fúrbolgs acechan también a los mensajeros: Aynasha sobrevive con el tiempo justo
+      de preparar su antídoto. Más al sur, un druida que no se quita el sueño de encima busca la Atalaya de
+      Maestra. Todos los caminos llevan ya a Vallefresno, donde las centinelas piden ayuda.
+    en: >-
+      Volcor, the missing master, lay wounded in a furbolg cave, and his companion Grimclaw pointed the way.
+      The furbolgs prey on messengers too: Aynasha survives with just enough time to make her antidote.
+      Further south, a druid who cannot shake off his sleep is looking for Maestra's Post. Every road now
+      leads to Ashenvale, where the Sentinels are asking for help.
+  orden: {por: criterio, nota: "Volcor sigue a la corrupción, pero va aquí porque su cadena termina en 990, que lleva a Vallefresno."}
+  confianza: alta
+  fuentes: [narracion, "forever:5321"]
+  misiones:
+  - 986: secundaria  # El maestro perdido (20)
+  - 993: secundaria  # El maestro perdido (20)
+  - 994: {peso: secundaria, nota: "Se elige una de las dos: esta o 995."}  # Escaparse por la fuerza (22)
+  - 995: {peso: secundaria, nota: "Se elige una de las dos: esta o 994."}  # Escaparse furtivamente (20)
+  - 5713: {peso: secundaria, paso: sale, nota: "Termina en la Atalaya de Maestra, en Vallefresno."}  # Un tiro. Un muerto. (15)
+  - 5321: {peso: opcional, paso: sale, nota: "Termina en la Atalaya de Maestra. En Forever, además, hay que ayudarle a encontrar sus cosas."}  # El despertar (20)
+  - 990: {peso: secundaria, paso: sale, nota: "Lleva a Astranaar, con Raene Correlobo. Será la entrada de la ruta de Vallefresno."}  # El camino de Vallefresno (19)
+
+- id: brazanegra
+  tipo: mazmorra
+  mazmorra: 719
+  nivel: [24, 32]
+  titulo: {es: Cavernas de Brazanegra, en: Blackfathom Deeps}
+  resumen:
+    es: >-
+      Lo que se tramaba en Costa Oscura tenía aquí su altar. Un templo de Elune quedó corrompido por un dios
+      antiguo, y de sus aguas surgió Aku'Mai. Aliados con los naga, los cultores de Kelris le sacrificaban
+      inocentes a cambio de poder. Thaelrid, herido, pide que se le ponga fin. El manuscrito, en cambio, acaba en
+      manos de Gerrig Agarrahueso, que también espera el fin de los días.
+    en: >-
+      What was brewing in Darkshore had its altar here. A temple of Elune was tainted by an Old God, and
+      from its waters rose Aku'Mai. Allied with the naga, Kelris's cultists sacrificed innocents to it in
+      return for power. Thaelrid, his strength gone, asks for it to be ended. The manuscript, though, ends
+      up with Gerrig Bonegrip, who is also waiting for the end of days.
+  orden: {por: historia, nota: "Primero las misiones que se cogen fuera; luego la de Thaelrid, que se coge dentro."}
+  confianza: alta
+  fuentes: [narracion, "wiki:Blackfathom Deeps", "web:method.gg (nivel)", "web:foreverchanges.pro (nivel)"]
+  misiones:
+  - 3765: {peso: opcional, paso: entra, nota: "Trae desde Ventormenta hasta Auberdine."}  # Lejana corrupción (24)
+  - 1275: {peso: secundaria, nota: "Se coge en Auberdine: es la que lleva de Costa Oscura a la mazmorra."}  # Investigaciones acerca de la corrupción (24)
+  - 971: {peso: secundaria, nota: "Continúa por historia la 968, aunque el juego no la exige."}  # El conocimiento de las profundidades (23)
+  - 1199: secundaria  # Cascada del Crepúsculo (25)
+  - 1442: {peso: clase, nota: "Paladines. La gema se consigue en la mazmorra."}  # La búsqueda de la gema Kor (22)
+  - 1198: principal  # Buscando a Thaelrid (24)
+  - 1200: principal  # La vileza de Brazanegra (27)
+
+- id: althalaxx
+  titulo: {es: La torre de Althalaxx, en: The Tower of Althalaxx}
+  resumen:
+    es: >-
+      El carcelero de Asterion había reunido en su torre a un culto de brujos, la Facción Oscura, y se
+      alimentaba de almas de altonatos encerradas en gemas. Seguir su rastro obliga a recorrer Vallefresno
+      hasta quitarle esa fuerza. Sin las gemas, Athrikus cae en lo alto de la torre. El culto se dispersa,
+      aunque Balthule no se engaña: los demonios volverán.
+    en: >-
+      Asterion's jailer had gathered a cult of warlocks in his tower, the Dark Strand, and drew power from
+      Highborne souls trapped in gems. Following the trail means crossing Ashenvale until that strength is
+      taken from him. Without the gems, Athrikus falls at the top of the tower. The cult scatters, though
+      Balthule has no illusions: the demons will be back.
+  orden: {por: historia, nota: "Cierra lo que empezó Asterion. Va al final porque termina en nivel 31, pese a que su primer paso se puede hacer antes."}
+  confianza: alta
+  fuentes: [narracion, "wiki:The Tower of Althalaxx quest chain", "wiki:Cult of the Dark Strand"]
+  misiones:
+  - 965: principal  # La torre de Althalaxx (18)
+  - 966: principal  # La torre de Althalaxx (18)
+  - 967: principal  # La torre de Althalaxx (18)
+  - 970: principal  # La torre de Althalaxx (21)
+  - 973: principal  # La torre de Althalaxx (24)
+  - 1140: principal  # La torre de Althalaxx (28)
+  - 1167: principal  # La torre de Althalaxx (28)
+  - 1143: principal  # La torre de Althalaxx (31)
+  - 981: principal  # La torre de Althalaxx (31)
+
+# De profesión y festividad: no cuentan en el progreso de la zona.
+apartados:
+- id: profesiones
+  titulo: {es: Profesiones, en: Professions}
+  misiones:
+  - 1579: opcional  # Mecanismos eléctricos (12)
+  - 1580: opcional  # Los electromuelles (12)
+  - 2178: relleno  # Guiso de zancudo (12)
+  - 97939: relleno  # Acampada para novatos: herrería (6)
+  - 97941: relleno  # Camping 101: Engineering (6)
+  - 97948: relleno  # Acampada para novatos: minería (6)
+- id: festividad
+  titulo: {es: Festival Lunar, en: Lunar Festival}
+  misiones:
+  - 8721: opcional  # Tejestrellas el Ancestro (60)
+
+# Pasan por Costa Oscura, pero pertenecen a la historia de otra zona.
+de_otra_zona:
+- 98209: "Los Humedales. Solo se entrega en Auberdine."
+- 78124: "Recogida de libros para Ventormenta o Entrañas; un tomo está en Mathystra. Sin confirmar en Forever."
+
+# Misiones de la zona que no entran en la ruta, con su motivo. Las de la otra facción se apartan solas.
+excluidas:
+- 78916: "Es de la Temporada de Descubrimiento y no parece estar en Forever (revisión del 2026-12-24)."
+- 78088: "De paladín. También es de la Temporada de Descubrimiento."
+
+# Lo que tiene que decidir o confirmar el usuario (pregunta y detalle). Sale en la página de revisión; no va al addon.
+dudas: []
