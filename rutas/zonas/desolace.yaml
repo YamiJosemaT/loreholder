@@ -1,0 +1,281 @@
+# Ruta de lore: Desolace y Maraudon (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# sin_jugar: los títulos, las notas y las dudas no destripan nada. Quitarlo cuando el usuario termine la zona.
+# Las del Valle de los Huesos están archivadas en Shen'dralas (16651): van dentro para no cortar las cadenas y no cuentan aquí.
+
+id: desolace
+zona: 405
+faccion: alianza
+sin_jugar: true
+titulo: {es: Desolace, en: Desolace}
+
+capitulos:
+
+- id: desolace-malem
+  titulo: {es: Los hermanos Malem, en: The Malem siblings}
+  resumen:
+    es: >-
+      Vahlarriel busca a Tyranis y Dalinda Malem, dos nobles de Darnassus. Su carro aparece atacado y el rastro
+      lleva a la Fortaleza del Hacha de Trueno, donde los orcos del Filo Ardiente sirven a los demonios. Dalinda,
+      presa, teme que su hermano quiera unirse a ellos por ansia de magia arcana. Tyranis muere; ella lo acepta con dolor y llega
+      viva a Punta de Nijel.
+    en: >-
+      Vahlarriel is looking for Tyranis and Dalinda Malem, two nobles from Darnassus. Their wagon is found attacked,
+      and the trail leads to Thunder Axe Fortress, where the orcs of the Burning Blade serve demons. Dalinda, a
+      captive, fears her brother wants to join them out of hunger for arcane magic. Tyranis is killed; she accepts it with sorrow and reaches Nijel's Point alive.
+  orden: {por: historia, nota: "Manda la cadena. El ataque a la fortaleza va cuando ya se sabe quién la ocupa, antes de entrar a buscarlos."}
+  confianza: alta
+  fuentes: [narracion, "forever:97284"]
+  misiones:
+  - 1437: principal  # Buscando a Vahlarriel (33)
+  - 1465: principal  # Buscando a Vahlarriel (33)
+  - 97284: {peso: opcional, nota: "Misión nueva de Forever. Se hace a la vez que las siguientes."}  # Venganza de Vahlarriel (33)
+  - 1438: principal  # Buscando a Vahlarriel (33)
+  - 1439: principal  # Buscando a Tyranis (33)
+  - 1440: principal  # Vuelve con Vahlarriel (33)
+
+- id: desolace-azore
+  titulo: {es: El mago de Ethel Rethor, en: The mage of Ethel Rethor}
+  resumen:
+    es: >-
+      El mago Azore Aldamort vigila los poderes que otros querrían usar. Hace quitar al Filo Ardiente el Cetro de
+      la Luz, un arma naga capaz, dicen, de hundir ciudades, y consigue el libro de los secretos naga. Las notas de
+      la bruja Gimashi relacionan la draenetista con portales y demonios. Magtoor, en el Pantano de las Penas, ve en ella una esperanza para los suyos.
+    en: >-
+      The mage Azore Aldamort keeps watch over powers that others would misuse. He has the Sceptre of Light, a naga
+      weapon said to sink cities, taken from the Burning Blade, and obtains the book that holds the naga's secrets.
+      The warlock Gimashi's notes link draenethyst to portals and demons. In the Swamp of Sorrows, Magtoor
+      hopes that a sphere of it might save his people.
+  orden: {por: historia, nota: "Primero su cadena; después, las notas, que vienen de una historia del Pantano de las Penas."}
+  confianza: alta
+  fuentes: [narracion, "forever:93465", "forever:93678"]
+  misiones:
+  - 5741: principal  # El Cetro de la Luz (33)
+  - 6027: principal  # El Libro de los Ancestros (38)
+  - 93465: {peso: secundaria, nota: "Misión nueva de Forever. Hay que venir antes desde el Pantano de las Penas."}  # Notas sobre la draenetista (40)
+  - 93678: {peso: secundaria, paso: sale, nota: "Misión nueva de Forever. Vuelve al Pantano de las Penas."}  # Notas resumidas sobre la draenetista (40)
+
+- id: desolace-reivindicadores
+  titulo: {es: Trabajo para los Reivindicadores, en: Work for the Reclaimers}
+  resumen:
+    es: >-
+      Los Reivindicadores de Forjaz recuperan lo que sus clientes pierden. Kreldig Ungor, destinado en Punta de Nijel,
+      reúne los ingredientes que pide el mago gnomo Zurdibrujo, desde cuernos de sátiro hasta sangre
+      de demonio. El encargo mayor es de Karnitol, que huyó de unos gigantes marinos y abandonó su cofre. Aparece
+      forzado y vacío; las marcas apuntan a los naga, y ellos tenían sus pertenencias.
+    en: >-
+      The Reclaimers of Ironforge recover what their clients lose. Kreldig Ungor, posted to Nijel's Point, also
+      gathers reagents for the gnome mage Leftwitch, from satyr horns to demon blood. The bigger job comes from
+      Karnitol, who fled from sea giants and left his chest behind. It turns up forced open and empty; the marks
+      point to the naga, and they did have his belongings.
+  orden: {por: nivel, nota: "Son dos cadenas del mismo enano, que se pueden llevar a la vez."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1453: {peso: opcional, paso: entra, nota: "De Forjaz. El juego la exige para las dos cadenas."}  # Los negocios de los Reivindicadores en Desolace (33)
+  - 1458: opcional  # Componentes para Reivindicadores y Cía. (33)
+  - 1459: opcional  # Componentes para Reivindicadores y Cía. (35)
+  - 1454: secundaria  # El naufragio de Karnitol (39)
+  - 1455: secundaria  # El naufragio de Karnitol (39)
+  - 1456: secundaria  # El naufragio de Karnitol (39)
+  - 1457: {peso: secundaria, nota: "Termina en Forjaz."}  # El naufragio de Karnitol (39)
+  - 1466: opcional  # Componentes para Reivindicadores y Cía. (40)
+  - 1467: {peso: opcional, nota: "Termina en Forjaz."}  # Componentes para Reivindicadores y Cía. (40)
+
+- id: desolace-caravana
+  titulo: {es: Negocios entre huesos, en: Business among the bones}
+  resumen:
+    es: >-
+      Varios goblins hacen fortuna en el páramo. Smeed amansa kodos viejos con un aparato y los vende a la caravana de
+      Cork y Rigger Gizelton, que necesita escolta entre centauros y demonios. Su rival Bibbly comercia con los
+      huesos. Melizza Zumbala quiso negociar con los Maraudine y casi acaba en su olla; su hermano
+      Hornizz piensa vender a los Magram energía de fantasmas.
+    en: >-
+      Several goblins are out to make a fortune in the wasteland. Smeed tames old kodos with a gadget and sells them to
+      Cork and Rigger Gizelton's caravan, which needs guarding from centaur and demons. His rival Bibbly trades in
+      bones. Melizza tried to deal with the Maraudine and nearly ended up in their pot; her brother Hornizz plans to
+      sell ghost energy to the Magram.
+  orden: {por: nivel, nota: "Es la vida del lugar: encargos sueltos. Al final, el del campamento saqueado, del que faltan los textos."}
+  confianza: media
+  fuentes: [narracion, "forever:94841"]
+  misiones:
+  - 5561: opcional  # El rodeo kodo (34)
+  - 5821: {peso: opcional, nota: "Escolta. Hay que esperar a que pase la caravana."}  # Guardaespaldas de alquiler (35)
+  - 6161: {peso: opcional, nota: "Empieza con un cuaderno que se encuentra en la costa."}  # La búsqueda del tesoro de Masatormento (36)
+  - 5943: {peso: opcional, nota: "Escolta. Es otro tramo de la misma caravana."}  # La caravana Gizelton (38)
+  - 94841: {peso: relleno, nota: "Misión nueva de Forever. Se entrega en Clarofluvial."}  # El cajón de transporte perdido (38)
+  - 5501: opcional  # Colección de kodos (39)
+  - 6132: opcional  # ¡Sácame de aquí! (39)
+  - 6134: opcional  # La caza de ectoplamas (39)
+  - 79229: {peso: opcional, sin_confirmar: true, nota: "Empieza en una hoguera apagada."}  # Atraco a mano armada (40)
+  - 79235: {peso: opcional, sin_confirmar: true}  # A la fuga (40)
+  - 79236: {peso: opcional, sin_confirmar: true, nota: "En Bahía del Botín."}  # Una jarra y te lo cuento (40)
+  - 79242: {peso: opcional, sin_confirmar: true, nota: "En la costa de las Tierras Altas de Arathi."}  # No hay honor entre ladrones (40)
+
+- id: desolace-escarlata
+  titulo: {es: El sendero Escarlata, en: The Scarlet path}
+  resumen:
+    es: >-
+      El hermano Antón, de la Cruzada Escarlata, ha cruzado el mar al oír que había no-muertos en Desolace. En Punta de
+      Nijel busca a gente dispuesta a combatir a la Plaga y la pone a prueba en el Valle de los Huesos. A quien la
+      supera lo recomienda a Raleigh el Devoto, en Costasur, para el Monasterio Escarlata. Raleigh lee
+      la carta con inquietud.
+    en: >-
+      Brother Anton of the Scarlet Crusade crossed the sea when he heard there were undead in Desolace. At Nijel's Point
+      he looks for people willing to fight the Scourge and tests them in the Valley of Bones. Those who pass are
+      recommended to Raleigh the Devout, in Southshore, for a place in the Scarlet Monastery. Raleigh is uneasy
+      to hear that Anton is still recruiting.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 6141: {peso: opcional, paso: entra, nota: "Trae desde los Reinos del Este hasta el hermano Antón."}  # Hermano Antón (39)
+  - 261: secundaria  # El sendero Escarlata (39)
+  - 1052: {peso: secundaria, paso: sale, nota: "Lleva a Costasur y abre la historia del Monasterio Escarlata."}  # El sendero Escarlata (40)
+
+- id: desolace-clanes
+  titulo: {es: Centauros contra centauros, en: Centaur against centaur}
+  resumen:
+    es: >-
+      Punta de Nijel vive con un temor: que los clanes centauros dejen de matarse y se unan. El cabo Melkins paga
+      por sus orejas. El capitán Pentigast prefiere ganarse a los Gelkis o a los Magram con los tótems de madera que usan
+      como moneda; ambos aceptan el regalo sin dejarse engañar. Umarak hace matar a Hratha, khan Maraudine, y guarda su
+      llave para negociar.
+    en: >-
+      Nijel's Point lives with one fear: that the centaur clans will stop killing one another and unite. Corporal
+      Melkins pays for their ears. Captain Pentigast would rather win over an ally, Gelkis or Magram, with the carved
+      totems they use as money; both take the gift without being fooled. Umarak, meanwhile, has Hratha, Khan
+      of the Maraudine, killed and keeps his key to bargain with.
+  orden: {por: historia, nota: "Presenta la guerra de los clanes. Después hay que elegir: apoyar a unos enemista con los otros."}
+  confianza: alta
+  fuentes: [narracion, "forever:93224", "forever:93226", "forever:93227", "forever:96222", "forever:92811", "forever:92812"]
+  misiones:
+  - 1387: opcional  # Colección de orejas (31)
+  - 93224: {peso: secundaria, nota: "Misión nueva de Forever."}  # Tótems de los centauros tallados (40)
+  - 93226: {peso: secundaria, nota: "Misión nueva de Forever. Se excluye con la siguiente."}  # Amistad comprada: Magram (45)
+  - 93227: {peso: secundaria, nota: "Misión nueva de Forever. Se excluye con la anterior."}  # Amistad comprada: Gelkis (45)
+  - 92811: {peso: repetible, nota: "Para los Magram. Misión nueva de Forever."}  # Guerra económica (60)
+  - 92812: {peso: repetible, nota: "Para los Gelkis. Misión nueva de Forever."}  # Guerra económica (60)
+  - 96222: {peso: secundaria, nota: "Misión nueva de Forever. No pide apoyar a ningún clan."}  # El khan Hratha (42)
+
+- id: desolace-gelkis
+  eleccion: {grupo: centauros, opcion: gelkis}
+  titulo: {es: Con los Gelkis, en: With the Gelkis}
+  resumen:
+    es: >-
+      Uthek la Sabia confía en la magia de la tierra y en la madre Theradras. Tras debilitar a Kolkar y Magram, su explorador
+      Nerlokh descubre que los Magram levantan muertos en el Valle de los Huesos, y que hay Gelkis entre los nigromantes. Un cristal de draenetista y las lágrimas de Theradras rompen la maldición. Los
+      cautivos vuelven, y Jehn y Hratha, khanes rivales, mueren.
+    en: >-
+      Uthek the Wise trusts in earth magic and in Mother Theradras. Once the Kolkar and Magram are weakened, the scout
+      Nerlokh finds that the Magram are raising the dead in the Valley of Bones, and that some of the
+      necromancers are Gelkis. A draenethyst crystal and the Tears of Theradras break the curse. The captives come home, and the
+      rival khans Jehn and Hratha die.
+  orden: {por: historia, nota: "La cadena antigua se parte para meter la del Valle de los Huesos: comparten enemigo, y el khan de los Maraudine es el paso final."}
+  confianza: alta
+  fuentes: [narracion, "forever:93034", "forever:93041", "forever:93044", "forever:93045", "forever:93058", "forever:93122", "forever:93128"]
+  misiones:
+  - 1382: {peso: principal, nota: "Pide ser amistoso con los Gelkis."}  # Extraña alianza (35)
+  - 1384: principal  # Asalta a los Kolkar (32)
+  - 1370: principal  # ¡A robar provisiones! (35)
+  - 92755: {peso: opcional, nota: "Misión nueva de Forever."}  # Misticismo misterioso (35)
+  - 92814: {peso: opcional, nota: "Misión nueva de Forever."}  # Necesito un sastre (35)
+  - 92817: {peso: opcional, nota: "Misión nueva de Forever."}  # Maestría con el cuero (35)
+  - 1373: {peso: principal, nota: "Se hace en el Pantano de las Penas."}  # Ongeku (37)
+  - 93034: {peso: principal, nota: "Del Valle de los Huesos, en Shen'dralas. Misión nueva de Forever."}  # El Valle de los Huesos (38)
+  - 93035: {peso: secundaria, nota: "Del Valle de los Huesos. Misión nueva de Forever."}  # Devastación devastadora (38)
+  - 93037: {peso: principal, nota: "Del Valle de los Huesos. Misión nueva de Forever."}  # Desterrando a los desterrados (40)
+  - 93041: {peso: principal, nota: "Del Valle de los Huesos. Misión nueva de Forever."}  # Enfrentarse a la verdad (38)
+  - 93044: {peso: principal, nota: "Misión nueva de Forever."}  # Un llanto purificador (38)
+  - 93045: {peso: principal, nota: "Misión nueva de Forever."}  # Una teoría a prueba (38)
+  - 93058: {peso: principal, nota: "Del Valle de los Huesos. Misión nueva de Forever."}  # Salvar a los nuestros (42)
+  - 93062: {peso: secundaria, nota: "Del Valle de los Huesos. Misión nueva de Forever."}  # Entierro de huesos (42)
+  - 93125: {peso: secundaria, nota: "Del Valle de los Huesos. Misión nueva de Forever."}  # Vuelta a casa (43)
+  - 93122: {peso: principal, nota: "Del Valle de los Huesos. Misión nueva de Forever."}  # Vigilancia de los Magram (43)
+  - 93128: {peso: principal, nota: "Misión nueva de Forever."}  # Khan Jehn (42)
+  - 1374: {peso: principal, nota: "Es el encargo original de Uthek, con el mismo objetivo que la anterior."}  # Khan Jehn (37)
+  - 1380: principal  # Khan Hratha (42)
+
+- id: desolace-magram
+  eleccion: {grupo: centauros, opcion: magram}
+  titulo: {es: Con los Magram, en: With the Magram}
+  resumen:
+    es: >-
+      Los Magram solo creen en la fuerza. Warug desprecia a la madre Theradras, hace romper sus lágrimas y pide la cabeza
+      de Shaka, khan de los Gelkis. Su secreto está en el Valle de los Huesos: Orgrul ha dominado la
+      nigromancia y forma un ejército de muertos. Cuando matan al khan Jehn, un ritual lo devuelve a la vida. Hratha, de los
+      Maraudine, también cae.
+    en: >-
+      The Magram believe only in strength. Warug laughs at Mother Theradras, has her tears smashed and asks for the head
+      of Shaka, Khan of the Gelkis. Their great secret lies in the Valley of Bones: Orgrul has mastered
+      necromancy and is building an army of the dead. When outsiders kill Khan Jehn, a ritual brings him back to
+      life. Hratha of the Maraudine falls too.
+  orden: {por: historia, nota: "Igual que con los Gelkis: la cadena del Valle de los Huesos va antes del último khan."}
+  confianza: alta
+  fuentes: [narracion, "forever:92743", "forever:92841", "forever:92846", "forever:92873", "forever:92894", "forever:93188", "forever:93196"]
+  misiones:
+  - 1385: {peso: principal, nota: "Pide ser amistoso con los Magram."}  # Políticas brutales (35)
+  - 1386: principal  # Ataca a los Kolkar (32)
+  - 1369: principal  # Lágrimas rotas (33)
+  - 92754: {peso: opcional, nota: "Misión nueva de Forever."}  # Se necesita protección contra las Sombras (35)
+  - 92818: {peso: opcional, nota: "Misión nueva de Forever."}  # Hachas de hierro grandes no, MASIVAS (35)
+  - 1371: secundaria  # Un cacharro para Warug (35)
+  - 1375: principal  # Khan Shaka (37)
+  - 92743: {peso: principal, nota: "Misión nueva de Forever. Se hace en las Tierras Inhóspitas."}  # Una corona para un conquistador (40)
+  - 92841: {peso: principal, nota: "Del Valle de los Huesos, en Shen'dralas. Misión nueva de Forever."}  # El Valle de los Huesos (40)
+  - 92846: {peso: secundaria, nota: "Del Valle de los Huesos. Misión nueva de Forever."}  # Nigromantes desterrados (40)
+  - 92844: {peso: principal, nota: "Del Valle de los Huesos. Misión nueva de Forever."}  # Montaña de huesos (42)
+  - 92847: {peso: principal, nota: "Del Valle de los Huesos. Misión nueva de Forever."}  # Lágrimas corruptoras (42)
+  - 92873: {peso: principal, nota: "Del Valle de los Huesos. Misión nueva de Forever."}  # Prueba de valía (41)
+  - 92893: {peso: secundaria, nota: "Del Valle de los Huesos. Misión nueva de Forever."}  # Sin piedad para los débiles (42)
+  - 92894: {peso: principal, nota: "Del Valle de los Huesos. Misión nueva de Forever."}  # Reanimación de huesos (40)
+  - 93066: {peso: secundaria, nota: "Cerca del Valle de los Huesos. Misión nueva de Forever."}  # Retiro Erizapúas (43)
+  - 93072: {peso: secundaria, nota: "En el Frente Magram. Misión nueva de Forever."}  # Soluciones a largo plazo (43)
+  - 93129: {peso: secundaria, nota: "En el Frente Magram. Misión nueva de Forever."}  # Amenaza de inanición (43)
+  - 93188: {peso: principal, nota: "Vuelve al Valle de los Huesos. Misión nueva de Forever."}  # Volver con Orgrul (43)
+  - 93196: {peso: principal, nota: "Misión nueva de Forever."}  # Khan Jehn (42)
+  - 1381: principal  # Khan Hratha (42)
+
+- id: desolace-maraudon
+  tipo: mazmorra
+  mazmorra: 2100
+  nivel: [46, 55]
+  titulo: {es: Maraudon, en: Maraudon}
+  resumen:
+    es: >-
+      De Zaetar, hijo de Cenarius, y la princesa Theradras nacieron los centauros, que mataron a su padre. Ella guarda
+      sus restos en Maraudon, corrompida por el sátiro Lenguavil. Una vez liberado, Celebras rehace el
+      cetro que abre camino por las cavernas. Muerta Theradras, el espíritu de Zaetar se queda con sus hijos y manda
+      una semilla a su hermano Rémulos, que lo cree en paz.
+    en: >-
+      Zaetar, son of Cenarius, and Princess Theradras bore the centaur, who killed their father. She keeps his remains
+      in Maraudon, a place tainted by the satyr Vyletongue. Once freed, Celebras remakes the scepter that opens a
+      way through the caverns. With Theradras dead, Zaetar's spirit stays with his children and sends a seed to
+      his brother Remulos, who believes him at peace.
+  orden: {por: historia, nota: "Primero los encargos de fuera; luego, la historia de Celebras, y al final la de Zaetar."}
+  confianza: alta
+  fuentes: [narracion, "forever:93404", "web:warcrafttavern.com/forever/guides/dungeons (nivel)"]
+  misiones:
+  - 7070: {peso: opcional, nota: "Se coge en Theramore."}  # Fragmentos Oscuros (42)
+  - 7028: {peso: opcional, nota: "Se coge en Desolace."}  # Los males de Maraudón (47)
+  - 7067: {peso: secundaria, nota: "Se coge en el sur de Desolace."}  # Las instrucciones del Paria (48)
+  - 93404: {peso: secundaria, nota: "Misión nueva de Forever. Se coge en los Jardines Desolados y sigue la historia de Shen'dralas."}  # Podredumbre y remordimiento (49)
+  - 7041: {peso: secundaria, nota: "Se coge en Punta de Nijel."}  # La corrupción de Lenguavil (47)
+  - 7044: principal  # Leyendas de Maraudón (49)
+  - 7046: principal  # El Cetro de Celebras (49)
+  - 7065: {peso: principal, nota: "Se coge en Punta de Nijel."}  # Corrupción de la tierra y de la semilla (51)
+  - 7066: {peso: principal, nota: "Se coge dentro, al final, y se entrega en Claro de la Luna."}  # La semilla de la vida (51)
+
+de_otra_zona:
+- 93464: "Pantano de las Penas. Trae hasta Azore por las notas sobre la draenetista."
+- 93601: "Shen'dralas. Sigue a la 93404 de Maraudon."
+
+excluidas: []
+
+dudas:
+- pregunta: "¿Está en Forever la historia del campamento saqueado, y qué cuenta?"
+  detalle: "Faltan todos los textos de 79229, 79235, 79236 y 79242. Empieza en una hoguera apagada de Desolace y sigue con Bibbly F'utzbuckle."
+
+nota_progreso: "De los Gelkis y los Magram basta con un clan. No cuentan las repetibles, la de relleno, las del Valle de los Huesos (son de Shen'dralas), los enlaces a otras zonas, las que están sin confirmar ni una de las dos amistades compradas."
+comprobado:
+- "He leído en inglés la narración de todas menos cuatro: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "Las cadenas de los Gelkis y de los Magram son versiones de la misma guerra: lo que ocurre en una no vale para la otra."

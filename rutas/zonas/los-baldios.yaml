@@ -1,0 +1,196 @@
+# Ruta de lore: Los Baldíos (Alianza), con Cuevas de los Lamentos (718), Horado Rajacieno (491) y Zahúrda Rajacieno (722).
+# El formato se explica al principio de costa-oscura.yaml.
+# sin_jugar: los títulos, las notas y las dudas no destripan nada. Quitarlo cuando el usuario termine la zona.
+
+id: los-baldios
+zona: 17
+faccion: alianza
+sin_jugar: true
+titulo: {es: Los Baldíos, en: The Barrens}
+
+capitulos:
+
+- id: baldios-piratas
+  titulo: {es: Piratas frente a Trinquete, en: Pirates off Ratchet}
+  resumen:
+    es: >-
+      Los filibusteros del Mar del Sur asaltan los barcos de Gazlowe y acampan al sur de Trinquete. Los registros de
+      Vertipeluca confirman que un envío de Bahía del Botín nunca llegó. Gazlowe recobra sus botas y la lente de su
+      observatorio, y paga por la cabeza del barón Longavera. Desdio, cuyos enviados morían en ese campamento,
+      recupera las piezas de su máquina.
+    en: >-
+      The Southsea Freebooters raid Gazlowe's ships and have made camp south of Ratchet. Dizzywig's logs confirm
+      that a shipment from Booty Bay never reached the docks: the pirates have it. Gazlowe gets back his boots
+      and his observatory's lens, and pays for the head of Baron Longshore. Someone else, whose hired hands
+      kept dying in that camp, recovers the pieces of a machine.
+  orden: {por: historia, nota: "Primero la cadena de Gazlowe; después, los otros dos encargos contra los mismos piratas."}
+  confianza: alta
+  fuentes: [narracion, "forever:97253"]
+  misiones:
+  - 887: principal  # Los filibusteros del Mar del Sur (14)
+  - 890: principal  # El envío perdido (14)
+  - 892: principal  # El envío perdido (14)
+  - 888: principal  # El botín robado (16)
+  - 97253: {peso: opcional, nota: "Misión nueva de Forever."}  # Volver con piezas de una pieza (15)
+  - 895: {peso: principal, nota: "Se coge en un cartel de Trinquete."}  # SE BUSCA: Barón Longavera (16)
+
+- id: baldios-ventura
+  titulo: {es: Los inventos de Ventura y Cía., en: The Venture Co.'s inventions}
+  resumen:
+    es: >-
+      Petardol codicia lo que Ventura y Cía. fabrica al norte. Manda sacar de un laboratorio un «churumbele»
+      sin saber para qué sirve, y al tenerlo delante tampoco lo averigua. Rabiaire, infiltrado en una explotación,
+      se lleva una trituradora mejor que las de Trinquete, aunque llega destrozada. Vertipeluca
+      saca partido de otro hallazgo de la compañía: una esmeralda enorme salida de su mina.
+    en: >-
+      Sputtervalve covets whatever the Venture Company is building up north. He has a "samophlange" taken from a
+      laboratory without knowing what it is for, and seeing it up close leaves him none the wiser. Wizzlecrank, working
+      undercover, makes off with a shredder better than Ratchet's own, though it ends up wrecked. Dizzywig
+      profits from another company find: a huge emerald from its mine.
+  orden: {por: historia, nota: "El laboratorio, la trituradora y la mina, por nivel. La última lleva a Sierra Espolón, donde sigue el pleito con la compañía."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 894: principal  # El churumbele (14)
+  - 900: principal  # El churumbele (14)
+  - 901: principal  # El churumbele (14)
+  - 902: principal  # El churumbele (16)
+  - 858: secundaria  # La llave de contacto (18)
+  - 863: secundaria  # La fuga (18)
+  - 896: opcional  # La fortuna de un minero (18)
+  - 1483: {peso: secundaria, paso: sale, nota: "Lleva a Ziz Fizziks, en Sierra Espolón."}  # Ziz Fizziks (21)
+
+- id: baldios-trinquete
+  titulo: {es: Negocios y peligros de Trinquete, en: Business and danger in Ratchet}
+  resumen:
+    es: >-
+      En Trinquete todo se vende. Mebok Mizzyrix cree que la astucia de los raptores está en sus cuernos y quiere
+      embotellarla; también exporta huevos de araña a Bahía del Botín. Un tiburón al que llaman Bruuz ahuyenta a los
+      marineros hasta que alguien le corta la aleta. Bainham quiere muerto a Chol'aruk, una bestia
+      como la que mató a casi todos sus compañeros.
+    en: >-
+      In Ratchet everything is for sale. Mebok Mizzyrix believes that raptors keep their cunning in their horns and wants
+      to bottle it; he also ships spider eggs to Booty Bay. A shark known as Bruuz scares off the sailors until
+      someone takes its fin. Bainham wants Chol'aruk dead, a beast like the one that killed almost all his
+      companions.
+  orden: {por: nivel, nota: "Es la vida del puerto y sus alrededores: encargos sueltos, sin una historia común."}
+  confianza: alta
+  fuentes: [narracion, "forever:92706", "forever:97005", "forever:91899", "forever:93862"]
+  misiones:
+  - 865: {peso: opcional, nota: "Continúa en las Cuevas de los Lamentos."}  # Los cuernos de raptor (18)
+  - 1069: {peso: opcional, nota: "Se hace en Sierra Espolón."}  # Huevos de arañas musgondo (20)
+  - 92706: {peso: opcional, nota: "Misión nueva de Forever. Se coge en un cartel de Trinquete."}  # SE BUSCA: Bruuz (20)
+  - 97005: {peso: secundaria, nota: "Misión nueva de Forever. Pide ir en grupo."}  # Chol'aruk el Devorador (21)
+  - 79192: {peso: relleno, nota: "Parte del rastro secreto del saco de dormir. Viene de los Páramos de Poniente y sigue en Sierra Espolón."}  # Peldaños (24)
+  - 91899: {peso: repetible, nota: "Entrega de cajones sellados. Misión nueva de Forever."}  # Un cajón sellado (60)
+  - 91900: {peso: repetible, nota: "Otro cajón sellado."}  # Un cajón sellado (60)
+  - 91901: {peso: repetible, nota: "Otro cajón sellado."}  # Un cajón sellado (60)
+  - 91902: {peso: repetible, nota: "Otro cajón sellado."}  # Un cajón sellado (60)
+  - 91903: {peso: repetible, nota: "Otro cajón sellado."}  # A Sealed Crate (60)
+  - 91904: {peso: repetible, nota: "Otro cajón sellado."}  # Un cajón sellado (60)
+  - 91905: {peso: repetible, nota: "Otro cajón sellado."}  # Un cajón sellado (60)
+  - 91906: {peso: repetible, nota: "Otro cajón sellado."}  # Un cajón sellado (60)
+  - 91907: {peso: repetible, nota: "Otro cajón sellado."}  # Un cajón sellado (60)
+  - 93862: {peso: repetible, nota: "Devolución del cajón vacío."}  # Devolución de cajón (60)
+  - 9267: {peso: repetible, nota: "Para recuperar la reputación con Trinquete."}  # Curar viejas heridas (60)
+  - 96339: {peso: relleno, nota: "Recompensa de legado de Forever."}  # Legacy Reward: Replica Ironforge Air Rifle (60)
+  - 96383: {peso: clase, nota: "Guerreros, paladines y cazadores. Recompensa de legado de Forever."}  # Legacy Reward: Spectral Bear Cub (60)
+
+- id: baldios-lamentos
+  tipo: mazmorra
+  mazmorra: 718
+  nivel: [17, 24]
+  titulo: {es: Cuevas de los Lamentos, en: Wailing Caverns}
+  resumen:
+    es: >-
+      El druida Naralex entró en el Sueño Esmeralda para devolver el bosque a Los Baldíos, pero quedó atrapado en una
+      pesadilla y las cuevas se llenaron de bestias deformes. Sus discípulos Ebru y Nalpak luchan por
+      contenerlas. Un fragmento brillante hallado allí llega hasta Mathrengyl Garroso, en Darnassus:
+      algo va mal en el Sueño, y pide que no se hable de ello.
+    en: >-
+      The druid Naralex entered the Emerald Dream to bring the forest back to the Barrens, but he was caught in a
+      nightmare and the caverns filled with twisted beasts. His disciples Ebru and Nalpak struggle to contain them. A glowing shard found there reaches Mathrengyl Bearwalker in Darnassus:
+      something is wrong in the Dream, and he asks that nobody speak of it.
+  orden: {por: criterio, nota: "Primero lo que se coge en Trinquete; luego, las de los druidas, en la entrada; al final, el fragmento, que se consigue dentro."}
+  confianza: alta
+  fuentes: [narracion, "web:warcrafttavern.com/forever/guides/dungeons (nivel: dice 15-24; otras guías, 17-24)"]
+  misiones:
+  - 1491: {peso: opcional, nota: "Se coge en Trinquete, tras «Los cuernos de raptor»."}  # Las bebidas astutas (18)
+  - 959: {peso: opcional, nota: "Se coge en Trinquete."}  # ¡A por la botella! (18)
+  - 1486: {peso: secundaria, nota: "Se coge en una cueva sobre la entrada."}  # Pellejo de los descarriados (17)
+  - 1487: {peso: principal, nota: "Se coge en el mismo sitio que la anterior."}  # Erradicación de descarriados (21)
+  - 6981: {peso: principal, nota: "Empieza con un objeto que se consigue dentro y se entrega en Trinquete."}  # El fragmento brillante (26)
+  - 3370: {peso: principal, nota: "Va de Trinquete a Darnassus."}  # En las pesadillas (25)
+
+- id: baldios-horado
+  tipo: mazmorra
+  mazmorra: 491
+  nivel: [29, 38]
+  titulo: {es: Horado Rajacieno, en: Razorfen Kraul}
+  resumen:
+    es: >-
+      Entre las zarzas donde reposa Agamaggan, la vieja Charlga Filonavaja reúne un ejército de jabaespines. El elfo
+      Heralath agoniza allí tras enviar a un enano a dar la alarma, y pide que su colgante vuelva con su esposa,
+      Treshala. El enano también muere, pero su diario llega a Falfildel. Charlga cae y él sospecha
+      que otra traición corrompió el lugar. Willix, un mercader cautivo, escapa.
+    en: >-
+      Among the thorns where Agamaggan rests, the crone Charlga Razorflank is gathering an army of quilboar. The elf
+      Heralath lies dying there after sending a dwarf to raise the alarm, and asks that his pendant go back to his wife,
+      Treshala. The dwarf dies too, but his journal reaches Falfindel. Charlga falls, and he suspects that some other
+      treachery corrupted the place.
+  orden: {por: historia, nota: "El encargo de Trinquete, el diario que da el aviso, lo que se encuentra dentro y, al final, la jefa de los jabaespines."}
+  confianza: alta
+  fuentes: [narracion, "web:warcrafttavern.com/forever/guides/dungeons (nivel)"]
+  misiones:
+  - 1221: {peso: opcional, nota: "Se coge en Trinquete, con los objetos que hacen falta."}  # Los tubérculos hojazul (26)
+  - 1100: {peso: principal, nota: "De Las Mil Agujas. Se entrega en Thalanaar y abre «La bruja del Horado»."}  # El diario de Henrig Soliceja (34)
+  - 1144: {peso: opcional, nota: "Se coge dentro."}  # Willix el Importador (30)
+  - 1142: {peso: secundaria, nota: "Se coge dentro y se entrega en Darnassus."}  # Decaída mortal (30)
+  - 1101: {peso: principal, nota: "Se coge y se entrega en Thalanaar, junto a Feralas."}  # La bruja del Horado (34)
+
+- id: baldios-zahurda
+  tipo: mazmorra
+  mazmorra: 722
+  nivel: [37, 46]
+  titulo: {es: Zahúrda Rajacieno, en: Razorfen Downs}
+  resumen:
+    es: >-
+      Los jabaespines de la Zahúrda han pactado con la Plaga, y un exánime, Amnennar el Gélido, los gobierna. Myriam
+      Lunacanta estudia a sus adeptos en la entrada. Dentro, Belnistrasz apaga el ídolo donde cocinaban a sus
+      cautivos y, al irse, se revela como un dragón rojo. Benedictus celebra la muerte de Amnennar, y el
+      Kirin Tor guarda el orbe con que dirigía a sus esbirros.
+    en: >-
+      The quilboar of the Downs have made a pact with the Scourge, and a lich, Amnennar the Coldbringer, rules them.
+      Myriam Moonsinger studies his followers at the entrance. Inside, Belnistrasz shuts down the idol where
+      captives were cooked and, on leaving, is revealed as a red dragon. Benedictus welcomes Amnennar's
+      death, and the Kirin Tor keep the orb he used to command distant minions.
+  orden: {por: historia, nota: "La entrada, el prisionero que se encuentra dentro y, por último, los encargos que apuntan a quien manda allí."}
+  confianza: alta
+  fuentes: [narracion, "forever:96773", "web:warcrafttavern.com/forever/guides/dungeons (nivel)"]
+  misiones:
+  - 6626: {peso: secundaria, nota: "Se coge y se hace fuera, junto a la entrada."}  # Un anfitrión del mal (35)
+  - 3523: {peso: principal, nota: "Se coge dentro."}  # La plaga de la Zahúrda (37)
+  - 3525: principal  # Extinguir el ídolo (37)
+  - 93604: {peso: opcional, nota: "Misión nueva de Forever. Se coge en Desolace y forma parte de una historia de allí."}  # La sangre de Agamaggan (45)
+  - 96773: {peso: secundaria, nota: "Misión nueva de Forever. La da el archimago Lan'dalock."}  # El ojo del Gélido (41)
+  - 3636: {peso: principal, nota: "Se coge en Ventormenta."}  # Trae la Luz (42)
+
+de_otra_zona:
+- 1017: "Vallefresno. El mago que busca está en Los Baldíos."
+- 1094: "Sierra Espolón. Se entrega en Trinquete, donde empieza la siguiente, 1095."
+- 1111: "Las Mil Agujas. Pasa por el muelle de Trinquete."
+- 1178: "Las Mil Agujas. Pasa por Trinquete para ver a Gazlowe."
+- 79008: "Páramos de Poniente. Empieza el rastro secreto que sigue en 79192."
+
+excluidas: []
+
+dudas:
+- pregunta: "¿Qué dice la nota del rastro secreto del saco de dormir?"
+  detalle: "Falta el texto de 79192, que se coge en el tablón claveteado del sur de Los Baldíos (46.4, 73.9)."
+- pregunta: "¿Qué cuenta Kog'thug cuando encarga la sangre de Agamaggan?"
+  detalle: "De 93604 falta lo que dice al darla y al entregarla. Se coge en el Retiro Erizapúas, en Desolace."
+
+nota_progreso: "No cuentan las de relleno, las repetibles, las de clase ni los enlaces a otras zonas."
+comprobado:
+- "He leído en inglés la narración de las misiones con historia: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever. De 93604 solo hay el objetivo y una frase."
+- "El juego no dice qué se ve en el fragmento brillante ni para qué sirve el churumbele, así que los resúmenes tampoco."

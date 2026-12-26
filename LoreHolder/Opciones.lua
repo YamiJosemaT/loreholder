@@ -9,6 +9,7 @@ local DE_SERIE = {
     mazmorrasEnZona = true,
     orden = "registro",
     guardarTextos = true,
+    iconoMinimapa = true,
 }
 
 local categoria
@@ -66,6 +67,10 @@ function ns.CrearOpciones()
     Settings.CreateCheckbox(categoria,
         Ajuste("guardarTextos", Settings.VarType.Boolean, L["OPT_TEXTS"], ns.CambiarGuardado),
         L["OPT_TEXTS_TIP"])
+
+    Settings.CreateCheckbox(categoria,
+        Ajuste("iconoMinimapa", Settings.VarType.Boolean, L["OPT_MINIMAP"], ns.MostrarIconoMinimapa),
+        L["OPT_MINIMAP_TIP"])
 
     Settings.RegisterAddOnCategory(categoria)
 end

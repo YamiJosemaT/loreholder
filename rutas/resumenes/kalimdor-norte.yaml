@@ -1,0 +1,287 @@
+141:
+  nombre: Teldrassil
+  comun:
+    es: |-
+      Teldrassil es un árbol del mundo plantado por los elfos de la noche después de la batalla del Monte Hyjal, cuando perdieron la inmortalidad y Nordrassil quedó consumido. El archidruida Fandral Corzocelada lo hizo crecer sin la bendición de Alexstrasza ni la de Nozdormu, y el árbol nació con defectos: del suelo salen criaturas extrañas y los fúrbolgs han perdido la razón.
+
+      La tribu Tuercepinos, dirigida por Ursal el Violento y alterada por el musgo vil, saquea la Aldea Brisa Estelar y ocupa el Túmulo de Ban'ethil, donde duermen los druidas. Muerto Ursal, sus durmientes pueden despertar; Oben Garrafuria, en cambio, pide que destruyan su cuerpo esclavizado para descansar.
+
+      Tras las arañas envenenadas hay dos sátiros, Lord Melenas y Xethorr el Maldito, y ese mismo rastro oscuro aparece entre las arpías. El Árbol del Oráculo avisa a Fandral, que desprecia el agua de las pozas de la luna y sigue buscando la inmortalidad perdida.
+    en: |-
+      Teldrassil is a World Tree, planted by the night elves after the Battle of Mount Hyjal had cost them their immortality and left Nordrassil spent. Arch Druid Fandral Staghelm raised it without the blessing of Alexstrasza or Nozdormu, and the tree grew flawed: strange creatures rise from its soil and the furbolgs have lost their minds.
+
+      The Gnarlpine tribe, led by Ursal the Mauler and twisted by fel moss, sacks Starbreeze Village and overruns the Ban'ethil Barrow Den, where the druids sleep. With Ursal dead the sleepers can be woken, but Oben Rageclaw asks for his enslaved body to be destroyed so that he can rest.
+
+      Two satyrs, Lord Melenas and Xethorr the Wicked, are behind the tainted spiders, and a similar darkness shows up among the harpies. The Oracle Tree sends word to Fandral, who dismisses the moonwell water and goes on looking for the lost immortality.
+  confianza: alta
+  fuentes: [476, 483, 486, 921, 929, 932, 933, 935, 940, 2459, 2499, 2561, 7383, 98065, 98392, 98398, 98403, 99046, 99053, "https://bindonforever.com/quest/"]
+  dudas: "No he leído qué responde Tyrande al recibir los restos de la poza (98065), ni la entrega de 98392 (origen de la mancha de las arpías) y 98403. El resumen no lo cuenta."
+
+148:
+  nombre: Costa Oscura
+  comun:
+    es: |-
+      Costa Oscura es una franja de bosque y playa sembrada de ruinas de los altonatos. En la aldea de Auberdine, Thundris Tejevientos ve cómo los osos enloquecen y los fúrbolgs Bosque Negro atacan. El mal viene de Frondavil, y un sátiro dominaba a la tribu con un talismán. Su muerte solo da un respiro.
+
+      En la costa, las criaturas varadas resultan ser monturas y bestias de carga de los naga, desechadas cuando ya no servían. Al sur, junto a la espada que atravesó a un antiguo señor de la tierra, el Martillo Crepuscular intenta traer de vuelta a sus amos con magia élfica. Sus pistas conducen a las Cavernas de Brazanegra.
+
+      En Bashal'Aran, el espectro Asterion queda libre y señala a su carcelero, Athrikus, que se alimentaba de almas de altonatos en la torre de Althalaxx. Athrikus muere y su culto se dispersa, aunque Balthule cree que los demonios volverán.
+    en: |-
+      Darkshore is a strip of forest and beach strewn with Highborne ruins. In the village of Auberdine, Thundris Windweaver watches the bears go mad and the Blackwood furbolgs turn to attack. The blight comes from Felwood, and a satyr had been controlling the tribe through a talisman. His death brings a respite, not a victory.
+
+      On the coast, the stranded creatures turn out to be mounts and beasts of burden of the naga, cast off when they were no longer useful. Further south, beside the sword that ran through an old lord of the earth, the Twilight's Hammer uses elven magic to try to bring back its masters. Its trail leads to Blackfathom Deeps.
+
+      At Bashal'Aran the spectre Asterion goes free and names his jailer, Athrikus, who fed on Highborne souls in the Tower of Althalaxx. Athrikus dies and his cult scatters, though Balthule believes the demons will return.
+  confianza: alta
+  fuentes: [87760, "https://bindonforever.com/quest/", "rutas/zonas/costa-oscura.yaml"]
+
+331:
+  nombre: Vallefresno
+  comun:
+    es: |-
+      Vallefresno es el gran bosque de los elfos de la noche, y los orcos han entrado en él en busca de terreno y madera. Mientras Astranaar y el Puesto del Hachazo se disputan los caminos, el bosque enferma por dentro: los fúrbolgs Piel de Cardo y los Corruptos se han vuelto violentos, los sátiros ocupan Xavian y Satyrnaar, y los naga se han instalado en las ruinas hundidas de Zoram.
+    en: |-
+      Ashenvale is the great forest of the night elves, and the orcs have moved into it for land and timber. While Astranaar and Splintertree Post fight over the roads, the forest is sickening from within: the Thistlefur and Foulweald furbolgs have turned violent, satyrs hold Xavian and Satyrnaar, and naga have settled in the drowned ruins of Zoram.
+  alianza:
+    es: |-
+      Teronis muere buscando la vara de Dartol, que permite tomar forma de fúrbolg. Con ella se llega hasta un fúrbolg sano, Krolg, y cae Ran Dentesangre. La piedra lunar salva a la pequeña Relara. Los Renegados envenenaron a los druidas de Dor'danil, y Anilia muere por la Rama de Cenarius. Los ferocanis llegaron por la Guadaña de Elune, de Velinde, cuyo rastro termina en una mina del Bosque del Ocaso. La guadaña sigue perdida.
+    en: |-
+      Teronis dies looking for Dartol's rod, which lets its bearer take a furbolg's shape. It opens the way to an untainted furbolg, Krolg, and Ran Bloodtooth falls. A moonstone saves young Relara. The Forsaken poisoned the druids of Dor'danil, and Anilia dies over the Branch of Cenarius. The worgen came through Velinde's Scythe of Elune; her trail ends in a Duskwood mine, and the scythe is still missing.
+  horda:
+    es: |-
+      La Horda se abre paso entre fúrbolgs y centinelas. Karang planta su estandarte ante los Corruptos y el jefe Murgut cae al defender el honor de la tribu. Ruul, a quien los Piel de Cardo tomaron por un oso, vuelve con su hermana. Torek asalta la Avanzada Ala de Plata, Muglash desafía a la hidra Vorsha y Senani corona a quien abate a las tres grandes bestias de la Caza.
+    en: |-
+      The Horde pushes through furbolgs and Sentinels alike. Karang's banner is planted before the Foulweald, and Chief Murgut falls defending his tribe's honour. Ruul, whom the Thistlefur had taken for a bear, returns to his sister. Torek storms Silverwing Outpost, Muglash challenges the hydra Vorsha, and Senani honours whoever brings down the three great beasts of the Hunt.
+  confianza: alta
+  fuentes: [25, 216, 247, 824, 1007, 1009, 1010, 1011, 1012, 1017, 1021, 1022, 1023, 1024, 1025, 1026, 1027, 1030, 1031, 1032, 1033, 1034, 1035, 1037, 1038, 1043, 1044, 1046, 6482, 6503, 6544, 6621, 6641, 98252, 98417, 98418, "https://bindonforever.com/quest/"]
+  dudas: "No encuentro el texto de 98418 al entregarla: no sé si Kurothel vuelve. En 1009 no he visto qué guardaba la estatuilla de Zoram. 1045 y 1046 llaman al jefe fúrbolg de dos formas en español (Ran Sangradientes y Ran Dentesangre); uso «Dentesangre»."
+
+361:
+  nombre: Frondavil
+  comun:
+    es: |-
+      Frondavil era un bosque apacible hasta que llegó la Legión Ardiente y la calavera de Gul'dan lo pudrió todo. Hoy sus pozas de la luna engendran sátiros y sus animales enferman. Los druidas del Círculo Esmeralda intentan curarlo desde el sur, pero el origen del mal los obliga a mirar hacia el Monte Hyjal, donde vive el ermitaño Ketharas.
+
+      En Jaedenar se esconde el Consejo de la Sombra. Con agua purificada por Islen Vident'aqua se apagan sus blandones, y muere su jefe, Fel'dan, el que pactaba con la Legión. Allí estaba presa la elfa Arko'narin. Su compañero, el paladín Trey Forjaluz, no sobrevivió a la tortura; sus restos vuelven con los suyos y su verdugo, la súcubo Rakaiah, lo paga.
+
+      Al norte, los Fauces de Madera dicen ser la única tribu fúrbolg libre de corrupción. Muchos los matan sin distinguirlos de los Muertobosque, y por eso apenas se fían de nadie.
+    en: |-
+      Felwood was a peaceful forest until the Burning Legion came and the Skull of Gul'dan rotted everything in it. Now its moonwells breed satyrs and its animals sicken. The druids of the Emerald Circle work to heal it from the south, but the source of the blight makes them look to Mount Hyjal, where the hermit Ketharas lives.
+
+      The Shadow Council hides in Jaedenar. Water cleansed by Islen Waterseer puts out its braziers, and its leader Fel'dan, the one bargaining with the Legion, is killed. The night elf Arko'narin was a prisoner there. Her companion, the paladin Trey Lightforge, did not survive the torture; his remains go back to his friends, and his tormentor, the succubus Rakaiah, pays for it.
+
+      To the north, the Timbermaw say they are the only furbolg tribe free of corruption. Many kill them without telling them from the Deadwood, so they trust almost no one.
+  alianza:
+    es: |-
+      Eridan Vientoazul combate a los sátiros Fuego de Jade: Xavathras cultivaba una poza corrupta para su señor, Xavaric. Ambos mueren. La flauta de Xavaric estaba tallada en un Ancestro protector, cuyo espíritu seguía atado a ella. Purificada con agua del Templo de la Luna, libera a Arei, que por fin sale del bosque.
+    en: |-
+      Eridan Bluewind fights the Jadefire satyrs: Xavathras was tending a corrupted moonwell for his master, Xavaric. Both die. Xavaric's flute had been carved from an Ancient protector whose spirit was still bound to it. Cleansed with water from the Temple of the Moon, it frees Arei, who can leave the forest at last.
+  horda:
+    es: |-
+      En el Puesto del Veneno, la renegada Winna Hazzard no quiere curar el bosque, sino usarlo: moja a su gatito en la poza corrupta y celebra que crezca como arma contra la Alianza. Dreka'Sur solo pide la zarpa del fúrbolg Ror, que mató a su marido. Trull busca en las lechubestias secretos de los elfos.
+    en: |-
+      At Bloodvenom Post, the Forsaken Winna Hazzard has no wish to heal the forest, only to use it: she has her kitten dipped in the corrupted moonwell and is delighted when it grows into a weapon against the Alliance. Dreka'Sur just wants the claw of the furbolg Ror, who killed her husband. Trull hunts owlbeasts for elven secrets.
+  confianza: alta
+  fuentes: [4261, 4441, 4505, 4506, 4521, 4906, 5159, 5204, 5242, 5385, 6162, 8460, "https://bindonforever.com/quest/91952", "https://www.wowhead.com/forever/quest=91952 (solo por el buscador)"]
+  dudas: "Sin texto de lo nuevo de Forever: 86577, 86611, 86612 (adorno de señor de los venados) y 91952; la relación con Hyjal sale del resultado del buscador."
+
+618:
+  nombre: Cuna del Invierno
+  comun:
+    es: |-
+      Cuna del Invierno es un valle nevado con un mercado goblin, Vista Eterna, y unas fuentes termales que no deberían existir, porque aquí no hay volcanes. Donova Cubilnevado cree que las calientan los demonios reunidos en el extremo sur.
+
+      Los fúrbolgs Nevada, antes pacíficos, atacan a cualquiera. Beben una piroagua que reciben de los Muertobosque de Frondavil y que rebajan en las fuentes. Donova corta los envíos y el Alto Jefe muere, pero el daño ya hecho no se repara. Su diario queda en manos de Kelek Guardacielo, que aún tiene que traducirlo.
+
+      La dragona azul Haleh vigila a la prole de Alamuerte y busca mortales dispuestos a llegar hasta Nefarian. No todo es tan grave: Umi Risitas construye un yeti mecánico para asustar a los amigos que se reían de sus ideas.
+    en: |-
+      Winterspring is a snowbound valley with a goblin market, Everlook, and hot springs that should not exist, since there are no volcanoes here. Donova Snowden believes they are heated by the demons gathered at its southern end.
+
+      The Winterfall furbolgs, once peaceful, now attack anyone. They drink a firewater supplied by the Deadwood of Felwood and thinned in the springs. Donova cuts off the shipments and the High Chief dies, but the harm already done cannot be mended. His log is left with Kelek Skykeeper, who has yet to translate it.
+
+      The blue dragon Haleh watches Deathwing's brood and looks for mortals willing to go after Nefarian. Not everything is so grim: Umi Rumplesnicker builds a mechanical yeti to scare the friends who laughed at her ideas.
+  alianza:
+    es: |-
+      En las ruinas heladas de Kel'Theril penan los Altonato, atados a una reliquia robada. Reunidos los fragmentos del cristal de Zin-Malor, uno de ellos se arrepiente y halla la paz; Fandral guarda el cristal. Los lechúcicos que saquearon el carro de Jaron protegen lugares sagrados: Elune los creó para eso.
+    en: |-
+      In the frozen ruins of Kel'Theril the Highborne linger, bound to a stolen relic. Once the shards of the Crystal of Zin-Malor are gathered, one of them repents and finds peace; Fandral keeps the crystal. The wildkin that raided Jaron's cart guard sacred places: Elune made them for it.
+  horda:
+    es: |-
+      Un amuleto de plumas azules despierta la curiosidad de Trull Fallarruina. En Cima del Trueno, Nara Bravacrín reconoce su energía: los lechúcicos, hoy confusos y agresivos, fueron creados por Elune para guardar sus lugares más sagrados. Ventisca Pezumbría, por su parte, pone a prueba a los cazadores contra las grandes bestias del valle.
+    en: |-
+      An amulet of blue feathers catches the interest of Trull Failbane. In Thunder Bluff, Nara Wildmane recognises its energy: the wildkin, now confused and aggressive, were created by Elune to guard her most sacred places. Storm Shadowhoof, meanwhile, tests hunters against the great beasts of the valley.
+  confianza: alta
+  fuentes: [4842, 4864, 4883, 4902, 5087, 5121, 5128, 5161, 5163, 5245, 5252, 5253]
+  dudas: "Queda abierto en el propio juego qué decía el diario del jefe Nevada (5128). Sin texto de 97264, 97403 y 97404 (nuevas, Horda); 84146 y 84212 no las he mirado."
+
+493:
+  nombre: Claro de la Luna
+  comun:
+    es: |-
+      Claro de la Luna es el refugio de los druidas. En Amparo de la Noche se reúne el Círculo Cenarion, por encima de la guerra entre la Alianza y la Horda, bajo la guía del guardián Remulos. Desde aquí se vigila lo que amenaza al mundo entero. Rabine Saturna envía exploradores a Silithus, donde se selló un mal antiguo que alguien intenta despertar; de aquel desierto llega un diario escrito en una forma arcaica del darnassiano. También consigue encerrar los restos de la gangrevid que Alzzin cultivaba en La Masacre.
+    en: |-
+      Moonglade is the druids' refuge. The Cenarion Circle gathers in Nighthaven, above the war between Alliance and Horde, under the guidance of Keeper Remulos. From here they watch for threats to the whole world. Rabine Saturna sends scouts to Silithus, where an ancient evil was sealed and someone is trying to wake it; out of that desert comes a journal written in an archaic form of Darnassian. He also has the remains of the felvine, which Alzzin tended in Dire Maul, locked safely away.
+  con_banda:
+    banda: 3428  # no se enseña hasta que abra
+    es: |-
+      La mayor prueba llega con la Pesadilla que corrompe el Sueño Esmeralda. El dragón Eranikus, dominado por ella, ataca Amparo de la Noche. Remulos no quiere matarlo, y con la ayuda de Tyrande logran redimirlo. Eranikus vuelve al Sueño para reparar el daño, y su fragmento del cetro queda libre para la guerra contra los qiraji.
+    en: |-
+      The greatest trial comes with the Nightmare that is corrupting the Emerald Dream. The dragon Eranikus, in its grip, attacks Nighthaven. Remulos refuses to kill him, and with Tyrande's help he is redeemed. Eranikus returns to the Dream to undo the harm, and the scepter shard is free for the war against the Qiraji.
+  confianza: alta
+  fuentes: [1124, 1185, 5526, 8735, 8736]
+  dudas: "Sin texto de 92612 (nueva: Ketharas pide ayuda a Dendrita Rafagaestelar). El destino del fragmento (8741) sale solo del objetivo."
+
+16:
+  nombre: Azshara
+  comun:
+    es: |-
+      Azshara es una costa otoñal cubierta por las ruinas de los Altonato, cuya ansia de magia trajo la desgracia a su pueblo. Sus espíritus siguen vagando por Eldarath, y casi todos los que vienen aquí buscan algo que ellos dejaron: los naga Látigo de Ira, los elfos de sangre de Maga Rimtori y hasta los goblins.
+
+      En el norte, los fúrbolgs Faucenegra de Ursolan se defienden de los sátiros Legashi, que tienen su propia receta de piroagua. La anciana Parterrama la estudia para sacar de ella un remedio para los enfermos. Con el apoyo de los Fauces de Madera caen el jefe Sangrefauce y el príncipe Halanox.
+
+      Loramus Thalipedes prepara un arma contra el demonio Razelikh. El gigante Arkkoroc le revela el nombre verdadero de este, Rakh'likh. El duque Hydraxis recluta aliados para los Señores del Agua en su guerra contra los Señores del Fuego.
+    en: |-
+      Azshara is an autumn coast covered in the ruins of the Highborne, whose hunger for magic brought disaster on their people. Their spirits still wander Eldarath, and nearly everyone who comes here is after something they left behind: the Spitelash naga, Magus Rimtori's blood elves, even the goblins.
+
+      In the north, the Blackmaw furbolgs of Ursolan hold out against the Legashi satyrs, who brew a firewater of their own. Elder Bramblesnap studies it to make a remedy for the sick. With Timbermaw support, Chieftain Bloodmaw and Prince Halanox are brought down.
+
+      Loramus Thalipedes prepares a weapon against the demon Razelikh. The giant Arkkoroc gives him the demon's true name, Rakh'likh. Duke Hydraxis, meanwhile, recruits allies for the Waterlords in their war with the Firelords.
+  alianza:
+    es: |-
+      La comandante Cantocertero lucha por recuperar Eldarath y el Monumento Cresta Cuervo, y el señor de la guerra naga Krellian cae. La centinela Keldara escapa del campamento Haldarr. Saria Lunajusta reúne tablillas, un cristal de memoria y la marca de la reina; la búsqueda termina con su morral, y malas noticias, en manos de la comandante.
+    en: |-
+      Commander Truesong fights to win back Eldarath and the Ravencrest Monument, and the naga warlord Krellian falls. The Sentinel Keldara escapes from the Haldarr camp. Saria Fairmoon gathers tablets, a memory crystal and the Mark of the Queen; the search ends with her knapsack, and ill tidings, in the commander's hands.
+  horda:
+    es: |-
+      Belgrom Destrozarroca no perdona a Rimtori, la elfa de sangre que lo traicionó. Ag'tor Puñosangre rompe los sellos que la protegen y su cabeza llega a Orgrimmar. Jediga, castigada en Valormok, saca partido del destierro: vende tablillas de los Altonato a compradores como Magatha o el archimago Xylem.
+    en: |-
+      Belgrom Rockmaul has not forgiven Rimtori, the blood elf who betrayed him. Ag'tor Bloodfist has the seals protecting her broken, and her head is sent to Orgrimmar. Jediga, posted to Valormok as a punishment, makes the most of her exile: she sells Highborne tablets to buyers such as Magatha and Archmage Xylem.
+  confianza: media
+  fuentes: [3141, 3507, 3508, 3511, 3517, 3565, 5534, 5535, 6824, "https://bindonforever.com/quest/86799", "https://bindonforever.com/quest/86814", "https://bindonforever.com/quest/88813", "https://bindonforever.com/quest/88821", "https://bindonforever.com/quest/89038", "https://bindonforever.com/quest/89053", "https://bindonforever.com/quest/89470", "https://bindonforever.com/quest/91500"]
+  dudas: "De casi todo lo nuevo de Forever solo hay objetivos, no narración: 86746-86927, 87346, 88807-89470, 91497-91547, 91685, 91877 y 92345/92346. Falta sobre todo el desenlace de Saria Lunajusta (89053 y 89470: qué enseña, qué lleva su morral) y si la panacea cura a Furze (86813). Conviene leerlo en el juego."
+
+406:
+  nombre: Sierra Espolón
+  comun:
+    es: |-
+      Sierra Espolón es una cordillera sagrada para elfos, tauren y espíritus, y los goblins de Ventura y Cía. la están convirtiendo en tablones. Han arrasado el Risco Cortaviento y su maquinaria de guerra incendió la Vega Carbonizada, donde ahora mandan elementales de fuego y arpías Furia Sangrienta.
+
+      Al frente de la explotación está Gerenzo Silbillave, un gnomo que ha cambiado partes de su cuerpo por piezas mecánicas. Su rival, el goblin Ziz Fizziks, a sueldo de Petardol, consigue los planos de su gran máquina taladora y, después, su brazo metálico como prueba de que ha muerto.
+    en: |-
+      The Stonetalon Mountains are sacred to elves, tauren and spirits, and the goblins of the Venture Company are turning them into planks. They have stripped Windshear Crag, and their war machines set fire to the Charred Vale, now ruled by fire elementals and Bloodfury harpies.
+
+      The operation is run by Gerenzo Wrenchwhistle, a gnome who has swapped parts of his body for machinery. His rival, the goblin Ziz Fizziks, in Sputtervalve's pay, gets hold of the plans for his great logging machine and later his metal arm, as proof that he is dead.
+  alianza:
+    es: |-
+      El gnomo Gaxim Silvóxido quiere demostrar a las centinelas que magia e ingenio pueden salvar un bosque. Con sus mezclas y las cartas robadas a Ventura y Cía. convence a Kaela Lanzasombra, y Tyrande lo agradece. En la Vega, los antárboles que echaron a los goblins han enfermado, quizá por la metralla de sus armas.
+    en: |-
+      The gnome Gaxim Rustfizzle wants to show the Sentinels that magic and machinery can save a forest. His mixtures, and letters stolen from the Venture Company, win over Kaela Shadowspear, and Tyrande gives her thanks. In the Vale, the treants that drove the goblins out have sickened, perhaps from the shrapnel of their weapons.
+  horda:
+    es: |-
+      Tammra replanta la Vega con semillas de Gaia. Makaba venga su aldea en Grundig, de los Tótem Siniestro, y Mor'rogal acaba con Goggeroc, un terráneo dormido bajo la sierra. Contra los goblins, Magatha recurre a una toxina de los Renegados. Braelyn, enviada de Jaedenar, usa a la Horda para matar a Ordanus, hijo de Cenarius.
+    en: |-
+      Tammra replants the Vale with Gaea seeds. Makaba avenges her village on Grundig of the Grimtotem, and Mor'rogal sees to the end of Goggeroc, an earthen asleep under the mountains. Against the goblins, Magatha turns to a Forsaken toxin. Braelyn, an agent from Jaedenar, uses the Horde to kill Ordanus, son of Cenarius.
+  confianza: alta
+  fuentes: [1057, 1062, 1063, 1068, 1071, 1081, 1084, 1087, 1088, 1089, 1091, 1093, 1096, 3514, 6282, 6283, 6301, 6381, 6393, 6421, 6481, 6548, 6629, 86574, "https://bindonforever.com/quest/"]
+  dudas: "No he leído los textos de 1080, 1082 y 1083. La identidad real de Braelyn Manofuego queda insinuada en 1088 (habla como una Altonato), pero no se afirma en el resumen."
+
+14:
+  nombre: Durotar
+  comun:
+    es: |-
+      Durotar es la tierra roja y seca donde Thrall asentó a los orcos tras la guerra contra la Legión. Los marinos de Kul Tiras rompieron el pacto con Jaina Valiente y han vuelto a ocupar el Fuerte de Tiragarde. El almirante Valiente ha muerto y el teniente Benedicto cae también, pero una carta sellada muestra que los planes del almirante siguen en marcha.
+
+      En la costa viven los trols Lanza Negra, expulsados de las Islas del Eco por el médico brujo Zalazane, que esclaviza a los suyos y encierra almas en calaveras. El maestro Gadrin recupera la de su hermano Minshina, y la muerte de Zalazane devuelve la calma a la tribu.
+
+      Lo más inquietante está dentro: el Filo Ardiente, un culto demoníaco oculto en cuevas como la Roca del Cráneo. Sus collares abrasadores llevan hasta el brujo Neeru Hojafuego, en Orgrimmar, y a la Semilla del Demonio de Los Baldíos.
+    en: |-
+      Durotar is the dry red land where Thrall settled the orcs after the war against the Legion. The marines of Kul Tiras broke the pact with Jaina Proudmoore and have retaken Tiragarde Keep. Admiral Proudmoore is dead and Lieutenant Benedict falls too, but a sealed letter shows that the admiral's plans are still in motion.
+
+      On the coast live the Darkspear trolls, driven from the Echo Isles by the witch doctor Zalazane, who enslaves his own people and traps souls in skulls. Master Gadrin recovers that of his brother Minshina, and Zalazane's death gives the tribe its peace back.
+
+      The most troubling enemy is within: the Burning Blade, a demonic cult hidden in caves such as Skull Rock. Its searing collars lead to the warlock Neeru Fireblade, in Orgrimmar, and to the Demon Seed in the Barrens.
+  confianza: alta
+  fuentes: [784, 794, 806, 808, 809, 825, 826, 827, 829, 830, 831, 832, 834, 837, 924, 97225, 99049, 99052, 99123, "https://bindonforever.com/quest/"]
+  dudas: "No he leído la entrega de 831 ni la de 99052 (los naga y el gigante de mar de la costa norte): no sé si aclaran qué buscan allí los naga, así que no salen en el resumen."
+
+215:
+  nombre: Mulgore
+  comun:
+    es: |-
+      Mulgore es la pradera que los tauren recuperaron de los centauros con la ayuda de Thrall. Los jóvenes se ganan su sitio con los Ritos de la Madre Tierra: vencen a los jabaespines Erizapúas, beben el Agua de los Visionarios y siguen una visión hasta los antepasados de Roca Roja. Al final, Cairne Pezuña de Sangre los recibe en Cima del Trueno.
+
+      La tierra también necesita cuidados. Los goblins de Ventura y Cía. envenenaron tres pozos, que Mull Astatrueno purifica con tótems; el supervisor Fizsprocket, que planeaba echar a los tauren, muere en su mina. Los gnolls Crines Pálidos respondieron con violencia a los mensajeros de Cairne, y los centauros Galak han vuelto: la caminante Malah murió por avisar de su llegada.
+
+      Al noroeste, en la Meseta de Miracielos, Muln Furiatierra defiende a los muertos de las arañas de Altopenumbra.
+    en: |-
+      Mulgore is the grassland the tauren won back from the centaur with Thrall's help. The young earn their place through the Rites of the Earthmother: they defeat the Bristleback quilboar, drink the Water of the Seers and follow a vision to the ancestors at Red Rocks. In the end, Cairne Bloodhoof receives them in Thunder Bluff.
+
+      The land needs tending too. The Venture Company's goblins poisoned three wells, which Mull Thunderhorn cleanses with totems; Supervisor Fizsprocket, who meant to drive the tauren out, dies in his mine. The Palemane gnolls met Cairne's envoys with violence, and the Galak centaur are back: the Longwalker Malah died bringing word of them.
+
+      In the northwest, on Skywatcher Plateau, Muln Earthfury protects the dead from the Gloomrise spiders.
+  confianza: alta
+  fuentes: [745, 746, 749, 754, 757, 758, 760, 764, 765, 767, 771, 772, 773, 775, 776, 780, 833, 98424, 98427, 98430, 99081, 99082, "https://bindonforever.com/quest/96259", "https://bindonforever.com/quest/96294", "https://bindonforever.com/quest/"]
+  dudas: "La parte de la Meseta de Miracielos (96241, 96259, 96260, 96261, 96294) solo tiene objetivos: no he encontrado qué dice la carta, y «sugiere que hay alguien más» es una deducción por el objeto y el título. La confianza de ese párrafo es baja."
+
+17:
+  nombre: Los Baldíos
+  comun:
+    es: |-
+      Los Baldíos fueron una tierra fértil hasta que la guerra y los cataclismos la secaron. Ahora han brotado oasis donde no los había. El druida Tonga Runatótem descubre que su fuerza sale de unas grietas y que altera a los animales, sin llegar a saber de dónde viene.
+
+      La Horda protege El Cruce de muchos frentes. Mueren los jefes centauros Kolkar y el señor de la guerra Krom'zar, que acude a vengarlos. La arpía Serena Sangrepluma atacaba caravanas por su hermana, muerta a manos de Rexxar. Quebrantadientes, jabaespín preso, delata por rencor a los suyos. Mankrik los odia aún más: mataron a su esposa, Olgra, y le levanta un monumento con sus adornos.
+
+      En una cumbre se destruye la Semilla del Demonio, reliquia de la Legión. Gann vuela la máquina de los enanos que horadan la tierra de su tribu, y los de Theramore encarcelan a un marinero en el Fuerte del Norte. En Trinquete, los goblins persiguen un «churumbele» que nadie sabe para qué sirve.
+    en: |-
+      The Barrens were fertile until war and cataclysm dried them out. Now oases have sprung up where there were none. The druid Tonga Runetotem finds that their power seeps from fissures and is changing the animals, though he never learns where it comes from.
+
+      The Horde guards the Crossroads on many fronts. The Kolkar centaur leaders die, and so does Warlord Krom'zar, who comes to avenge them. The harpy Serena Bloodfeather was raiding caravans over her sister, killed by Rexxar. Mangletooth, a captive quilboar, betrays his own out of spite. Mankrik hates them more: they killed his wife, Olgra, and he builds her a memorial with her jewellery.
+
+      On Dreadmist Peak the Demon Seed, a tool of the Legion, is destroyed. Gann blows up the machine of the dwarves gouging his tribe's land, and Theramore's zealots lock up a sailor in Northwatch Hold. In Ratchet, the goblins chase a "samophlange" that nobody knows the use of.
+  confianza: alta
+  fuentes: [843, 846, 849, 850, 851, 852, 858, 870, 876, 877, 878, 879, 880, 881, 894, 898, 899, 902, 905, 906, 913, 924, 1060, 3514, 3921, 3923, 3924, 4021, 4921, 5052, 95508, 95621, 95774, 97250, "https://bindonforever.com/quest/"]
+  dudas: "No he encontrado el nombre esES de Dreadmist Peak: en español digo «una cumbre». El origen de la fuerza de los oasis se explica en las Cuevas de los Lamentos, no aquí. Sin texto de 891; el resto de 95508 (qué buscaba Kul Tiras) no está completo."
+
+1657:
+  nombre: Darnassus
+  comun:
+    es: |-
+      Darnassus, en la copa de Teldrassil, es la capital de los elfos de la noche. Las Hermanas de Elune cuidan de su pueblo desde hace miles de años y Tyrande Susurravientos lo guía desde el Templo de la Luna. Hasta aquí llega la corrupción del árbol: Lady Sathrah, una araña amada por Elune cuya seda recogía un rocío curativo, enloqueció. La sacerdotisa A'moora hace que le den muerte y ofrece sus hilanderas en la fuente del templo para que renazca limpia.
+
+      En el Enclave Cenarion hay otra tensión. El archidruida Fandral Corzocelada asegura que fue él, y no el Círculo Cenarion, quien sacó a su raza de la oscuridad al crear Teldrassil. Él y Remulos, en Claro de la Luna, sospechan el uno del otro, y las corrupciones del árbol siguen sin explicación. Mientras tanto, las centinelas llenan la ciudad de búhos vigías: algo no va bien.
+    en: |-
+      Darnassus, in the crown of Teldrassil, is the capital of the night elves. The Sisterhood of Elune has cared for its people for thousands of years, and Tyrande Whisperwind leads them from the Temple of the Moon. The tree's corruption reaches even here: Lady Sathrah, a spider beloved of Elune whose silk gathered a healing dew, has gone mad. Priestess A'moora has her put to rest and her spinnerets offered at the temple fountain, so that she may be reborn clean.
+
+      The Cenarion Enclave has a tension of its own. Arch Druid Fandral Staghelm insists that it was he, not the Cenarion Circle, who led his race out of the dark by creating Teldrassil. He and Remulos, in Moonglade, suspect each other, and the corruption in the tree remains unexplained. Meanwhile the Sentinels post watchful owls around the city: something is amiss.
+  confianza: alta
+  fuentes: [2518, 2520, 6761, 98067, 98391, "https://bindonforever.com/quest/"]
+
+1637:
+  nombre: Orgrimmar
+  comun:
+    es: |-
+      Orgrimmar es la capital de la Horda y la obra de Thrall, pero tiene al enemigo en casa. El brujo Neeru Hojafuego, que dice combatir a los demonios desde el Circo de las Sombras, dirige en realidad el Filo Ardiente y sirve al Consejo de la Sombra. Thrall lo sabe y prefiere vigilarlo. Un infiltrado se gana su confianza, mata a sus lugartenientes en la Sima Ígnea, bajo la propia ciudad, y averigua que su próximo plan apunta a Los Baldíos y Vallefresno. Neeru sigue libre, sin saber que lo han descubierto.
+
+      Desde el Fuerte Grommash se siguen también otras cuentas pendientes: Belgrom Destrozarroca recibe la cabeza de Rimtori, la elfa de sangre que lo traicionó, y a Thrall le llevan las de los dragones Onyxia y Nefarian. La Horda, además, gana aliados: han llegado por medio del Anillo de la Tierra recién venidos del plano elemental.
+    en: |-
+      Orgrimmar is the capital of the Horde and Thrall's great work, but it has an enemy under its own roof. The warlock Neeru Fireblade, who claims to fight demons from the Cleft of Shadow, actually leads the Burning Blade and serves the Shadow Council. Thrall knows, and would rather watch him. An infiltrator wins his trust, kills his lieutenants in Ragefire Chasm, beneath the city itself, and learns that his next scheme involves the Barrens and Ashenvale. Neeru remains free, unaware that he has been found out.
+
+      Other scores are settled in Grommash Hold: Belgrom Rockmaul receives the head of Rimtori, the blood elf who betrayed him, and Thrall is brought those of the dragons Onyxia and Nefarian. The Horde is also gaining allies: newcomers from the elemental plane have arrived by way of the Earthen Ring.
+  confianza: alta
+  fuentes: [3507, 5726, 5727, 5728, 5730, 95350, 98024, "https://bindonforever.com/quest/"]
+  dudas: "Lo de Onyxia y Nefarian (7490, 7783) sale solo de los objetivos. No hay texto de 93739 ni conozco el nombre esES del pueblo recién llegado («Windshapers» en 95350)."
+
+1638:
+  nombre: Cima del Trueno
+  comun:
+    es: |-
+      Cima del Trueno se alza sobre las mesetas de Mulgore y es el hogar que Cairne Pezuña de Sangre dio a los tauren. Aquí se decide cómo cuidar la tierra, y no todos piensan igual. Para librar Sierra Espolón de Ventura y Cía., la anciana Magatha Tótem Siniestro recurre a los Renegados. La boticaria Zamah y su colega Lydon preparan una toxina con sangre de inocentes que quizá sea contagiosa, y la sueltan en el puerto aéreo de los goblins. Zamah aconseja no sentir culpa.
+
+      En el Alto de los Ancestros, Hamuul Runatótem colabora con el Círculo Cenarion y Nara Bravacrín estudia los discos de Uldum: hacen falta unas placas que nadie sabe dónde están. En las otras alturas viven los cazadores y los videntes. Melor Pezuñapétrea caza a las bestias que la Madre Tierra no bendice, y Zangen Pezuñapétrea quiere arrebatar a los centauros Galak la reliquia de su llama sagrada.
+    en: |-
+      Thunder Bluff stands on the mesas of Mulgore, the home Cairne Bloodhoof gave the tauren. This is where they decide how to care for the land, and they do not all agree. To rid Stonetalon of the Venture Company, the elder crone Magatha Grimtotem turns to the Forsaken. Apothecary Zamah and her colleague Lydon brew a toxin from the blood of innocents, possibly a contagious one, and have it released at the goblins' airfield. Zamah advises against feeling guilty.
+
+      On Elder Rise, Hamuul Runetotem works with the Cenarion Circle and Nara Wildmane studies the discs of Uldum: they need certain plates, and nobody knows where those are. The other rises are home to hunters and seers. Melor Stonehoof hunts beasts outside the Earthmother's blessing, and Zangen Stonehoof wants to take from the Galak centaur the relic kept in their sacred flame.
+  confianza: alta
+  fuentes: [1063, 1064, 1065, 1066, 1067, 1086, 1131, 1196, 1197, 2968, 97485, "https://bindonforever.com/quest/"]
+  dudas: "No he leído la entrega de 1197: no sé qué era la reliquia de los centauros, así que el resumen no lo dice."

@@ -1,9 +1,11 @@
 # Ruta de lore: Costa Oscura y Cavernas de Brazanegra (Alianza).
 # Una línea por misión: «- número: etiqueta», o una ficha si lleva una nota.
-# Etiquetas: principal, secundaria, opcional, relleno, repetible y clase (solo la ve esa clase; no cuenta).
+# Etiquetas: principal, secundaria, opcional, relleno (no cuenta), repetible y clase (solo la ve esa clase; no cuenta).
 # nivel: [de, a] = nivel recomendado de la mazmorra; antes, «Siguiente paso» no manda a ella.
 # paso: sale  = «Misión de paso»: termina en otra zona y abre las misiones de allí.
 # paso: entra = lo mismo, pero trae a esta zona.
+# eleccion: {grupo: …, opcion: …} = en un capítulo: basta con completar una de las opciones del grupo, también entre zonas.
+# subzonas: {número: nombre} = sitios de la zona con categoría propia en el juego; sus misiones cuentan como de la zona.
 # Las misiones que QuestieDB archiva en otra zona salen como enlace y no cuentan en el progreso.
 # Los nombres del final de cada línea los pone «rutas.py --nombres». Ver herramientas\rutas.py.
 
@@ -302,3 +304,10 @@ excluidas:
 
 # Lo que tiene que decidir o confirmar el usuario (pregunta y detalle). Sale en la página de revisión; no va al addon.
 dudas: []
+
+# Frases propias de esta zona en la página de revisión.
+nota_progreso: "No cuentan las de relleno, las repetibles, las de clase ni una de las dos fugas de Volcor, porque se excluyen. Las tres de Nessa y Laird son solo para elfos de la noche."
+comprobado:
+- "He leído la narración de las misiones originales en Wowhead (juego Classic, en inglés). La de las nuevas y de parte de las antiguas, en Bind on Forever, que la toma del cliente de Forever. Solo una de la zona estaba guardada por tu addon."
+- "Forever puede haber retocado textos antiguos. He visto un caso: Kerlonian (5321) ahora pide también que le ayudes a encontrar sus cosas."
+- "No sé qué dicen las dos tablillas de Ameth'Aran (953): la narración de la misión no lo cuenta, así que el resumen tampoco."

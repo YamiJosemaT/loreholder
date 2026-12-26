@@ -1,0 +1,135 @@
+# Ruta de lore: Las Mil Agujas (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# sin_jugar: los títulos, las notas y las dudas no destripan nada. Quitarlo cuando el usuario termine la zona.
+
+id: mil-agujas
+zona: 400
+faccion: alianza
+sin_jugar: true
+titulo: {es: Las Mil Agujas, en: Thousand Needles}
+
+capitulos:
+
+- id: agujas-thalanaar
+  titulo: {es: Noticias en Thalanaar, en: News at Thalanaar}
+  resumen:
+    es: >-
+      Un enano muerto, Henrig Soliceja, llevaba un diario que Díscolo Falfildel lee con alarma en Thalanaar: la
+      vieja Charlga Filonavaja prepara un ejército en Horado Rajacieno. En el mismo puesto, Kristy Grant admira el
+      color de las hienas del cañón y envía sus pieles a sus hermanas de Ventormenta, que llevaban tiempo sin
+      saber de ella y se alegran de que siga bien.
+    en: >-
+      A dead dwarf, Henrig Lonebrow, was carrying a journal that alarms Falfindel Waywarder when he reads it in
+      Thalanaar: the crone Charlga Razorflank is raising an army in Razorfen Kraul. At the same outpost, Kristy Grant
+      admires the colour of the canyon's hyenas and sends their pelts to her sisters in Stormwind, who had
+      not heard from her in a while.
+  orden: {por: criterio, nota: "Las dos historias pasan por Thalanaar. Primero la de Kristy, de menor nivel, y luego el diario, que lleva a Horado Rajacieno."}
+  confianza: alta
+  fuentes: [narracion, "forever:98155", "forever:98156"]
+  misiones:
+  - 98155: {peso: opcional, nota: "Misión nueva de Forever. Se coge en Thalanaar."}  # Las pelambres de pestillejo prístinas (29)
+  - 98156: {peso: opcional, nota: "Misión nueva de Forever. Termina en Ventormenta."}  # Pelambres prístinas empaquetadas (29)
+  - 1100: {peso: principal, paso: sale, nota: "Empieza con un diario que se encuentra. Abre «La bruja del Horado», en la ruta de Los Baldíos."}  # El diario de Henrig Soliceja (34)
+
+- id: agujas-gnomos
+  titulo: {es: El coche de los Pernolatón, en: The Brassbolts' car}
+  resumen:
+    es: >-
+      En El Desierto de Sal, gnomos y goblins compiten con coches cohete. Fizzle Pernolatón inventa un combustible
+      abrasador, y su hermano Wizzle refuerza el depósito y las piezas para que el coche aguante. Faltan unos
+      pistones capaces de soportarlo. Martek el Exiliado, herrero de las Tierras Inhóspitas, prueba el indurio y da con el
+      metal adecuado, aunque el mineral puro está en Uldaman.
+    en: >-
+      On the Shimmering Flats, gnomes and goblins race rocket cars. Fizzle Brassbolts is inventing a scorching new
+      fuel, and his brother Wizzle reinforces the car so that it survives. They still need pistons that can take
+      the strain. Martek the Exiled, a smith in the Badlands, tests indurium and finds
+      it is the right metal, though the pure ore lies in Uldaman.
+  orden: {por: cadena, nota: "La última es de mayor nivel: pide otra pieza para los mismos hermanos."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1179: {peso: secundaria, paso: entra, nota: "Trae hasta El Desierto de Sal."}  # Los hermanos Pernolatón (30)
+  - 1104: principal  # Veneno de escórpidos salados (30)
+  - 1105: principal  # Caparazones endurecidos (30)
+  - 1107: {peso: secundaria, nota: "Se hace en la costa de la Vega de Tuercespina."}  # Aletas dorsales escamadas (35)
+  - 1106: {peso: principal, nota: "Continúa en las Tierras Inhóspitas."}  # Martek el Exiliado (35)
+  - 1108: {peso: principal, nota: "En las Tierras Inhóspitas."}  # Indurio (39)
+  - 1137: principal  # Noticias para Fizzle (38)
+  - 2769: {peso: opcional, nota: "Lleva al encargo «Gahz'rilla», de Zul'Farrak."}  # Los hermanos Pernolatón (46)
+
+- id: agujas-goblins
+  titulo: {es: El equipo goblin, en: The goblin team}
+  resumen:
+    es: >-
+      Pozík busca ventaja para los goblins. Un regulador prometido no llega, y su patrocinador, el Barón Revilgaz,
+      acaba consiguiendo los planos de Ventura y Cía. Razzeric, el decimoctavo piloto, prefiere
+      montar un propulsor explosivo sin seguro. Como los gnomos siguen por delante, Pozík manda robar los
+      diseños de Rizzle, y así descubre su secreto: el indurio de Uldaman.
+    en: >-
+      Pozzik wants an edge for the goblins. A promised fuel regulator never turns up, and his sponsor, Baron Revilgaz,
+      ends up getting the Venture Company's blueprints instead. Razzeric, the eighteenth pilot, would rather bolt on an
+      explosive booster with no safety. As the gnomes keep improving, Pozzik has Rizzle's designs stolen and
+      learns their secret: indurium from Uldaman.
+  orden: {por: historia, nota: "Primero las mejoras propias; el robo va al final porque el juego exige haber terminado antes la cadena de los gnomos."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1175: {peso: opcional, nota: "El encargado de mantener limpia la pista."}  # Un bache en la carretera (33)
+  - 1176: secundaria  # Menos peso (30)
+  - 1178: {peso: secundaria, nota: "Continúa en Trinquete."}  # Patrocinio goblin (37)
+  - 1180: {peso: secundaria, nota: "Va de Trinquete a Bahía del Botín."}  # Apoyo al goblin (37)
+  - 1181: {peso: secundaria, nota: "En Bahía del Botín."}  # Apoyo al goblin (37)
+  - 1182: {peso: secundaria, nota: "Se hace en el norte de la Vega de Tuercespina."}  # Apoyo al goblin (37)
+  - 1183: secundaria  # Apoyo al goblin (37)
+  - 1186: secundaria  # El piloto nº18 (37)
+  - 1187: {peso: secundaria, nota: "Se hace en el Marjal Revolcafango."}  # Los ajustes de Razzeric' (41)
+  - 1188: {peso: secundaria, nota: "Continúa en Gadgetzan, en Tanaris."}  # La seguridad primero (41)
+  - 1189: secundaria  # La seguridad primero (41)
+  - 1190: principal  # Mantener la velocidad (41)
+  - 1191: {peso: repetible, nota: "Es la distracción que hace falta para la anterior."}  # La distracción de Zamek (41)
+  - 1194: principal  # Los esquemas de Rizzle (41)
+  - 1192: {peso: repetible, nota: "El mineral está en Uldaman."}  # Mineral de indurio (42)
+
+- id: agujas-kravel
+  titulo: {es: Los negocios de Kravel, en: Kravel's schemes}
+  resumen:
+    es: >-
+      Kravel Karbarbán gana dinero con los dos equipos. Vende chatarra de los accidentes, se queda una pieza de los
+      gnomos y compra a Krazek un secreto del piloto Nazz, que nadie llega a contar, para cobrarle el silencio.
+      Loquillo Pinchabujas le prepara una cerveza con la mezcla que Zanzil da a sus zombis. Con ella
+      emborracha a unos mecánicos y apuesta en la carrera siguiente.
+    en: >-
+      Kravel Koalbeard makes money off both teams. He sells scrap from crashes, keeps a part meant for the gnomes and buys
+      a secret about the pilot Nazz, never revealed, to charge him for silence. Crank Fizzlebub brews him a stout
+      with the mixture Zanzil feeds his zombies. Kravel gets one pit crew drunk on it and bets on the next race.
+  orden: {por: historia, nota: "Va la última porque juega con los dos equipos y llega al nivel más alto. Las dos cervezas se excluyen: solo se puede llevar a uno."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1110: opcional  # Piezas de coches cohete (31)
+  - 5762: {peso: opcional, paso: sale, nota: "Lleva al campamento de Nesingwary, en la Vega de Tuercespina."}  # Hemet Nesingwary (31)
+  - 1111: {peso: principal, nota: "Continúa en Trinquete."}  # Maestro de los muelles Vertipeluca (36)
+  - 1112: principal  # Las piezas de Kravel (36)
+  - 1114: principal  # Un envío para los gnomos (36)
+  - 1115: {peso: principal, nota: "Continúa en Bahía del Botín."}  # Rumores (36)
+  - 1116: {peso: principal, nota: "Del Pantano de las Penas. Se coge en Bahía del Botín y el juego la exige para seguir."}  # Polvo de sueño en el pantano (36)
+  - 1117: principal  # Rumores para Kravel (36)
+  - 1118: {peso: principal, nota: "Continúa en Bahía del Botín."}  # De vuelta a Bahía del Botín (43)
+  - 621: {peso: secundaria, nota: "De la Vega de Tuercespina. El juego la exige para seguir."}  # El secreto de Zanzil (44)
+  - 1119: principal  # La mezcla y cerveza de tontos de Zanzil (44)
+  - 1120: {peso: principal, nota: "Se excluye con la siguiente."}  # Emborrachar a los gnomos (44)
+  - 1121: {peso: principal, nota: "Se excluye con la anterior."}  # Emborrachar a los goblin (44)
+  - 1122: {peso: principal, nota: "Termina en Bahía del Botín."}  # Volver a informar a Pinchabujas, (44)
+
+de_otra_zona:
+- 1059: "Sierra Espolón. Se entrega en Thalanaar."
+- 1101: "Horado Rajacieno. Se coge en Thalanaar; su capítulo está en la ruta de Los Baldíos."
+- 1135: "Marjal Revolcafango. Los dracoleones que pide están en Nido Alto, en este cañón."
+
+excluidas: []
+
+dudas: []
+
+nota_progreso: "No cuentan las repetibles, los enlaces a otras zonas ni una de las dos cervezas, porque se excluyen."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de 98155 y 98156, en loreforeverwow.com, que la toma del cliente de Forever."
+- "El juego no cuenta el secreto de Nazz, y del diario de Soliceja la narración solo da la reacción de quien lo lee: lo que avisa se sabe por la misión siguiente, 1101."

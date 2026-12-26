@@ -1,0 +1,190 @@
+45:
+  nombre: Tierras Altas de Arathi
+  comun:
+    es: |-
+      Stromgarde fue una gran ciudad humana. Hoy se la reparten a golpes los ogros Puño de Roca, los bandidos de la Hermandad y los soldados que aún la defienden, mientras los trols Secacorteza hostigan las colinas. En el centro de la disputa está la tumba de Thoras Aterratrols, cerrada con tres sigilos y con la espada Trol'kalar dentro.
+
+      Bajo la tierra hay otro prisionero. Myzrael, una princesa elemental, pide ayuda desde unos cristales y consigue que un aventurero abra las piedras de vínculo y mate a su guardián, Fozruk. Ya libre, promete vengarse de los gigantes que la encerraron. Theldurin el Perdido comprende el peligro y recompone el pergamino que permite invocarla; derrotada, vuelve a sus grilletes.
+    en: |-
+      Stromgarde was once a great human city. Now Boulderfist ogres, Syndicate bandits and the last of its own soldiers fight over the ruins, while Witherbark trolls prowl the hills. At the heart of the struggle lies the tomb of Thoras Trollbane, sealed by three sigils, with the sword Trol'kalar inside.
+
+      There is another prisoner under the ground. Myzrael, an elemental princess, calls for help through a cluster of crystals and persuades an adventurer to open the binding stones and kill her keeper, Fozruk. Once free, she vows revenge on the giants who locked her away. Theldurin the Lost sees the danger and pieces together the scroll that can summon her; beaten, she goes back into her shackles.
+  alianza:
+    es: "En el Refugio de la Zaga, el capitán Nials admite que está perdiendo la guerra por Stromgarde. Se ataca a la Hermandad en la Mansión Redilnorte para abrir paso a los suministros de Costasur, y se recuperan las insignias de los caídos, por las que los bandidos pagaban oro."
+    en: "At Refuge Pointe, Captain Nials admits the war for Stromgarde is being lost. The Syndicate is struck at Northfold Manor so supplies can get through from Southshore, and the insignia of the fallen, which the bandits were buying for gold, are brought home."
+  horda:
+    es: "En Sentencia, el trol Zengu reúne los tres sigilos. Uno lo guardaba el príncipe Galen, hijo de Thoras, que muere por él. Trol'kalar, la espada que tantos trols mató, acaba en manos de los Lanza Negra. Tor'gan, entretanto, devuelve las ganas de vivir al abatido Gor'mul con magia chamánica."
+    en: "At Hammerfall, the troll Zengu gathers the three sigils. Prince Galen, Thoras's son, holds one of them and dies for it. Trol'kalar, the blade that killed so many trolls, ends up with the Darkspear. Meanwhile Tor'gan uses shaman magic to give the broken Gor'mul a reason to live."
+  confianza: alta
+  fuentes: [640, 646, 652, 656, 672, 681, 682, 688, 692, 696, 697, 847]
+  dudas: "Sin texto narrativo de las misiones nuevas de Forever 92867 y 92872 (guardianes del Castillo de Stromgarde), 92519, 95143 y 95315: solo objetivos, no se cuentan."
+
+47:
+  nombre: Tierras del Interior
+  comun:
+    es: |-
+      Estos bosques son tierra de trols desde antiguo. Los Secacorteza ocupan el sur y veneran a Shadra, la diosa araña. Los Vilrama dominan el este desde Jintha'Alor, una ciudad en terrazas donde la sacerdotisa vil Hexx prepara sacrificios para Hakkar, el dios de la sangre. Al oeste, los enanos Martillo Salvaje crían grifos en Pico Nidal, y los altos elfos Vallealto mantienen la Avanzada Quel'Danil, desde la que buscan aliados.
+
+      Nadie está a salvo de Hexx. De Pico Nidal ha desaparecido un grifo joven, y del Poblado Sañadiente, un anciano trol; ambos acaban prisioneros en lo alto de Jintha'Alor.
+    en: |-
+      These forests have long been troll country. The Witherbark hold the south and worship Shadra, the spider goddess. The Vilebranch rule the east from Jintha'Alor, a terraced city where Vile Priestess Hexx readies sacrifices for Hakkar, the blood god. To the west, the Wildhammer dwarves raise gryphons at Aerie Peak, and the Highvale high elves keep Quel'Danil Lodge, where they court new allies.
+
+      No one is safe from Hexx. A young gryphon has vanished from Aerie Peak and an old troll from Revantusk Village; both end up captive at the top of Jintha'Alor.
+  alianza:
+    es: "Garracha, maestro de grifos, busca a Picoafilado entre los Secacorteza y en el Altar de Zul, sin éxito. Un ritual de adivinación en Las Tierras Devastadas revela dónde está. Hexx muere, la jaula se abre y el grifo vuelve con sus padres. El enano, que asegura no llorar, tiene algo en el ojo."
+    en: "Gryphon Master Talonaxe looks for Sharpbeak among the Witherbark and at the Altar of Zul, and finds nothing. A scrying ritual in the Blasted Lands shows where he is. Hexx dies, the cage opens and the gryphon returns to his parents. The dwarf insists he just has something in his eye."
+  horda:
+    es: "Los trols Sañadiente, nuevos aliados de la Horda, liberan al anciano Cuernorroto y ponen precio a la cabeza de Hexx. A los Martillo Salvaje, por tratar con los elfos, les clavan una lanza ensangrentada en medio de Pico Nidal. El boticario Lydon consigue el veneno de la propia Shadra y lo envía a Entrañas."
+    en: "The Revantusk trolls, new friends of the Horde, free Elder Torntusk and put a price on Hexx's head. The Wildhammer, for dealing with the elves, get a bloodied spear planted in the middle of Aerie Peak. Apothecary Lydon obtains venom from Shadra herself and sends it on to the Undercity."
+  confianza: alta
+  fuentes: [1469, 2782, 2937, 2938, 2989, 2993, 2994, 2995, 7841, 7843, 7845, 7846, 7861]
+  dudas: "La tablilla de Rin'ji (2742, 2782, 8273) queda sin explicar en lo leído y no se cuenta. Sin texto: 86616 y 98203 (nuevas). Las 18 «Hinterlands Mission» son de la Temporada de Descubrimiento y no se han usado."
+
+267:
+  nombre: Laderas de Trabalomas
+  comun:
+    es: |-
+      Entre las granjas de Trabalomas y las murallas de Durnholde hay dos pueblos enfrentados: Costasur, de la Alianza, y Molino Tarren, de los Renegados. La suma ejecutora Darthalia, a las órdenes de Varimathras, quiere acabar con los humanos de la comarca mientras los boticarios de Entrañas preparan una nueva plaga.
+
+      Los indicios de esa plaga están por todas partes. El boticario Lydon prueba sus elixires con animales y prisioneros, y sus mensajeros llegan hasta Arathi. La Hermandad, entretanto, ocupa Durnholde y vive del pillaje.
+    en: |-
+      Between the farms of Hillsbrad and the walls of Durnholde stand two hostile towns: Southshore, held by the Alliance, and Tarren Mill, held by the Forsaken. High Executor Darthalia, who answers to Varimathras, means to clear the region of humans while the apothecaries of the Undercity work on a new plague.
+
+      Signs of that plague are everywhere. Apothecary Lydon tests his elixirs on animals and prisoners, and his couriers travel as far as Arathi. The Syndicate, meanwhile, holds Durnholde and lives by plunder.
+  alianza:
+    es: "En Costasur preocupan los múrlocs y las nagas de la costa, pero sobre todo los rumores sobre los Renegados. Phin Odelic envía a sus amigos Quae y Kinelory a vigilar la Granja Go'shek, en Arathi. Vuelven con documentos robados a los boticarios: la primera pista de lo que se prepara."
+    en: "Southshore worries about the murlocs and naga on its shore, but even more about rumours of the Forsaken. Phin Odelic has his friends Quae and Kinelory watching Go'shek Farm in Arathi. They come away with papers taken from the apothecaries, the first real clue to what is being planned."
+  horda:
+    es: "Trabalomas cae por partes: granjas, herrería, ayuntamiento, mina y la guarnición enana de Dun Garok. Los granjeros presos reciben de Lydon un barril envenenado. En Costasur, algo ruge bajo la tumba de Helcular. Los orcos de Krusk liberan a sus compañeros y recuperan para Thrall el colgante de Taretha, sin saber por qué le importa tanto."
+    en: "Hillsbrad falls piece by piece: farms, smithy, town hall, mine and the dwarven garrison at Dun Garok. Lydon sends the captive farmers a poisoned keg. In Southshore, something roars beneath Helcular's grave. Krusk's orcs free their comrades and recover Taretha's pendant for Thrall, without knowing why it matters so much to him."
+  confianza: alta
+  fuentes: [503, 507, 508, 524, 527, 532, 550, 553, 658, 661, 98095]
+  dudas: "Los textos no dicen quién era Taretha. 98059 y 98071 (nuevas, Alianza): solo objetivos, no se cuentan. La Corona de la Voluntad (518-521) está archivada aquí, pero se cuenta en Alterac, donde ocurre."
+
+36:
+  nombre: Montañas de Alterac
+  comun:
+    es: |-
+      Del reino de Alterac quedan ruinas y nieve. Sus antiguos nobles dirigen ahora la Hermandad, una banda de ladrones y asesinos instalada en Strahnbrad y en las Tierras Altas, con el barón Vardus entre sus jefes. La capital la ocupan los ogros Aplastacresta de Mug'Thol.
+
+      Junto al Lago Lordamere, los magos de Dalaran han encerrado su ciudad bajo una cúpula de energía. Patrullan las ruinas exteriores con esclavos elementales y nadie sabe con certeza si se protegen o se esconden.
+    en: |-
+      Ruins and snow are all that remain of the kingdom of Alterac. Its former nobles now lead the Syndicate, a band of thieves and assassins based in Strahnbrad and the Uplands, with Baron Vardus among its chiefs. The old capital belongs to Mug'Thol and his Crushridge ogres.
+
+      By Lordamere Lake, the mages of Dalaran have sealed their city beneath a dome of energy. They patrol the ruins outside with elemental slaves, and no one is sure whether they are protecting themselves or hiding.
+  alianza:
+    es: "El magistrado Maleb, de Costasur, descubre por una carta cifrada que la Hermandad tiene un aliado peor: el Despertar de Argus. Vardus y el enviado Nagaz son condenados a muerte, pero Maleb advierte que Nagaz era un simple siervo y que la organización tiene raíces en toda Azeroth."
+    en: "Through a coded letter, Magistrate Maleb of Southshore learns that the Syndicate has a worse ally: the Argus Wake. Vardus and the envoy Nagaz are marked for death, but Maleb warns that Nagaz was only a servant and that the order behind him has roots all across Azeroth."
+  horda:
+    es: "Sylvanas envió a Mug'Thol a buscar la Corona de la Voluntad. El ogro se la puso y se libró del hechizo que lo obligaba a servirla. Los Renegados lo matan y llevan la corona a Entrañas. También el mago Vacuamirada codicia lo que quedó en las ruinas de Dalaran."
+    en: "Sylvanas sent Mug'Thol to fetch the Crown of Will. The ogre put it on and broke the possession that bound him to her. The Forsaken kill him and carry the crown to the Undercity. Magus Voidglare, for his part, covets whatever was left behind in the ruins of Dalaran."
+  confianza: media
+  fuentes: [495, 504, 512, 518, 520, 521, 525, 537, 544, 545, 554, 566]
+  dudas: "Pocas misiones propias. Nuevas de Forever sin texto: 95534 (misterio de Strahnbrad, solo se sabe que hay un elemental de fuego antiguo) y la entrada en Dalaran (92434, 96984, 97287). El pergamino de 551/554 nunca se revela."
+
+130:
+  nombre: Bosque de Argénteos
+  comun:
+    es: |-
+      Los Renegados necesitan este bosque para avanzar hacia el sur, pero la magia de Arugal lo ha echado a perder. El mago, encerrado en el Castillo de Colmillo Oscuro, extendió la maldición de los huargen: los vecinos de Aldea Piroleña parecen humanos de día y se vuelven bestias al anochecer. Desde El Sepulcro, Dalar Tejalba estudia sus hechizos para volverlos contra él.
+
+      En la Isla de Fenris, los gnolls Putrepellejo reúnen cadáveres sacados de las fosas de Tirisfal. Los dirige Thule Corvozarpa, un mago que traicionó a sus amigos por el rey Exánime. Muere en el asalto a la isla, y la varita que hizo con ellos en su juventud vuelve a uno, Bethor Duroyelo.
+
+      En Molino Ámbar, los magos de Dalaran intentan despertar un nodo de energía ley. La muerte del archimago Ataeric los detiene. Bajo El Desafío de Beren queda un misterio: una piedra que pide sangre y un sacrificio voluntario.
+    en: |-
+      The Forsaken need this forest to push south, but Arugal's magic has ruined it. Shut away in Shadowfang Keep, the mage loosed the worgen curse: the people of Pyrewood Village look human by day and turn into beasts at nightfall. From the Sepulcher, Dalar Dawnweaver studies his spells in order to turn them against him.
+
+      On Fenris Isle, Rot Hide gnolls hoard corpses taken from the graves of Tirisfal. Their master is Thule Ravenclaw, a mage who betrayed his friends for the Lich King. He dies when the isle is stormed, and the wand they made together in their youth returns to one of them, Bethor Iceshard.
+
+      At Ambermill, the mages of Dalaran try to wake a dormant ley node. The death of Archmage Ataeric stops them. One mystery remains beneath Beren's Peril: a stone that asks for blood and a willing sacrifice.
+  confianza: alta
+  fuentes: [99, 421, 422, 439, 441, 442, 446, 450, 461, 480, 482, 491, 530, "https://bindonforever.com/quest/98299", "https://bindonforever.com/quest/95885"]
+  dudas: "La piedra de ofrendas (95883-95885) no explica a quién sirve. 98298 (nueva) solo tiene objetivo. No se cuenta la matanza de refugiados junto a la Muralla de Cringris (98299)."
+
+85:
+  nombre: Claros de Tirisfal
+  comun:
+    es: |-
+      En las criptas de Camposanto despiertan muertos que ya no obedecen al rey Exánime. Sylvanas los ha liberado y los guía en una guerra contra la Plaga y contra los humanos que los persiguen. El primer enemigo es la Cruzada Escarlata: el ejecutor Zygand, desde Rémol, hace matar uno a uno a sus capitanes.
+
+      La Plaga resiste en los Molinos de Agamand, donde una familia entera volvió de la tumba y el capitán Dargol levanta a sus antepasados. En un lago, el exánime Gunther Arcanos vive libre y solo; un libro que le devuelve su viejo amigo Bethor lo convence de unirse a los Renegados. El boticario Johaan prueba, con prisioneros, una nueva peste.
+
+      Hay otros Renegados. En la Fortaleza de Bandarion, unos paladines no-muertos honran a Garek Bandarion, caído cuando Naxxramas atacó Entrañas. Con El Alba Argenta, impiden que el Culto de los Malditos recoja los cristales de aquella batalla.
+    en: |-
+      In the crypts of Deathknell, the dead are waking up free of the Lich King. Sylvanas has broken his hold on them and leads them in a war against the Scourge and the humans who hunt them. Their first enemy is the Scarlet Crusade: from Brill, Executor Zygand has its captains killed one by one.
+
+      The Scourge clings to Agamand Mills, where a whole family has risen and Captain Dargol is raising its ancestors. On a lake isle, the lich Gunther Arcanus lives free and alone, until a book returned by his old friend Bethor persuades him to join the Forsaken. In Brill, Apothecary Johaan tests a new plague on prisoners.
+
+      Other Forsaken choose differently. At Bandarion Keep, undead paladins honour Garek Bandarion, who fell when Naxxramas attacked the Undercity. With the Argent Dawn, they keep the Cult of the Damned from gathering the crystals left by that battle.
+  confianza: alta
+  fuentes: [362, 363, 366, 372, 383, 408, 411, 492, "https://bindonforever.com/quest/96895", "https://bindonforever.com/quest/96896", "https://bindonforever.com/quest/96897", "https://bindonforever.com/quest/96898", "https://bindonforever.com/quest/96899", "https://bindonforever.com/quest/99144"]
+  dudas: "Sin textos: 95314, 95328 y 99153 (Sombravalle), 92422 (Rath'mael), 98389 y 98545. Gunther es un «exánime» (lich) según los títulos oficiales. El capítulo de Bandarion viene de textos de la beta."
+
+28:
+  nombre: Tierras de la Peste del Oeste
+  comun:
+    es: |-
+      La Plaga convirtió los campos de Lordaeron en tierra enferma. Cuatro calderos la siguen extendiendo desde las granjas, hasta que los sabotean uno tras otro. En Andorhal manda Araj el Invocador, un exánime que cae cuando se asalta la ciudad. La dragona Cromi trabaja allí, en una posada fuera del tiempo, reparando una línea temporal que alguien ha manipulado.
+
+      Al norte, la Cruzada Escarlata se atrinchera en la Vega del Amparo bajo el mando de Taelan Vadín. En Castel Darrow, los fantasmas piden justicia contra Ras Levescarcha, el mago que se entregó por voluntad propia al rey Exánime.
+
+      El espíritu de Janice Piedra Mácula espera a su marido, John, y solo descansa cuando se unen las dos mitades de su talismán.
+    en: |-
+      The Scourge turned the fields of Lordaeron into sick land. Four cauldrons keep the plague spreading from the farms until, one after another, they are sabotaged. Andorhal belongs to the lich Araj the Summoner, who falls when the city is stormed. The dragon Chromie works there from an inn outside time, mending a timeline someone has tampered with.
+
+      To the north, the Scarlet Crusade is dug in at Hearthglen under Taelan Fordring. At Caer Darrow, ghosts ask for justice against Ras Frostwhisper, the mage who gave himself willingly to the Lich King.
+
+      The spirit of Janice Felstone waits for her husband John, and rests only when the two halves of their charm are joined.
+  alianza:
+    es: "El comandante Puñovalor dirige la guerra desde el Campamento del Orvallo. Allí se refugia Weldon Barov, que ansía las escrituras de su familia, ocultas en Scholomance. Cuando las tiene, manda asesinar a su hermano Alexi, convertido en Renegado, para disfrutar de la fortuna sin temor."
+    en: "Commander Ashlam Valorfist runs the war from Chillwind Camp. Sheltering there is Weldon Barov, who craves his family's deeds, hidden in Scholomance. Once he has them, he orders the murder of his brother Alexi, now one of the Forsaken, so that he can enjoy the fortune without fear."
+  horda:
+    es: "El sumo ejecutor Derrington dirige la guerra desde El Baluarte. Allí se refugia Alexi Barov, Renegado y noble hasta la médula, que ansía las escrituras de su familia, ocultas en Scholomance. Cuando las tiene, manda asesinar a su hermano Weldon, que huyó durante la guerra y sigue vivo."
+    en: "High Executor Derrington runs the war from the Bulwark. Sheltering there is Alexi Barov, Forsaken and every inch a noble, who craves his family's deeds, hidden in Scholomance. Once he has them, he orders the murder of his brother Weldon, who fled during the war and is still alive."
+  confianza: alta
+  fuentes: [211, 4971, 4972, 4985, 4986, 5023, 5050, 5051, 5058, 5098, 5237, 5341, 5344, 5462, 5465, 5466, 6025]
+  dudas: "No consta quién alteró el tiempo en Andorhal: Cromi solo sospecha. Kirsta Sombraprofunda (6004-6025) deja un cabo suelto, no contado. Sin texto: 92842 y 97319 (nuevas, llevan a Hyjal)."
+
+139:
+  nombre: Tierras de la Peste del Este
+  comun:
+    es: |-
+      Nada crece ya en el corazón de la Plaga. Stratholme arde al norte, Naxxramas flota sobre los bosques muertos y El Alba Argenta resiste en la Capilla de la Esperanza de la Luz.
+
+      Junto al río vive un ermitaño, Tirión Vadín, paladín desterrado por defender a un orco. Su hijo Taelan, que lo cree muerto, sirve a la Cruzada Escarlata. Un martillo de juguete, un estandarte y un cuadro familiar le devuelven la verdad. Taelan abandona la Cruzada y el gran inquisidor Isillien lo mata; Tirión lo venga y jura refundar la Mano de Plata.
+
+      En las ruinas de Villa Darrow, la pequeña Pamela no sabe que está muerta ni que su padre, Joseph Rutagrana, traicionó al pueblo corrompido por la Plaga. Cromi hace revivir la batalla, el espíritu de Joseph queda limpio y vuelve a casa con su hija.
+    en: |-
+      Nothing grows in the heart of the Plaguelands. Stratholme burns in the north, Naxxramas hangs above the dead woods, and the Argent Dawn holds out at Light's Hope Chapel.
+
+      By the river lives a hermit, Tirion Fordring, a paladin exiled for defending an orc. His son Taelan, who thinks him dead, serves the Scarlet Crusade. A toy hammer, a banner and a family portrait bring back the truth. Taelan leaves the Crusade and Grand Inquisitor Isillien kills him; Tirion avenges him and vows to rebuild the Silver Hand.
+
+      In the ruins of Darrowshire, little Pamela does not know that she is dead, or that her father, Joseph Redpath, was corrupted by the Scourge and betrayed the village. Chromie has the battle fought again, Joseph's spirit is cleansed, and he comes home to his daughter.
+  alianza:
+    es: "Los agentes del IS:7 enviados al este no vuelven. Los mató Nathanos Clamorinfecto, campeón de Sylvanas, que en vida fue Nathanos Marris, el único señor de exploradores humano que se recuerda. Bolvar Fordragon ordena acabar con él y llora al héroe que fue."
+    en: "The SI:7 agents sent east do not return. They were killed by Nathanos Blightcaller, Sylvanas's champion, who in life was Nathanos Marris, a human ranger lord like no other. Bolvar Fordragon orders his destruction and mourns the hero he used to be."
+  horda:
+    es: "Nathanos Clamorinfecto, campeón de Sylvanas, vive en la Hacienda de Marris y trata a todos con desprecio. Manda robar a los elfos el registro de su vida mortal, que nadie debe leer. Con una orden falsa atrae fuera de la Mano de Tyr a Demetria, el Oráculo Escarlata, y la hace matar."
+    en: "Nathanos Blightcaller, Sylvanas's champion, lives at the Marris Stead and treats everyone with contempt. He has the record of his mortal life stolen from the elves and lets no one read it. With a ruse, he lures Demetria, the Scarlet Oracle, out of Tyr's Hand and has her killed."
+  confianza: alta
+  fuentes: [5152, 5154, 5168, 5210, 5721, 5742, 5781, 5845, 5846, 5848, 5862, 5944, 5961, 6133, 6144, 6148, 6185, 6187, "https://classicdb.ch/?quest=5944", "https://warcraft.wiki.gg/wiki/In_Dreams"]
+  dudas: "La muerte de Taelan a manos de Isillien y el orco del destierro (Eitrigg) salen de resúmenes del buscador, no del texto de la misión. Sin texto de la cadena nueva de los cielonatos (7790, 8152, 97986, 98109, 97987, 97988). El cliente escribe Villa Darrow y Villa Dorrow: se usa la primera."
+
+1497:
+  nombre: Entrañas
+  comun:
+    es: |-
+      Bajo las ruinas de la capital de Lordaeron viven los Renegados, los no-muertos que Sylvanas Brisaveloz arrancó al rey Exánime. A su lado, el demonio Varimathras reparte las órdenes de guerra. La ciudad ya ha resistido un ataque de Naxxramas.
+
+      Muchos de sus vecinos cambiaron de apellido para dejar atrás lo que fueron. Otros no olvidan: Genavie Callow paga por la muerte de una familia de Arathi que le robó sus últimos recuerdos.
+
+      El poder más inquietante es el de los boticarios. Faranell reúne venenos de medio mundo, y el químico Fuely estudia babosas y mocos que podrían ser restos de los dioses antiguos. Cuely prueba un elixir con Thersa Canzalvaje, una tauren enferma, y ella muere. Él se muestra satisfecho con el resultado.
+    en: |-
+      Beneath the ruins of Lordaeron's capital live the Forsaken, the undead whom Sylvanas Windrunner tore from the Lich King's grasp. At her side, the demon Varimathras hands out the orders of war. The city has already survived an attack by Naxxramas.
+
+      Many of its people changed their surnames to leave their old selves behind. Others do not forget: Genavie Callow pays for the deaths of a family in Arathi who stole her last keepsakes.
+
+      The most unsettling power belongs to the apothecaries. Faranell collects poisons from half the world, and Chemist Fuely studies slimes and oozes that may be remnants of the Old Gods. Cuely tests an elixir on Thersa Windsong, a sick tauren, and she dies. He is pleased with the result.
+  confianza: media
+  fuentes: [363, 550, 1164, 2938, 2995, 3568, 3570, 4642, 5023, 5961, 6144, "https://bindonforever.com/quest/96896", "https://warcraft.wiki.gg/wiki/Seeping_Corruption_(3)"]
+  dudas: "Muchas misiones de la ciudad son recados que terminan en otras zonas. Sin texto de la cadena nueva «Tormento interminable» (97288-97292) ni de 95216, 97891 y 97985. Los libros de Owen Thadd (78124-84402) no se han usado: son de la Temporada de Descubrimiento."

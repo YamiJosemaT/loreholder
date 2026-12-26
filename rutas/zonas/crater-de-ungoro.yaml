@@ -1,0 +1,192 @@
+# Ruta de lore: Cráter de Un'Goro y Bancal del Creador (Alianza).
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona: títulos, notas y dudas no pueden destripar nada.
+
+id: crater-de-ungoro
+zona: 490
+faccion: alianza
+sin_jugar: true
+titulo: {es: Cráter de Un'Goro, en: Un'Goro Crater}
+
+capitulos:
+
+- id: ungoro-expedicion
+  titulo: {es: La expedición Marshal, en: The Marshal expedition}
+  resumen:
+    es: >-
+      Williden Marshal vino a estudiar Un'Goro y perdió casi todo cuando las bestias arrasaron sus campamentos.
+      Refugiado en el norte, recupera su diario, los víveres y parte del equipo, y puede seguir trabajando. Le
+      llegan huesos de dinosaurio, no todos antiguos. Hol'anyee Marshal analiza la colmena de los Gorishi, unos insectos ajenos
+      al cráter, y manda sus dibujos de lagartos a los druidas de Hyjal.
+    en: >-
+      Williden Marshal came to study Un'Goro and lost nearly everything when beasts overran his camps. From
+      a refuge in the north he recovers his journal, food and enough equipment to carry on. He is brought
+      dinosaur bones, not all of them old. Hol'anyee Marshal examines the hive of the Gorishi, insects
+      foreign to the crater, and sends her lizard sketches to the druids of Hyjal.
+  orden: {por: criterio, nota: "Es la presentación de la zona: el diario explica quién vive en el refugio. El envío a Hyjal, de nivel 55, va al final."}
+  confianza: alta
+  fuentes: [narracion, "forever:92020"]
+  misiones:
+  - 3884: {peso: principal, nota: "Empieza con un diario que se encuentra en el cráter."}  # Diario de Williden (50)
+  - 3881: principal  # Expedición Salvación (53)
+  - 3882: secundaria  # Choca esos huesos (51)
+  - 3883: principal  # Ecología alienígena (52)
+  - 4501: opcional  # Cuidado con los pterrordáctilos (55)
+  - 92020: {peso: opcional, nota: "Se entrega en el Monte Hyjal. Misión nueva de Forever."}  # El gran libro de grandes lagartos de Hol'anyee (55)
+
+- id: ungoro-cristales
+  titulo: {es: Los cristales de colores, en: The coloured crystals}
+  resumen:
+    es: >-
+      J.D. Collie cree que los cristales que cubren el cráter guardan poder. Las grandes torres de las que
+      hablan los rumores existen, al norte, al este y al oeste, y Collie aprende a combinar en ellas los
+      colores. Torwa examina un trozo agrietado y ve algo antinatural: no se parece a la roca del suelo, y
+      su polvo llega hasta las escamas de los animales.
+    en: >-
+      J.D. Collie is sure that the crystals growing all over the crater hold power. The great pylons of
+      rumour do exist, in the north, east and west, and she works out how to combine the colours there.
+      Torwa studies a cracked piece and finds it unnatural: it is nothing like the local stone, and its dust
+      ends up in animals' scales.
+  orden: {por: historia, nota: "Primero la investigación de Collie; después, lo que Torwa averigua de los mismos cristales."}
+  confianza: alta
+  fuentes: [narracion, "forever:87492", "forever:87494"]
+  misiones:
+  - 4284: principal  # Cristales de poder (53)
+  - 4285: principal  # La Torre del Norte (53)
+  - 4287: principal  # La Torre del Este (53)
+  - 4288: principal  # La Torre del Oeste (53)
+  - 4321: principal  # Entender el significado (53)
+  - 4381: {peso: repetible, nota: "Combinación de cristales en la torre."}  # Recuperar el cristal (53)
+  - 4382: {peso: repetible, nota: "Combinación de cristales en la torre."}  # La fuerza del cristal (53)
+  - 4383: {peso: repetible, nota: "Combinación de cristales en la torre."}  # Custodia de cristal (53)
+  - 4384: {peso: repetible, nota: "Combinación de cristales en la torre."}  # Rendimiento de cristal (53)
+  - 4385: {peso: repetible, nota: "Combinación de cristales en la torre."}  # Carga de cristal (53)
+  - 4386: {peso: repetible, nota: "Combinación de cristales en la torre."}  # Aguja de cristal (53)
+  - 87492: {peso: principal, nota: "Misión nueva de Forever."}  # Un cristal asombroso (55)
+  - 87494: {peso: secundaria, nota: "Empieza con una escama que sueltan los animales del cráter. Misión nueva de Forever."}  # Contaminación de microcristales (55)
+
+- id: ungoro-refugio
+  titulo: {es: Perdidos en la selva, en: Stranded in the jungle}
+  resumen:
+    es: >-
+      Al Refugio de Marshal va a parar gente de toda clase. Karna recupera a Memo 01, la simia mecánica
+      con la que espiaba a los gorilas. Spraggle vuelve a ver a Ringo, desmayado por el calor del volcán.
+      Muigin y Larion no se hablan desde que se perdieron, y Muigin quiere domar plantas para gastarle una
+      broma. Krakle comprueba que el volcán calienta los manantiales.
+    en: >-
+      All sorts of people end up at Marshal's Refuge. Karna gets back A-Me 01, the mechanical ape she used
+      to spy on the gorillas. Spraggle is reunited with Ringo, who had collapsed in the volcano's heat.
+      Muigin and Larion have not spoken since they got lost, and Muigin wants to tame plants to get even.
+      Krakle confirms that the volcano warms the hot springs.
+  orden: {por: nivel, nota: "Son las vidas de quienes comparten el refugio; cada cadena va seguida."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 4503: opcional  # El aparato volador de Shizzle (51)
+  - 4141: opcional  # Muigin y Larion (52)
+  - 4142: {peso: opcional, nota: "Se entrega en Feralas."}  # Visita a Gregan (52)
+  - 4143: {peso: opcional, nota: "Se coge en Feralas y se hace en el Templo Sumergido."}  # Bruma del mal (52)
+  - 4144: opcional  # Brote pétalo de sangre (53)
+  - 4243: secundaria  # Buscando a Memo 01 (53)
+  - 4244: secundaria  # Buscando a Memo 01 (53)
+  - 4245: secundaria  # Buscando a Memo 01 (53)
+  - 4492: secundaria  # ¡Perdido! (55)
+  - 4491: secundaria  # Un poco de ayuda de mis amigos (55)
+  - 974: opcional  # Busca la fuente (55)
+  - 980: {peso: opcional, paso: sale, nota: "Lleva a Cuna del Invierno."}  # Nuevos manantiales (55)
+  - 4502: {peso: opcional, nota: "Se coge y se entrega en Trinquete."}  # Actividad volcánica (55)
+  - 5150: repetible  # ¡Dadanga tiene hambre! (55)
+
+- id: ungoro-torwa
+  titulo: {es: La caza de Torwa, en: Torwa's hunt}
+  resumen:
+    es: >-
+      Para el tauren Torwa Abrecaminos, el cráter pertenece a la Madre Tierra, y cazar sus criaturas,
+      honrarla. Tras los simios del norte y su gigante rojo, U'cha, queda Lar'korwi, el ravasaurio que
+      siguió durante días a un hermano suyo y lo mató por robarle carne. Atraído con una presa y el olor de
+      las hembras, cae también. Torwa da gracias a la Madre Tierra.
+    en: >-
+      To the tauren Torwa Pathfinder, the crater belongs to the Earth Mother, and hunting her creatures
+      honours her. After the northern apes and their red giant, U'cha, comes Lar'korwi, the ravasaur that
+      stalked a brother of his for days and killed him over stolen meat. Baited with a carcass and the scent
+      of females, it falls too. Torwa gives thanks to the Earth Mother.
+  orden: {por: historia, nota: "Los simios primero, porque Torwa los presenta como una prueba menor que la de Lar'korwi."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 4289: secundaria  # Los simios de Un'Goro (55)
+  - 4301: secundaria  # El poderoso U'cha (55)
+  - 4290: principal  # La comida de Lar'korwi (53)
+  - 4291: principal  # Una aroma irresistible para Lar'korwi (53)
+  - 4292: principal  # El cebo para Lar'korwi (56)
+
+- id: ungoro-linken
+  titulo: {es: Los recuerdos de Linken, en: Linken's memory}
+  resumen:
+    es: >-
+      Linken no sabe cómo llegó al cráter. Su espada, hallada en un estanque, se transforma en una tumba de
+      Gadgetzan que señala un espíritu, Gaeriyan. Eridan Vientoazul enseña a crear un tótem, y con él vuelve
+      la memoria: Linken venía a derrotar a Correfuego, el elemental del volcán. Otra mano termina su
+      aventura, y la Llama Dorada regresa a salvo a su tierra.
+    en: >-
+      Linken has no idea how he reached the crater. His sword, found in a pond, is transformed at a
+      Gadgetzan grave pointed out by Gaeriyan's spirit. Eridan Bluewind teaches the making of a totem, and
+      with it memory returns: Linken came to defeat Blazerunner, the volcano's elemental. Someone else
+      finishes his quest, and the Golden Flame goes safely back to his homeland.
+  orden: {por: cadena, nota: "Es la historia más larga de la zona. Pasa por Cuna del Invierno, Feralas, Tanaris y Frondavil."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 3844: {peso: principal, nota: "Empieza en una balsa rota, junto a un estanque."}  # Un secreto bien guardado (52)
+  - 3845: principal  # Un secreto bien guardado (52)
+  - 3908: {peso: principal, nota: "Se entrega en Cuna del Invierno."}  # Un secreto bien guardado (52)
+  - 3909: {peso: principal, nota: "Se hace en Feralas."}  # El Elixir de Videre (52)
+  - 3912: {peso: principal, nota: "Se hace en Gadgetzan, en Tanaris."}  # Encuentro en la tumba (52)
+  - 3913: {peso: principal, nota: "Se hace en Gadgetzan, en Tanaris."}  # Una situación mortal (52)
+  - 3914: principal  # La Espada de Linken (52)
+  - 3941: principal  # La ayuda de una gnoma (52)
+  - 3942: {peso: principal, nota: "Se entrega en Frondavil."}  # Recuerdos de Linken (54)
+  - 4084: {peso: principal, nota: "Se hace en Frondavil."}  # Corazón de plata (54)
+  - 4005: {peso: principal, nota: "Se hace en Tanaris."}  # Aquementas (54)
+  - 3961: principal  # La aventura de Linken (54)
+  - 3962: principal  # Ir solo es peligroso (56)
+
+- id: ungoro-bancal
+  tipo: mazmorra
+  mazmorra: 16667
+  nivel: [58, 60]
+  titulo: {es: Bancal del Creador, en: Shaper's Terrace}
+  resumen:
+    es: >-
+      Unas ruinas del norte de Un'Goro se han abierto, y el comisario Torio lo tiene por el hallazgo de su
+      vida. Los ravasaurios atacaron al equipo de la Liga de Expedicionarios y hubo muertos. Recuperado el
+      campamento, se recogen sus pertenencias. Quedan un diario mordido, que Torio pone a airear, y el mapa
+      de un lugar con un vigía desenterrado y un cristal acromático.
+    en: >-
+      Ruins in the north of Un'Goro have opened, and Curator Thorius calls it the find of a lifetime.
+      Ravasaurs attacked the Explorers' League team and people died. With the camp retaken, their belongings
+      can be collected. What remains is a chewed journal, which Thorius leaves out to air, and a map of a
+      place with an unearthed watcher and an achromatic crystal.
+  orden: {por: historia, nota: "Primero recuperar el campamento, luego trazar el mapa y, por último, el diario, que se encuentra dentro."}
+  confianza: alta
+  fuentes: ["forever:95790", "forever:95924", "forever:95925", "web:warcrafttavern.com/forever/guides/shapers-terrace (nivel)"]
+  misiones:
+  - 95924: {peso: principal, nota: "Se coge en Forjaz. Misión nueva de Forever."}  # Pánico en la excavación (60)
+  - 95925: {peso: principal, nota: "Se coge en Forjaz. Misión nueva de Forever."}  # Cartografiar el camino (60)
+  - 95790: {peso: secundaria, nota: "Se encuentra dentro y se entrega en Forjaz. Misión nueva de Forever."}  # Investigación indigesta (60)
+
+de_otra_zona:
+- 4496: "Tanaris. Parte de la historia de los insectos; se hace en la colmena de los Gorishi."
+- 4507: "Tanaris. Sigue a la anterior, también en la colmena."
+- 4504: "Tanaris. Alquitrán del cráter para Tran'rek."
+- 5801: "Tanaris. Se hace en lo alto de la Cresta del Penacho en Llamas."
+
+excluidas: []
+
+dudas: []
+
+nota_progreso: "No cuentan las repetibles ni los enlaces a otras zonas."
+comprobado:
+- "He leído la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), en inglés, y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "El nivel del Bancal del Creador es el que recomienda la guía de Warcraft Tavern; las misiones se cogen desde el 55."
+- "Ningún texto explica quién levantó las torres de cristal ni para qué servía el Bancal, así que los resúmenes tampoco."

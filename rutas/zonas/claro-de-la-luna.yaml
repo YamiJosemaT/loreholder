@@ -1,0 +1,107 @@
+# Ruta de lore: Claro de la Luna (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: claro-de-la-luna
+zona: 493
+faccion: alianza
+sin_jugar: true
+titulo: {es: Claro de la Luna, en: Moonglade}
+
+capitulos:
+
+- id: claro-de-la-luna-silithus
+  titulo: {es: El archivo de Umber, en: Umber's archive}
+  resumen:
+    es: >-
+      Rabine Saturna, mano derecha del guardián Remulos, teme que alguien quiera despertar el mal que los
+      elfos de la noche sellaron en Silithus tras una guerra antigua. Layo Estrella, su agente allí, envía un
+      objeto cubierto de quitina. Umber, el archivista de Amparo de la Noche, lo abre: es un diario en un
+      darnassiano muy antiguo. Tardará en leerlo, pero ya se sabe valioso.
+    en: >-
+      Rabine Saturna, right hand of Keeper Remulos, fears that someone wants to wake the evil the night elves
+      sealed away in Silithus after an ancient war. His agent there, Layo Starstrike, sends an object crusted
+      in chitin. Umber, the archivist of Nighthaven, opens it: it is a journal in a very old form of
+      Darnassian. Reading it will take time, but its value is clear.
+  orden: {por: cadena, nota: "Entre la primera y las demás hay una parte larga en Silithus."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1124: {peso: principal, paso: sale, nota: "Lleva a Silithus. Se llega a ella desde Darnassus, con «La nueva frontera»."}  # Páramo (55)
+  - 6844: {peso: secundaria, paso: entra, nota: "De Silithus. Se entrega aquí, a Umber."}  # Umber, el archivista (57)
+  - 6845: secundaria  # El descubrimiento de los secretos del pasado (57)
+  - 1185: {peso: principal, nota: "Hay que esperar un rato tras la anterior. Solo tiene texto de entrega."}  # Debajo de la quitina había… (57)
+
+- id: claro-de-la-luna-rama
+  titulo: {es: La rama que recuerda, en: The branch that remembers}
+  resumen:
+    es: >-
+      Ketharas, el ermitaño del Monte Hyjal, no logra entender una rama brillante con un cristal enfermizo y,
+      tragándose el orgullo, pide ayuda a Dendrita Rafagaestelar. La magia es druídica, pero apesta a energía
+      vil. El anciano Orokai escucha los recuerdos de la rama: Ve'han Garfamanos, que fue druida del Círculo
+      Cenarion, atacó a un dios salvaje. Nadie entiende cómo pudo hacerlo un mortal.
+    en: >-
+      Ketharas, the hermit of Mount Hyjal, cannot make sense of a glowing branch and a sickly crystal, and
+      swallows his pride to ask Dendrite Starblaze for help. The magic is druidic, but it reeks of fel. The
+      ancient Orokai listens to the branch's memories: Ve'han Talongrasp, once a druid of the Cenarion Circle,
+      harmed a Wild God. No one understands how a mortal could.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: ["forever:92612", "forever:96209", "forever:95006"]
+  misiones:
+  - 92612: {peso: principal, paso: entra, nota: "Misión nueva de Forever. Se coge en el Monte Hyjal, a mitad de su historia."}  # Ayuda de Claro de la Luna (58)
+  - 96209: {peso: principal, nota: "Misión nueva de Forever."}  # El anciano Orokai (58)
+  - 95006: {peso: principal, nota: "Misión nueva de Forever. La historia sigue en el Monte Hyjal, con «El pacto»."}  # Poder robado (58)
+
+- id: claro-de-la-luna-gangrevid
+  titulo: {es: El relicario de pureza, en: The Reliquary of Purity}
+  resumen:
+    es: >-
+      En la parte este de La Masacre, Alzzin el Formaferal domina la gangrevid, un fruto de la fertilidad que
+      se ha corrompido. Rabine Saturna solo conoce un recipiente capaz de encerrarla sin peligro: un relicario
+      de pureza perdido en la Aldea del Viento del Sur, en Silithus. Muerto Alzzin, un fragmento queda sellado
+      en Amparo de la Noche, donde el Círculo Cenarion quiere estudiarlo.
+    en: >-
+      In the eastern part of Dire Maul, Alzzin the Wildshaper controls the Felvine, once the Fruit of
+      Fertility and now corrupted. Rabine Saturna knows of only one vessel able to hold it safely: a Reliquary
+      of Purity lost in Southwind Village, in Silithus. With Alzzin dead, a shard is sealed away in
+      Nighthaven, where the Cenarion Circle means to study it.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 5527: {peso: secundaria, nota: "El relicario está en Silithus."}  # Un relicario de pureza (60)
+  - 5526: {peso: secundaria, nota: "Se hace en La Masacre, en el ala este. La mazmorra está en la ruta de Feralas."}  # Fragmentos de gangrevid (60)
+
+- id: claro-de-la-luna-pesadilla
+  titulo: {es: La Pesadilla, en: The Nightmare}
+  resumen:
+    es: >-
+      El dragón Eranikus, presa de la Pesadilla que corrompe el Sueño Esmeralda, quiere destruir a Malfurion.
+      Remulos obtiene fragmentos de esa corrupción de los cuatro portales y lo hace venir. Eranikus ataca
+      Amparo de la Noche, pero nadie debe matarlo: hay que resistir hasta que llegue Tyrande. Redimido, vuelve
+      al Sueño a reparar el daño, y el fragmento verde del cetro llega a Anacronos.
+    en: >-
+      The dragon Eranikus, in the grip of the Nightmare that corrupts the Emerald Dream, seeks to destroy
+      Malfurion. Remulos has fragments of that corruption gathered at the four portals and draws him out.
+      Eranikus attacks Nighthaven, but he must not be killed: the defenders hold until Tyrande arrives.
+      Redeemed, he returns to the Dream to mend the harm. His scepter shard goes to Anachronos.
+  orden: {por: cadena, nota: "Va la última: es de nivel 60 y parte de una cadena de banda, la del cetro."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 8734: {peso: principal, paso: entra, nota: "De Teldrassil. Trae desde Darnassus y pertenece a la cadena larga del cetro, que empieza fuera.", banda: 3428}  # Tyrande y Rémulos (60)
+  - 8735: {peso: principal, nota: "Los cuatro portales están en otras zonas y sus guardianes piden un grupo grande.", banda: 3428}  # Corrupción de Pesadilla (60)
+  - 8736: {peso: principal, nota: "Combate para muchos jugadores en Amparo de la Noche.", banda: 3428}  # La Pesadilla se manifiesta (60)
+  - 8741: {peso: principal, paso: sale, nota: "Termina en Tanaris, en las Cavernas del Tiempo.", banda: 3428}  # El regreso del Campeón (60)
+
+de_otra_zona:
+- 6762: "Darnassus. Se entrega a Rabine Saturna y abre la primera de esta ruta."
+
+excluidas: []
+
+dudas: []
+
+nota_progreso: "Cuentan todas las de la zona. No cuentan las dos que son de Silithus y de Teldrassil."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las tres nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "El juego no cuenta aquí qué dice el diario de Umber (1185), así que el resumen tampoco."

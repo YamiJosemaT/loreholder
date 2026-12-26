@@ -4,6 +4,8 @@ Dentro del .zip va solo la carpeta LoreHolder/ (lo que el jugador copia en AddOn
 licencia (LICENSE de la raíz, como LoreHolder/LICENSE.txt). Nada de arte/, Doc/,
 herramientas/ ni notas. La versión se lee del .toc (## Version).
 
+Los textos de las misiones son de Blizzard y no van en el addon: si aparece un TextosGenerados.lua, se detiene.
+
 Resultado: .release/LoreHolder-<versión>.zip (la carpeta .release/ está en .gitignore).
 
 Uso (no necesita librerías; vale el .venv del proyecto o el Python del sistema):
@@ -25,6 +27,9 @@ DESTINO = PROYECTO / ".release"
 IGNORAR = {"thumbs.db", "desktop.ini", ".ds_store"}
 
 
+TEXTOS = "TextosGenerados.lua"
+
+
 def leer_version() -> str:
     texto = TOC.read_text(encoding="utf-8")
     encontrado = re.search(r"^## Version:\s*(\S+)", texto, re.MULTILINE)
@@ -35,6 +40,8 @@ def leer_version() -> str:
 
 def main() -> None:
     version = leer_version()
+    if (ADDON / TEXTOS).exists():
+        sys.exit(f"{TEXTOS} no puede publicarse: bórralo de la carpeta del addon.")
     DESTINO.mkdir(exist_ok=True)
     zip_ruta = DESTINO / f"LoreHolder-{version}.zip"
 

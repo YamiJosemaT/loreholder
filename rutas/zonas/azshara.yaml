@@ -1,0 +1,289 @@
+# Ruta de lore: Azshara y Bastión Faucenegra (Alianza).
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona: títulos, notas y dudas no pueden destripar nada.
+
+id: azshara
+zona: 16
+faccion: alianza
+sin_jugar: true
+titulo: {es: Azshara, en: Azshara}
+
+capitulos:
+
+- id: azshara-talrendis
+  titulo: {es: Punta Talrendis, en: Talrendis Point}
+  resumen:
+    es: >-
+      A la entrada de Azshara, el tauren Loh'atu libera a los espíritus de los Altonato y combate a los sátiros
+      Haldarr. Dalia Filosol no sabe nada de su hermana Keldara, una centinela que se fingía herida entre
+      ellos para escapar; vuelve a salvo a Punta Talrendis. Allí el enano Berdun Riscobrebaje remienda su
+      tienda, prepara hidromiel y tasa cristales arrancados a los gigantes.
+    en: >-
+      At the edge of Azshara, the tauren Loh'atu frees Highborne spirits and fights the Haldarr satyrs. Dalia
+      has had no word from her sister Keldara, a Sentinel who was feigning injury among them until she could
+      escape; she makes it back to Talrendis Point. There the dwarf Berdun patches up his tent, brews mead
+      and appraises crystals taken from giants.
+  orden: {por: criterio, nota: "Es la presentación: lo que hay en la frontera y en el campamento. Los encargos de Berdun, de la vida diaria, al final."}
+  confianza: alta
+  fuentes: [narracion, "forever:98096", "forever:88857", "forever:89001", "forever:89013", "forever:90813"]
+  misiones:
+  - 5535: secundaria  # Agitación espiritual (47)
+  - 5536: secundaria  # Una tierra llena de odio (47)
+  - 98096: {peso: secundaria, paso: entra, nota: "Se coge en Darnassus. Misión nueva de Forever."}  # Hermanas en el deber (47)
+  - 88857: {peso: secundaria, nota: "Misión nueva de Forever."}  # Salvar a la centinela (47)
+  - 89001: {peso: opcional, nota: "Misión nueva de Forever."}  # Mi tienda es tu tienda (48)
+  - 89013: {peso: opcional, nota: "Misión nueva de Forever."}  # Entrando en calor (48)
+  - 90813: {peso: opcional, nota: "Empieza con un cristal que se encuentra en la zona. Misión nueva de Forever."}  # Un auténtico filón (53)
+
+- id: azshara-eldarath
+  titulo: {es: Las ruinas de Eldarath, en: The ruins of Eldarath}
+  resumen:
+    es: >-
+      Los naga Látigo de Ira saquean Eldarath, y la comandante Cantocertero no da por
+      perdida la historia de los kaldorei. Se recuperan reliquias y muere Lord Sarthiss. En el Monumento Cresta
+      Cuervo, último rastro de una casa noble, se anulan las piedras que alimentan la magia enemiga. El señor de la
+      guerra Krellian cae en su templo y los naga quedan sin jefe.
+    en: >-
+      The Spitelash naga are looting what remains of Eldarath, and Commander Truesong refuses to write off
+      kaldorei history. Relics are recovered and Lord Sarthiss dies. At the Ravencrest Monument, the last trace
+      of a noble house, the stones feeding the enemy's magic are nullified. Warlord Krellian falls in his
+      temple, leaving the naga without a leader.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: ["forever:88807", "forever:88809", "forever:88812", "forever:88813"]
+  misiones:
+  - 88807: {peso: principal, nota: "Misión nueva de Forever."}  # Muerte a los Látigo de Ira (48)
+  - 88809: {peso: principal, nota: "Misión nueva de Forever."}  # Proteger Eldarath (52)
+  - 88812: {peso: principal, nota: "Misión nueva de Forever."}  # Reclamar la casa Cresta Cuervo (55)
+  - 88813: {peso: principal, nota: "Misión nueva de Forever."}  # La cabeza de la serpiente (55)
+
+- id: azshara-saria
+  titulo: {es: La estudiosa de la playa, en: The scholar on the beach}
+  resumen:
+    es: >-
+      Una elfa solitaria, Saria Lunajusta, dice estudiar a los Altonato y pide ayuda para reunir sus restos:
+      el bastón de la archimaga Selwyn, unas tablillas, un cristal de memoria y la marca que la reina Azshara
+      regaló a los Cresta Cuervo. Todo era un engaño. Cantocertero recibe las piezas y oye un nombre que creía
+      olvidado, Lady Vashj. Darnassus será avisada.
+    en: >-
+      A lone night elf, Saria Fairmoon, claims to study the Highborne and asks for help gathering what they
+      left: Archmage Selwyn's staff, some tablets, a memory crystal and the mark Queen Azshara gave House
+      Ravencrest. It was all a deception. Truesong receives the artifacts and hears a name she had thought
+      long gone, Lady Vashj. Word is sent to Darnassus.
+  orden: {por: cadena, nota: "Se abre tras la primera misión de la comandante; va después de Eldarath porque pasa por los mismos sitios y termina con ella."}
+  confianza: alta
+  fuentes: ["forever:88821", "forever:88917", "forever:88884", "forever:89037", "forever:89038", "forever:89053", "forever:89470"]
+  misiones:
+  - 88821: {peso: principal, nota: "Misión nueva de Forever."}  # Establecer contacto (51)
+  - 88917: {peso: principal, nota: "Misión nueva de Forever."}  # Saqueadores serpenteantes (52)
+  - 88884: {peso: principal, nota: "Misión nueva de Forever."}  # Las tablillas de los Altonato (52)
+  - 89037: {peso: principal, nota: "Misión nueva de Forever."}  # Múrlocs ladrones (52)
+  - 89038: {peso: principal, nota: "Misión nueva de Forever."}  # Una tarea monumental (55)
+  - 89053: {peso: principal, nota: "Conviene leer todo lo que diga Saria. Misión nueva de Forever."}  # Tu recompensa final (55)
+  - 89470: {peso: principal, nota: "Misión nueva de Forever."}  # Malas noticias (55)
+
+- id: azshara-tesoros
+  titulo: {es: Buscadores en la costa, en: Seekers on the coast}
+  resumen:
+    es: >-
+      Los elfos de sangre contrataron al goblin Kim'jael para buscar tesoros y luego intentaron matarlo. Él
+      recupera su equipo y se queda con la runa que Maga Rimtori ansiaba y que guardaban los naga. Otros naga
+      atacan de noche a la tripulación del Explorador del horizonte, al mando de Vanessa Beltis, en busca de
+      algo que no encuentran. Parte de la tripulación muere.
+    en: >-
+      The blood elves hired the goblin Kim'jael to hunt for treasure, then tried to kill him. He gets his
+      equipment back, along with the rune Magus Rimtori wanted, which the naga were keeping. By night,
+      other naga attack the crew of the Horizon Scout under Captain Vanessa Beltis, looking for something
+      they fail to find. Some of the crew are killed.
+  orden: {por: nivel, nota: "Son historias de gente que está de paso en la costa. Los viajes a la torre del archimago Xylem, repetibles, al final."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 3601: secundaria  # ¡Kim'jael, claro! (53)
+  - 5534: secundaria  # El equipamiento "perdido" de Kim'jael (53)
+  - 3382: {peso: repetible, nota: "Hay que defender a la tripulación de un ataque; se puede repetir."}  # Un equipo bajo el fuego enemigo (57)
+  - 3503: {peso: repetible, nota: "Viaje hasta el maestro de Sanath Lim-yo."}  # Encuentro con el maestro (55)
+  - 3421: {peso: repetible, nota: "Viaje de vuelta."}  # El viaje de vuelta (55)
+
+- id: azshara-legashi
+  titulo: {es: Los refugiados de Ursolan, en: The refugees of Ursolan}
+  resumen:
+    es: >-
+      Los sátiros Legashi echaron a los fúrbolgs Faucenegra de su hogar. Desde Ursolan, el portero Gruñefuria
+      envía a buscar a unos exploradores: solo Korsa logró retirarse, y Graal seguía preso. Muerto el maestro
+      Pavoria, hacen falta refuerzos. Gorn Monóculo, de los Fauces de Madera, los concede a cambio de la maza
+      del jefe Muertobosque Sangrefauce. Juntos vencen al príncipe Halanox.
+    en: >-
+      The Legashi satyrs drove the Blackmaw furbolgs from their home. From Ursolan, Gatekeeper Rageroar
+      sends for missing scouts: only Korsa managed to retreat, and Graal was still a captive. With Master
+      Feardred dead, reinforcements are needed. Gorn One Eye of the Timbermaw grants them in return for the
+      mace of the Deadwood chieftain Bloodmaw. Together they defeat Prince Halanox.
+  orden: {por: cadena, nota: "La fuga de Graal se coge en el bastión Legashi, mientras se ayuda a Korsa."}
+  confianza: alta
+  fuentes: ["forever:86746", "forever:86752", "forever:86791", "forever:86777", "forever:86792", "forever:86796", "forever:86797", "forever:86798", "forever:87346", "forever:86814"]
+  misiones:
+  - 86746: {peso: principal, nota: "Misión nueva de Forever."}  # La amenaza Legashi (53)
+  - 86747: {peso: repetible, nota: "Misión nueva de Forever."}  # Cuernos Legashi (53)
+  - 86752: {peso: principal, nota: "Misión nueva de Forever."}  # Informar a Gruñefuria (53)
+  - 86791: {peso: principal, nota: "Misión nueva de Forever."}  # Los exploradores Faucenegra desaparecidos (53)
+  - 86777: {peso: principal, nota: "Misión nueva de Forever."}  # El maestro Pavoria (53)
+  - 86792: {peso: principal, nota: "Misión nueva de Forever."}  # Diezmar sus filas (54)
+  - 86796: {peso: secundaria, nota: "Misión nueva de Forever."}  # Me doy el piro, sátiro (54)
+  - 86797: {peso: principal, nota: "Misión nueva de Forever."}  # Volver con Gruñefuria (53)
+  - 86798: {peso: principal, nota: "Lleva al Bastión Fauces de Madera. Misión nueva de Forever."}  # Los refuerzos Fauces de Madera (55)
+  - 87346: {peso: principal, nota: "Se hace en Frondavil. Misión nueva de Forever."}  # El jefe Sangrefauce (55)
+  - 86814: {peso: principal, nota: "Misión nueva de Forever."}  # Contraataque Faucenegra (55)
+
+- id: azshara-panacea
+  titulo: {es: El remedio de Parterrama, en: Bramblesnap's remedy}
+  resumen:
+    es: >-
+      Furze arde por dentro con un mal que ya ha vuelto locos a otros Faucenegra. La anciana Parterrama cree que
+      la piroagua de los sátiros, transmutada, puede curarlo. La bebida se prepara en una caldera
+      Legashi con la receta robada, y la tintura sana a las bestias enfermas. A Furze no le hace efecto y
+      quizá no se recupere. Parterrama, abatida, sigue investigando.
+    en: >-
+      Furze burns from within, sick with an affliction that has already driven other Blackmaw mad. Elder
+      Bramblesnap believes the satyrs' firewater, transmuted, could cure it. The brew is made in a Legashi
+      cauldron from a stolen recipe, and the tincture heals ailing beasts. On Furze it fails, and he may never
+      recover. Dismayed, Bramblesnap carries on with her research.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: ["forever:86799", "forever:86804", "forever:86925", "forever:86926", "forever:86927", "forever:86812", "forever:86813"]
+  misiones:
+  - 86799: {peso: secundaria, nota: "Misión nueva de Forever."}  # Corrupción invasora (53)
+  - 86804: {peso: secundaria, nota: "Misión nueva de Forever."}  # Un origen poco probable (53)
+  - 86925: {peso: secundaria, nota: "Misión nueva de Forever."}  # Doble zozobra (53)
+  - 86926: {peso: secundaria, nota: "Misión nueva de Forever."}  # Fuego vil y una caldera burbujeante (53)
+  - 86927: {peso: secundaria, nota: "Misión nueva de Forever."}  # Piroagua potable (53)
+  - 86812: {peso: secundaria, nota: "Misión nueva de Forever."}  # Tintura transmutada (53)
+  - 86813: {peso: secundaria, nota: "Misión nueva de Forever."}  # Una posible panacea (53)
+
+- id: azshara-bastion-faucenegra
+  tipo: mazmorra
+  mazmorra: 16554
+  nivel: [55, 60]
+  titulo: {es: Bastión Faucenegra, en: Blackmaw Hold}
+  resumen:
+    es: >-
+      Varrox Pezuña Lúgubre, señor de los Legashi, muere en el antiguo hogar de los Faucenegra, y la tribu
+      podrá reconstruirlo. Nok recupera los tótems de Ursoc y Ursol. Ekkal recoge recuerdos de los que ya no
+      tienen cura, y Unele reconoce el collar de su cría, Nama, que no volverá. Bajo el bastión crecen
+      raíces de Nordrassil, y Mathrengyl Garroso las estudia en Darnassus.
+    en: >-
+      Varrox Bleakhoof, lord of the Legashi, dies in the Blackmaw's old home, and the tribe will be able to
+      rebuild. Nok recovers the totems of Ursoc and Ursol. Ekkal collects keepsakes of those beyond curing,
+      and Unele recognizes the necklace of her cub Nama, who will not return. Roots of Nordrassil grow
+      beneath the hold, and Mathrengyl Bearwalker studies them in Darnassus.
+  orden: {por: historia, nota: "Primero el desenlace de la guerra de los Faucenegra; después, los encargos de su gente y los de fuera."}
+  confianza: alta
+  fuentes: ["forever:92065", "forever:92066", "forever:92070", "forever:97327", "forever:92069", "forever:92345", "forever:92344", "forever:97173", "web:warcrafttavern.com/forever/guides/dungeons (nivel)"]
+  misiones:
+  - 92065: {peso: principal, nota: "Se coge en Ursolan. Misión nueva de Forever."}  # Reclamación Faucenegra (60)
+  - 92066: {peso: secundaria, nota: "Se coge en Ursolan. Misión nueva de Forever."}  # Los osos gemelos (55)
+  - 92070: {peso: secundaria, nota: "Empieza con un collar que se encuentra dentro. Misión nueva de Forever."}  # Un recuerdo perdido (55)
+  - 97327: {peso: secundaria, nota: "La da Ekkal, en las Ruinas de Eldarath. Misión nueva de Forever."}  # Faltriqueras de los Faucenegra (60)
+  - 96246: {peso: repetible, nota: "La misma, a partir de la segunda vez."}  # Faltriqueras de los Faucenegra (60)
+  - 92069: {peso: opcional, nota: "Misión nueva de Forever."}  # Garras que desgarran, colmillos que perforan (58)
+  - 92345: {peso: secundaria, nota: "Se coge en Punta Talrendis y se entrega en Darnassus. Misión nueva de Forever."}  # Bajo Nordrassil (55)
+  - 92344: {peso: secundaria, nota: "Se coge en Darnassus. Misión nueva de Forever."}  # La raíz de todo (55)
+  - 97173: {peso: opcional, nota: "La da el archimago Tiemporeja, fuera de Azshara. Misión nueva de Forever."}  # Magia Faucenegra (59)
+  - 92067: {peso: repetible, nota: "La pide una planta carnívora de dentro. Misión nueva de Forever."}  # ¡Hora de comer! (55)
+
+- id: azshara-fauces-de-madera
+  titulo: {es: El bastión de los Fauces de Madera, en: Timbermaw Hold}
+  resumen:
+    es: >-
+      Entre Azshara, Frondavil y Cuna del Invierno, los Fauces de Madera combaten a dos tribus hermanas
+      dominadas por la corrupción: los Muertobosque y los Nevada. Nafien y Salfa lo lamentan, pero no ven otra
+      salida. Gorn Monóculo da con el demonio que esclaviza a los Nevada, Xandivious, y su muerte les abre una
+      esperanza. En agradecimiento, la tribu ofrece la paz al rey Magni.
+    en: >-
+      Between Azshara, Felwood and Winterspring, the Timbermaw fight two sister tribes in the grip of
+      corruption, the Deadwood and the Winterfall. Nafien and Salfa regret it but see no other way. Gorn One
+      Eye finds a way to draw out Xandivious, the demon enslaving the Winterfall, and its death gives them
+      hope. In gratitude, the tribe offers peace to King Magni.
+  orden: {por: historia, nota: "El juego archiva aquí las misiones de su bastión, aunque se hacen en Frondavil y Cuna del Invierno. Las dos últimas exigen mucha reputación con la tribu."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 8461: {peso: secundaria, nota: "Se coge y se hace en el norte de Frondavil."}  # Los Muertobosque del Norte (55)
+  - 8464: {peso: secundaria, nota: "Se coge y se hace en Cuna del Invierno."}  # Actividad de los Nevada (58)
+  - 6031: {peso: opcional, nota: "Dentro del bastión."}  # Paño rúnico (55)
+  - 8481: {peso: secundaria, nota: "Se coge en el bastión y se hace en Cuna del Invierno."}  # La raíz de todos los males (60)
+  - 8484: {peso: secundaria, nota: "Se entrega en Forjaz."}  # Negociar la paz (60)
+
+- id: azshara-loramus
+  titulo: {es: El cazador de demonios, en: The demon hunter}
+  resumen:
+    es: >-
+      Loramus Thalipedes acepta forjar un arma contra Razelikh, el demonio de Las Tierras Devastadas, pero
+      debe llevar grabado su nombre verdadero. Lord Arkkoroc, una deidad del mar, lo revela, Rakh'likh, a cambio de las cabezas de
+      Hetaera, que mataba a sus hijos. Con azsharita del sur se prepara el metal, que irá a manos del
+      herrero Galvan, en Tuercespina.
+    en: >-
+      Loramus Thalipedes agrees to forge a weapon against Razelikh, the demon of the Blasted Lands, but it must
+      bear his true name. Lord Arkkoroc, a lesser sea god, reveals it, Rakh'likh, in exchange for the heads of
+      Hetaera, who was killing his children. Azsharite from the south provides the metal, bound for the smith
+      Galvan in Stranglethorn.
+  orden: {por: cadena, nota: "Es el tramo de Azshara de una cadena que viene de Las Tierras Devastadas y vuelve allí. La última misión es otra historia de Loramus."}
+  confianza: alta
+  fuentes: [narracion, "forever:91877"]
+  misiones:
+  - 3141: {peso: secundaria, nota: "Exige una cadena de Las Tierras Devastadas."}  # Loramus (57)
+  - 3508: secundaria  # Romper el amuleto (58)
+  - 3509: secundaria  # El nombre de la bestia (58)
+  - 3510: secundaria  # El nombre de la bestia (58)
+  - 3511: secundaria  # El nombre de la bestia (58)
+  - 3602: secundaria  # Azsharita (58)
+  - 3621: {peso: secundaria, paso: sale, nota: "Continúa en la Vega de Tuercespina."}  # La formación de Felbane (58)
+  - 91877: {peso: secundaria, paso: sale, nota: "Lleva al Monte Hyjal. Misión nueva de Forever."}  # Caza de cazadores de demonios (55)
+
+- id: azshara-aguas
+  titulo: {es: Lo que piden las aguas, en: What the waters ask}
+  resumen:
+    es: >-
+      El duque Hydraxis busca aliados para la guerra de los Señores del Agua. Les ganan su confianza la cura de
+      unos elementales infectados y las derrotas de sus rivales en Silithus, la Cumbre de Roca Negra y el
+      Núcleo de Magma, donde caen cuatro capitanes del fuego. Además, el libro de Azuregos permite
+      recuperar del mar un fragmento del cetro que Anacronos rehace.
+    en: >-
+      Duke Hydraxis wants allies for the Waterlords' war. Their trust is won by curing infected elementals and
+      by defeating their rivals in Silithus, Blackrock Spire and the Molten Core, where four captains of fire
+      fall. Elsewhere on the coast, Azuregos's ledger leads to a scepter shard recovered from the sea, one of
+      those Anachronos needs to restore it.
+  orden: {por: historia, nota: "Cierra la zona por nivel: primero la cadena de Hydraxis y después los dos pasos de Azshara de la apertura de Ahn'Qiraj. Exige bandas."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 6804: {peso: secundaria, nota: "Se hace en las Tierras de la Peste del Este.", banda: 2717}  # Agua envenenada (56)
+  - 6805: {peso: opcional, nota: "Se hace en Silithus.", banda: 2717}  # Sirocosos y reptarenas (57)
+  - 6821: {peso: secundaria, nota: "Se hace en la Cumbre de Roca Negra.", banda: 2717}  # Ojo de brasadivino (60)
+  - 6822: {peso: secundaria, nota: "Se hace en el Núcleo de Magma, una banda.", banda: 2717}  # El Núcleo de Magma (60)
+  - 6823: {peso: opcional, nota: "Exige reputación con los Señores del Agua.", banda: 2717}  # Agente de Hydraxis (60)
+  - 6824: {peso: secundaria, nota: "Se hace en el Núcleo de Magma, una banda.", banda: 2717}  # Las manos de los enemigos (60)
+  - 7486: {peso: opcional, banda: 2717}  # Una recompensa de héroe (60)
+  - 8575: {peso: secundaria, paso: sale, nota: "Parte de la apertura de Ahn'Qiraj, que empieza en Silithus. Continúa en Tanaris.", banda: 3428}  # El libro de contabilidad mágico de Azuregos (60)
+  - 8729: {peso: secundaria, nota: "Viene de Tanaris y se entrega allí. Hace falta un grupo grande.", banda: 3428}  # La cólera de Neptulon (60)
+
+apartados:
+- id: profesiones
+  titulo: {es: Profesiones, en: Professions}
+  misiones:
+  - 89228: {peso: opcional, nota: "Pesca. Sigue a los encargos de Berdun. Misión nueva de Forever."}  # Caladero fronterizo de invierno (48)
+  - 89015: {peso: opcional, nota: "Pesca. Misión nueva de Forever."}  # La captura más mortífera (56)
+  - 6032: {peso: opcional, nota: "Sastrería. En el Bastión de los Fauces de Madera."}  # Tela sagrada (55)
+
+de_otra_zona:
+- 2744: "Las Tierras Devastadas. Trae hasta Loramus Thalipedes."
+- 8728: "Tanaris. Es el paso anterior a «La cólera de Neptulon»."
+
+excluidas: []
+
+dudas: []
+
+nota_progreso: "No cuentan las repetibles ni los enlaces a otras zonas."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever. Las repetibles solo tienen textos cortos."
+- "El nivel del Bastión Faucenegra es el que recomiendan varias guías de Forever; algunas de sus misiones se cogen antes."
+- "Lo que dicen Loramus (3141) y Saria (89053) mientras hablan contigo no está en el texto de la misión: los resúmenes solo usan lo que cuentan las demás."

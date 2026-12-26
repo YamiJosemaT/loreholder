@@ -1,11 +1,15 @@
 -- Textos: guarda la narración de las misiones que el jugador va leyendo. El juego deja de darla
 -- al entregar la misión y QuestieDB no la tiene. Solo se escribe en LoreHolderDB.textos (en este
 -- equipo): textos[idioma][misión] = { titulo, descripcion, objetivos, progreso, final, … }.
+-- Vale para todos los personajes de la cuenta. El addon no trae ningún texto de las misiones: son de Blizzard.
 local _, ns = ...
 local L = ns.L
 
 local ESPERA = 3        -- segundos hasta leer el registro: al entrar, el juego aún lo está cargando
 local INTENTOS = 5      -- veces que se repite si a alguna misión le falta el texto
+
+-- Los que cambian según quién los lee.
+local NARRACION = { descripcion = true, objetivos = true, progreso = true, final = true }
 
 local pendiente = false
 
@@ -40,6 +44,29 @@ local function SinNombre(texto)
     return table.concat(partes) .. texto:sub(desde)
 end
 
+-- Lo contrario: pone los datos del personaje en las variables, que son las del propio juego. $N, nombre;
+-- $C y $R, clase y raza ($c y $r, en minúscula); $G masculino:femenino; según el sexo.
+function ns.PonerVariables(texto)
+    local clase, raza = UnitClass("player"), UnitRace("player")
+    local valores = {
+        N = UnitName("player"), n = UnitName("player"),
+        C = clase, c = clase:lower(),
+        R = raza, r = raza:lower(),
+    }
+    local mujer = UnitSex("player") == 3
+    texto = texto:gsub("%$[Gg]%s*([^:;]*):([^:;]*);", function(masculino, femenino)
+        return mujer and femenino or masculino
+    end)
+    return (texto:gsub("%$([NnCcRr])", valores))
+end
+
+-- Un texto de una misión, si está guardado en este equipo.
+function ns.TextoGuardado(mision, campo)
+    local ficha = (LoreHolderDB.textos[GetLocale()] or {})[mision]
+    local texto = ficha and ficha[campo]
+    return texto and texto ~= "" and ns.PonerVariables(texto) or nil
+end
+
 -- Quién da o recibe la misión: «Creature:3338», «GameObject:…» o «Item:…».
 local function Interlocutor()
     local guid = UnitGUID("questnpc") or UnitGUID("npc")
@@ -63,17 +90,22 @@ local function Guardar(mision, datos)
     textos[idioma] = textos[idioma] or {}
     local ficha = textos[idioma][mision] or { primera = date("%Y-%m-%d %H:%M:%S") }
 
+    -- Quién ha leído cada texto: sirve para saber qué palabras son su clase, su raza o su sexo.
+    local clase, raza = select(2, UnitClass("player")), select(2, UnitRace("player"))
+    local lector = ("%s:%s:%d"):format(clase, raza, UnitSex("player") or 1)
+    ficha.quien = ficha.quien or {}
+
     for clave, valor in pairs(datos) do
         if type(valor) == "string" then
             valor = SinNombre(strtrim(valor))
         end
         if valor ~= "" then
             ficha[clave] = valor
+            if NARRACION[clave] then
+                ficha.quien[clave] = lector
+            end
         end
     end
-    -- Algunos textos cambian según quién los lee.
-    ficha.clase = select(2, UnitClass("player"))
-    ficha.raza = select(2, UnitRace("player"))
     textos[idioma][mision] = ficha
 end
 

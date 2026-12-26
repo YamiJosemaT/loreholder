@@ -1,0 +1,146 @@
+# Ruta de lore: La Garganta de Fuego (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: garganta-de-fuego
+zona: 51
+faccion: alianza
+sin_jugar: true
+titulo: {es: La Garganta de Fuego, en: Searing Gorge}
+
+capitulos:
+
+- id: garganta-camino
+  titulo: {es: Atrapado en mal sitio, en: Stuck in a bad spot}
+  resumen:
+    es: >-
+      Alguien se escondió de los Hierro Negro en una letrina y los geólogos lo encerraron dentro. Pide venganza, seda y,
+      al final, la llave; mientras tanto endosa a otros el encargo que tenía con Krinkle Buenacero, de Tanaris. Lejos de
+      allí muere Margol, una bestia temida por los arqueólogos. Su cuerno conserva el hacha rota del montaraz Guijarro,
+      que se niega a reconocerlo.
+    en: >-
+      Someone hid from the Dark Irons in an outhouse, and their geologists locked the door. He asks for revenge, for silk
+      and finally for the key; meanwhile he passes on the job he had taken from Krinkle Goodsteel of Tanaris. Elsewhere
+      Margol dies, a beast feared by archaeologists. Her horn still holds the broken axe of Mountaineer Pebblebitty, who
+      refuses to admit it.
+  orden: {por: nivel, nota: "Es la llegada a la garganta, en tono de broma: hallazgos sueltos antes de la historia."}
+  confianza: alta
+  fuentes: [narracion, "forever:93162"]
+  misiones:
+  - 4449: opcional  # Atrapado (45)
+  - 4450: {peso: opcional, nota: "Se entrega en Gadgetzan, en Tanaris."}  # El libro de contabilidad de Tanaris (46)
+  - 4451: {peso: opcional, nota: "Empieza con una llave que se encuentra."}  # La llave de la libertad (47)
+  - 3181: {peso: opcional, nota: "Se entrega en el paso de Loch Modan. Con las dos siguientes se consigue la llave de la garganta."}  # El cuerno de la bestia (48)
+  - 3182: {peso: opcional, nota: "Archivada en Loch Modan. Se entrega en Forjaz."}  # Certificado de autenticidad (48)
+  - 3201: {peso: opcional, nota: "Archivada en Forjaz. Se entrega en Loch Modan."}  # ¡Al fin! (48)
+  - 93162: {peso: repetible, nota: "Es la cabeza de un gólem: pide otras piezas. Misión nueva de Forever."}  # Cabeza del Obliterador (40)
+
+- id: garganta-hermandad
+  titulo: {es: La Hermandad del Torio, en: The Thorium Brotherhood}
+  resumen:
+    es: >-
+      La Hermandad del Torio compite con los Hierro Negro y no perdona. Scrange paga por capataces muertos y herramientas robadas, y Hansel Manospesadas siempre tiene algún achaque. El peor enemigo salió de sus filas:
+      Maltorius se vendió a los Hierro Negro y se llevó la receta del fluido ardiente. Muere en La Fosa de la Escoria, y el
+      herrero Cremación recupera la fórmula.
+    en: >-
+      The Thorium Brotherhood competes with the Dark Irons and bears grudges. Scrange pays for dead taskmasters and stolen
+      tools, and Hansel Heavyhands always has some ailment. The worst enemy came from their
+      own ranks: Maltorius sold himself to the Dark Irons and took the recipe for fiery flux. He dies in the Slag Pit, and
+      the smith Burninate gets the formula back.
+  orden: {por: historia, nota: "Primero los encargos contra los Hierro Negro; después, Maltorius. Las que se repiten, al final."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 7728: secundaria  # OBJETOS ROBADOS: Tobera y espejo espía (48)
+  - 7729: opcional  # OPORTUNIDAD LABORAL: Acabar con la competencia (48)
+  - 7723: opcional  # ¡Malditos dedos gordos! (49)
+  - 7724: opcional  # Amenaza abrasadora (49)
+  - 7727: opcional  # ¿Incendosaurio? Loqueseasaurio más bien (49)
+  - 7701: secundaria  # SE BUSCA: vigía Maltorius (50)
+  - 7722: secundaria  # La receta del fluido ardiente (50)
+  - 7704: {peso: opcional, nota: "La almohada la suelta un enemigo de La Fosa de la Escoria."}  # ¡Mira el tamaño de esto! (50)
+  - 7736: {peso: repetible, nota: "Reputación con la Hermandad.", banda: 2717}  # Fabricar fluido ardiente con sangrerregia (60)
+  - 8241: {peso: repetible, nota: "Reputación con la Hermandad.", banda: 2717}  # Fabricar fluido ardiente con hierro (60)
+  - 8242: {peso: repetible, nota: "Reputación con la Hermandad.", banda: 2717}  # Fabricar fluido ardiente con cuero pesado (60)
+  - 7737: {peso: repetible, nota: "Reputación con la Hermandad.", banda: 2717}  # Ganarse el respeto (60)
+
+- id: garganta-zamael
+  titulo: {es: La oración de Zamael, en: Zamael's prayer}
+  resumen:
+    es: >-
+      Zamael Cardolún, elfo de la noche, se unió de joven al Martillo Crepuscular e hizo mucho mal. Una visión
+      de Elune le devolvió la fe. Escribió una oración en una tablilla de oro, los cultores lo mataron por ella y su espíritu sigue enjaulado. No espera perdón, solo que lo escuchen. En Darnassus, la sacerdotisa Astarii
+      asegura que su alma ha vuelto a la diosa.
+    en: >-
+      Zamael Lunthistle, a night elf, joined the Twilight's Hammer as a youth and did much evil. A vision from
+      Elune gave him back his faith. He wrote a prayer on a golden tablet, the cultists killed him for it, and his spirit is still caged. He expects no pardon, only to be heard. In Darnassus, Astarii says his soul has returned to the goddess.
+  orden: {por: cadena}
+  confianza: media
+  fuentes: [narracion, "wiki:Zamael Lunthistle (por el buscador)"]
+  misiones:
+  - 3377: {peso: secundaria, nota: "Conviene leer todo lo que cuenta: no sale en el texto de la misión."}  # Oración a Elune (50)
+  - 3378: {peso: secundaria, nota: "Se entrega en Darnassus."}  # Oración a Elune (50)
+
+- id: garganta-dorius
+  titulo: {es: La carta de Dorius, en: Dorius's letter}
+  resumen:
+    es: >-
+      Dorius Tienrroca muere de un disparo y deja una carta para su hermano Torio, comisario en Forjaz: Lathoric el Negro ha
+      esclavizado a su equipo con las piedras de Suntara. Torio jura salvarlos. Pero la liberación era una trampa que
+      despierta al gólem Obsidion. Lathoric y su criatura caen, y Torio descubre que lo había planeado Dorius, ganado para
+      la causa de Ragnaros.
+    en: >-
+      Dorius Stonetender is shot dead and leaves a letter for his brother Thorius, a curator in Ironforge: Lathoric the
+      Black has enslaved his team with the Suntara stones. Thorius vows to save them. But freeing them is a trap that
+      awakens the golem Obsidion. Lathoric and his creature fall, and Thorius learns that Dorius planned it all, won over
+      to the cause of Ragnaros.
+  orden: {por: cadena, nota: "Casi toda se puede hacer antes, pero el paso de Forjaz es de nivel 55."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 3367: {peso: principal, nota: "Escolta."}  # Piedras de Suntara (48)
+  - 3368: {peso: principal, nota: "Se entrega en Forjaz."}  # Piedras de Suntara (48)
+  - 3371: {peso: principal, nota: "Archivada en Forjaz. Trae de vuelta a la garganta."}  # La justicia de los enanos (55)
+  - 3372: principal  # Libéralos (52)
+  - 3566: {peso: principal, nota: "Se entrega en Forjaz."}  # ¡Arriba, Obsidion! (52)
+
+- id: garganta-velarok
+  titulo: {es: Las cuatro torres, en: The four towers}
+  resumen:
+    es: >-
+      Velarok Espada del Viento quiere castigar a los Hierro Negro golpeando las cuatro torres que protegen la garganta. Forja para ello una antorcha con llama pura, torio y un símbolo de Ragnaros robado al Martillo Crepuscular.
+      Las torres arden y ningún centinela puede volver. Velarok ya no está: era un dragón negro, y su vuelo paga el
+      favor con un cofre y una escama.
+    en: >-
+      Velarok Windblade wants to punish the Dark Irons by striking the four towers that guard the gorge. For
+      this he forges a torch from pure flame, thorium and a symbol of Ragnaros stolen from the Twilight's Hammer. The
+      towers burn, and no sentry can return. Velarok is gone: he was a black dragon, and his flight repays the
+      favour with a chest and a scale.
+  orden: {por: cadena, nota: "Cierra la zona: abre las misiones de Cyrus Therepentio, en Las Estepas Ardientes."}
+  confianza: media
+  fuentes: [narracion, "wiki:Kalaran Windblade (por el buscador)"]
+  misiones:
+  - 3441: {peso: principal, nota: "Conviene leer todo lo que cuenta: no sale en el texto de la misión."}  # Castigo divino (48)
+  - 3442: principal  # La llama pura (48)
+  - 3443: principal  # Forjar el mango (48)
+  - 3452: principal  # El soporte para la llama (50)
+  - 3453: principal  # La Antorcha de Reprensión (50)
+  - 3454: principal  # La Antorcha de Reprensión (50)
+  - 3462: principal  # Escudero Maltrake (50)
+  - 3463: principal  # ¡Préndelas fuego! (52)
+  - 3481: principal  # Abalorios... (50)
+
+de_otra_zona:
+- 4022: "Las Estepas Ardientes. Sigue a 3481; está en la ruta de las estepas."
+
+excluidas: []
+
+dudas:
+- pregunta: "¿Qué cuenta Zamael Cardolún en «Oración a Elune»?"
+  detalle: "Es la 3377. Su historia se lee hablando con él, no en la ficha de la misión. La conozco por la wiki, no por el texto del juego."
+- pregunta: "¿Qué cuenta Velarok Espada del Viento en «Castigo divino», y qué dice al acabar?"
+  detalle: "Son la 3441 y la 3463. También es una conversación que no está en la ficha."
+
+nota_progreso: "No cuentan las repetibles ni las que son de otra zona."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de 93162, en loreforeverwow.com, que la toma del cliente de Forever."
+- "Dos personajes cuentan su historia en una conversación aparte, que no he podido leer entera; esa parte sale de Warcraft Wiki."

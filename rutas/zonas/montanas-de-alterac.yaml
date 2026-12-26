@@ -1,0 +1,154 @@
+# Ruta de lore: Montañas de Alterac y Ciudad de Dalaran (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: montanas-de-alterac
+zona: 36
+faccion: alianza
+sin_jugar: true
+titulo: {es: Montañas de Alterac, en: Alterac Mountains}
+
+capitulos:
+
+- id: alterac-hermandad
+  titulo: {es: Los nobles de la Hermandad, en: The nobles of the Syndicate}
+  resumen:
+    es: >-
+      Al anterior magistrado de Costasur lo asesinaron. Su sucesor, Henry Maleb, culpa a la Hermandad, una banda dirigida por nobles del caído reino de Alterac. Unos papeles hablan de una misión contra
+      el pueblo, y los nobles reconocibles por su sello caen en Strahnbrad. Aparece después un contrato para matar
+      al propio Maleb. Lo firmó el barón Vardus, que paga con su cabeza.
+    en: >-
+      Southshore's last magistrate was murdered. His successor, Henry Maleb, blames the Syndicate, a gang led by
+      nobles of fallen of Alterac. Papers from one of its camps speak of a mission against the town,
+      and the nobles, known by their signet rings, are hunted down in Strahnbrad. Then a contract on Maleb's life turns up. Baron Vardus signed it, and loses his head for it.
+  orden: {por: historia, nota: "Tres cadenas sobre el mismo enemigo: primero los campamentos, luego los planes y al final el contrato."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 505: principal  # Hermandad de asesinos (33)
+  - 510: {peso: principal, nota: "Son unos documentos en los campamentos de la Hermandad. Al lado está la carta del capítulo siguiente."}  # Documentos de planificación (34)
+  - 512: principal  # Nobles muertes (36)
+  - 522: {peso: principal, nota: "El contrato lo suelta un enemigo de la zona."}  # Contrato de asesino (38)
+  - 523: principal  # Muerte al Barón (40)
+
+- id: alterac-carta-cifrada
+  titulo: {es: La carta cifrada, en: The encrypted letter}
+  resumen:
+    es: >-
+      Entre los papeles de la Hermandad hay una carta que ni el maestro Dibbs sabe leer. El prospector Pico
+      Tormenta la descifra en Forjaz: la escribió Nagaz, del Despertar de Argus. Maleb no conoce ese nombre, pero
+      ordena matar al enviado y a sus magos. Nagaz servía a otro, y nadie sabe hasta dónde llega el grupo. Un segundo
+      pergamino queda en Forjaz sin traducir.
+    en: >-
+      Among the Syndicate's papers is a letter that even Loremaster Dibbs cannot read. In Ironforge, Prospector
+      Stormpike deciphers it: it was written by Nagaz, of the Argus Wake. The name means nothing to Maleb, but he
+      orders the envoy and his mages killed. Nagaz served someone else, and no one knows how far the group
+      reaches. A second parchment stays in Ironforge, still untranslated.
+  orden: {por: historia, nota: "Sigue a los nobles: explica con quién tratan. El pergamino encantado, de la misma mano, va al final."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 511: {peso: principal, nota: "La carta está junto a los documentos de 510."}  # Una carta cifrada (34)
+  - 514: {peso: principal, nota: "Se entrega en Forjaz."}  # Una carta para Pico Tormenta (34)
+  - 525: principal  # Más misterios (34)
+  - 537: principal  # Consejo oscuro (40)
+  - 551: {peso: secundaria, nota: "El pergamino lo suelta un enemigo de la zona."}  # El pergamino encantado (40)
+  - 554: {peso: secundaria, nota: "Se entrega en Forjaz."}  # La descodificación de Pico Tormenta (40)
+
+- id: alterac-ruinas
+  titulo: {es: Lo que queda de Alterac, en: What is left of Alterac}
+  resumen:
+    es: >-
+      Los ogros Aplastacresta viven en la capital en ruinas y el alguacil Rutagrana teme que bajen a Costasur. Allí siguen los libros del viejo reino: Dibbs recupera varios, entre ellos uno con saber
+      antiguo de los trols, y envía noticias a la biblioteca de Ventormenta. En Strahnbrad se contaba que un fuelle
+      se movía solo. No era un fantasma, sino un elemental de fuego.
+    en: >-
+      Crushridge ogres live in the ruined capital, and Marshal Redpath wants them checked before they come down on
+      Southshore. The old kingdom's books are still there. Dibbs gets several back, one of them full of ancient
+      troll lore, and Stormwind's library hears of it. In Strahnbrad, people said a pair of bellows moved by
+      itself. The culprit was no ghost but a fire elemental.
+  orden: {por: criterio, nota: "Las historias de las ruinas del reino, por nivel. Los libros van entre los dos encargos contra los ogros porque se hacen en el mismo sitio."}
+  confianza: alta
+  fuentes: [narracion, "forever:95534"]
+  misiones:
+  - 95534: {peso: opcional, nota: "Empieza con una nota que se encuentra. Misión nueva de Forever."}  # Un misterio en Strahnbrad (36)
+  - 500: secundaria  # La recompensa Aplastacresta (36)
+  - 538: {peso: secundaria, nota: "Misión de Ventormenta: trae desde su biblioteca hasta Costasur."}  # Costasur (38)
+  - 540: {peso: secundaria, nota: "Archivada en Ventormenta, pero se hace en las Ruinas de Alterac."}  # Proteger el conocimiento (38)
+  - 542: {peso: opcional, nota: "Se entrega en Ventormenta."}  # Vuelve con Milton (38)
+  - 504: secundaria  # Belicistas Aplastacresta (40)
+
+- id: alterac-ciudad-de-dalaran
+  tipo: mazmorra
+  mazmorra: 16544
+  nivel: [28, 35]
+  titulo: {es: Ciudad de Dalaran, en: City of Dalaran}
+  resumen:
+    es: >-
+      Dalaran se reconstruye tras el ataque de Archimonde, cerrada a los extraños. Algo ha roto sus líneas ley, y
+      constructos y elementales arrasan la ciudad. El consejo ordena callarlo; la archimaga Modera pide ayuda en secreto. En la Ciudadela Violeta aparece una mota arcana, y todo empieza a calmarse. Modera no
+      explica qué había allí arriba. La mota pasa a la archimaga Celindra.
+    en: >-
+      Dalaran is rebuilding after Archimonde's attack, closed to outsiders. Something has broken its ley lines, and
+      constructs and elementals run wild in the streets. The council orders silence; Archmage Modera secretly asks for help. An arcane mote is found at the top of the Violet Citadel, and calm begins to return. Modera will
+      not discuss what was up there. The mote passes to Archmage Celindra.
+  orden: {por: historia, nota: "Primero la llamada de Modera y los encargos que se cogen fuera; el desenlace, al final. Por nivel se puede hacer antes que el resto de la zona."}
+  confianza: media
+  fuentes: ["forever:92432", "forever:92456", "forever:92457", "forever:92458", "forever:92459", "forever:92489", "web:bindonforever.com/dungeons/city-of-dalaran (nivel)"]
+  misiones:
+  - 92432: {peso: principal, nota: "Lleva a las afueras de Dalaran. Misión nueva de Forever."}  # Una petición alarmante (33)
+  - 92489: {peso: secundaria, nota: "Se coge en Ventormenta. Misión nueva de Forever."}  # Poder sobrecogedor (33)
+  - 92456: {peso: opcional, nota: "Se coge en Ventormenta. Misión nueva de Forever."}  # Una muestra verde (33)
+  - 92457: {peso: secundaria, nota: "Misión nueva de Forever."}  # Arcana famélica (33)
+  - 92458: {peso: principal, nota: "Misión nueva de Forever."}  # El corazón de la perturbación (33)
+  - 92459: {peso: principal, nota: "Misión nueva de Forever."}  # Amistad con el Kirin Tor (33)
+
+- id: alterac-vecinos-de-dalaran
+  titulo: {es: Dalaran por dentro, en: Inside Dalaran}
+  resumen:
+    es: >-
+      En Dalaran, Abra Cadabra estudia un fetiche trol donde chocan magias muy distintas, y Arille Mirada Azur echa
+      de menos el vino de Lunargenta. Aria, que cuida huérfanos, busca al tío de Randal, el sargento Danneth, a
+      quien daban por muerto en Las Tierras Devastadas. Rescatado, acepta criar al niño. Celindra reúne muestras
+      para Rhonin, que investiga una alteración de la magia en toda Azeroth.
+    en: >-
+      In Dalaran, Abra Cadabra studies a troll fetish in which very different magics collide, and Arille
+      Azuregaze misses the wine of Silvermoon. Aria, who looks after orphans, seeks Randal's uncle, Sergeant
+      Danneth, thought dead in the Blasted Lands. Once rescued, he agrees to raise the boy. Celindra gathers
+      samples for Rhonin, who is investigating a disturbance in magic across Azeroth.
+  orden: {por: nivel, nota: "La vida de la ciudad: historias sueltas, por nivel. Al final, los encargos que se repiten y los de la Mansión Ravenholdt."}
+  confianza: media
+  fuentes: [narracion, "forever:95798", "forever:96603", "forever:96797", "forever:96798", "forever:96799", "forever:96811", "forever:96812", "forever:99191"]
+  misiones:
+  - 95798: {peso: opcional, nota: "Se coge en Costasur, tras las misiones de la Ciudad Sumergida. Misión nueva de Forever."}  # Una red de magia (40)
+  - 96609: {peso: opcional, nota: "El vino se busca en Azshara. Misión nueva de Forever."}  # El sabor del hogar (52)
+  - 96797: {peso: secundaria, nota: "Se coge en Dalaran, pero es de Las Tierras Devastadas, donde se hace la cadena. Misión nueva de Forever."}  # El huérfano (54)
+  - 96798: {peso: secundaria, nota: "Las Tierras Devastadas."}  # Hacia la oscuridad (54)
+  - 96811: {peso: secundaria, nota: "Las Tierras Devastadas."}  # Escapar de las sombras (54)
+  - 96799: {peso: secundaria, nota: "Las Tierras Devastadas."}  # Una seria responsabilidad (54)
+  - 96812: {peso: secundaria, nota: "Vuelve a Dalaran. Misión nueva de Forever."}  # La sangre tira (54)
+  - 96603: {peso: secundaria, nota: "Misión nueva de Forever."}  # Magia inestable (60)
+  - 96602: {peso: repetible, nota: "La misma, a partir de la segunda vez."}  # Más magia inestable (58)
+  - 99191: {peso: relleno, nota: "Donativo de tela. Misión nueva de Forever."}  # Un donativo de lana (60)
+  - 99192: {peso: relleno, nota: "Donativo de tela. Misión nueva de Forever."}  # Un donativo de seda (60)
+  - 99193: {peso: relleno, nota: "Donativo de tela. Misión nueva de Forever."}  # Un donativo de paño mágico (60)
+  - 99194: {peso: relleno, nota: "Donativo de tela, tras los otros tres. Misión nueva de Forever."}  # A Donation of Runecloth (60)
+  - 99195: {peso: repetible, nota: "El mismo donativo, a partir de la segunda vez."}  # Additional Runecloth (60)
+  - 8249: {peso: repetible, nota: "En la Mansión Ravenholdt. Cajas que consiguen los pícaros."}  # Se necesitan cajas de trastos (60)
+  - 98529: {peso: clase, nota: "Pícaros. En la Mansión Ravenholdt. Misión nueva de Forever."}  # Junkboxes Needed (60)
+
+de_otra_zona:
+- 564: "Laderas de Trabalomas. Se hace en estas montañas; está en la ruta de Trabalomas."
+- 95788: "Ciudad Sumergida. Es la que abre 95798."
+
+excluidas: []
+
+dudas:
+- pregunta: "¿Qué dice la archimaga Celindra al entregarle «Amistad con el Kirin Tor»?"
+  detalle: "Es la 92459, la última de la Ciudad de Dalaran. Tengo lo que se dice al darla, pero no el texto de la entrega."
+- pregunta: "¿Qué dice Arille Mirada Azur al entregarle «El sabor del hogar»?"
+  detalle: "Es la 96609, en Dalaran. Solo tengo el texto que se lee al cogerla."
+
+nota_progreso: "No cuentan las de relleno, las repetibles, las de clase ni los enlaces a otras zonas."
+comprobado:
+- "He leído en inglés la narración de las originales en la base de datos de CMaNGOS (juego clásico 1.12) y la de las nuevas en loreforeverwow.com, que la toma del cliente de Forever. De 96609 he leído el texto en español que guardó el addon."
+- "Faltan las entregas de 92459 y 96609. El juego no dice qué causó la alteración de Dalaran, así que el resumen tampoco."

@@ -1,0 +1,214 @@
+# Ruta de lore: Cuna del Invierno (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: cuna-del-invierno
+zona: 618
+faccion: alianza
+sin_jugar: true
+titulo: {es: Cuna del Invierno, en: Winterspring}
+
+capitulos:
+
+- id: cuna-del-invierno-vista-eterna
+  titulo: {es: Inventos de Vista Eterna, en: Everlook inventions}
+  resumen:
+    es: >-
+      Vista Eterna está llena de inventores. Umi Risitas, harta de que se rían de sus ideas, construye un yeti
+      mecánico y lo manda a asustar a sus tres amigos. Evie Brebegira prueba una poción para pasar inadvertido
+      ante los demonios que estorban el camino a Hyjal. Felnok prepara piezas heladas para Tinkee, y Nami solo
+      devuelve el libro de Jurgens cuando recupera sus materiales.
+    en: >-
+      Everlook is full of inventors. Umi Rumplesnicker, tired of having her ideas mocked, builds a mechanical
+      yeti and sends it to scare her three friends. Evie Whirlbrew is working on a potion to slip past the
+      demons blocking the way to Hyjal. Felnok packs ice-cold parts for Tinkee, and Nami returns Jurgens's
+      book only once she has the materials for her telescope back.
+  orden: {por: criterio, nota: "Es el pueblo al que se llega y sirve de presentación: historias ligeras, por nivel y cada cadena seguida."}
+  confianza: alta
+  fuentes: [narracion, "forever:92859", "forever:98462", "forever:84146", "forever:84212"]
+  misiones:
+  - 4809: {peso: opcional, nota: "Exige «Felnok Acerovera», de Las Estepas Ardientes."}  # Cuernos de quimera venfresco (54)
+  - 4810: {peso: opcional, paso: sale, nota: "Vuelve a Las Estepas Ardientes."}  # Vuelve con Tinkee (54)
+  - 3783: secundaria  # Yeti... ¿ya hemos llegado? (56)
+  - 977: secundaria  # Yeti... ¿ya hemos llegado? (58)
+  - 5163: {peso: secundaria, nota: "Pasa por Tanaris y el Cráter de Un'Goro."}  # Yeti... ¿ya hemos llegado? (58)
+  - 8798: {peso: relleno, nota: "Ingeniería."}  # Un yeti propio (60)
+  - 92859: {peso: opcional, nota: "Misión nueva de Forever."}  # El velo de la naturaleza invernal (60)
+  - 98462: {peso: repetible, nota: "La misma, a partir de la segunda vez. Misión nueva de Forever."}  # El velo de la naturaleza invernal (60)
+  - 84146: {peso: opcional, nota: "Misión nueva de Forever. Parte de una cadena que empieza en Tanaris; la bolsa está en Las Estepas Ardientes."}  # La bolsa roja extraviada (60)
+  - 84212: {peso: opcional, paso: sale, nota: "Misión nueva de Forever. Vuelve a Tanaris."}  # Devolución de libros (60)
+
+- id: cuna-del-invierno-forasteros
+  titulo: {es: Encargos y amuletos, en: Errands and charms}
+  resumen:
+    es: >-
+      En Vista Eterna se cruza gente distinta. Gregor Pedragris trata con los goblins en nombre del Alba
+      Argenta y envía al duque Zverenhoff un libro sobre los espíritus, obra de Umbranse, médium de la zona,
+      que él juzga pura palabrería. El duque no está tan seguro. La médico bruja Mau'ari, por su parte,
+      fabrica amuletos de la suerte con esquirlas de los gigantes de hielo.
+    en: >-
+      All sorts of people cross paths in Everlook. Gregor Greystone deals with the goblins on behalf of the
+      Argent Dawn. He sends Duke Zverenhoff a book about spirits by Umbranse, a medium who lives alone nearby,
+      and considers it pure gibberish; the duke is not so sure. Witch Doctor Mau'ari, meanwhile, makes lucky
+      charms out of shards taken from the ice giants.
+  orden: {por: nivel, nota: "Es la vida del mercado: gente de paso, con lo suyo cada uno."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 6028: {peso: opcional, paso: sale, nota: "Lleva a las Tierras de la Peste del Oeste."}  # El informe Vista Eterna (52)
+  - 6030: {peso: opcional, paso: sale, nota: "Lleva a las Tierras de la Peste del Este."}  # Duque Nicholas Zverenhoff (52)
+  - 6606: opcional  # Un poco de suerte (60)
+  - 969: opcional  # Que la suerte sea contigo (60)
+  - 975: opcional  # Alijo de Mau'ari (60)
+  - 4801: repetible  # E'ko de Sable de Hielo (60)
+  - 4802: repetible  # E'ko de los Nevada (60)
+  - 4803: repetible  # E'ko de los dentoesquirla (60)
+  - 4804: repetible  # E'ko de los venfresco (60)
+  - 4805: repetible  # E'ko de los Cardo Nevado (60)
+  - 4806: repetible  # E'ko de los Machacahielo (60)
+  - 4807: repetible  # E'ko de lechúcico (60)
+  - 5063: {peso: repetible, nota: "Encargo de armadura. Exige una misión de la Cumbre de Roca Negra."}  # Almete del Sabio Escarlata (60)
+  - 5067: {peso: repetible, nota: "Encargo de armadura. Exige una misión de la Cumbre de Roca Negra."}  # Leotardos de Arcana (60)
+  - 5068: {peso: repetible, nota: "Encargo de armadura. Exige una misión de la Cumbre de Roca Negra."}  # Coraza Sed de Sangre (60)
+  - 5124: {peso: relleno, nota: "Herrería."}  # Guanteletes de placas ígneas (60)
+  - 9266: {peso: repetible, nota: "Para recuperar la reputación con los goblins."}  # Enmendar los errores (60)
+
+- id: cuna-del-invierno-nevada
+  titulo: {es: El agua de las fuentes, en: Water from the springs}
+  resumen:
+    es: >-
+      Donova Cubilnevado cree que los demonios de la Garganta Negro Rumor calientan las fuentes. A su
+      alrededor, los fúrbolgs Nevada se han vuelto violentos: beben una piroagua que les llega de los
+      Muertobosque y la rebajan con agua termal. Donova corta los envíos. Con el Alto Jefe muerto el mal no
+      irá a más, aunque ya no tenga arreglo. Kelek Guardacielo intentará traducir su diario.
+    en: >-
+      Donova Snowden believes the demons of Darkwhisper Gorge are heating the springs. Around them, the
+      Winterfall furbolgs have turned violent: they drink a firewater that comes from the Deadwood and dilute
+      it with spring water. Donova has the shipments cut off. With the High Chief dead things should not get
+      worse, though the damage is done. Kelek Skykeeper will try to translate his log.
+  orden: {por: historia, nota: "La cadena de Donova manda. Las fuentes van primero y el tótem, que es un hallazgo suelto, al final."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 4842: {peso: principal, nota: "Exige «Nuevos manantiales», del Cráter de Un'Goro."}  # Fuentes extrañas (56)
+  - 6603: opcional  # Problemas en Cuna del Invierno (56)
+  - 5082: principal  # La amenaza de los Nevada (56)
+  - 5083: {peso: principal, nota: "Empieza con un objeto que sueltan los Nevada."}  # Piroagua Nevada (56)
+  - 5084: {peso: principal, nota: "En el norte de Frondavil."}  # Sucumbir a la corrupción (56)
+  - 5085: principal  # Baba misteriosa (56)
+  - 5086: {peso: principal, nota: "En Frondavil."}  # Horrores tóxicos (56)
+  - 5087: principal  # Corredores Nevada (57)
+  - 5121: principal  # Alto Jefe Nevada (59)
+  - 5123: {peso: principal, nota: "Empieza con un objeto que suelta el jefe de la misión anterior."}  # La pieza final (59)
+  - 5128: {peso: principal, nota: "Termina en el sur de Frondavil."}  # Palabras del Alto Jefe (59)
+  - 8471: {peso: secundaria, nota: "Empieza con un objeto que sueltan los Nevada. Se entrega en el Bastión de los Fauces de Madera y exige reputación neutral."}  # Tótem ritual Nevada (56)
+
+- id: cuna-del-invierno-kel-theril
+  titulo: {es: El hielo de Kel'Theril, en: The ice of Kel'Theril}
+  resumen:
+    es: >-
+      Unos altonatos robaron una reliquia para quedarse con su poder. Estalló, y desde entonces sus espíritus
+      vagan malditos por el Lago Kel'Theril. Aurora Llamacielo, a quien le duele el pasado de su pueblo,
+      recompone con los fragmentos el Cristal de Zin-Malor. Un espíritu arrepentido lo ve y encuentra la paz.
+      Su templo está en ruinas, así que Fandral Corzocelada lo guardará en Darnassus.
+    en: >-
+      A group of Highborne stole a relic to take its power. It exploded, and ever since their cursed spirits
+      have haunted Lake Kel'Theril. Aurora Skycaller, pained by her people's past, rebuilds the Crystal of
+      Zin-Malor from the fragments. A remorseful spirit sees it and finds peace. The temple it came from lies
+      in ruins, so Fandral Staghelm will keep it in Darnassus.
+  orden: {por: cadena, nota: "La parte central transcurre fuera, en las Tierras de la Peste del Este, y va aquí para no romper la historia."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 5244: principal  # Las ruinas de Kel'Theril (56)
+  - 5245: {peso: principal, nota: "Se entrega en las Tierras de la Peste del Este."}  # Espíritus condenados de Kel'Theril (56)
+  - 5246: {peso: principal, nota: "De las Tierras de la Peste del Este. Se hace en Azshara."}  # Fragmentos del pasado (56)
+  - 5247: {peso: principal, nota: "De las Tierras de la Peste del Este. Pasa por La Masacre."}  # Fragmentos del pasado (57)
+  - 5248: {peso: principal, nota: "De las Tierras de la Peste del Este. Vuelve al Lago Kel'Theril."}  # Atormentados por el pasado (58)
+  - 5252: principal  # Altonato arrepentido (58)
+  - 5253: {peso: principal, nota: "Se entrega en Darnassus."}  # El cristal de Zin-Malor (58)
+
+- id: cuna-del-invierno-lechucicos
+  titulo: {es: Guardianes de la nieve, en: Guardians in the snow}
+  resumen:
+    es: >-
+      Los lechúcicos arrasan el campamento de Jaron Tallapiedras y se llevan un amuleto que él había
+      desenterrado. En el altar de Elune, Ranshalla averigua qué son: criaturas de la diosa, elegidas para
+      proteger los lugares más sagrados. Fandral admite que el Círculo Cenarion ya lo sabía. También los
+      sables de hielo son viejos aliados de los elfos, desde que Tyrande salvó a su reina.
+    en: >-
+      Wildkin destroy Jaron Stoneshaper's camp and carry off an amulet he had dug up. At the altar of Elune,
+      Ranshalla learns what they are: the goddess's own creatures, set to guard the most sacred places.
+      Fandral admits the Cenarion Circle already knew. The frostsabers, too, are old allies of the night
+      elves, ever since Tyrande saved their queen.
+  orden: {por: historia, nota: "Primero Jaron, que plantea la pregunta, y luego Ranshalla, que la sigue. Los sables de hielo, otra criatura ligada a los elfos, al final."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 6604: opcional  # Lechúcico iracundo (59)
+  - 4861: secundaria  # Lechúcico iracundo (59)
+  - 4863: secundaria  # Lechúcico iracundo (59)
+  - 4864: secundaria  # Lechúcico iracundo (59)
+  - 4901: {peso: principal, nota: "Escolta. Exige «Encuentra a Ranshalla», de Teldrassil, y se entrega allí."}  # Guardianes del altar (59)
+  - 4902: {peso: principal, nota: "Se coge en Teldrassil y se entrega en Darnassus."}  # Lechúcico de Elune (57)
+  - 4970: repetible  # Provisiones Sable de hielo (60)
+  - 5201: repetible  # Intrusión Nevada (60)
+  - 5981: repetible  # Gigantes arrasadores (60)
+
+- id: cuna-del-invierno-vuelo-azul
+  titulo: {es: La matrona de Mazthoril, en: The matron of Mazthoril}
+  resumen:
+    es: >-
+      En las cuevas de Mazthoril vive Haleh, matrona del Vuelo Azul. Una escama de Awbee le muestra lo que
+      ocurre en Roca Negra: la prole de Alamuerte sigue con sus planes, y la montaña protege a Nefarian. Los
+      dragones no deberían intervenir en asuntos de mortales, pero Haleh decide dar poder a uno. Lo envía a
+      Andorhal, donde espera Jeziba, que esculpe héroes.
+    en: >-
+      In the caves of Mazthoril lives Haleh, matron of the Blue Flight. A scale from Awbee shows her what is
+      happening in Blackrock: Deathwing's brood presses on with its plans, and the mountain shields Nefarian.
+      Dragons are not meant to meddle in mortal affairs, but Haleh chooses to empower a mortal and sends them
+      to Andorhal, where Jeziba waits, a sculptor of heroes.
+  orden: {por: cadena, nota: "Es un tramo de una cadena que viene de la Cumbre de Roca Negra y sigue en las Tierras de la Peste."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 5160: {peso: secundaria, paso: entra, nota: "De la Cumbre de Roca Negra. Trae a Mazthoril."}  # El Protectorado de la matrona (60)
+  - 5161: secundaria  # La cólera del Vuelo Azul (60)
+  - 5162: {peso: secundaria, paso: sale, nota: "De las Tierras de la Peste del Oeste. Se coge en Mazthoril."}  # La cólera del Vuelo Azul (60)
+
+- id: cuna-del-invierno-celadoras
+  titulo: {es: Las puertas de la prisión, en: The gates of the prison}
+  resumen:
+    es: >-
+      Un grupo de celadoras elfas monta guardia ante las Cavernas del Túmulo, una prisión que ya no controla.
+      Dentro, sus hermanas han caído en la corrupción y los presos destrozan los centinelas de piedra. Thera
+      Susurro del Anochecer reconoce esa mancha en una gema y decide usarla: con ella se forjará una llave
+      para llegar al fondo. Nelanna Ojoagudo hace anillos para reforzar al grupo.
+    en: >-
+      A group of night elf Watchers stands guard outside the Barrow Deeps, a prison they no longer control.
+      Inside, their sisters have fallen to corruption and the prisoners smash the stone sentinels. Thera
+      Duskwhisper recognizes that taint in a gem and decides to use it: from it a key will be forged to reach
+      the depths. Nelanna Keeneye crafts rings to strengthen the group.
+  orden: {por: historia, nota: "Todo gira en torno a las Cavernas del Túmulo, la banda de nivel 60 de Forever que tiene una entrada aquí. Por eso va al final."}
+  confianza: alta
+  fuentes: ["forever:96265", "forever:96266", "forever:97267", "forever:97235"]
+  misiones:
+  - 97267: {peso: opcional, nota: "De las Cavernas del Túmulo. Empieza con un objeto de dentro y se entrega aquí. Misión nueva de Forever."}  # Unsullied Owl Statuette (60)
+  - 96265: {peso: clase, nota: "Guerreros, paladines, pícaros, chamanes y druidas. Misión nueva de Forever."}  # Secret of the Barrow Deeps (60)
+  - 96266: {peso: clase, nota: "Guerreros, paladines, cazadores, pícaros, chamanes y druidas. Misión nueva de Forever."}  # Secret of the Barrow Deeps (60)
+  - 97235: {peso: opcional, nota: "Misión nueva de Forever."}  # Un anillo de gemas (60)
+
+de_otra_zona:
+- 978: "Teldrassil. Las plumas se recogen aquí."
+- 979: "Teldrassil. Trae hasta Ranshalla."
+- 5249: "Frondavil. Trae hasta la Aldea Estrella Fugaz, igual que 5250, de Teldrassil."
+- 8465: "Frondavil. Trae hasta Salfa, a las puertas del Bastión de los Fauces de Madera."
+- 8464: "Bastión de los Fauces de Madera. Se hace en el Poblado Nevada."
+
+excluidas: []
+
+dudas: []
+
+nota_progreso: "No cuentan las de relleno, las repetibles, las de clase ni las que son de otras zonas."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever. Las repetibles solo tienen textos cortos."
+- "Los textos dejan sin responder lo que plantean 5128 y 96265, así que los resúmenes tampoco lo cuentan."

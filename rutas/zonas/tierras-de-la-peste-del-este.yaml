@@ -1,0 +1,435 @@
+# Ruta de lore: Tierras de la Peste del Este, Stratholme y Naxxramas (Alianza).
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona: títulos, notas y dudas no pueden destripar nada.
+
+id: tierras-de-la-peste-del-este
+zona: 139
+faccion: alianza
+sin_jugar: true
+titulo: {es: Tierras de la Peste del Este, en: Eastern Plaguelands}
+
+capitulos:
+
+- id: peste-este-villa-darrow
+  titulo: {es: La batalla de Villa Darrow, en: The Battle of Darrowshire}
+  resumen:
+    es: >-
+      Villa Darrow cayó ante la Plaga. La pequeña Pamela Rutagrana no sabe que murió y espera a su padre,
+      Joseph, a quien los no-muertos corrompieron y volvieron contra los suyos. El tío Carlin reúne
+      reliquias de la batalla y Cromi las usa para repetirla. Joseph, ya corrompido, es
+      derrotado, y su espíritu se salva. Pamela lo oye decir que vuelve a casa.
+    en: >-
+      Darrowshire fell to the Scourge. Little Pamela Redpath does not know that she died, and waits for her
+      father Joseph, whom the undead corrupted and turned against his own people. Uncle Carlin gathers relics
+      of that battle, and Chromie uses them to have it fought again. The corrupted Joseph is defeated and his
+      spirit is saved. Pamela hears him say he is coming home.
+  orden: {por: historia, nota: "La cadena manda. La visita a Carlin va justo antes de lo que él pide."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 5601: {peso: opcional, nota: "Se coge en Cuna del Invierno. Se excluye con la siguiente: las dos llevan a Pamela."}  # Pamela, mi hermana (55)
+  - 5142: {peso: principal, nota: "Se coge al sur de Andorhal, en las Tierras de la Peste del Oeste."}  # La pequeña Pamela (55)
+  - 5149: principal  # La muñeca de Pamela (55)
+  - 5241: secundaria  # Tío Carlin (56)
+  - 5211: secundaria  # Los defensores de Villa Dorrow (55)
+  - 5152: {peso: principal, nota: "Se entrega al sur de Andorhal."}  # Tía Marlene (56)
+  - 5153: {peso: principal, nota: "Se entrega en Andorhal."}  # Un extraño historiador (56)
+  - 5154: {peso: principal, nota: "De las Tierras de la Peste del Oeste. Se hace en Andorhal."}  # Los Anales de Villa Darrow (56)
+  - 5210: {peso: principal, nota: "Se coge en Andorhal."}  # Carlin, el hermano de Joseph (56)
+  - 5181: principal  # Los villanos de Villa Dorrow (57)
+  - 5168: {peso: principal, nota: "Se hace en las Tierras de la Peste del Oeste."}  # Los héroes de Villa Dorrow (56)
+  - 5206: principal  # Los merodeadores de Villa Dorrow (60)
+  - 5941: {peso: principal, nota: "Se entrega en Andorhal."}  # Vuelve con Chromie (60)
+  - 5721: {peso: principal, nota: "Se coge en Andorhal."}  # La Batalla de Villa Darrow (60)
+  - 5942: secundaria  # Tesoros ocultos (60)
+
+- id: peste-este-trols
+  titulo: {es: Trols en la tierra muerta, en: Trolls in a dead land}
+  resumen:
+    es: >-
+      Zaeldarr el Marginado, un trol no-muerto, roba de noche los cadáveres que guarda el custodio Alen y se
+      los lleva a La Subgranja, donde muere. Otro trol, Hameya, sintió que la voz del exánime lo empujaba a
+      infectar a los suyos. Pidió por escrito que lo mataran y ofreció a cambio su tesoro. El prospector
+      Ferrobota busca aquí dos tablillas sobre el dios Hakkar.
+    en: >-
+      Zaeldarr the Outcast, an undead troll, steals the bodies in Caretaker Alen's care by night and takes
+      them to the Undercroft, where he is killed. Another troll, Hameya, felt the lich's voice driving him to
+      infect his own people. He left a scroll begging for death and offered his treasure in return.
+      Prospector Ironboot is after two tablets here about the god Hakkar.
+  orden: {por: nivel, nota: "Son tres encargos sobre los trols de la zona, contados en dos sitios."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 6021: {peso: secundaria, nota: "En español, su objetivo está cambiado por el de «La súplica de Hameya»: aquí se pide la cabeza de Zaeldarr."}  # Zaeldarr el Marginado (55)
+  - 6024: {peso: secundaria, nota: "Empieza con un pergamino roto. En español, su objetivo está cambiado por el de la anterior."}  # La súplica de Hameya (60)
+  - 5065: {peso: secundaria, nota: "Se coge en Tanaris, tras una cadena que pasa por el Templo Sumergido. La historia se cuenta entera en esa ruta."}  # Las tablillas perdidas de Mosh'aru (58)
+
+- id: peste-este-negocios
+  titulo: {es: Pólvora y cuentas, en: Powder and ledgers}
+  resumen:
+    es: >-
+      Hay quien trabaja como si nada entre los muertos. Augustus el Agraciado recupera su libro de cuentas y
+      vuelve a abrir la tienda. Smokey LaRue, contratado por el Alba Argenta, hace volar edificios de la
+      Plaga en el Bosque de la Peste con un explosivo que quema a quien lo coloca. La Alianza ocupa cuatro
+      torres del antiguo Lordaeron para cercar a los Renegados.
+    en: >-
+      Some people carry on working among the dead as if nothing had happened. Augustus the Touched gets his
+      receipt book back and reopens his shop. Smokey LaRue, hired by the Argent Dawn, blows up Scourge
+      buildings in Plaguewood with an explosive that burns whoever plants it. The Alliance seizes four towers
+      of old Lordaeron to hem in the Forsaken.
+  orden: {por: nivel, nota: "Es la vida del lugar: quienes comercian y quienes hacen la guerra. Las torres, de nivel 60, al final."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 6164: opcional  # Libro de entradas de Augustus (55)
+  - 6026: {peso: opcional, nota: "Pide piezas de herrería e ingeniería."}  # Eso pide mucho (58)
+  - 6041: secundaria  # Cuando Smokey canta, me pongo violento (58)
+  - 9664: {peso: opcional, nota: "Hay que capturar las cuatro torres, que también disputa la Horda.", banda: 3456}  # Nuevas avanzadas (60)
+
+- id: peste-este-zin-malor
+  titulo: {es: Los pedazos de una reliquia, en: The pieces of a relic}
+  resumen:
+    es: >-
+      Aurora Llamacielo no quiere hablar del pasado de los elfos, hasta que le enseñan cuatro fragmentos
+      hallados en Cuna del Invierno. Son del Cristal de Zin-Malor, que otros elfos robaron y rompieron por
+      ambición. Con unas escrituras de Azshara y agua de La Masacre consigue unirlo. Sus antepasados no
+      tienen remedio, pero un espíritu altonato que se arrepiente encuentra la paz al verlo entero.
+    en: >-
+      Aurora Skycaller does not wish to discuss the elves' past, until she is shown four fragments found in
+      Winterspring. They belong to the Crystal of Zin-Malor, which other elves stole and broke through
+      ambition. With writings from Azshara and water from Dire Maul she manages to join it. The past cannot be
+      undone, but a remorseful Highborne spirit finds peace on seeing it whole.
+  orden: {por: cadena, nota: "Es la parte central de una historia que empieza y termina en Cuna del Invierno."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 5245: {peso: secundaria, nota: "De Cuna del Invierno. Se entrega aquí."}  # Espíritus condenados de Kel'Theril (56)
+  - 5246: {peso: secundaria, nota: "Se hace en Azshara."}  # Fragmentos del pasado (56)
+  - 5247: {peso: secundaria, nota: "Se hace en La Masacre, en Feralas."}  # Fragmentos del pasado (57)
+  - 5248: {peso: secundaria, paso: sale, nota: "Lleva de vuelta a Cuna del Invierno."}  # Atormentados por el pasado (58)
+  - 5252: {peso: secundaria, nota: "De Cuna del Invierno."}  # Altonato arrepentido (58)
+
+- id: peste-este-cielonatos
+  titulo: {es: Lo que trajo el río, en: What the river brought}
+  resumen:
+    es: >-
+      Junto al Río Thondroril yace una cielonata. En la Capilla de
+      la Esperanza de la Luz temen que sea Hailen, una de sus exploradoras. Adon, un elfo noble, reconoce una
+      tela como obra de los Shen'Dorei. En Ventormenta, Saera Wirraway desprecia la noticia: la política de la
+      Orden Eminente no es asunto de forasteros. Nadie aclara quién era la muerta.
+    en: >-
+      A skyborne lies by the Thondroril River, with waterlogged objects nearby. At Light's Hope
+      Chapel they fear it is Hailen, one of their scouts. Adon, a high elf, recognizes a piece of cloth as
+      Shen'Dorei work. In Stormwind, Saera Wirraway dismisses the news: High Order politics are no concern of
+      outsiders. No one establishes who the dead woman was.
+  orden: {por: cadena}
+  confianza: media
+  fuentes: ["forever:97986", "forever:98109", "forever:97987"]
+  misiones:
+  - 7790: {peso: principal, nota: "Misión nueva de Forever."}  # Una tragedia en el río (57)
+  - 8152: {peso: principal, nota: "Misión nueva de Forever."}  # Un escape rápido (57)
+  - 97986: {peso: principal, nota: "Misión nueva de Forever."}  # Enjuiciador Argenta (57)
+  - 98109: {peso: principal, nota: "Misión nueva de Forever."}  # Filo sangrante (57)
+  - 97987: {peso: principal, nota: "Se entrega en Ventormenta. Misión nueva de Forever."}  # Orden Eminente de Ventormenta (57)
+
+- id: peste-este-clamorinfecto
+  titulo: {es: Los agentes perdidos, en: The missing agents}
+  resumen:
+    es: >-
+      Nathanos Marris fue el único señor de exploradores humano, y se le daba por muerto. El IS:7 envió a cinco agentes a buscarlo. Solo volvió uno, que murió nombrando a un tal
+      Clamorinfecto. En el este aparecen las insignias de tres más, y la verdad: ambos son el mismo,
+      hoy campeón de Sylvanas. Bolvar Fordragon ordena matarlo y llora al héroe.
+    en: >-
+      Nathanos Marris was the only human ranger lord, believed dead since the fall of Lordaeron. SI:7 sent
+      five agents to look for him. One came back, and died naming someone called the Blightcaller. Three more
+      insignias turn up in the east, and so does the truth: the two are the same man, now Sylvanas's champion.
+      Bolvar Fordragon orders him killed and mourns the hero.
+  orden: {por: cadena, nota: "Empieza en Ventormenta y va y vuelve de allí. Es de nivel 60."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 6182: {peso: principal, nota: "De Ventormenta."}  # El primero y el último (60)
+  - 6183: {peso: principal, nota: "De Ventormenta."}  # Honrar a los muertos (60)
+  - 6184: {peso: principal, nota: "De las Tierras de la Peste del Oeste. Se coge en Ventormenta."}  # Flint Sombramás (60)
+  - 6185: {peso: principal, nota: "Se coge en el Campamento del Orvallo, en las Tierras de la Peste del Oeste."}  # Las pestes del este (60)
+  - 6186: {peso: principal, nota: "De Ventormenta. Se coge en el Campamento del Orvallo."}  # El regreso de Clamorinfecto (60)
+  - 6187: {peso: principal, nota: "Se coge en Ventormenta. Pide ir en grupo grande."}  # Restaurar el orden (60)
+
+- id: peste-este-stratholme
+  tipo: mazmorra
+  mazmorra: 2017
+  nivel: [58, 60]
+  titulo: {es: Stratholme, en: Stratholme}
+  resumen:
+    es: >-
+      La Cruzada Escarlata y la Plaga ocupan la ciudad. El Alba Argenta ataca a las dos y descubre que el Gran
+      Cruzado era un demonio, Balnazzar. Después cae el barón Osahendido, que gobierna en nombre de
+      Kel'Thuzad. Aurius, a quien había corrompido, lucha contra él y muere en paz. Ysida Harmon sale viva,
+      pero su marido, Anthion, perdió la vida al ir a rescatarla.
+    en: >-
+      The Scarlet Crusade and the Scourge both hold the city. The Argent Dawn strikes at each of them and finds
+      that the Grand Crusader was a demon, Balnazzar. Then Baron Rivendare falls, who ruled in Kel'Thuzad's
+      name. Aurius, whom he had corrupted, fights him and dies at peace. Ysida Harmon comes out alive, but her
+      husband Anthion lost his life trying to rescue her.
+  orden: {por: historia, nota: "Primero los encargos de la Capilla, luego el lado de la Cruzada y el del barón. Las que forman parte de cadenas más largas y las de clase, al final."}
+  confianza: alta
+  fuentes: [narracion, "web:warcrafttavern.com/wow-classic/guides/dungeons-instances (nivel)"]
+  misiones:
+  - 5212: {peso: secundaria, nota: "Se coge en la Capilla de la Esperanza de la Luz."}  # La carne no miente (60)
+  - 5213: secundaria  # El agente activo (60)
+  - 5243: {peso: opcional, nota: "Se coge en la Capilla de la Esperanza de la Luz."}  # Las casas de lo sagrado (60)
+  - 5214: {peso: opcional, nota: "Se coge en la Capilla de la Esperanza de la Luz."}  # El gran Ezra Grimm (60)
+  - 5281: {peso: secundaria, nota: "Se coge en la Capilla de la Esperanza de la Luz. Egan está fuera, cerca de la ciudad."}  # Espíritus inquietos (60)
+  - 5282: secundaria  # Espíritus inquietos (60)
+  - 5251: {peso: principal, nota: "Se coge en la Capilla de la Esperanza de la Luz."}  # El archivista (60)
+  - 5262: {peso: principal, nota: "Empieza con un objeto que se encuentra dentro."}  # La verdad cae del cielo (60)
+  - 5122: {peso: repetible, nota: "Conviene entregarla antes de llegar al barón."}  # El medallón de Fe (60)
+  - 5263: principal  # Por encima y más allá (60)
+  - 5125: principal  # La estimación de Aurius (60)
+  - 5264: opcional  # Señor Maxwell Neófitus (60)
+  - 5265: opcional  # El Bastión Argenta (60)
+  - 5463: {peso: secundaria, nota: "Parte de una cadena de Castel Darrow, que se cuenta en la ruta de las Tierras de la Peste del Oeste."}  # El Obsequio de Menethil (60)
+  - 5464: {peso: secundaria, nota: "La misma cadena. Se entrega en la Capilla de la Esperanza de la Luz."}  # El Obsequio de Menethil (60)
+  - 8929: {peso: secundaria, nota: "Se coge en Forjaz. Exige haber mejorado antes una pieza del conjunto de mazmorra."}  # Buscando a Anthion (60)
+  - 8945: secundaria  # La súplica de un muerto (60)
+  - 8946: {peso: secundaria, nota: "Se entrega a la entrada de la ciudad."}  # Prueba de vida (60)
+  - 8947: {peso: opcional, paso: sale, nota: "Abre la parte de La Masacre, en Feralas."}  # La extraña petición de Anthion (60)
+  - 8968: {peso: clase, nota: "Cazadores y pícaros. Parte de la cadena del amuleto de Lord Valthalak, de Roca Negra."}  # La parte izquierda del amuleto de Lord Valthalak (60)
+  - 8991: {peso: clase, nota: "Sacerdotes y magos. La misma cadena."}  # La parte derecha del amuleto de Lord Valthalak (60)
+
+- id: peste-este-tirion
+  titulo: {es: El ermitaño del río, en: The hermit by the river}
+  resumen:
+    es: >-
+      Tirión Vadín vive solo desde que lo desterraron por traición. A su hijo Taelan le dijeron que había
+      muerto, y hoy sirve a la Cruzada Escarlata. Un martillo de juguete, un estandarte y un retrato
+      oculto en Stratholme le devuelven la verdad. Taelan deja la Cruzada para verlo, pero el gran inquisidor
+      Isillien lo mata. Tirión encabeza una nueva Mano de Plata.
+    en: >-
+      Tirion Fordring has lived alone since he was exiled for treason. His son Taelan was told he had died, and
+      now serves the Scarlet Crusade. A toy hammer, a banner and a portrait hidden in Stratholme
+      bring the truth back to him. Taelan leaves the Crusade to see him, but Grand Inquisitor Isillien kills
+      him. Tirion takes the lead of a new Silver Hand.
+  orden: {por: cadena, nota: "Se puede empezar nada más llegar, pero pasa por Stratholme y es el desenlace de la zona: por eso va después."}
+  confianza: alta
+  fuentes: [narracion, "wiki:In Dreams"]
+  misiones:
+  - 5542: opcional  # Perros demoníacos (56)
+  - 5543: opcional  # Cielos sangrientos (56)
+  - 5544: opcional  # Gusanos carroñeros (56)
+  - 5742: {peso: principal, nota: "Basta con escuchar a Tirión: cuenta su pasado."}  # Redención (56)
+  - 5781: principal  # De recuerdos olvidados (57)
+  - 5845: principal  # Del honor perdido (58)
+  - 5846: {peso: principal, nota: "Se entrega en Castel Darrow, en las Tierras de la Peste del Oeste."}  # De amor y familia (58)
+  - 5848: {peso: principal, nota: "Se hace en Stratholme, en la parte de la Cruzada Escarlata."}  # De amor y familia (60)
+  - 5861: {peso: principal, nota: "De las Tierras de la Peste del Oeste. Se coge aquí."}  # Encuentra a Myranda (60)
+  - 5862: {peso: principal, nota: "De las Tierras de la Peste del Oeste. Se hace en la Vega del Amparo."}  # La Ilusión Escarlata (60)
+  - 5944: {peso: principal, nota: "De las Tierras de la Peste del Oeste. Escolta; se entrega a Tirión."}  # En sueños (60)
+
+- id: peste-este-capilla
+  titulo: {es: La Capilla se prepara, en: The Chapel makes ready}
+  resumen:
+    es: >-
+      El Alba Argenta prepara en la Capilla de la Esperanza de la Luz el asalto a Naxxramas. Sus armeros
+      necesitan restos de malignos de cripta, huesos, hierro negro, hojas y núcleos elementales. El comandante
+      Metz hace encargos a artesanos de todo el mundo y Mazadura los recoge, aunque no todos le sirven. Las
+      caravanas de suministros avanzan entre emboscadas de la Plaga.
+    en: >-
+      At Light's Hope Chapel, the Argent Dawn is preparing the assault on Naxxramas. Its armorers need crypt
+      fiend parts, bones, dark iron, fronds and elemental cores. Commander Metz places orders with crafters from
+      all over the world, and Stonebruiser collects them, though not all are any use to him. The supply
+      caravans push on through Scourge ambushes.
+  orden: {por: criterio, nota: "El alistamiento en el Alba Argenta, lo que piden los armeros y los encargos a artesanos. Va justo antes de Naxxramas porque es su preparación."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 5503: {peso: opcional, nota: "La ofrece también una oficial en el Campamento del Orvallo: solo se puede hacer una."}  # Comisión del Alba Argenta (55)
+  - 5508: repetible  # Piedras de la Plaga de un corruptor (55)
+  - 5509: repetible  # Piedras de la Plaga de un invasor (55)
+  - 5510: repetible  # Piedras de la Plaga de un esbirro (55)
+  - 5513: {peso: relleno, nota: "Exige ser venerado con el Alba Argenta. Se excluye con la del Campamento del Orvallo."}  # Mantos del Alba (60)
+  - 5517: {peso: relleno, nota: "Exige ser exaltado con el Alba Argenta. Se excluye con la del Campamento del Orvallo."}  # Manto del Alba cromático (60)
+  - 9124: {peso: opcional, banda: 3456}  # La armadura de acechacriptas no se hace sola... (60)
+  - 9125: {peso: repetible, banda: 3456}  # Trozos de maligno de cripta (60)
+  - 9126: {peso: opcional, banda: 3456}  # Excavaciones para la armadura Segahuesos (60)
+  - 9127: {peso: repetible, banda: 3456}  # Trozos de hueso (60)
+  - 9128: {peso: opcional, banda: 3456}  # La ecuación elemental (60)
+  - 9129: {peso: repetible, banda: 3456}  # Núcleo de elementos (60)
+  - 9131: {peso: opcional, banda: 3456}  # Armar la acorator (60)
+  - 9132: {peso: repetible, banda: 3456}  # Fragmentos de hierro negro (60)
+  - 9136: {peso: opcional, banda: 3456}  # Flora salvaje (60)
+  - 9137: {peso: repetible, banda: 3456}  # Hojas salvajes (60)
+  - 9165: {peso: repetible, nota: "La da un guardia de la caravana de suministros.", banda: 3456}  # La libranza de salvoconducto (60)
+  - 9141: {peso: opcional, banda: 3456}  # Me llaman "El Gallo" (60)
+  - 9142: {peso: repetible, banda: 3456}  # Libranza del artesano (60)
+  - 9178: {peso: repetible, banda: 3456}  # Libranza del artesano: piedrafuerte densa (60)
+  - 9179: {peso: repetible, banda: 3456}  # Libranza del artesano: peto de placas imperial (60)
+  - 9181: {peso: repetible, banda: 3456}  # Libranza del artesano: martillo volcánico (60)
+  - 9182: {peso: repetible, banda: 3456}  # Libranza del artesano: hacha de combate de torio enorme (60)
+  - 9183: {peso: repetible, banda: 3456}  # Libranza del artesano: aro radiante (60)
+  - 9184: {peso: repetible, banda: 3456}  # Libranza del artesano: cinta de pelo de cuero maligna (60)
+  - 9185: {peso: repetible, banda: 3456}  # Libranza del artesano: complemento basto para armadura (60)
+  - 9186: {peso: repetible, banda: 3456}  # Libranza del artesano: cinturón de cuero maligno (60)
+  - 9187: {peso: repetible, banda: 3456}  # Libranza del artesano: pantalones de cuero rúnicos (60)
+  - 9188: {peso: repetible, banda: 3456}  # Libranza del artesano: pantalones de paño brillante (60)
+  - 9190: {peso: repetible, banda: 3456}  # Libranza del artesano: botas de paño rúnico (60)
+  - 9191: {peso: repetible, banda: 3456}  # Libranza del artesano: bolsas de paño rúnico (60)
+  - 9194: {peso: repetible, banda: 3456}  # Libranza del artesano: toga de paño rúnico (60)
+  - 9195: {peso: repetible, banda: 3456}  # Libranza del artesano: carga de zapador goblin (60)
+  - 9196: {peso: repetible, banda: 3456}  # Libranza del artesano: granada de torio (60)
+  - 9197: {peso: repetible, banda: 3456}  # Libranza del artesano: gallo de batalla gnómico (60)
+  - 9198: {peso: repetible, banda: 3456}  # Libranza del artesano: tubo de torio (60)
+  - 9200: {peso: repetible, banda: 3456}  # Libranza del artesano: poción sublime de maná (60)
+  - 9201: {peso: repetible, banda: 3456}  # Libranza del artesano: poción de Protección contra lo Arcano superior (60)
+  - 9202: {peso: repetible, banda: 3456}  # Libranza del artesano: poción sublime de curación (60)
+  - 9203: {peso: repetible, banda: 3456}  # Libranza del artesano: frasco de petrificación (60)
+  - 9204: {peso: repetible, banda: 3456}  # Libranza del artesano: anguila Escama Tormentosa (60)
+  - 9205: {peso: repetible, banda: 3456}  # Libranza del artesano: pez coraza plateado (60)
+  - 9206: {peso: repetible, banda: 3456}  # Libranza del artesano: anguila relámpago (60)
+  - 9211: {peso: repetible, banda: 3456}  # El guardahielo (60)
+  - 9213: {peso: repetible, banda: 3456}  # El Guarda de las Sombras (60)
+  - 9221: {peso: repetible, banda: 3456}  # Armamento superior de batalla: amistoso con El Alba (60)
+  - 9222: {peso: repetible, banda: 3456}  # Armamento épico de batalla: amistoso con El Alba (60)
+  - 9223: {peso: repetible, banda: 3456}  # Armamento superior de batalla: honorable con El Alba (60)
+  - 9224: {peso: repetible, banda: 3456}  # Armamento épico de batalla: honorable con El Alba (60)
+  - 9225: {peso: repetible, banda: 3456}  # Armamento épico de batalla: venerado con El Alba (60)
+  - 9226: {peso: repetible, banda: 3456}  # Armamento superior de batalla: venerado con El Alba (60)
+  - 9227: {peso: repetible, banda: 3456}  # Armamento superior de batalla: exaltado con El Alba (60)
+  - 9228: {peso: repetible, banda: 3456}  # Armamento épico de batalla: exaltado con El Alba (60)
+
+- id: peste-este-naxxramas
+  tipo: banda
+  mazmorra: 3456
+  nivel: [60, 60]
+  titulo: {es: Naxxramas, en: Naxxramas}
+  resumen:
+    es: >-
+      Kel'Thuzad prepara otra guerra desde Naxxramas, y la archimaga Dosantos encuentra el modo de cruzar su
+      portal. Dentro han desaparecido Ramaladni, que quería vengar a Mograine, y el artesano Omarion. Del
+      primero queda un anillo roto, que Korfax restaura; del segundo, un libro de recetas para su amigo
+      Wilhelm. Kel'Thuzad cae, pero su filacteria acaba intacta en la Capilla.
+    en: >-
+      Kel'Thuzad is preparing another war from Naxxramas, and Archmage Dosantos finds a way through its portal.
+      Two men have vanished inside: Ramaladni, who wanted to avenge Mograine, and the craftsman Omarion. The
+      first leaves a broken ring, which Korfax restores; the second, a book of recipes for his friend Wilhelm.
+      Kel'Thuzad falls, but his phylactery ends up intact at the Chapel.
+  orden: {por: historia, nota: "La entrada, los desaparecidos y el desenlace. Los encargos de Wilhelm y las piezas de conjunto de cada clase, al final."}
+  confianza: alta
+  fuentes: [narracion, "resumenes:3456"]
+  misiones:
+  - 9121: {peso: principal, nota: "Exige ser honorable con el Alba Argenta. Solo se hace una de las tres."}  # La ciudadela del terror: Naxxramas (60)
+  - 9122: {peso: principal, nota: "La misma, para venerados."}  # La ciudadela del terror: Naxxramas (60)
+  - 9123: {peso: principal, nota: "La misma, para exaltados."}  # La ciudadela del terror: Naxxramas (60)
+  - 9033: principal  # Ecos de Guerra (60)
+  - 9229: principal  # El destino de Ramaladni (60)
+  - 9230: secundaria  # La garra helada de Ramaladni (60)
+  - 9232: opcional  # La única canción que conozco (60)
+  - 9233: {peso: secundaria, nota: "Empieza con un objeto que se encuentra dentro."}  # Vademécum de Omarion (60)
+  - 9120: {peso: principal, nota: "Empieza con un objeto que suelta el jefe final."}  # La caída de Kel'Thuzad (60)
+  - 9237: relleno  # La capa glacial (60)
+  - 9234: {peso: clase, nota: "Guerreros y paladines."}  # Los guanteletes Deliriohelado (60)
+  - 9235: {peso: clase, nota: "Guerreros y paladines."}  # Los brazales Deliriohelado (60)
+  - 9236: {peso: clase, nota: "Guerreros y paladines."}  # La coraza Deliriohelado (60)
+  - 9238: {peso: clase, nota: "Sacerdotes, magos y brujos."}  # Las muñequeras glaciales (60)
+  - 9239: {peso: clase, nota: "Sacerdotes, magos y brujos."}  # Los guantes glaciales (60)
+  - 9240: {peso: clase, nota: "Sacerdotes, magos y brujos."}  # El jubón glacial (60)
+  - 9241: {peso: clase, nota: "Pícaros y druidas."}  # Los brazales polares (60)
+  - 9242: {peso: clase, nota: "Pícaros y druidas."}  # Los guantes polares (60)
+  - 9243: {peso: clase, nota: "Pícaros y druidas."}  # La guerrera polar (60)
+  - 9244: {peso: clase, nota: "Cazadores y chamanes."}  # Los brazales de escamas heladas (60)
+  - 9245: {peso: clase, nota: "Cazadores y chamanes."}  # Los guanteletes de escamas heladas (60)
+  - 9246: {peso: clase, nota: "Cazadores y chamanes."}  # La coraza de escamas heladas (60)
+  - 9034: {peso: clase, nota: "Guerreros."}  # La coraza acorator (60)
+  - 9036: {peso: clase, nota: "Guerreros."}  # Los quijotes acorator (60)
+  - 9037: {peso: clase, nota: "Guerreros."}  # El casco acorator (60)
+  - 9038: {peso: clase, nota: "Guerreros."}  # Los espaldares acorator (60)
+  - 9039: {peso: clase, nota: "Guerreros."}  # Los escarpes acorator (60)
+  - 9040: {peso: clase, nota: "Guerreros."}  # Los guanteletes acorator (60)
+  - 9041: {peso: clase, nota: "Guerreros."}  # Los guardarrenes acorator (60)
+  - 9042: {peso: clase, nota: "Guerreros."}  # Los brazales acorator (60)
+  - 9043: {peso: clase, nota: "Paladines."}  # La guerrera de redención (60)
+  - 9044: {peso: clase, nota: "Paladines."}  # Las musleras de redención (60)
+  - 9045: {peso: clase, nota: "Paladines."}  # La celada de redención (60)
+  - 9046: {peso: clase, nota: "Paladines."}  # Las bufas de redención (60)
+  - 9047: {peso: clase, nota: "Paladines."}  # Las botas de redención (60)
+  - 9048: {peso: clase, nota: "Paladines."}  # Las manoplas de redención (60)
+  - 9049: {peso: clase, nota: "Paladines."}  # La faja de redención (60)
+  - 9050: {peso: clase, nota: "Paladines."}  # Los guardamuñecas de redención (60)
+  - 9054: {peso: clase, nota: "Cazadores."}  # La guerrera de acechacriptas (60)
+  - 9055: {peso: clase, nota: "Cazadores."}  # Las musleras de acechacriptas (60)
+  - 9056: {peso: clase, nota: "Cazadores."}  # La celada de acechacriptas (60)
+  - 9057: {peso: clase, nota: "Cazadores."}  # Las bufas de acechacriptas (60)
+  - 9058: {peso: clase, nota: "Cazadores."}  # Las botas de acechacriptas (60)
+  - 9059: {peso: clase, nota: "Cazadores."}  # Las manoplas de acechacriptas (60)
+  - 9060: {peso: clase, nota: "Cazadores."}  # La faja de acechacriptas (60)
+  - 9061: {peso: clase, nota: "Cazadores."}  # Los guardamuñecas de acechacriptas (60)
+  - 9068: {peso: clase, nota: "Chamanes."}  # La túnica Fatalidad (60)
+  - 9069: {peso: clase, nota: "Chamanes."}  # Las grebas Fatalidad (60)
+  - 9070: {peso: clase, nota: "Chamanes."}  # La celada Fatalidad (60)
+  - 9071: {peso: clase, nota: "Chamanes."}  # Las hombreras Fatalidad (60)
+  - 9072: {peso: clase, nota: "Chamanes."}  # Las botas Fatalidad (60)
+  - 9073: {peso: clase, nota: "Chamanes."}  # Las manoplas Fatalidad (60)
+  - 9074: {peso: clase, nota: "Chamanes."}  # La faja Fatalidad (60)
+  - 9075: {peso: clase, nota: "Chamanes."}  # Las muñequeras Fatalidad (60)
+  - 9077: {peso: clase, nota: "Pícaros."}  # La coraza Segahuesos (60)
+  - 9078: {peso: clase, nota: "Pícaros."}  # Los quijotes Segahuesos (60)
+  - 9079: {peso: clase, nota: "Pícaros."}  # El casco Segahuesos (60)
+  - 9080: {peso: clase, nota: "Pícaros."}  # Los espaldares Segahuesos (60)
+  - 9081: {peso: clase, nota: "Pícaros."}  # Los escarpes Segahuesos (60)
+  - 9082: {peso: clase, nota: "Pícaros."}  # Los guanteletes Segahuesos (60)
+  - 9083: {peso: clase, nota: "Pícaros."}  # Los guardarrenes Segahuesos (60)
+  - 9084: {peso: clase, nota: "Pícaros."}  # Los brazales Segahuesos (60)
+  - 9086: {peso: clase, nota: "Druidas."}  # La guerrera Caminasueños (60)
+  - 9087: {peso: clase, nota: "Druidas."}  # Las musleras Caminasueños (60)
+  - 9088: {peso: clase, nota: "Druidas."}  # La celada Caminasueños (60)
+  - 9089: {peso: clase, nota: "Druidas."}  # Las bufas Caminasueños (60)
+  - 9090: {peso: clase, nota: "Druidas."}  # Las botas Caminasueños (60)
+  - 9091: {peso: clase, nota: "Druidas."}  # Las manoplas Caminasueños (60)
+  - 9092: {peso: clase, nota: "Druidas."}  # La faja Caminasueños (60)
+  - 9093: {peso: clase, nota: "Druidas."}  # Los guardamuñecas Caminasueños (60)
+  - 9095: {peso: clase, nota: "Magos."}  # La toga de Fuego de Escarcha (60)
+  - 9096: {peso: clase, nota: "Magos."}  # Los leotardos de Fuego de Escarcha (60)
+  - 9097: {peso: clase, nota: "Magos."}  # El aro de Fuego de Escarcha (60)
+  - 9098: {peso: clase, nota: "Magos."}  # Las hombreras de Fuego de Escarcha (60)
+  - 9099: {peso: clase, nota: "Magos."}  # Los botines de Fuego de Escarcha (60)
+  - 9100: {peso: clase, nota: "Magos."}  # Los guantes de Fuego de Escarcha (60)
+  - 9101: {peso: clase, nota: "Magos."}  # El cinturón de Fuego de Escarcha (60)
+  - 9102: {peso: clase, nota: "Magos."}  # Las ataduras de Fuego de Escarcha (60)
+  - 9103: {peso: clase, nota: "Brujos."}  # La toga corazón de la peste (60)
+  - 9104: {peso: clase, nota: "Brujos."}  # Los leotardos corazón de la peste (60)
+  - 9105: {peso: clase, nota: "Brujos."}  # El aro corazón de la peste (60)
+  - 9106: {peso: clase, nota: "Brujos."}  # Las hombreras corazón de la peste (60)
+  - 9107: {peso: clase, nota: "Brujos."}  # Los botines corazón de peste (60)
+  - 9108: {peso: clase, nota: "Brujos."}  # Los guantes corazón de la peste (60)
+  - 9109: {peso: clase, nota: "Brujos."}  # El cinturón corazón de la peste (60)
+  - 9110: {peso: clase, nota: "Brujos."}  # Las ataduras corazón de la peste (60)
+  - 9111: {peso: clase, nota: "Sacerdotes."}  # La toga de fe (60)
+  - 9112: {peso: clase, nota: "Sacerdotes."}  # Los leotardos de fe (60)
+  - 9113: {peso: clase, nota: "Sacerdotes."}  # El aro de fe (60)
+  - 9114: {peso: clase, nota: "Sacerdotes."}  # Las hombreras de fe (60)
+  - 9115: {peso: clase, nota: "Sacerdotes."}  # Los botines de fe (60)
+  - 9116: {peso: clase, nota: "Sacerdotes."}  # Los guantes de fe (60)
+  - 9117: {peso: clase, nota: "Sacerdotes."}  # El cinturón de fe (60)
+  - 9118: {peso: clase, nota: "Sacerdotes."}  # Las ataduras de fe (60)
+
+de_otra_zona:
+- 5903: "Tierras de la Peste del Oeste. Las termitas se recogen en el Bosque de la Peste."
+- 5529: "Scholomance. Se coge en la Capilla de la Esperanza de la Luz."
+- 5462: "Tierras de la Peste del Oeste. Se entrega en la Capilla de la Esperanza de la Luz y lleva a Stratholme."
+- 5531: "Scholomance. Se coge en la Capilla de la Esperanza de la Luz."
+- 8948: "La Masacre. Continúa la historia de Anthion."
+
+excluidas:
+- 9378: "Marca interna del juego, sin traducir. Nadie la da y repite el texto de 9123."
+
+dudas:
+- pregunta: "¿Qué cuentan las dos primeras misiones del río, «Una tragedia en el río» (7790) y «Un escape rápido» (8152)?"
+  detalle: "No hay narración en ninguna fuente, solo el objetivo. La primera la da la Cielonata caída, junto al Río Thondroril, y la segunda, la Buscarrutas Argenta. Si traen texto, basta con una captura al cogerlas y otra al entregarlas."
+- pregunta: "¿Qué dice Adon al ofrecer «Orden Eminente de Ventormenta» (97987)?"
+  detalle: "Solo está el texto de la entrega. Adon está al noroeste de las ruinas de Vallenorte, junto al camino hacia Quel'Thalas."
+
+nota_progreso: "No cuentan Naxxramas, las de relleno, las repetibles, las de clase, los enlaces a otras zonas ni una de las dos que llevan a Pamela, porque se excluyen."
+comprobado:
+- "He leído la narración de las originales en la base de datos de CMaNGOS (juego clásico 1.12), en inglés, y la de las nuevas en loreforeverwow.com, que la toma del cliente de Forever. De 7790 y 8152 solo hay objetivo."
+- "Quién interviene en el final de 5944 sale de la wiki, porque la misión no lo nombra."
+- "La historia de Mograine no la cuentan estas misiones, así que el resumen de Naxxramas solo lo cita."

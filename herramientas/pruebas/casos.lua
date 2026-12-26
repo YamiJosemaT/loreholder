@@ -170,7 +170,7 @@ local function ficha(q) return (T[IDIOMA] or {})[q] end
 DIALOGO={id=870,titulo="Los oasis",texto="Ana, la ventana de Anabel. «Ana» y Anaé.",objetivos="Ve al oasis.",guid="Creature-0-1-1-1-3338-0001"}
 EVENTO("QUEST_DETAIL"); local f=ficha(870)
 debe(f.descripcion=="$N, la ventana de Anabel. «$N» y Anaé.","el nombre del personaje pasa a $N, solo como palabra entera")
-debe(f.objetivos=="Ve al oasis." and f.da=="Creature:3338" and f.clase=="DRUID","objetivos, quién la da y clase")
+debe(f.objetivos=="Ve al oasis." and f.da=="Creature:3338" and f.quien.descripcion=="DRUID:Tauren:2" and not f.quien.da,"objetivos, quién la da y clase")
 DIALOGO={id=870,titulo="Los oasis",progreso="¿Ya?"}; EVENTO("QUEST_PROGRESS")
 DIALOGO={id=870,titulo="Los oasis",final="Bien hecho.",guid="GameObject-0-1-1-1-99-0001"}; EVENTO("QUEST_COMPLETE")
 debe(f.progreso=="¿Ya?" and f.final=="Bien hecho." and f.recibe=="GameObject:99" and f.descripcion and f.da,"progreso y entrega se suman a lo anterior")

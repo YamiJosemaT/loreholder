@@ -1,0 +1,156 @@
+# Ruta de lore: Shen'dralas (Alianza), zona nueva de Forever junto a Desolace.
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona: títulos, notas y dudas no pueden destripar nada.
+# Las cadenas del Valle de los Huesos salen también en la ruta de Desolace, como enlace; aquí es donde cuentan.
+
+id: shendralas
+zona: 16651
+faccion: alianza
+sin_jugar: true
+titulo: {es: Shen'dralas, en: Shen'dralas}
+
+capitulos:
+
+- id: shendralas-gelkis
+  eleccion: {grupo: centauros, opcion: gelkis}
+  titulo: {es: "El valle maldito: los Gelkis", en: "The cursed valley: the Gelkis"}
+  resumen:
+    es: >-
+      Los Magram levantan esqueletos en el Valle de los Huesos, que otros centauros evitan desde hace
+      generaciones. Nerlokh, explorador de los Gelkis, reconoce entre los nigromantes a gente de su propio
+      clan. Uthek la Sabia responde con un bastón que rompe la maldición. Muchos supuestos desertores eran
+      cautivos y vuelven a casa. Con los Magram ocupados en el valle, su khan ha quedado desprotegido.
+    en: >-
+      The Magram are raising skeletons in the Valley of Bones, a place other centaur have shunned for
+      generations. Nerlokh, a Gelkis scout, recognizes members of his own clan among the necromancers. Uthek
+      the Wise answers with a staff that breaks the curse. Many supposed deserters were captives, and they
+      come home. With the Magram busy in the valley, their khan is left exposed.
+  orden: {por: cadena, nota: "Es la guerra de los centauros vista desde los Gelkis. Viene de Desolace y allí termina."}
+  confianza: alta
+  fuentes: ["forever:93034", "forever:93037", "forever:93041", "forever:93045", "forever:93058", "forever:93062", "forever:93122", "forever:93125"]
+  misiones:
+  - 93034: {peso: principal, nota: "Se coge en el Poblado Gelkis, en Desolace. Pide reputación con los Gelkis."}  # El Valle de los Huesos (38)
+  - 93035: secundaria  # Devastación devastadora (38)
+  - 93037: principal  # Desterrando a los desterrados (40)
+  - 93041: {peso: principal, nota: "Se entrega en el Poblado Gelkis."}  # Enfrentarse a la verdad (38)
+  - 93044: {peso: principal, nota: "De Desolace. Se hace en el Poblado Gelkis."}  # Un llanto purificador (38)
+  - 93045: {peso: principal, nota: "De Desolace. Vuelve al valle."}  # Una teoría a prueba (38)
+  - 93058: principal  # Salvar a los nuestros (42)
+  - 93062: secundaria  # Entierro de huesos (42)
+  - 93125: {peso: secundaria, nota: "La da Rokren, dentro del Escondrijo de los Desterrados."}  # Vuelta a casa (43)
+  - 93122: principal  # Vigilancia de los Magram (43)
+  - 93128: {peso: principal, nota: "De Desolace. Cierra esta historia."}  # Khan Jehn (42)
+
+- id: shendralas-magram
+  eleccion: {grupo: centauros, opcion: magram}
+  titulo: {es: "El valle maldito: los Magram", en: "The cursed valley: the Magram"}
+  resumen:
+    es: >-
+      Para Orgrul, de los Magram, la energía nigromántica del Valle de los Huesos es un arma. Copia los bastones de los desterrados Gelkis, enseña a usarlos y manda matar a los cautivos para
+      tener más esqueletos. Hagiak prepara desde el frente la conquista del resto. La muerte del khan Jehn no
+      apena a Orgrul: tiene con qué devolverle la vida.
+    en: >-
+      To Orgrul of the Magram, the necromantic energy in the Valley of Bones is a weapon. He copies the staves of the Gelkis outcasts, teaches their use and has captives
+      killed for more skeletons. From the front, Hagiak prepares to conquer the rest. Khan Jehn's death does not
+      grieve Orgrul: he has the means to bring him back.
+  orden: {por: cadena, nota: "La misma guerra desde el otro bando: lo que ocurre en un capítulo no vale para el otro."}
+  confianza: alta
+  fuentes: ["forever:92841", "forever:92844", "forever:92847", "forever:92873", "forever:92893", "forever:92894", "forever:93066", "forever:93188", "forever:93196"]
+  misiones:
+  - 92841: {peso: principal, nota: "Se coge en el Poblado Magram, en Desolace. Pide reputación con los Magram."}  # El Valle de los Huesos (40)
+  - 92846: secundaria  # Nigromantes desterrados (40)
+  - 92844: principal  # Montaña de huesos (42)
+  - 92847: principal  # Lágrimas corruptoras (42)
+  - 92873: principal  # Prueba de valía (41)
+  - 92893: secundaria  # Sin piedad para los débiles (42)
+  - 92894: principal  # Reanimación de huesos (40)
+  - 93066: secundaria  # Retiro Erizapúas (43)
+  - 93072: secundaria  # Soluciones a largo plazo (43)
+  - 93129: opcional  # Amenaza de inanición (43)
+  - 93188: principal  # Volver con Orgrul (43)
+  - 93196: {peso: principal, nota: "De Desolace. Cierra esta historia."}  # Khan Jehn (42)
+
+- id: shendralas-pilones
+  titulo: {es: Los pilones de los Shen'dralar, en: The pylons of the Shen'dralar}
+  resumen:
+    es: >-
+      Unos cristales mantienen unidos a Shen'dralas a los espíritus de sus antiguos habitantes, y los
+      centauros han dañado dos. Mordent Sombrapar logra que se reparen con maná de las propias ruinas, pero
+      aún no se atreve a hablar con los suyos. En el templo, el magister Kirandis agradece la ayuda. El
+      historiador Biraxas descubre que todavía pueden crear guardianes nuevos, algo que daba por perdido.
+    en: >-
+      Crystals keep the spirits of Shen'dralas's former inhabitants tied to the place, and centaur have
+      damaged two of them. Mordent Evenshade has them repaired with mana from the ruins themselves, yet cannot
+      bring himself to face his own people. In the temple, Magister Kirandis is grateful. The historian Biraxas
+      learns that new guardians can still be made, something he had thought lost.
+  orden: {por: cadena, nota: "Es la historia central de las ruinas y la que abre el templo."}
+  confianza: alta
+  fuentes: ["forever:92914", "forever:96010", "forever:96018", "forever:93016", "forever:93394", "forever:99257", "forever:99258"]
+  misiones:
+  - 92914: {peso: principal, nota: "Empieza al examinar un pilón de las ruinas."}  # Pilones extraños (43)
+  - 96010: {peso: principal, nota: "Se hace en los poblados Magram y Gelkis, en Desolace."}  # Fragmentos de los pilones (41)
+  - 96018: principal  # Activar los pilones (43)
+  - 93016: {peso: principal, nota: "Conviene hacerle a Mordent todas las preguntas."}  # Una breve lección de historia (43)
+  - 93394: principal  # Conocer al magister (43)
+  - 99257: secundaria  # Un corazón de cristal (43)
+  - 99258: secundaria  # Manamanía (43)
+
+- id: shendralas-templo
+  titulo: {es: Recuerdos de otra vida, en: Memories of another life}
+  resumen:
+    es: >-
+      Los fantasmas del templo conservan sus aficiones. El herrero Vindael murió sin acabar una espada; alguien se
+      la lleva al reino de los espíritus y por fin puede terminarla. Liranne reconoce la collera de Dahlia, la
+      gata que la siguió desde el jardín. Mordent recibe un diario perdido hace siglos, ya ilegible, y prefiere
+      no decir en voz alta lo que había escrito.
+    en: >-
+      The ghosts of the temple still have their old passions. The smith Vindael died with a sword unfinished;
+      someone carries it into the spirit realm and at last he can complete it. Liranne recognizes the collar of
+      Dahlia, the cat that followed her in from the garden. Mordent is handed a long-lost, illegible journal and would rather not say aloud what he had written.
+  orden: {por: criterio, nota: "Son las historias pequeñas de quienes viven en las ruinas: primero la cadena del herrero y luego los objetos que se encuentran."}
+  confianza: alta
+  fuentes: ["forever:93450", "forever:93546", "forever:96060", "forever:93568", "forever:93644"]
+  misiones:
+  - 93450: secundaria  # Problemas fantasmales (42)
+  - 93546: opcional  # La mena de hierro espectral (42)
+  - 96060: secundaria  # Expectativas templadas (42)
+  - 93568: {peso: secundaria, nota: "Empieza con un objeto que suelta una criatura."}  # La collera parcialmente digerida (45)
+  - 93644: {peso: secundaria, nota: "Empieza con un diario que se encuentra cerca de las ruinas."}  # El diario ajado (45)
+
+- id: shendralas-jardines
+  titulo: {es: La jardinera de Shen'dralas, en: The gardener of Shen'dralas}
+  resumen:
+    es: >-
+      Mithera dejó en su jardín un collar, regalo de su hija, para que la magia diera vida a nuevos
+      antárboles que lo cuidaran. Lo han robado y todo se marchita. El fantasma del último guardián,
+      que aún siente las llamas, descansa cuando el agua de Maraudon las apaga, y acusa a los
+      jabaespines. Quolga devuelve el collar, ya sin poder. Mithera necesita tiempo para pensar.
+    en: >-
+      In her garden Mithera left a necklace, a gift from her daughter, whose magic would give life to new
+      treants to tend it. Someone took it, and everything is withering. The ghost of the last caretaker, still
+      feeling the flames, finds rest when water from Maraudon puts them out, and accuses the quilboar. Quolga
+      gives the necklace back, its power gone. Mithera needs time to think.
+  orden: {por: cadena, nota: "Va al final porque depende de la historia de los pilones y pasa por dos mazmorras."}
+  confianza: media
+  fuentes: ["forever:93341", "forever:93594", "forever:93404", "forever:93601", "forever:93606", "forever:93609"]
+  misiones:
+  - 93341: principal  # Jardines Desolados (43)
+  - 93362: opcional  # Flores de otro día (43)
+  - 93594: principal  # El alma del bosque (43)
+  - 93404: {peso: principal, nota: "Archivada en Maraudon, donde se hace; está en la ruta de Desolace."}  # Podredumbre y remordimiento (49)
+  - 93601: principal  # La culpa, para otro (45)
+  - 93604: {peso: principal, nota: "Se hace en la Zahúrda Rajacieno, en Los Baldíos."}  # La sangre de Agamaggan (45)
+  - 93606: principal  # No se dirigen el gruñido (45)
+  - 93609: principal  # Collar abandonado (45)
+  - 93574: {peso: opcional, nota: "Empieza con un objeto que suelta un gusano. Se entrega a Kog'thug, el jabaespín de esta historia."}  # El caparazón de Comecarroña (45)
+
+excluidas: []
+
+dudas:
+- {pregunta: "¿Qué dice Kog'thug el Valiente en el Retiro Erizapúas?", detalle: "Faltan lo que dice al recibir la 93601 y la 93574, el encargo y la entrega de la 93604, y el encargo de la 93606. Está en el Retiro Erizapúas, en el Valle de los Huesos."}
+- {pregunta: "¿Qué responde Mordent Sombrapar a las preguntas de «Una breve lección de historia»?", detalle: "Es la 93016. El encargo y la entrega están leídos; las respuestas, no."}
+
+nota_progreso: "De los Gelkis y los Magram basta con un clan: el otro no cuenta. Tampoco cuentan los enlaces a otras zonas."
+comprobado:
+- "He leído la narración de las nuevas en loreforeverwow.com, que la toma del cliente de Forever. Faltan los textos que se citan en las dudas."
+- "Ningún texto explica de dónde sale la energía nigromántica del valle ni qué hará Mithera con el collar, así que los resúmenes tampoco."

@@ -1,0 +1,325 @@
+# Ruta de lore: Ciudad de Ventormenta y Las Mazmorras (Alianza).
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona: títulos, notas y dudas no pueden destripar nada.
+
+id: ventormenta
+zona: 1519
+faccion: alianza
+sin_jugar: true
+titulo: {es: Ventormenta, en: Stormwind City}
+
+capitulos:
+
+- id: ventormenta-canales
+  titulo: {es: La vida junto a los canales, en: Life along the canals}
+  resumen:
+    es: >-
+      Junto a los canales se vende el vino de los Gallina y el queso de los Trias. Harlan Bagley
+      despacha tanta armadura que Rema Schneider sospecha que los nobles callan algo. El club de Roy
+      Lewells lee libros provocadores en su bodega. Lord Wishock quiere cerrar la taberna de los brujos;
+      Zardeth lo entretiene con una cerveza preparada. El conde Remington consigue una tiara de Alterac.
+    en: >-
+      The Gallinas sell wine by the canals and the Triases sell cheese. Harlan Bagley shifts so much clothing
+      and armor that Rema Schneider wonders what the nobles are hiding. Roy Lewells's club reads provocative
+      books in its cellar. Lord Wishock wants the warlocks' tavern closed, so Zardeth distracts him with a
+      specially prepared stout. Count Remington adds a tiara from Alterac to his collection.
+  orden: {por: nivel, nota: "Es la vida de la ciudad: comerciantes primero, porque se pueden hacer al llegar, y nobles después."}
+  confianza: alta
+  fuentes: [narracion, "forever:95065", "forever:97220", "forever:97222", "forever:97234", "forever:97237"]
+  misiones:
+  - 332: {peso: relleno, nota: "Un vale para la bodega."}  # Publicidad de la bodega (2)
+  - 333: opcional  # Harlan necesita un nuevo suministro (2)
+  - 334: opcional  # Un paquete para Thurman (2)
+  - 95065: {peso: opcional, nota: "En el puerto. Misión nueva de Forever."}  # Jornada de pesca (12)
+  - 97220: {peso: opcional, nota: "Misión nueva de Forever."}  # El favor de Philmor (15)
+  - 97222: {peso: opcional, nota: "Misión nueva de Forever."}  # Bienes de la torre de entrada (15)
+  - 97234: {peso: opcional, nota: "Se coge en el parque. Misión nueva de Forever."}  # Sala de lectura (18)
+  - 97237: {peso: opcional, nota: "Misión nueva de Forever."}  # Estanterías a tu disposición (18)
+  - 335: {peso: secundaria, nota: "Se hace en el Bosque del Ocaso y Los Humedales."}  # Una noble cerveza (30)
+  - 336: secundaria  # Una noble cerveza (30)
+  - 397: {peso: clase, nota: "Brujos."}  # Nos has hecho un gran servicio (30)
+  - 212: {peso: opcional, nota: "Se hace en la Vega de Tuercespina, contra reloj."}  # Un plato bien frío (40)
+  - 543: {peso: opcional, nota: "Se hace en las Ruinas de Alterac."}  # La Tiara Perenolde (40)
+
+- id: ventormenta-arquitecto
+  titulo: {es: El arquitecto de la ciudad, en: The city architect}
+  resumen:
+    es: >-
+      Baros Alexston, arquitecto de Ventormenta, recupera la brújula de su infancia en una granja. A
+      Auberdine, que pide ayuda, le responde que las arcas están casi vacías. Entonces recibe una carta
+      que Edwin VanCleef no envió. Ambos reconstruyeron la ciudad con el gremio de albañiles y los
+      nobles no les pagaron. VanCleef se rebeló; su lugarteniente, Bazil Thredd, está preso en las
+      Mazmorras.
+    en: >-
+      Baros Alexston, architect of Stormwind, gets back the compass from his boyhood on a farm. When
+      Auberdine asks for help, he answers that the coffers are nearly empty. Then he receives a letter
+      Edwin VanCleef never sent. Both rebuilt the city with the Stonemasons Guild, and the nobles
+      refused to pay. VanCleef rebelled; his lieutenant, Bazil Thredd, is held in the Stockade.
+  orden: {por: historia, nota: "Las dos primeras presentan a Baros. La carta abre la historia principal de la ciudad."}
+  confianza: alta
+  fuentes: [narracion, "forever:97914", "forever:97926"]
+  misiones:
+  - 399: {peso: secundaria, nota: "Se hace en los Páramos de Poniente."}  # Principios humildes (15)
+  - 97914: {peso: opcional, paso: entra, nota: "Se coge en Auberdine, en Costa Oscura. Misión nueva de Forever."}  # Expansión de horizontes (17)
+  - 97926: {peso: opcional, nota: "De Costa Oscura: la respuesta para Auberdine. Misión nueva de Forever."}  # A duras penas (17)
+  - 373: {peso: principal, nota: "Empieza con un objeto que se consigue en Las Minas de la Muerte."}  # La carta sin enviar (22)
+  - 389: principal  # Bazil Thredd (22)
+
+- id: ventormenta-mazmorras
+  tipo: mazmorra
+  mazmorra: 717
+  nivel: [24, 32]
+  titulo: {es: Las Mazmorras, en: The Stockade}
+  resumen:
+    es: >-
+      Los presos Defias han tomado la cárcel y el alcaide Thelagua teme perder el puesto. Nikova Raskol
+      quiere vengar a su nieto Mac, un guardia de catorce años al que apuñalaron. Otros reclaman a condenados que los
+      nobles mantienen con vida: el orco Targor, el profanador Dextren Tutor y el Hierro Negro Kam
+      Furiahonda. Los tres mueren, y también Bazil Thredd, que dirigía el motín.
+    en: >-
+      Defias prisoners have seized the jail, and Warden Thelwater fears for his job. Nikova Raskol wants
+      revenge for her grandson Mac, a fourteen-year-old guard who was stabbed. Others demand the deaths of
+      convicts the nobles have kept alive: the orc Targorr, the grave robber Dextren Ward and the Dark Iron Kam
+      Deepfury. All three die, and so does Bazil Thredd, who was leading the riot.
+  orden: {por: historia, nota: "Primero el motín y los encargos que se cogen fuera; la última es la que continúa la historia de Baros."}
+  confianza: alta
+  fuentes: [narracion, "web:warcrafttavern.com/forever/guides/the-stockade (nivel)", "web:method.gg/wow-forever/dungeons/the-stockade (nivel)"]
+  misiones:
+  - 387: principal  # Detener el motín (26)
+  - 388: {peso: secundaria, nota: "Se coge en Ventormenta."}  # El color de la sangre (26)
+  - 386: {peso: secundaria, nota: "Se coge en Villa del Lago, en las Montañas Crestagrana."}  # Lo que sucece alrededor… (25)
+  - 377: {peso: secundaria, nota: "Se coge en Villa Oscura, en el Bosque del Ocaso."}  # Crimen y castigo (26)
+  - 378: {peso: secundaria, nota: "Se coge en Dun Modr, en Los Humedales, tras «La guerra contra los Hierro Negro»."}  # La furia mora en las profundidades (27)
+  - 391: {peso: principal, nota: "Solo aparece tras hablar con Baros Alexston."}  # El motín de las Mazmorras (29)
+
+- id: ventormenta-visitante
+  titulo: {es: Un extraño visitante, en: A curious visitor}
+  resumen:
+    es: >-
+      Un tal Maelik visitaba a Thredd en su celda. Mathias Shaw, jefe del IV:7, reconoce en él al
+      asesino Marzon, que trabaja para Lord Gregor Lescovar. El rango protege al noble de la justicia,
+      así que Shaw recurre a Elling Trias. Su amigo Tyrion, un gnomo, los atrae con engaños al jardín
+      del castillo, donde mueren. Lady Katrana Prestor lo agradece en nombre del rey ausente.
+    en: >-
+      A man called Maelik used to visit Thredd in his cell. Mathias Shaw, head of SI:7, knows him as
+      Marzon, an assassin working for Lord Gregor Lescovar. Rank shields the noble from justice, so Shaw
+      turns to Elling Trias. His friend Tyrion, a gnome, lures the pair to the castle garden, where both
+      are killed. Lady Katrana Prestor gives thanks for the absent king.
+  orden: {por: cadena, nota: "Continúa la carta de VanCleef tras la visita a las Mazmorras."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 392: principal  # Extraño visitante (29)
+  - 393: principal  # Sombras del pasado (29)
+  - 350: principal  # Mira por un viejo amigo (31)
+  - 2745: principal  # Infíltrate en el castillo (31)
+  - 2746: principal  # Objetos importantes (31)
+  - 434: principal  # El ataque (31)
+  - 394: principal  # La cabeza de la bestia (31)
+  - 395: principal  # El fin de la Hermandad (31)
+  - 396: principal  # Una audiencia con el Rey (31)
+
+- id: ventormenta-biblioteca
+  titulo: {es: Libros prestados, en: Books on loan}
+  resumen:
+    es: >-
+      El hermano Kristoff necesita «La tensión del hierro» para un sermón. Milton Gavilla, bibliotecario
+      real, lo prestó hace meses a la Abadía de Villanorte, donde el hermano Paxton no termina de
+      copiarlo por falta de tinta. Después Milton rescata libros de Alterac, en manos de ogros. En la
+      academia de magia, Dellis confiesa que perdió un ensayo de Khadgar en un pantano; al final llega a
+      Nethergarde.
+    en: >-
+      Brother Kristoff needs "The Stresses of Iron" for a sermon. Milton Sheaf, the royal librarian, lent it
+      months ago to Northshire Abbey, where Brother Paxton has run out of ink halfway through his copy. Milton later
+      has books recovered from the ogres of Alterac. At the academy of magic, Dellis admits that he lost an essay by
+      Khadgar in a swamp; it finally reaches Nethergarde.
+  orden: {por: nivel, nota: "Las une el cuidado de los libros. Las dos bibliotecas del castillo y de la academia son historias aparte."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 579: {peso: repetible, nota: "Copias de libros a cambio de vales de la biblioteca."}  # La biblioteca de Ventormenta (1)
+  - 343: secundaria  # Hablando de fortaleza (24)
+  - 344: {peso: secundaria, nota: "Se entrega en la Abadía de Villanorte."}  # Hermano Paxton (24)
+  - 345: {peso: secundaria, nota: "Se entrega en Villa del Lago."}  # Suministros de tinta (24)
+  - 347: {peso: secundaria, nota: "Se hace en las Montañas Crestagrana."}  # Mineral de Rethban (24)
+  - 346: secundaria  # Vuelve con Kristoff (24)
+  - 337: {peso: opcional, nota: "Del Bosque del Ocaso: empieza con un libro que se encuentra allí."}  # Un libro de Historia viejo (25)
+  - 538: {peso: secundaria, nota: "Se entrega en Costasur, en las Laderas de Trabalomas."}  # Costasur (38)
+  - 540: {peso: secundaria, nota: "Se hace en las Ruinas de Alterac."}  # Proteger el conocimiento (38)
+  - 542: secundaria  # Vuelve con Milton (38)
+  - 1363: secundaria  # La orden de Mazen (41)
+  - 1364: {peso: secundaria, nota: "Se hace en el Pantano de las Penas y se entrega en Las Tierras Devastadas."}  # La orden de Mazen (41)
+
+- id: ventormenta-diplomatico
+  titulo: {es: El diplomático desaparecido, en: The missing diplomat}
+  resumen:
+    es: >-
+      El obispo DeLavey busca en secreto a un diplomático que no llegó a Theramore. Unos papeles Defias
+      llevan a Elling Trias hasta el matón Dashel Puñopiedra y, en Menethil, hasta Tapoke Jahn. Este
+      confiesa que el desaparecido es el rey y que alguien más ayudó a los Defias. Su cómplice, el
+      soldado Hendel, cae con ayuda de Jaina Valiente. Del rey no se sabe nada.
+    en: >-
+      Bishop DeLavey is quietly searching for a diplomat who never reached Theramore. Elling Trias follows some
+      Defias papers to the thug Dashel Stonefist and then, in Menethil, to Tapoke Jahn. Jahn confesses that the
+      missing man is the king, and that the Defias had help. Their accomplice, Private Hendel, is caught with the
+      aid of Jaina Proudmoore's people. Of the king there is no word.
+  orden: {por: cadena, nota: "Va después de la historia de Lescovar por nivel y porque vuelve a recurrir a Elling Trias."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1274: principal  # El diplomático desaparecido (28)
+  - 1241: principal  # El diplomático desaparecido (28)
+  - 1242: principal  # El diplomático desaparecido (28)
+  - 1243: {peso: principal, nota: "Se entrega en el Bosque del Ocaso."}  # El diplomático desaparecido (28)
+  - 1244: {peso: principal, nota: "Se hace en el Bosque del Ocaso."}  # El diplomático desaparecido (30)
+  - 1245: principal  # El diplomático desaparecido (30)
+  - 1246: principal  # El diplomático desaparecido (31)
+  - 1447: principal  # El diplomático desaparecido (31)
+  - 1247: principal  # El diplomático desaparecido (31)
+  - 1248: {peso: principal, nota: "Se entrega en Los Humedales."}  # El diplomático desaparecido (33)
+  - 1249: {peso: principal, nota: "Se hace en Los Humedales."}  # El diplomático desaparecido (33)
+  - 1250: {peso: principal, nota: "Se hace en Los Humedales."}  # El diplomático desaparecido (33)
+  - 1264: {peso: principal, nota: "Se entrega en Theramore, en el Marjal Revolcafango."}  # El diplomático desaparecido (33)
+  - 1265: {peso: principal, nota: "Se hace en el Marjal Revolcafango."}  # El diplomático desaparecido (35)
+  - 1266: {peso: principal, nota: "Se hace en el Marjal Revolcafango."}  # El diplomático desaparecido (36)
+  - 1324: {peso: principal, nota: "Se hace en el Marjal Revolcafango."}  # El diplomático desaparecido (38)
+  - 1267: {peso: principal, nota: "Se hace en Theramore."}  # El diplomático desaparecido (38)
+
+- id: ventormenta-lordaeron
+  titulo: {es: Recuerdos de Lordaeron, en: Memories of Lordaeron}
+  resumen:
+    es: >-
+      Quedan pocas imágenes del rey Terenas Menethil. Bolvar Fordragon envía una a la Catedral, y Lord
+      Grisillo Quiebrasombras siente que la Luz la ha bendecido. James Hyal, maestro de un cocinero de
+      la ciudad, dejó su taberna cuando muchos seguían a Jaina por mar. La Vieja Emma, tomada por loca,
+      es Emma Piedra Mácula: la peste se llevó a su familia y ahora recibe un paquete de su hermana.
+    en: >-
+      Few likenesses of King Terenas Menethil survive. Bolvar Fordragon sends one to the Cathedral,
+      where Lord Grayson Shadowbreaker senses the Light's blessing on it. James Hyal, who trained one of
+      the city's cooks, left his tavern when many were following Jaina across the sea. Ol' Emma, thought
+      mad, is Emma Felstone: she lost her family to the plague and receives a package from her sister.
+  orden: {por: nivel, nota: "Son historias sueltas de quienes perdieron el norte. Dos de ellas siguen en otras zonas."}
+  confianza: alta
+  fuentes: [narracion, "forever:98189", "forever:98190", "forever:98191", "forever:98219"]
+  misiones:
+  - 98190: {peso: secundaria, paso: entra, nota: "Se coge en el Puerto de Menethil, en Los Humedales. Misión nueva de Forever."}  # Un amigo de la familia (25)
+  - 98191: {peso: secundaria, nota: "Misión nueva de Forever."}  # Un amigo de la familia (25)
+  - 98219: {peso: opcional, paso: sale, nota: "Lleva a Costasur. Misión nueva de Forever."}  # Un teniente avergonzado (30)
+  - 1301: {peso: opcional, paso: sale, nota: "Se coge en El Ermitaño Azul. Lleva a Los Humedales y sigue en el Marjal Revolcafango."}  # James Hyal (35)
+  - 5022: {peso: secundaria, nota: "De las Tierras de la Peste del Oeste. Se entrega en el ayuntamiento."}  # Más vale tarde que nunca (52)
+  - 5048: {peso: secundaria, nota: "La historia sigue en las Tierras de la Peste del Oeste."}  # El buen carácter de Emma (52)
+
+- id: ventormenta-llamadas
+  titulo: {es: Llamadas de tierras lejanas, en: Calls from distant lands}
+  resumen:
+    es: >-
+      A Ventormenta llegan peticiones de medio mundo. Argos busca ayuda para su hermano de Costa Oscura; el archimago
+      Malin, para recuperar lo que su maestro dejó en Arathi; Andromath, para abastecer Nethergarde. Los pregoneros
+      reclutan gente contra la Plaga y para los druidas. El enano Brohann Barriliga nunca halló el Templo de Atal'Hakkar: está
+      hundido bajo las aguas y rodeado de dragones verdes.
+    en: >-
+      Requests reach Stormwind from half the world. Argos seeks help for his brother in Darkshore, Archmage Malin for
+      the belongings his master left in Arathi, and Andromath for the supplies Nethergarde needs. Criers recruit
+      fighters against the Scourge and helpers for the druids. The dwarf Brohann Caskbelly never found the Temple of
+      Atal'Hakkar: it lies sunk beneath the water, with green dragons all around.
+  orden: {por: nivel, nota: "Casi todas son la entrada a otra zona: conviene hacerlas al ir hacia ella."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1097: {peso: opcional, nota: "Se coge en Villa del Lago, en las Montañas Crestagrana."}  # La tarea de Elmore (15)
+  - 353: {peso: opcional, paso: sale, nota: "Lleva a Loch Modan."}  # Una entrega a Pico Tormenta (15)
+  - 3765: {peso: opcional, paso: sale, nota: "Lleva a Auberdine, en Costa Oscura, y a la historia de Cavernas de Brazanegra."}  # Lejana corrupción (24)
+  - 690: {peso: opcional, paso: sale, nota: "Lleva a las Tierras Altas de Arathi."}  # Una petición de Malin (32)
+  - 1448: {peso: secundaria, nota: "Se hace en el Pantano de las Penas."}  # En búsqueda del templo (43)
+  - 1449: {peso: opcional, paso: sale, nota: "Lleva a las Tierras del Interior, donde sigue la historia."}  # A las Tierras del Interior (43)
+  - 1477: {peso: opcional, paso: sale, nota: "Lleva a Villa Oscura y, desde allí, a Las Tierras Devastadas."}  # Suministros de vital importancia (45)
+  - 3789: {peso: opcional, paso: sale, nota: "Lleva a Darnassus. En Forjaz y Darnassus hay otras iguales: se hace una."}  # Ayuda al archidruida Corzocelada (50)
+  - 3787: {peso: opcional, paso: sale, nota: "Lleva a Feralas. Aparece tras empezar la investigación de Darnassus."}  # La petición de Jonguja (50)
+  - 5066: {peso: opcional, paso: sale, nota: "Lleva a las Tierras de la Peste del Oeste. En Forjaz y Darnassus hay otras iguales: se hace una."}  # Un llamamiento a las armas: las Tierras de la Peste (50)
+  - 1015: {peso: opcional, paso: sale, nota: "Lleva a Darnassus. En Forjaz y Darnassus hay otras iguales: se hace una."}  # La nueva frontera (55)
+
+- id: ventormenta-shaw
+  titulo: {es: El despacho de Mathias Shaw, en: Mathias Shaw's office}
+  resumen:
+    es: >-
+      A Shaw le llega la noticia de que el rey ha muerto, y pide silencio. Recibe también la cabeza de
+      Rend Puño Negro, Jefe de Guerra de la Horda Oscura, y la ciudad lo celebra. Varios agentes suyos
+      han muerto investigando a Nathanos Marris, un héroe humano desaparecido. Flint Sombramás descubre
+      que Nathanos es Clamorinfecto, campeón de los Renegados. Bolvar recibe la noticia abatido.
+    en: >-
+      Shaw receives word that the king is dead and asks for silence. He is also brought the head of Rend
+      Blackhand, Warchief of the Dark Horde, and the city celebrates. Several of his agents have died
+      looking into Nathanos Marris, a human hero who disappeared. Flint Shadowmore learns that Nathanos
+      is the Blightcaller, champion of the Forsaken. Bolvar is crushed by the news.
+  orden: {por: historia, nota: "Todo pasa por el jefe del IV:7. Primero la noticia, por nivel; la investigación más larga cierra el capítulo."}
+  confianza: alta
+  fuentes: [narracion, "forever:95263", "forever:95264", "forever:84377", "forever:97883"]
+  misiones:
+  - 95264: {peso: principal, paso: entra, nota: "Viene del Marjal Revolcafango, tras la Prisión de Alcaz. Misión nueva de Forever."}  # Shaw tiene que saberlo (53)
+  - 84377: {peso: secundaria, nota: "Empieza con un objeto que se consigue en la Cumbre de Roca Negra. Misión nueva de Forever."}  # El fin de la Horda Oscura (60)
+  - 97883: {peso: secundaria, nota: "Misión nueva de Forever."}  # El fin de la Horda Oscura (60)
+  - 6182: principal  # El primero y el último (60)
+  - 6183: principal  # Honrar a los muertos (60)
+  - 6184: {peso: opcional, nota: "Lleva al Campamento del Orvallo, en las Tierras de la Peste del Oeste."}  # Flint Sombramás (60)
+  - 6185: {peso: opcional, nota: "De las Tierras de la Peste del Este."}  # Las pestes del este (60)
+  - 6186: {peso: principal, nota: "La historia termina en las Tierras de la Peste del Este."}  # El regreso de Clamorinfecto (60)
+
+- id: ventormenta-farsa
+  titulo: {es: La gran farsa, en: The great masquerade}
+  resumen:
+    es: >-
+      Reginald Windsor escapa de una cárcel de los Hierro Negro y va a Ventormenta para acusar a Lady
+      Katrana Prestor. Es Onyxia, hija de Alamuerte, y domina con un medallón la mente de Bolvar
+      Fordragon. Windsor la desenmascara y muere, pero el hechizo se rompe. Bolvar entrega un trozo del
+      medallón: restaurado, permitirá llegar a la guarida de la dragona. Haleh reconoce enseguida a su
+      dueña.
+    en: >-
+      Reginald Windsor escapes from a Dark Iron prison and comes to Stormwind to accuse Lady Katrana Prestor. She is
+      Onyxia, daughter of Deathwing, and rules Bolvar Fordragon's mind through a medallion. Windsor exposes her
+      and dies, but the spell is broken. Bolvar hands over a fragment of the medallion: whoever restores it can
+      reach the dragon's lair. Haleh knows at once whose it was.
+  orden: {por: cadena, nota: "Cierra la ciudad: es su cadena de mayor alcance."}
+  confianza: alta
+  fuentes: [narracion, "forever:99435"]
+  misiones:
+  - 6402: {peso: principal, paso: entra, nota: "Viene de Las Estepas Ardientes y de las Profundidades de Roca Negra."}  # Tienes un cita en Ventormenta (60)
+  - 6403: principal  # La gran farsa (60)
+  - 99435: {peso: principal, nota: "La misma que la anterior, para quien llega con la escena empezada: se hace una. Misión nueva de Forever."}  # La gran farsa (60)
+  - 6501: {peso: principal, paso: sale, nota: "Se entrega en Cuna del Invierno y sigue en la Cumbre de Roca Negra."}  # El Ojo del dragón (60)
+
+# No cuentan en el progreso de la zona.
+apartados:
+- id: ventormenta-telas
+  titulo: {es: Donativos de tela, en: Cloth donations}
+  misiones:
+  - 7791: relleno  # Un donativo de lana (60)
+  - 7793: relleno  # Un donativo de seda (60)
+  - 7794: relleno  # Un donativo de paño mágico (60)
+  - 7795: relleno  # Un donativo de paño rúnico (60)
+  - 7796: repetible  # Un donativo extra de paño rúnico (60)
+- id: ventormenta-trofeos
+  titulo: {es: Trofeos de banda, en: Raid trophies}
+  misiones:
+  - 7495: {peso: opcional, nota: "De la Guarida de Onyxia, en el Marjal Revolcafango."}  # Victoria para la Alianza (60)
+  - 7496: opcional  # Celebrar los buenos momentos (60)
+  - 7497: {peso: relleno, nota: "Peletería."}  # El viaje acaba de empezar (60)
+  - 7781: {peso: opcional, nota: "De la Guarida Alanegra."}  # Señor de Roca Negra (60)
+  - 7782: opcional  # Señor de Roca Negra (60)
+
+de_otra_zona:
+- 1302: "Los Humedales. Sigue a «James Hyal»."
+- 168: "Las Minas de la Muerte. Se coge en Ventormenta; su capítulo está en la ruta de los Páramos de Poniente."
+- 167: "Las Minas de la Muerte. Se coge en Ventormenta, igual que la anterior."
+- 2040: "Las Minas de la Muerte. Se coge en Ventormenta, igual que las anteriores."
+- 92489: "Ciudad de Dalaran. Se coge en Ventormenta; su capítulo está en la ruta de las Montañas de Alterac."
+- 95194: "Marjal Revolcafango. Se coge en Ventormenta y lleva a la Prisión de Alcaz."
+- 6187: "Tierras de la Peste del Este. Termina la historia de Nathanos Marris."
+
+excluidas: []
+dudas: []
+
+nota_progreso: "No cuentan las de relleno, las repetibles, los donativos de tela ni los trofeos de banda."
+comprobado:
+- "He leído la narración de todas las que cuentan: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), en inglés, y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever. La última de «El diplomático desaparecido» (1267), los donativos y los vales de la biblioteca solo tienen un texto corto."
+- "El nivel de las Mazmorras es el que recomiendan las guías de Warcraft Tavern y Method; las misiones se cogen desde el 22, y la del motín, desde el 16. Según Questie, los trofeos de banda son de fases posteriores al lanzamiento."
+- "Cuando el juego deja algo sin aclarar (el final de 336 o la noticia de 95264), los resúmenes no afirman más de lo que dicen los textos."

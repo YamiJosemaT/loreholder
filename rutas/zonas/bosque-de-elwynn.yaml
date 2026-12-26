@@ -1,0 +1,236 @@
+# Ruta de lore: Bosque de Elwynn (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: bosque-de-elwynn
+zona: 12
+faccion: alianza
+sin_jugar: true
+titulo: {es: Bosque de Elwynn, en: Elwynn Forest}
+
+capitulos:
+
+- id: elwynn-villanorte
+  titulo: {es: Voluntarios para Villanorte, en: Volunteers for Northshire}
+  resumen:
+    es: >-
+      Con buena parte del ejército lejos, la Abadía de Villanorte depende de voluntarios. El alguacil McBride los
+      envía contra los kóbolds, que han invadido el bosque y la Mina del Eco. Una banda recién llegada, la
+      Hermandad Defias, ocupa los viñedos: Milly Osworth salva su cosecha y el bandido Garrick Piesuaves
+      muere. En la mina todavía quedan kóbolds, pero McBride ya necesita gente en Villadorada.
+    en: >-
+      With much of the army far away, Northshire Abbey relies on volunteers. Marshal McBride sends them
+      against the kobolds that have overrun the woods and Echo Ridge Mine. A new gang, the Defias
+      Brotherhood, has moved into the vineyards: Milly Osworth's harvest is saved and the cutthroat Garrick
+      Padfoot is killed. Kobolds remain in the mine, but McBride now needs people in Goldshire.
+  orden: {por: historia, nota: "Primero los kóbolds y luego los bandidos, a los que se llega tras presentarse; el viaje a Villadorada cierra el valle."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 783: principal  # Una amenaza del interior (1)
+  - 7: principal  # La limpieza del campamento kóbold (2)
+  - 5261: opcional  # Eagan Desollapieles (2)
+  - 33: opcional  # Los lobos cruzan la frontera (2)
+  - 5805: {peso: relleno, nota: "Solo humanos. Regalo de la edición de coleccionista."}  # ¡Bienvenido! (1)
+  - 15: principal  # Investigar la Mina del Eco (3)
+  - 21: principal  # Escarmuza en la Mina del eco (5)
+  - 18: principal  # Hermandad de ladrones (4)
+  - 3903: secundaria  # Milly Osworth (4)
+  - 3904: secundaria  # La cosecha de Milly (4)
+  - 3905: secundaria  # Informe de la vendimia (4)
+  - 6: principal  # La recompensa por Garrick Piesuaves (5)
+  - 54: principal  # Informa en Villadorada (5)
+  - 2158: opcional  # Descanso y relajación (5)
+
+- id: elwynn-libros
+  titulo: {es: Los libros del hermano Paxton, en: "Brother Paxton's books"}
+  resumen:
+    es: >-
+      Un libro mordido destapa el saqueo de la biblioteca de Villanorte. El hermano Paxton cree que los
+      kóbolds se comen los libros, pero se los llevan a un tal Narf. Otro ladrón huye con un saco lleno, y
+      su rastro lleva a la Mina Abisal y a la Cantera de Jaspe. Con lo robado, un aprendiz kóbold invoca un
+      elemental. Paxton recupera los últimos tomos.
+    en: >-
+      A chewed book reveals that the Northshire library is being looted. Brother Paxton thinks the kobolds
+      are eating his books, but they carry them into the mine, to one called Narf. Another thief escapes
+      with a sackful, and the tracks lead to the Fargodeep and Jasperlode mines. Using the stolen books, a
+      kobold apprentice has summoned an elemental. The last volumes return to the abbey.
+  orden: {por: cadena, nota: "La cadena entera es nueva de Forever. Las dos últimas se hacen en minas que también visita el capítulo siguiente."}
+  confianza: alta
+  fuentes: ["forever:91741", "forever:92124", "forever:91743", "forever:91745", "forever:91752", "forever:91758", "forever:91772", "forever:91775", "forever:91777"]
+  misiones:
+  - 91741: {peso: secundaria, nota: "Misión nueva de Forever, como el resto del capítulo. El libro lo sueltan los kóbolds de Villanorte."}  # El libro mordisqueado (2)
+  - 92124: secundaria  # Inventario de libros (2)
+  - 91743: secundaria  # Roedores traviesos (2)
+  - 91745: secundaria  # Asesores de minería (3)
+  - 91752: secundaria  # La situación en su conjunto (3)
+  - 91758: secundaria  # ¡Sigue a ese kóbold! (4)
+  - 91772: secundaria  # ¡Shhh! Aquí se cazan kóbolds (4)
+  - 91775: {peso: secundaria, nota: "Dentro de la Mina Abisal."}  # Devolución de libros (6)
+  - 91777: {peso: secundaria, nota: "Dentro de la Cantera de Jaspe."}  # Rarezas del bibliófilo (7)
+
+- id: elwynn-minas
+  titulo: {es: Demasiados frentes, en: Too many fronts}
+  resumen:
+    es: >-
+      En Villadorada, al alguacil Dughan se le acumulan los problemas. La Mina Abisal y la Cantera de Jaspe
+      están llenas de kóbolds, y solo puede reforzar las patrullas. El Cuartel de Arroyoeste pide soldados
+      que no hay contra los gnolls Zarparrío, así que se recompensa a quien los mate. Hogger, un gnoll
+      enorme al que nadie lograba capturar, muere en los bosques del suroeste.
+    en: >-
+      In Goldshire, Marshal Dughan's troubles are piling up. The Fargodeep and Jasperlode mines are full of
+      kobolds, and all he can do is step up patrols. Westbrook Garrison asks for soldiers he does not have
+      to stop the Riverpaw gnolls, so a bounty is offered for them. Hogger, a huge gnoll nobody had managed
+      to capture, finally dies in the southwestern woods.
+  orden: {por: historia, nota: "Las dos minas llevan al cuartel y a los gnolls. Los encargos de velas y polvo de oro van con las minas, donde se consiguen."}
+  confianza: alta
+  fuentes: [narracion, "forever:91732"]
+  misiones:
+  - 62: principal  # La Mina Abisal (7)
+  - 60: opcional  # Las velas de los kobolds (7)
+  - 61: {peso: opcional, nota: "Se entrega en Ventormenta."}  # Un envío para Ventormenta (7)
+  - 47: opcional  # Intercambio de polvo de oro (7)
+  - 76: principal  # La Cantera de Jaspe (10)
+  - 91732: {peso: opcional, nota: "Misión nueva de Forever. En la Cantera de Jaspe."}  # Acero del bueno (7)
+  - 239: principal  # El Cuartel Arroyoeste necesita ayuda (10)
+  - 11: principal  # Recompensas por los gnolls Zarparrío (10)
+  - 176: principal  # SE BUSCA: Hogger (11)
+
+- id: elwynn-granjas
+  titulo: {es: Pedregosa contra Maclure, en: Stonefields and Maclures}
+  resumen:
+    es: >-
+      Las familias Pedregosa y Maclure están enemistadas. Billy Maclure solo dice dónde está el collar de la
+      tía Bernice a cambio de un pastel: lo tiene un kóbold. Maybell Maclure y Tommy Joe Pedregosa se
+      quieren a escondidas; a petición de la abuela, William Mortero prepara un licor de invisibilidad para
+      que ella pueda ir a verlo. Muere la cerda Princesa, terror de los huertos.
+    en: >-
+      The Stonefield and Maclure families are at odds. Billy Maclure will only say where Auntie Bernice's
+      necklace is in exchange for a pie: a kobold has it. Maybell Maclure and Tommy Joe Stonefield love each
+      other in secret; at his grandmother's request, William Pestle brews an invisibility liquor so that
+      Maybell can slip away to him. Princess, a sow that raided the crops, is killed.
+  orden: {por: historia, nota: "Tres historias de vecinos: el collar, los enamorados y la cerda. Son la vida del bosque antes de lo más grave."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 85: secundaria  # El collar perdido (6)
+  - 86: secundaria  # Un pastel para Billy (6)
+  - 84: secundaria  # Vuelve con Billy (6)
+  - 87: {peso: secundaria, nota: "En la Mina Abisal."}  # Dientes de oro (8)
+  - 106: secundaria  # Jóvenes enamorados (6)
+  - 111: secundaria  # Habla con la abuelita (6)
+  - 107: secundaria  # Una nota para William (6)
+  - 112: secundaria  # La recolección de Kelp (7)
+  - 114: secundaria  # La fuga (7)
+  - 88: opcional  # ¡Princesa debe morir! (9)
+
+- id: elwynn-azora
+  titulo: {es: La torre y el aserradero, en: The tower and the logging camp}
+  resumen:
+    es: >-
+      En el Aserradero de la Vega del Este, lobos y osos espantan a los leñadores, y nadie sabe qué los
+      vuelve tan atrevidos. En la Torre de Azora, los instrumentos de Hamish Bergwort fallan porque alguien
+      hace magia cerca: primero, los kóbolds; después, los hechiceros Defias. Los gnolls robaron a Blixie
+      Fitzwink un encargo para el maestro Theocritus, que se recupera en sus campamentos.
+    en: >-
+      At the Eastvale Logging Camp, wolves and bears drive off the woodcutters, and nobody knows what has
+      made them so bold. In the Tower of Azora, Hamish Bergwort's instruments fail because someone is
+      working magic nearby: first the kobolds, then the Defias spellcasters. Gnolls robbed Blixie Fitzwink
+      of supplies meant for Master Theocritus, which are recovered from their camps.
+  orden: {por: nivel, nota: "Son encargos independientes de la gente del este del bosque."}
+  confianza: alta
+  fuentes: [narracion, "forever:91723", "forever:91724", "forever:91725", "forever:91733", "forever:91746"]
+  misiones:
+  - 91723: {peso: opcional, nota: "Misión nueva de Forever. En la Cantera de Jaspe."}  # Instrumental delicado (8)
+  - 91724: {peso: opcional, nota: "Misión nueva de Forever."}  # Instrumental delicado (10)
+  - 91725: {peso: opcional, nota: "Misión nueva de Forever."}  # Suministros de encantamiento robados (10)
+  - 5545: opcional  # El cumplimiento del plazo (9)
+  - 52: opcional  # Proteger la frontera (10)
+  - 91733: {peso: opcional, nota: "Misión nueva de Forever."}  # Aguas abajo (10)
+  - 91746: {peso: opcional, nota: "Misión nueva de Forever. La cabeza la suelta un animal con nombre propio."}  # La cabeza de Zarpaolmo (12)
+  - 16: repetible  # Dale de beber a Gerard (1)
+  - 91736: {peso: repetible, nota: "Nueva de Forever. Un alambique: da la bebida que pide la siguiente."}  # Alambique de sidra de manzana (1)
+  - 91738: {peso: relleno, nota: "Misión nueva de Forever. Pide una bebida del alambique anterior."}  # Ambrosía amanzanada (10)
+  - 95771: {peso: clase, nota: "Paladines. Misión nueva de Forever."}  # A Taste of Darkness (10)
+
+- id: elwynn-murlocs
+  titulo: {es: Huellas junto al agua, en: Tracks by the water}
+  resumen:
+    es: >-
+      Los múrlocs vacían el Lago de Cristal, y Remy «Dos Veces» prepara un cebo venenoso para el pescador Jason
+      Mathers. Remy avisa también del este, pero Dughan no actúa sin un informe militar. Dos guardias habían
+      ido río arriba, Malakai y Rolf; aparecen muertos, y sus medallones convencen al
+      alguacil, que ya teme combates en Villadorada. Se ofrece entonces una recompensa por los múrlocs.
+    en: >-
+      Murlocs are emptying Crystal Lake, and Remy "Two Times" mixes poisoned bait for the fisherman Jason
+      Mathers. Remy also warns of trouble in the east, but Dughan will not act without a military report.
+      Two guards had gone upriver, Malakai and Rolf; they are found dead, and their medallions convince the
+      marshal, who now fears fighting in Goldshire. A bounty is placed on the murlocs.
+  orden: {por: historia, nota: "Empieza con las molestias de los pescadores, que presentan a Remy, y sigue con su aviso a Dughan."}
+  confianza: alta
+  fuentes: [narracion, "forever:99127", "forever:99128", "forever:99129", "forever:99130", "forever:99131", "forever:99143", "forever:91740"]
+  misiones:
+  - 99127: {peso: secundaria, nota: "Misión nueva de Forever, como las cuatro siguientes."}  # Desastre pesquero (7)
+  - 99128: secundaria  # Amenaza babosa (7)
+  - 99129: secundaria  # Múrloc por liebre (7)
+  - 99130: secundaria  # Una oferta tentadora (7)
+  - 99131: secundaria  # El cebo del éxito (7)
+  - 99143: {peso: opcional, nota: "Misión nueva de Forever."}  # Botellas y baratijas (7)
+  - 40: principal  # Un peligro con olor a pescado (10)
+  - 35: principal  # Más preocupaciones (10)
+  - 37: principal  # Encuentra a los guardias perdidos (10)
+  - 45: principal  # Descubre el destino de Rolf (10)
+  - 71: principal  # Informa a Thomas (10)
+  - 39: principal  # Entrega el informe de Thomas (10)
+  - 59: opcional  # Armadura de tela y cuero (10)
+  - 46: secundaria  # Recompensas por los murlocs (10)
+  - 91740: {peso: opcional, nota: "Misión nueva de Forever. La cabeza la suelta un múrloc con nombre propio."}  # Cabeza de Croador (11)
+
+- id: elwynn-coleccionista
+  titulo: {es: El oro de las minas, en: Gold from the mines}
+  resumen:
+    es: >-
+      Una nota encontrada por azar habla del Coleccionista, que recibe oro de las minas de Elwynn, donde el
+      reino lleva meses sin trabajar. Dughan ordena buscarlo en el campo de calabazas de los Brackwell, y
+      allí muere. Llevaba un anillo del antiguo gremio de albañiles de Ventormenta. El alguacil no entiende
+      qué hacía con él un ladrón ni para qué quieren los Defias el oro.
+    en: >-
+      A note found by chance mentions the Collector, who receives gold from the Elwynn mines, though the
+      kingdom has not worked them for months. Dughan orders a search of the Brackwell Pumpkin Patch, and the
+      man dies there. He wore a ring of Stormwind's old Stonemason's Guild. The marshal cannot see why a
+      thief would have it, or what the Defias want with the gold.
+  orden: {por: historia, nota: "Cierra la zona: es el misterio que continúa en los Páramos de Poniente."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 83: opcional  # Pañuelos de lino rojo (9)
+  - 123: {peso: principal, nota: "La empieza una nota que sueltan algunos enemigos del bosque."}  # El Coleccionista (10)
+  - 147: principal  # La persecución (10)
+  - 109: {peso: principal, paso: sale, nota: "Se coge y se entrega ya en los Páramos de Poniente, y abre las misiones de las milicias."}  # Habla con Gryan Mantorrecio (10)
+
+# No cuentan en el progreso de la zona.
+apartados:
+- id: profesiones
+  titulo: {es: Profesiones, en: Professions}
+  misiones:
+  - 91753: {peso: opcional, nota: "Encantamiento. Misión nueva de Forever."}  # Una lección de encantamiento (7)
+  - 91751: {peso: opcional, nota: "Desuello. Misión nueva de Forever."}  # Pelambres de lobo toscas (8)
+- id: monturas
+  titulo: {es: Monturas, en: Mounts}
+  misiones:
+  - 97170: {peso: relleno, nota: "Solo humanos."}  # Lecciones de monta (40)
+  - 97045: {peso: relleno, nota: "Solo humanos."}  # Tu primer caballo (40)
+  - 99206: {peso: relleno, nota: "Solo humanos."}  # Veloz como el viento (60)
+  - 99213: {peso: relleno, nota: "Solo humanos. Sirve una de las tres con este texto."}  # Una montura épica (60)
+  - 99366: {peso: relleno, nota: "Solo humanos. La misma, con otro vendedor."}  # An Epic Ride (60)
+  - 99367: {peso: relleno, nota: "Solo humanos. La misma, con otro vendedor."}  # An Epic Ride (60)
+  - 7677: repetible  # Intercambio de semental blanco (1)
+  - 7678: repetible  # Intercambio de palomino (1)
+
+excluidas: []
+
+dudas: []
+
+nota_progreso: "No cuentan las de relleno, las repetibles, las de clase, las de profesión ni las de monturas."
+comprobado:
+- "He leído en inglés la narración de todas las que cuentan: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "De la de paladín (95771) solo hay texto de entrega, y de la de aprender a montar deprisa (99206) no hay ninguno. No afectan a los resúmenes."

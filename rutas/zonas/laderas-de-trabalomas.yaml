@@ -1,0 +1,122 @@
+# Ruta de lore: Laderas de Trabalomas y Monasterio Escarlata (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: laderas-de-trabalomas
+zona: 267
+faccion: alianza
+sin_jugar: true
+titulo: {es: Laderas de Trabalomas, en: Hillsbrad Foothills}
+
+capitulos:
+
+- id: trabalomas-guarnicion
+  titulo: {es: La guarnición de Costasur, en: The Southshore garrison}
+  resumen:
+    es: >-
+      Costasur necesita soldados y el consejo de Trabalomas no responde a sus cartas, así que el capitán McManus
+      hace que alguien lleve otra en mano. El teniente Farren Orinelle, destinado allí a disgusto, prefiere la
+      taberna a los múrlocs y las nagas de la playa. Otros pelean por él, y con esos méritos pide volver a
+      Ventormenta. El mayor Samuelson solo promete tenerlo en cuenta.
+    en: >-
+      Southshore needs soldiers and the Hillsbrad council will not answer its letters, so Captain McManus has
+      one delivered by hand. Lieutenant Farren Orinelle, posted there against his wishes, prefers the tavern to
+      the murlocs and naga on the beach. Others do his fighting, and he uses the results to ask for a transfer
+      back to Stormwind. Major Samuelson promises only to bear it in mind.
+  orden: {por: historia, nota: "Primero lo que le falta al pueblo y luego la cadena de Farren, que es la presentación de Costasur."}
+  confianza: alta
+  fuentes: [narracion, "forever:98059", "forever:98219"]
+  misiones:
+  - 98059: {peso: secundaria, nota: "Misión nueva de Forever."}  # El tesoro de Trabalomas (27)
+  - 98219: {peso: opcional, paso: entra, nota: "Trae desde la Catedral de Ventormenta. Misión nueva de Forever."}  # Un teniente avergonzado (30)
+  - 536: secundaria  # Al lo largo de la costa (30)
+  - 559: secundaria  # La prueba de Farren (32)
+  - 560: secundaria  # La prueba de Farren (32)
+  - 561: secundaria  # La prueba de Farren (32)
+  - 562: secundaria  # Cambio de destino (32)
+  - 563: {peso: secundaria, nota: "Se entrega en Ventormenta."}  # Nueva asignación (32)
+
+- id: trabalomas-vecinos
+  titulo: {es: La vida en Costasur, en: Life in Southshore}
+  resumen:
+    es: >-
+      Costasur intenta seguir como antes. El cervecero Bilger cambia vino de la familia Bajograjo por el
+      lúpulo de los enanos de Dun Garok. El chef Jessen ya no se atreve a buscar tortugas más allá de Dalaran, y
+      Darren Malavista pierde sus caballos por los no-muertos, la Hermandad y los pumas de Alterac.
+      Bartolo, sastre muy seguro de sí mismo, cose piel de yeti.
+    en: >-
+      Southshore tries to live as it used to. Brewmeister Bilger trades wine from the Fallrook family for the
+      hops of the dwarves at Dun Garok. Chef Jessen no longer dares to hunt turtles beyond Dalaran, and Darren
+      Malvew loses horses to the undead, the Syndicate and the mountain lions of Alterac. Bartolo, a tailor
+      with no doubts about his own talent, works in yeti fur.
+  orden: {por: nivel, nota: "Son historias sueltas de los vecinos, sin relación entre ellas."}
+  confianza: alta
+  fuentes: [narracion, "forever:98071", "forever:99326"]
+  misiones:
+  - 98071: {peso: opcional, nota: "Misión nueva de Forever."}  # El oficio de cervecero (27)
+  - 647: {peso: opcional, paso: entra, nota: "Trae desde Los Humedales. Tiene límite de tiempo."}  # Licor de Luna de Mackreel (30)
+  - 555: opcional  # Sopa de tortuga reconfortante (31)
+  - 564: {peso: opcional, nota: "Se hace en las Montañas de Alterac."}  # Una amenaza costosa (34)
+  - 565: {peso: opcional, nota: "Pide una capa que hacen los peleteros."}  # Capa de piel de yeti de Bartolo (34)
+  - 99326: {peso: relleno, nota: "Humanos. La primera montura. Misión nueva de Forever."}  # Your First Horse (40)
+
+- id: trabalomas-peste
+  titulo: {es: El grupo de Phin Odelic, en: Phin Odelic's company}
+  resumen:
+    es: >-
+      Un perro crece hasta volverse enorme y ataca a todos: Phin Odelic sospecha de los no-muertos. Quae y
+      Kinelory, de su grupo, vigilan en Arathi la Granja Go'shek, donde el boticario Jorell hace experimentos para
+      los Renegados. Una mensajera cae con sus papeles y Kinelory roba el resto. Su grupo sigue a salvo y Phin
+      tiene pruebas, aunque todavía no sabe qué se prepara.
+    en: >-
+      A dog swells to a monstrous size and attacks everyone near it, and Phin Odelic suspects the undead. In
+      Arathi, Quae and Kinelory, of his company, are watching Go'Shek Farm, where Apothecary Jorell runs experiments
+      for the Forsaken. A courier is stopped with her papers and Kinelory steals the rest. They are
+      safe and Phin has evidence, though not yet an answer.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 659: {peso: principal, nota: "Lleva a las Tierras Altas de Arathi, donde se hace casi toda la cadena."}  # Sospechas de una nueva Peste (33)
+  - 658: principal  # Sospechas de una nueva Peste (36)
+  - 657: principal  # Sospechas de una nueva Peste (36)
+  - 660: principal  # Sospechas de una nueva Peste (37)
+  - 661: principal  # Sospechas de una nueva Peste (37)
+
+- id: trabalomas-monasterio
+  tipo: mazmorra
+  mazmorra: 796
+  nivel: [33, 46]
+  titulo: {es: Monasterio Escarlata, en: Scarlet Monastery}
+  resumen:
+    es: >-
+      El monasterio formaba paladines hasta que cayó en manos de la Cruzada Escarlata. Raleigh el Devoto sirvió en
+      ella y vio cómo torturaba a inocentes, convencida de que todos llevaban la peste. A petición suya mueren
+      Melenablanca, Mograine, Herod y Loksey. De la biblioteca salen un libro sobre los titanes, para Forjaz, y
+      otro sobre las runas enanas, que Doan nunca devolvió a Dalaran.
+    en: >-
+      The monastery trained paladins until it fell to the Scarlet Crusade. Raleigh the Devout served that cause
+      and saw it torture innocent people, convinced that everyone carried the plague. At his request,
+      Whitemane, Mograine, Herod and Loksey are killed. Two books leave the library: one on the titans, for
+      Ironforge, and another on dwarven runes that Doan never returned to Dalaran.
+  orden: {por: historia, nota: "Primero los dos encargos de la biblioteca; después, la historia de Raleigh, que es el desenlace."}
+  confianza: alta
+  fuentes: [narracion, "forever:96800", "web:bindonforever.com/dungeons/scarlet-monastery (nivel)"]
+  misiones:
+  - 1050: {peso: secundaria, nota: "Biblioteca. Se coge en Forjaz."}  # Mitología de los Titanes (38)
+  - 96800: {peso: secundaria, nota: "Biblioteca. Misión nueva de Forever."}  # Fuera de plazo (38)
+  - 1052: {peso: secundaria, paso: entra, nota: "Trae desde Desolace, en Punta de Nijel, y abre la siguiente."}  # El sendero Escarlata (40)
+  - 1053: {peso: principal, nota: "Se coge en Costasur. Hay que pasar por la armería, la biblioteca y la catedral."}  # En el nombre de la Luz (40)
+
+de_otra_zona:
+- 261: "Desolace. Es el paso anterior a 1052 y se hace allí entero."
+- 538: "Ventormenta. Lleva a Costasur a buscar libros en las Ruinas de Alterac; sigue en 540 y 542."
+- 95786: "Vega de Tuercespina. Lleva a ver al maestro cultural Dibbs, en Costasur."
+
+excluidas: []
+
+dudas: []
+
+nota_progreso: "No cuentan la de relleno ni los enlaces a otras zonas."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "El propio juego deja sin cerrar dos historias (acaban en 563 y 661), así que los resúmenes tampoco las cierran."

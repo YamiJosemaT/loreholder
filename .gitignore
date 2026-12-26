@@ -15,6 +15,9 @@ Publicar en CurseForge.html
 # Copia de la última generación, para comparar (la rehace herramientas/rutas.py)
 rutas/ultima_vez.json
 
+# Biblioteca de textos de las misiones: son de Blizzard y no se publican
+textos/
+
 # Python
 __pycache__/
 .venv/

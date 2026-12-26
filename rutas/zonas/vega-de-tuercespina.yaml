@@ -1,0 +1,413 @@
+# Ruta de lore: Vega de Tuercespina, La Ciudad Sumergida y Zul'Gurub (Alianza).
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona: títulos, notas y dudas no pueden destripar nada.
+
+id: vega-de-tuercespina
+zona: 33
+faccion: alianza
+sin_jugar: true
+titulo: {es: Vega de Tuercespina, en: Stranglethorn Vale}
+
+capitulos:
+
+- id: tuercespina-rebeldes
+  titulo: {es: El Asentamiento Rebelde, en: The Rebel Camp}
+  resumen:
+    es: >-
+      Unos soldados se han rebelado contra su antiguo jefe, el coronel Kurzen, que los supera diez a uno.
+      Thorsen fingía volver con él para espiarlo y casi lo matan: alguien lo había delatado. En la caja fuerte
+      del oficial Bookie Herod aparece una nota firmada con una M, y el turno de patrullas señala a Merle, un
+      soldado en quien el teniente Doren confiaba.
+    en: >-
+      A band of soldiers has rebelled against its old commander, Colonel Kurzen, who outnumbers them ten to
+      one. Private Thorsen pretended to rejoin him as a spy and was nearly killed: someone had given him away.
+      A note signed with an M turns up in supply officer Bookie Herod's strongbox, and the patrol roster points
+      to Merle, a soldier Lieutenant Doren had trusted.
+  orden: {por: historia, nota: "Presenta el campamento y su guerra; después, la búsqueda del espía. La olla del cocinero, que obliga a viajar, va al final."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 198: {peso: opcional, nota: "Se coge en Bahía del Botín."}  # Suministros para el soldado Thorsen (32)
+  - 203: principal  # La segunda rebelión (33)
+  - 204: principal  # Mala medicina (34)
+  - 215: {peso: principal, nota: "Thorsen patrulla al sur del campamento."}  # Los secretos de la jungla (33)
+  - 200: principal  # Bookie Herod (35)
+  - 328: principal  # La llave oculta (37)
+  - 329: principal  # ¡Espía descubierto! (37)
+  - 330: principal  # Horarios de patrulla (37)
+  - 331: principal  # Informa a Doren (37)
+  - 210: {peso: opcional, nota: "Se entrega en Bahía del Botín."}  # La cocina de Krazek (37)
+  - 627: {peso: opcional, nota: "El mineral está en las Tierras Altas de Arathi."}  # Un favor a Krazek (37)
+  - 622: opcional  # Vuelve con el cabo Kaleb (37)
+
+- id: tuercespina-nesingwary
+  titulo: {es: La expedición de Nesingwary, en: Nesingwary's expedition}
+  resumen:
+    es: >-
+      Hemet Nesingwary, héroe de guerra enano, ha acampado en la selva por una sola presa. Quien quiera
+      acompañarlo debe probarse antes: Ajeck Rouack enseña a cazar tigres; Erlgadin, panteras, y él mismo,
+      raptores. Caen Sin'Dall, Bhag'thera y Tethis, y por fin el rey Bangalash, el tigre blanco que se le
+      resistía. Barnil recupera a escondidas las páginas de su novela que se llevó el viento.
+    en: >-
+      Hemet Nesingwary, a dwarven war hero, has camped in the jungle for the sake of a single quarry. Anyone who
+      would join him must first prove themselves: Ajeck Rouack teaches tiger hunting, Sir Erlgadin panthers and
+      he himself raptors. Sin'Dall, Bhag'thera and Tethis fall, then King Bangalash, the white tiger that had
+      always beaten him. Barnil, meanwhile, quietly recovers the windblown pages of his novel.
+  orden: {por: nivel, nota: "Las tres cacerías se alternan por nivel y terminan en la que exige haberlas acabado todas."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 93928: {peso: clase, nota: "Sacerdotes, chamanes y magos. Misión nueva de Forever, sin narración."}  # Of Mice and Milk (15)
+  - 583: secundaria  # Bienvenido a la jungla (30)
+  - 185: opcional  # Domina el tigre (31)
+  - 190: opcional  # Domina la pantera (31)
+  - 186: opcional  # Domina el tigre (33)
+  - 191: opcional  # Domina la pantera (33)
+  - 194: opcional  # Domina el raptor (34)
+  - 187: opcional  # Domina el tigre (35)
+  - 195: opcional  # Domina el raptor (36)
+  - 188: secundaria  # Domina el tigre (37)
+  - 192: opcional  # Domina la pantera (38)
+  - 193: secundaria  # Domina la pantera (40)
+  - 196: opcional  # Domina el raptor (41)
+  - 197: secundaria  # Domina el raptor (43)
+  - 208: principal  # Caza mayor (43)
+  - 339: {peso: opcional, nota: "Las páginas las sueltan los enemigos de toda la selva."}  # Capítulo I (40)
+  - 340: opcional  # Capítulo II (40)
+  - 341: opcional  # Capítulo III (40)
+  - 342: opcional  # Capítulo IV (40)
+  - 338: opcional  # Las verdes colinas de Tuercespina (40)
+
+- id: tuercespina-bahia
+  titulo: {es: Negocios en Bahía del Botín, en: Business in Booty Bay}
+  resumen:
+    es: >-
+      En el puerto goblin todo se compra y se vende. Krazek reúne rumores, Drizzlik fabrica botas de lujo con
+      pieles baratas y Kebok vende colmillos de trol como si fueran de tigre. Todos chocan con Ventura y
+      Cía. por los cristales de la selva. Zimmix estrelló un zepelín y acabó preso de los Sangrapellejo; vuelve
+      vivo, aunque Lozgil habría preferido perderlo de vista.
+    en: >-
+      In the goblin port everything is bought and sold. Krazek gathers rumours, Drizzlik makes luxury boots
+      with cheap lining and Kebok passes troll tusks off as tiger fangs. They all clash with the Venture Co.
+      over the jungle's crystals. Zimmix crashed a zeppelin and was caged by the Bloodscalp trolls; he comes
+      back alive, though Lozgil would rather have seen the last of him.
+  orden: {por: nivel, nota: "Es la vida del puerto y sus alrededores. Cada cadena va seguida, y lo de nivel 60, al final."}
+  confianza: alta
+  fuentes: [narracion, "forever:97328", "forever:97329", "forever:97331", "forever:97332", "forever:97420", "forever:97405", "forever:98463", "forever:95384", "forever:95385"]
+  misiones:
+  - 98463: {peso: opcional, paso: entra, nota: "Trae hasta Bahía del Botín. Misión nueva de Forever."}  # En boca de todos (33)
+  - 201: {peso: opcional, nota: "El campamento es el de Nesingwary."}  # Investiga el campamento (32)
+  - 575: opcional  # La oferta y la demanda (31)
+  - 577: opcional  # Hay que ensamblar (36)
+  - 628: opcional  # Borceguí (38)
+  - 189: secundaria  # Orejas de Sangrapellejo (35)
+  - 209: opcional  # Colmillos de Machacacráneos (42)
+  - 97328: {peso: secundaria, nota: "Empieza con unos restos al norte de la selva. Misión nueva de Forever."}  # Cualquier objeto de valor (35)
+  - 97329: {peso: secundaria, nota: "Se coge en las Ruinas de Zul'Kunda. Misión nueva de Forever."}  # ¿Dónde está la llave? (35)
+  - 97331: {peso: secundaria, nota: "Misión nueva de Forever."}  # La gran evasión de Zimmix (35)
+  - 97332: {peso: opcional, nota: "Se entrega en Clarofluvial. Misión nueva de Forever."}  # Tropezar dos veces con la misma piedra (41)
+  - 93443: {peso: relleno, nota: "El cajón se encuentra en la zona y se entrega en Clarofluvial. Misión nueva de Forever."}  # El cajón de transporte perdido (36)
+  - 213: secundaria  # OPA hostil (36)
+  - 605: opcional  # Fragmentos de cristales canto azules (35)
+  - 600: opcional  # La minería de Ventura y Cía. (41)
+  - 97420: {peso: opcional, nota: "Misión nueva de Forever."}  # Reduce, reutiliza, reconcilia (36)
+  - 97405: {peso: opcional, nota: "Misión nueva de Forever."}  # Quejas por ruidos (44)
+  - 95384: {peso: opcional, nota: "Empieza con un pergamino que se encuentra. Misión nueva de Forever."}  # Las notas místicas parciales (40)
+  - 95385: {peso: opcional, nota: "Empieza con un pergamino que se encuentra. Misión nueva de Forever."}  # El pergamino místico roto (43)
+  - 617: opcional  # Tallos de juncos akiris (43)
+  - 623: {peso: opcional, nota: "Se entrega en Theramore."}  # Tallos de juncos akiris (43)
+  - 3721: {peso: opcional, nota: "Exige haber rescatado los tres robots OOX, en Tanaris, Feralas y Tierras del Interior."}  # Tu propio OOX (50)
+  - 7810: {peso: relleno, nota: "Combates de la Arena Gurubashi, entre jugadores."}  # El maestro de la arena (55)
+  - 7838: {peso: repetible, nota: "Combates de la Arena Gurubashi, entre jugadores."}  # El maestro mayor de la arena (55)
+  - 3625: {peso: secundaria, nota: "Parte de la historia de Las Tierras Devastadas. Viene de Azshara."}  # Armas Fel en Azsharita encantada (58)
+  - 3626: {peso: secundaria, nota: "Continúa la historia de Las Tierras Devastadas."}  # El regreso a Las Tierras Devastadas (58)
+  - 83934: {peso: opcional, sin_confirmar: true}  # ¡La pasta primero! (60)
+  - 96075: {peso: repetible, nota: "Objetos de las mazmorras de Roca Negra. Misión nueva de Forever."}  # Se buscan registros legales de Roca Negra (60)
+  - 96076: {peso: repetible, nota: "Objetos de La Masacre. Misión nueva de Forever."}  # In Demand - Ancient Elven Curiosities (60)
+  - 96088: {peso: repetible, nota: "Objetos de tres mazmorras. Misión nueva de Forever."}  # Se buscan reliquias titánicas (60)
+
+- id: tuercespina-kurzen
+  titulo: {es: El misterio de Kurzen, en: Kurzen's mystery}
+  resumen:
+    es: >-
+      Kurzen fue un hombre noble, y el hermano Nimetz quiere saber qué lo cambió. Mientras él estudia
+      leyendas y fetiches trol, los rebeldes entran en la cueva donde se oculta el coronel y lo matan. La causa
+      sigue viva: el ogro mago Mai'Zoth, que domina las mentes con un artefacto. Muere también, y Nimetz se
+      queda el Ojo de la Mente para estudiarlo o destruirlo.
+    en: >-
+      Kurzen was once a noble man, and Brother Nimetz wants to know what changed him. While he studies troll
+      legends and fetishes, the rebels break into the cave where the colonel is hiding and kill him. The cause
+      is still alive: the ogre mage Mai'Zoth, who controls minds with an artifact. He dies too. Nimetz
+      keeps the Mind's Eye, to study or destroy.
+  orden: {por: historia, nota: "Sigue al capítulo del campamento. El ataque al coronel y la investigación de Nimetz avanzan a la vez y se juntan en la última."}
+  confianza: alta
+  fuentes: [narracion, "forever:97047", "forever:97048"]
+  misiones:
+  - 97047: {peso: opcional, nota: "Se coge dentro de la base de Kurzen. Misión nueva de Forever."}  # Cocinero entre rejas (38)
+  - 97048: {peso: opcional, nota: "Se entrega en Bahía del Botín. Misión nueva de Forever."}  # Vuelta al puerto (38)
+  - 574: principal  # Fuerzas especiales (38)
+  - 207: principal  # El misterio de Kurzen (38)
+  - 202: principal  # Coronel Kurzen (40)
+  - 205: principal  # Brujería trol (40)
+  - 206: principal  # Mai'Zoth (46)
+
+- id: tuercespina-sumergida
+  tipo: mazmorra
+  mazmorra: 16550
+  nivel: [35, 42]
+  titulo: {es: La Ciudad Sumergida, en: The Drowned City}
+  resumen:
+    es: >-
+      I'lalai, una ciudad trol perdida, ha emergido frente a la costa. Dibbs, amigo de Nimetz, busca
+      allí la magia que pudo corromper a Kurzen; las tablillas nombran a una loa desconocida, la de las mareas.
+      Naga, muertos vivientes y piratas Videntesal ocupan las ruinas. Krazek hace matar al capitán Alzapavor, su
+      rival, y los magos de Dalaran consiguen un ídolo de sangre.
+    en: >-
+      I'lalai, a lost troll city, has risen off the coast. Dibbs, a friend of Nimetz, looks there for
+      the magic that may have corrupted Kurzen, and its tablets name a loa of the tides unknown to him. Naga, undead and Saltseer
+      pirates fill the ruins. Krazek has his rival Captain Dreadrise killed, and the mages
+      of Dalaran obtain an idol used in blood magic.
+  orden: {por: historia, nota: "Primero el viaje a Costasur que da sentido a la visita; luego los encargos de Krazek y el de Dalaran."}
+  confianza: media
+  fuentes: ["forever:95786", "forever:95787", "forever:95788", "forever:95789", "forever:95791", "forever:97130", "wiki:Drowned City (nivel)", "web:wow.gg (nivel)"]
+  misiones:
+  - 95786: {peso: principal, nota: "Se entrega en Costasur, en las Laderas de Trabalomas. Misión nueva de Forever."}  # Alguien conocido en Costasur (40)
+  - 95787: {peso: principal, nota: "Se coge en Costasur. Misión nueva de Forever."}  # Segunda prueba con el agua (40)
+  - 95788: {peso: principal, nota: "Se coge en Costasur. Misión nueva de Forever."}  # La magia de la Ciudad Sumergida (40)
+  - 95789: {peso: secundaria, nota: "Se coge en Bahía del Botín. Misión nueva de Forever."}  # Videntesal sospechosos (40)
+  - 95791: {peso: secundaria, nota: "Se coge en Bahía del Botín. Misión nueva de Forever."}  # El capitán Videntesal (40)
+  - 97130: {peso: secundaria, nota: "Se coge en Dalaran. Misión nueva de Forever."}  # Antiguos secretos Gurubashi (40)
+
+- id: tuercespina-mareas
+  titulo: {es: La Piedra de las Mareas, en: The Stone of the Tides}
+  resumen:
+    es: >-
+      El barón Revilgaz colecciona reliquias trol y sospecha que el mago goblin Gazban halló la Piedra de las
+      Mareas, que maldice a quien la lleva. El archimago Ansirem sabe cómo quebrar su poder: con una daga que
+      regaló a su hija Catelyn, huida para ser pirata. Los Velasangre se la habían quitado. Recuperada el
+      arma, cae el altar y muere Gazban.
+    en: >-
+      Baron Revilgaz collects troll relics and suspects that the goblin mage Gazban found the Stone of the
+      Tides, which curses its bearer. Archmage Ansirem knows how to break its power: with a dagger he gave his
+      daughter Catelyn, who ran off to be a pirate. The Bloodsail had taken it from her. Once it is recovered,
+      the altar falls and Gazban dies.
+  orden: {por: cadena, nota: "Pasa por Dalaran a mitad de camino."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 616: secundaria  # La isla fantasma (37)
+  - 578: secundaria  # La piedra de las mareas (37)
+  - 601: secundaria  # Elementales de agua (37)
+  - 602: {peso: secundaria, nota: "Se entrega en Dalaran."}  # Análisis mágico (37)
+  - 603: {peso: secundaria, nota: "Se coge en Dalaran."}  # Llave de Ansirem (37)
+  - 610: secundaria  # "El Guapo" Duncan" (39)
+  - 611: secundaria  # La maldición de las mareas (40)
+
+- id: tuercespina-deudas
+  titulo: {es: Deudas y vudú, en: Debts and voodoo}
+  resumen:
+    es: >-
+      MacKinley, «Lobo de Mar», cobra sus deudas de juego como sea. A Phillipe lo asusta con vísceras de
+      gorila. Otros tres morosos vagan hechizados por las ruinas donde vive Zanzil, un trol desterrado que
+      somete voluntades con plantas, y también pagan. En una cueva del sur, el médico
+      brujo Unbagwa atrae a Mokk, cuyo corazón cura la fiebre de Fin Fizqueta.
+    en: >-
+      "Sea Wolf" MacKinley collects his gambling debts by any means. He frightens Phillipe with gorilla
+      giblets. Three other debtors wander bewitched through the ruins where Zanzil lives, an exiled troll who
+      bends minds with a mixture of plants, and even they have to pay. In a southern cave the witch doctor
+      Unbagwa lures out Mokk, whose heart cures Fin Fizracket's fever.
+  orden: {por: historia, nota: "Las deudas llevan a las ruinas de Zanzil; la mezcla y la fiebre, que tratan de lo mismo, van detrás."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 606: secundaria  # Asusta a Trémulo (41)
+  - 607: secundaria  # Vuelve con MacKinley (41)
+  - 609: secundaria  # El vudú debido (44)
+  - 613: secundaria  # El pie roto de Maury (44)
+  - 621: secundaria  # El secreto de Zanzil (44)
+  - 1127: {peso: repetible, nota: "Exige una misión de Las Mil Agujas."}  # Cerveza de tontos (44)
+  - 348: secundaria  # La fiebre de Tuercespina (45)
+  - 349: {peso: repetible, nota: "Es parte de la anterior: sirve para la invocación."}  # La fiebre de Tuercespina (45)
+
+- id: tuercespina-velasangre
+  titulo: {es: Los bucaneros Velasangre, en: The Bloodsail Buccaneers}
+  resumen:
+    es: >-
+      La flota de Cuernomarino protege Bahía del Botín, y sus rivales, los Velasangre, rondan la
+      costa. Un mapa hallado en un bote revela que preparan un ataque. Cuernomarino hace
+      robar sus órdenes y se adelanta: mueren dos de sus capitanes y su jefe, Firallon. De paso, Dizzy
+      el Tuerto recupera el ojo encantado que le habían quitado.
+    en: >-
+      Booty Bay lives under the protection of the Blackwater Raiders, and their rivals, the Bloodsail
+      Buccaneers, are prowling the coast. A map found in a skiff reveals that they are planning an attack.
+      Fleet Master Seahorn has their orders stolen and strikes first: two of their captains and
+      their leader, Firallon, are killed. One-Eyed Dizzy also gets back the enchanted eye they took from him.
+  orden: {por: cadena, nota: "Las del bando de los Velasangre van al final: exigen enemistarse con Bahía del Botín."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 595: principal  # Bucaneros Velasangre (41)
+  - 597: principal  # Bucaneros Velasangre (41)
+  - 599: principal  # Bucaneros Velasangre (41)
+  - 587: opcional  # Tabaco rapé (41)
+  - 576: opcional  # ¡Ojo! (42)
+  - 604: principal  # Bucaneros Velasangre (43)
+  - 608: principal  # Bucaneros Velasangre (45)
+  - 9259: {peso: repetible, nota: "Para recuperar la reputación con Bahía del Botín."}  # Un traidor de Velasangre (60)
+  - 9272: {peso: relleno, nota: "Exige reputación con los Velasangre, que son enemigos de Bahía del Botín."}  # Vístete como tal (55)
+  - 1036: {peso: relleno, nota: "Exige reputación con los Velasangre, que son enemigos de Bahía del Botín."}  # ¡Adelante, pillín! (60)
+  - 4621: {peso: relleno, nota: "Exige reputación con los Velasangre y la hace perder con Bahía del Botín."}  # ¡Adelante, almirante! (60)
+
+- id: tuercespina-naufragos
+  titulo: {es: Lo que trae el mar, en: What the sea brings}
+  resumen:
+    es: >-
+      Tres gigantes marinos hundieron los barcos del capitán Smotts y mataron a sus tripulaciones. Muertos
+      Gorlash, Mok'rash y Negolash, recobra el cofre, la banda y el alfanje. Un mensaje en una botella lleva a
+      una isla donde el gorila Mukla tenía encadenada a la princesa Poobah, que queda libre. Y unos versos
+      conducen, de pantano en pantano, hasta el tesoro sumergido de Cortello.
+    en: >-
+      Three sea giants sank Captain Smotts's ships and slaughtered his crews. With Gorlash, Mok'rash and
+      Negolash dead, he recovers his chest, sash and cutlass. A message in a bottle leads to an island where
+      the gorilla King Mukla kept Princess Poobah in chains, and she is freed. And a set of verses leads from
+      swamp to swamp until it reaches Cortello's treasure, hidden under water.
+  orden: {por: nivel, nota: "Son hallazgos y naufragios de la costa. El enigma empieza en el 43, pero acaba lejos y a nivel 51."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 8551: secundaria  # El cofre del capitán (47)
+  - 8552: {peso: secundaria, nota: "Empieza con un objeto que lleva uno de los gigantes."}  # La banda con monograma (50)
+  - 8553: secundaria  # El aflanje del capitán (50)
+  - 8554: {peso: secundaria, nota: "Hace falta comida que se cocina con carne de las Tierras Inhóspitas."}  # Enfréntate a Negolash (50)
+  - 619: {peso: repetible, nota: "Es parte de la anterior. Sin narración de oferta."}  # La tentación de Negolash (52)
+  - 580: {peso: opcional, nota: "Las botellas están en la costa de Tierras del Interior."}  # El grog de Whiskey Slim (50)
+  - 594: {peso: secundaria, nota: "Empieza con una botella que se encuentra en la costa."}  # Mensaje en una botella (45)
+  - 630: secundaria  # Mensaje en una botella (51)
+  - 624: {peso: opcional, nota: "Empieza con un pergamino que se encuentra. Sigue en el Pantano de las Penas."}  # El enigma de Cortello (43)
+  - 625: {peso: opcional, nota: "Se resuelve en el Marjal Revolcafango."}  # El enigma de Cortello (43)
+  - 626: {peso: opcional, nota: "Se resuelve en Tierras del Interior."}  # El enigma de Cortello (51)
+
+- id: tuercespina-zulgurub
+  tipo: banda
+  mazmorra: 1977
+  nivel: [60, 60]
+  titulo: {es: Zul'Gurub, en: Zul'Gurub}
+  resumen:
+    es: >-
+      Hakkar, el dios de la sangre que hundió el imperio Gurubashi, ha renacido en su antigua capital. Los
+      trols Zandalar, acampados en la isla Yojamba, piden ayuda para frenarlo. Cinco sumos sacerdotes sometidos
+      le entregaban la fuerza de los demás dioses trol; al morir ellos, se debilita. Después cae Hakkar, y
+      Molthor recibe su corazón, que aún arde.
+    en: >-
+      Hakkar, the blood god who ruined the Gurubashi empire, has been reborn in its old capital. The
+      Zandalar trolls, camped on Yojamba Isle, ask outsiders for help in stopping him. Five enthralled high
+      priests were feeding him the strength of the other troll gods, and their deaths weaken him. Then Hakkar
+      falls, and Molthor is handed his heart, which is still burning.
+  orden: {por: historia, nota: "Primero lo que lleva a la isla Yojamba, luego la banda. Los talismanes, las armaduras y los encantamientos de cada clase, al final."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 8181: {peso: principal, nota: "Se hace en Puerto Bonvapor, en Tanaris. Acaba la historia de las tablillas de Mosh'aru."}  # La confrontación con Yeh'kinya (58)
+  - 8182: {peso: principal, paso: entra, nota: "De Tanaris. Trae a la isla Yojamba."}  # La mano de Rastakhan (58)
+  - 8240: secundaria  # Una presea para Zanza (60)
+  - 8201: principal  # Una colección de cabezas (60)
+  - 8183: {peso: principal, nota: "Empieza con un objeto del jefe final."}  # El corazón de Hakkar (60)
+  - 8227: {peso: opcional, nota: "Empieza en una caja de dentro y se entrega en el Marjal Revolcafango."}  # Cinta métrica de Nat (60)
+  - 8041: {peso: clase, nota: "Guerreros. Talismán por reputación con los Zandalar."}  # La fuerza del Monte Mugamba (60)
+  - 8042: {peso: clase, nota: "Guerreros. Talismán por reputación con los Zandalar."}  # La fuerza del Monte Mugamba (60)
+  - 8043: {peso: clase, nota: "Guerreros. Talismán por reputación con los Zandalar."}  # La fuerza del Monte Mugamba (60)
+  - 8044: {peso: clase, nota: "Guerreros. Talismán por reputación con los Zandalar."}  # La Ira de Mugamba (60)
+  - 8058: {peso: clase, nota: "Guerreros. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: los Guardabrazos de vindicador (60)
+  - 8078: {peso: clase, nota: "Guerreros. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: el Cinturón de vindicador (60)
+  - 8079: {peso: clase, nota: "Guerreros. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: el Peto de vindicador (60)
+  - 8184: {peso: clase, nota: "Guerreros. Encantamiento de Zanza; se puede repetir."}  # Presencia de poderío (60)
+  - 8045: {peso: clase, nota: "Paladines. Talismán por reputación con los Zandalar."}  # La Enseña del pagano. (60)
+  - 8046: {peso: clase, nota: "Paladines. Talismán por reputación con los Zandalar."}  # La Enseña del pagano. (60)
+  - 8047: {peso: clase, nota: "Paladines. Talismán por reputación con los Zandalar."}  # La Enseña del pagano. (60)
+  - 8048: {peso: clase, nota: "Paladines. Talismán por reputación con los Zandalar."}  # La Enseña del héroe (60)
+  - 8053: {peso: clase, nota: "Paladines. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: los Guardabrazos de librepensador (61)
+  - 8054: {peso: clase, nota: "Paladines. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: el Cinturón de librepensador (61)
+  - 8055: {peso: clase, nota: "Paladines. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: el Peto de librepensador (61)
+  - 8185: {peso: clase, nota: "Paladines. Encantamiento de Zanza; se puede repetir."}  # Sigilo de Sincretista (60)
+  - 8049: {peso: clase, nota: "Sacerdotes. Talismán por reputación con los Zandalar."}  # El ojo de Zuldazar (60)
+  - 8050: {peso: clase, nota: "Sacerdotes. Talismán por reputación con los Zandalar."}  # El ojo de Zuldazar (60)
+  - 8051: {peso: clase, nota: "Sacerdotes. Talismán por reputación con los Zandalar."}  # El ojo de Zuldazar (60)
+  - 8052: {peso: clase, nota: "Sacerdotes. Talismán por reputación con los Zandalar."}  # El ojo de Zuldazar que todo lo ve (60)
+  - 8061: {peso: clase, nota: "Sacerdotes. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: los Brazaletes de confesor (60)
+  - 8070: {peso: clase, nota: "Sacerdotes. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: las Ataduras de confesor (60)
+  - 8071: {peso: clase, nota: "Sacerdotes. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: el Manto de confesor (60)
+  - 8191: {peso: clase, nota: "Sacerdotes. Encantamiento de Zanza; se puede repetir."}  # Aura profética (60)
+  - 8101: {peso: clase, nota: "Magos. Talismán por reputación con los Zandalar."}  # El guijarro de Kajaro (60)
+  - 8102: {peso: clase, nota: "Magos. Talismán por reputación con los Zandalar."}  # El guijarro de Kajaro (60)
+  - 8103: {peso: clase, nota: "Magos. Talismán por reputación con los Zandalar."}  # El guijarro de Kajaro (60)
+  - 8104: {peso: clase, nota: "Magos. Talismán por reputación con los Zandalar."}  # La Joya de Kajaro (60)
+  - 8060: {peso: clase, nota: "Magos. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: los Brazaletes de ilusionista (60)
+  - 8068: {peso: clase, nota: "Magos. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: el Manto de ilusionista (60)
+  - 8069: {peso: clase, nota: "Magos. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: la Toga de ilusionista (60)
+  - 8189: {peso: clase, nota: "Magos. Encantamiento de Zanza; se puede repetir."}  # Presencia de visión (60)
+  - 8106: {peso: clase, nota: "Brujos. Talismán por reputación con los Zandalar."}  # Ocaso de Kezan (60)
+  - 8107: {peso: clase, nota: "Brujos. Talismán por reputación con los Zandalar."}  # Ocaso de Kezan (60)
+  - 8108: {peso: clase, nota: "Brujos. Talismán por reputación con los Zandalar."}  # Ocaso de Kezan (60)
+  - 8109: {peso: clase, nota: "Brujos. Talismán por reputación con los Zandalar."}  # Mancha imparable de Kezan (60)
+  - 8059: {peso: clase, nota: "Brujos. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: los Brazaletes de endemoniado (60)
+  - 8076: {peso: clase, nota: "Brujos. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: el Manto de endemoniado (60)
+  - 8077: {peso: clase, nota: "Brujos. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: la Toga de endemoniado (60)
+  - 8190: {peso: clase, nota: "Brujos. Encantamiento de Zanza; se puede repetir."}  # Maleficio de mala suerte (60)
+  - 8110: {peso: clase, nota: "Druidas. Talismán por reputación con los Zandalar."}  # Algas de los Mares del Sur encantadas (60)
+  - 8111: {peso: clase, nota: "Druidas. Talismán por reputación con los Zandalar."}  # Algas de los Mares del Sur encantadas (60)
+  - 8112: {peso: clase, nota: "Druidas. Talismán por reputación con los Zandalar."}  # Algas de los Mares del Sur encantadas (60)
+  - 8113: {peso: clase, nota: "Druidas. Talismán por reputación con los Zandalar."}  # Algas de los Mares del Sur encantadas prístinas (60)
+  - 8057: {peso: clase, nota: "Druidas. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: los Brazales de adivino (60)
+  - 8064: {peso: clase, nota: "Druidas. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: el Cinturón de adivino (60)
+  - 8065: {peso: clase, nota: "Druidas. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: la guerrera de haruspex (60)
+  - 8192: {peso: clase, nota: "Druidas. Encantamiento de Zanza; se puede repetir."}  # Caricia del animista (60)
+  - 8141: {peso: clase, nota: "Pícaros. Talismán por reputación con los Zandalar."}  # Talismán de las Sombras Zandalar (60)
+  - 8142: {peso: clase, nota: "Pícaros. Talismán por reputación con los Zandalar."}  # Talismán de las Sombras Zandalar (60)
+  - 8143: {peso: clase, nota: "Pícaros. Talismán por reputación con los Zandalar."}  # Talismán de la Sombras Zandalar (60)
+  - 8144: {peso: clase, nota: "Pícaros. Talismán por reputación con los Zandalar."}  # Talismán de dominio de las sombras de Zandalarian (60)
+  - 8063: {peso: clase, nota: "Pícaros. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: los Brazales de sinconcierto (60)
+  - 8072: {peso: clase, nota: "Pícaros. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: el Manto de sinconcierto (60)
+  - 8073: {peso: clase, nota: "Pícaros. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: la guerrera de sinconcierto (60)
+  - 8186: {peso: clase, nota: "Pícaros. Encantamiento de Zanza; se puede repetir."}  # Abrazo de la Muerte (60)
+  - 8145: {peso: clase, nota: "Cazadores. Talismán por reputación con los Zandalar."}  # Zarcillo de La Vorágine (60)
+  - 8146: {peso: clase, nota: "Cazadores. Talismán por reputación con los Zandalar."}  # Zarcillo de La Vorágine (60)
+  - 8147: {peso: clase, nota: "Cazadores. Talismán por reputación con los Zandalar."}  # Zarcillo de La Vorágine (60)
+  - 8148: {peso: clase, nota: "Cazadores. Talismán por reputación con los Zandalar."}  # Cólera de La Vorágine (60)
+  - 8062: {peso: clase, nota: "Cazadores. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: los Brazales de depredador (60)
+  - 8066: {peso: clase, nota: "Cazadores. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: el Cinturón de predador (60)
+  - 8067: {peso: clase, nota: "Cazadores. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: el Manto de depredador (60)
+  - 8187: {peso: clase, nota: "Cazadores. Encantamiento de Zanza; se puede repetir."}  # Llamada del halcón (60)
+  - 8056: {peso: clase, nota: "Chamanes. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: los Brazales de augur (60)
+  - 8074: {peso: clase, nota: "Chamanes. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: el Cinturón de augur (60)
+  - 8075: {peso: clase, nota: "Chamanes. Pieza de armadura por reputación con los Zandalar."}  # Dechados de Poder: el Camisote de augur (60)
+  - 8195: {peso: repetible, nota: "Cambio de monedas de la banda."}  # Las monedas Zulian, Razzashi y Hakkari (60)
+  - 8238: {peso: repetible, nota: "Cambio de monedas de la banda."}  # Las monedas Gurubashi, Vilrama y Secacorteza (60)
+  - 8239: {peso: repetible, nota: "Cambio de monedas de la banda."}  # Las monedas Furiarena, Machacacráneos y Sangrapellejo (60)
+  - 8196: {peso: repetible, nota: "Se paga con lo que dan por las monedas."}  # Mangos de esencia (60)
+  - 8243: {peso: repetible, nota: "Se paga con lo que dan por las monedas."}  # Los mejunjes potentes de Zanza (60)
+  - 8246: {peso: repetible, nota: "Se paga con lo que dan por las monedas. Exige la reputación más alta con los Zandalar."}  # Las sortijas de Zandalar (60)
+  - 9208: {peso: repetible, nota: "Encantamiento de Zanza."}  # La guardia salvaje: arcanum de protección (60)
+  - 9209: {peso: repetible, nota: "Encantamiento de Zanza."}  # La guardia salvaje: arcanum de rapidez (60)
+  - 9210: {peso: repetible, nota: "Encantamiento de Zanza."}  # La guardia salvaje: arcanum de enfoque (60)
+
+de_otra_zona:
+- 1116: "Pantano de las Penas. Se coge y se entrega en Bahía del Botín."
+- 3621: "Azshara. Trae hasta Galvan, en la selva, para forjar unas armas."
+
+excluidas:
+- 614: "Igual que 8551 («El cofre del capitán»), que es la que se puede coger."
+- 615: "Igual que 8553 («El aflanje del capitán»), que es la que se puede coger."
+- 618: "Igual que 8554 («Enfréntate a Negolash»), que es la que se puede coger."
+
+dudas:
+- pregunta: "¿Te ofrece Pix Xizzix, en Bahía del Botín, «¡La pasta primero!» (83934)?"
+  detalle: "Es de nivel 60. Su texto está en Forever, pero la moneda que pide podría ser de la Temporada de Descubrimiento. Hasta saberlo, no cuenta."
+- pregunta: "¿Qué dicen las tablillas de La Ciudad Sumergida?"
+  detalle: "Las calcas para «Segunda prueba con el agua» (95787), que se coge en Costasur. No he encontrado su texto."
+- pregunta: "¿Cuenta algo «Of Mice and Milk» (93928)?"
+  detalle: "La da un ratón a sacerdotes, chamanes y magos, y se entrega a Hemet Nesingwary. No he encontrado su texto. No cuenta, por ser de clase."
+
+nota_progreso: "No cuentan las de relleno, las repetibles, las de clase, la que está sin confirmar ni los enlaces a otras zonas."
+comprobado:
+- "He leído la narración de las originales en la base de datos de CMaNGOS (juego clásico 1.12), en inglés, y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever. Solo falta entera la de 93928."
+- "El nivel de La Ciudad Sumergida es el de Warcraft Wiki y wow.gg; Method e Icy Veins dicen de 35 a 40."

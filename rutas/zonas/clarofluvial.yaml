@@ -1,0 +1,347 @@
+# Ruta de lore: Clarofluvial y Bastión Krol'dok (Alianza), zona nueva de Forever.
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+
+id: clarofluvial
+zona: 16591
+faccion: alianza
+titulo: {es: Clarofluvial, en: Riverglades}
+
+capitulos:
+
+- id: clarofluvial-farholde
+  titulo: {es: Un castillo sin reino, en: A keep without a kingdom}
+  resumen:
+    es: >-
+      Demar Brant ya no espera nada de Ventormenta. En el Castillo de Farholde, aún en obras, acoge a
+      refugiados y prepara la reconquista de Clarosol, tomada por el Martillo Crepuscular. La hermana Rowland
+      cuida las tumbas de una iglesia sin culto y, con el hermano Lowley, atiende a los heridos. Una
+      enfermedad extraña resulta venir del agua: río arriba había una tortuga gigante putrefacta.
+    en: >-
+      Demar Brant no longer expects anything from Stormwind. At Farholde Keep, still under construction, he
+      shelters refugees and plans to retake Sunnyglade from the Twilight's Hammer. Sister Rowland tends the
+      graves of a church that holds no services and, with Brother Lowley, treats the wounded. A strange
+      sickness is traced to the water: a giant rotting turtle was living upriver.
+  orden: {por: historia, nota: "Abre con el encargo de Demar porque presenta el conflicto y da paso a varias historias del castillo."}
+  confianza: alta
+  fuentes: ["forever:94877", "forever:95943", "forever:96009", "forever:95603", "forever:95613", "forever:95615", "forever:96083", "forever:96084", "forever:96085"]
+  misiones:
+  - 94877: principal  # Salvar Clarosol (40)
+  - 95943: opcional  # La afición del supervisor (38)
+  - 96009: opcional  # Alto riesgo (38)
+  - 95156: relleno  # Rellenar y plantar (37)
+  - 95184: relleno  # La hoja más afilada (38)
+  - 95603: opcional  # Murciélagos en el campanario (38)
+  - 95613: secundaria  # Que no se apague la Luz (38)
+  - 95615: secundaria  # En memoria (38)
+  - 96081: opcional  # Vendas para heridas (40)
+  - 96082: opcional  # Auxiliar de medicina (40)
+  - 96083: secundaria  # Cuarentena eclesiástica (40)
+  - 96084: secundaria  # Algo en el agua (40)
+  - 96085: secundaria  # Contaminación en el curso alto (42)
+
+- id: clarofluvial-albabrillante
+  titulo: {es: El llanto de Emma, en: Emma won't stop crying}
+  resumen:
+    es: >-
+      Tessa Albabrillante no consigue calmar a su hija Emma, y su marido no vuelve de Puerto Polvofusil. Gray
+      bebe allí para no mirarlas a la cara: teme haber traído a una niña a un mundo en guerra. El brebaje de la tabernera Zizplink lo despeja, y lo que otros han hecho por su familia lo
+      avergüenza. Manda flores a Tessa y promete volver.
+    en: >-
+      Tessa Dawnbright cannot soothe her daughter Emma, and her husband has not come back from Powderfuse Port.
+      Gray is drinking there because he cannot face them: he fears he has brought a child into a war he cannot
+      shield her from. Innkeeper Zizplink's concoction sobers him up, and a stranger's kindness to his family
+      shames him. He sends Tessa flowers and promises to return.
+  orden: {por: cadena, nota: "Es una historia de familia que empieza en el castillo y lleva por primera vez al puerto."}
+  confianza: alta
+  fuentes: ["forever:95561", "forever:95913", "forever:95961", "forever:95988", "forever:95957", "forever:95975"]
+  misiones:
+  - 95561: secundaria  # La niña de sus ojos (38)
+  - 95913: secundaria  # Digno de una princesa (38)
+  - 95961: secundaria  # Ausencia (38)
+  - 95988: secundaria  # Qué bien entra (38)
+  - 95957: secundaria  # ¡A beber! (38)
+  - 95975: secundaria  # Su mundo (41)
+
+- id: clarofluvial-granjas
+  titulo: {es: Vecinos del río, en: Neighbours on the river}
+  resumen:
+    es: >-
+      Los coyotes han vaciado los establos de los Wheeler, que criaban caballos para la guerra de Demar. Muere el jefe de la manada,
+      Pelajehollín, y Benjy recupera una yegua. En el Aserradero de Turner
+      replantan los árboles que talan, y Hurley salva a su hermano Curly, atrapado en un accidente. El
+      pequeño Robbie Holmsby pide su sombrero, perdido donde no debía jugar.
+    en: >-
+      Coyotes have emptied the stables of the Wheelers, who bred horses for Demar's war. Benjy sees the pack
+      leader, Sootfur, killed and gets at least one mare back. At Turner's lumber mill they replant the
+      trees they fell, and Hurley saves his brother Curly, trapped in an accident. Young Robbie Holmsby
+      wants his hat back, lost where he was not allowed to play.
+  orden: {por: criterio, nota: "Es la vida de las granjas y el aserradero que mantienen el castillo: primero los caballos, que pide Demar, y luego río arriba."}
+  confianza: alta
+  fuentes: ["forever:94613", "forever:94615", "forever:94617", "forever:94992", "forever:94843", "forever:94857", "forever:94861", "forever:94923"]
+  misiones:
+  - 94613: secundaria  # Mi reino por un caballo (38)
+  - 94615: secundaria  # No tengo potra (38)
+  - 94617: secundaria  # A cazar coyotes (38)
+  - 94618: secundaria  # Los corceles huidos de los Wheeler (38)
+  - 94992: secundaria  # Ronda de rescate (38)
+  - 94614: relleno  # Diablillos de agua dulce (38)
+  - 95991: {peso: opcional, nota: "Se coge en un cartel del castillo."}  # SE BUSCA: Faucespectral (42)
+  - 94923: opcional  # Me quito el sombrero (38)
+  - 94999: opcional  # Ojitos para el vigía (36)
+  - 95330: opcional  # Cuida del prójimo (37)
+  - 94842: opcional  # Abono gourmet (38)
+  - 94843: opcional  # De la semilla al brote (38)
+  - 94931: relleno  # Sierras robadas (38)
+  - 94857: secundaria  # Si un árbol cae y nadie lo oye... (39)
+  - 94861: secundaria  # Manos amigas (39)
+
+- id: clarofluvial-colinas
+  titulo: {es: Las Colinas Erizadas, en: The Bristle Hills}
+  resumen:
+    es: >-
+      La Guardia Sureña protege a los granjeros de los gnolls Crestagrana, que disputan estas tierras desde que
+      llegó la gente de Farholde. El mensaje ensangrentado del explorador Bolain, que se adentró solo, convence
+      a Demar de enviar armas y soldados. El capitán Dalton hace matar a Snargl para asustar a los demás.
+      También muere allí el dragón Escaldaron, mientras la goblin Gelinda sueña con abrir una mina.
+    en: >-
+      The Southern Watch protects the farmers from the Redridge gnolls, who have fought over this land since
+      the settlers came. A bloodied message from the scout Bolain, who went in alone, persuades Demar to send
+      weapons and soldiers. Captain Dalton has Snargl killed to frighten the rest. The dragon Scaldaron dies in
+      those hills too, while the goblin Gelinda dreams of opening a mine.
+  orden: {por: historia, nota: "Primero el aviso y la respuesta contra los gnolls; después, los dragones de la cueva cercana."}
+  confianza: alta
+  fuentes: ["forever:95147", "forever:95148", "forever:94678", "forever:94679", "forever:95792", "forever:95934", "forever:95935"]
+  misiones:
+  - 95147: secundaria  # El explorador perdido (37)
+  - 95148: secundaria  # Informe sobre los gnolls de la guardia sureña (37)
+  - 94678: opcional  # Plaga de gnolls (38)
+  - 94679: secundaria  # El hocico de Snargl (40)
+  - 95792: opcional  # Limpieza a fondo (42)
+  - 95934: opcional  # Prueba de beneficios (42)
+  - 95935: {peso: opcional, nota: "Empieza con un objeto que suelta el dragón."}  # Larga vida al matadragones (43)
+
+- id: clarofluvial-llanuras
+  titulo: {es: El vigía de Terral, en: The lonely watchman}
+  resumen:
+    es: >-
+      Cornelius vigila solo las llanuras y a los orcos de Rog'mar. Hace atacar a sus cazadores, aprendices y
+      suministros, cambia pieles de león por munición y oculta a Demar que un león devoraba hombres. Su
+      relevo, Dunston Willis, no llega porque los ogros de Bolder'ok lo obligan a luchar en su arena. Muerto
+      su captor, Gronok el Carnicero, Dunston escapa a Farholde.
+    en: >-
+      Cornelius keeps watch over the plains and the orcs of Rog'mar on his own. He has their hunters, trainees
+      and supplies attacked, trades lion hides for munitions and hides from Demar that a lion was eating
+      people. His relief, Dunston Willis, never arrives: the ogres of Bolder'ok are making him fight in their
+      arena. With his captor, Gronok the Butcher, dead, he escapes to
+      Farholde.
+  orden: {por: historia, nota: "Del león a los orcos y, al final, la búsqueda del relevo, que el juego pide hacer después."}
+  confianza: alta
+  fuentes: ["forever:95329", "forever:95984", "forever:95986", "forever:94924", "forever:94925", "forever:95426", "forever:95066", "forever:96125", "forever:96126", "forever:94927"]
+  misiones:
+  - 95329: secundaria  # Trabajo de campo (38)
+  - 95983: {peso: secundaria, nota: "Empieza en un cadáver de las llanuras."}  # Un festín para los buitres (38)
+  - 95984: secundaria  # La canción del zancaalta (39)
+  - 95986: secundaria  # El rey de las Llanuras Salvajes (41)
+  - 94924: secundaria  # Cazar a los cazadores (39)
+  - 95064: opcional  # Medidas preventivas (39)
+  - 95426: opcional  # Suministros de Rog'mar (39)
+  - 95066: secundaria  # El problema de Rog'mar (39)
+  - 95912: {peso: opcional, nota: "Se coge en un cartel y se entrega en el Castillo de Farholde."}  # SE BUSCA: Maestro del acero Kaijo (42)
+  - 94925: opcional  # Un trato peludo (39)
+  - 94928: {peso: secundaria, nota: "Lleva a Puerto Polvofusil y abre las lecciones de Friz."}  # Unas pieles para Friz (39)
+  - 96125: secundaria  # Un poquito de ayuda (43)
+  - 96126: secundaria  # Prisionero de los ogros (44)
+  - 94927: secundaria  # Dunston se despide (44)
+  - 94926: {peso: opcional, nota: "Empieza con un objeto que suelta el ogro Komuk."}  # Abajo el martillo (45)
+
+- id: clarofluvial-polvofusil
+  titulo: {es: Puerto Polvofusil, en: Powderfuse Port}
+  resumen:
+    es: >-
+      Los piratas de Estemar hunden barcos, roban carga y han quemado la Finca del Viento. Silbazumbido,
+      maestro de los muelles, vuela sus naves con la pólvora que les roban y se queda el botín del almirante
+      Lamora, ya muerto. En el puerto, nadie cree al borracho Argo cuando habla de una bestia de cuello largo,
+      hasta que tiene su cabeza para adornar el barco.
+    en: >-
+      The Eastsea pirates sink ships, steal cargo and have burned an estate up the coast. Wharfmaster Whizzbuzz
+      blows up their vessels with their own stolen powder and keeps the treasure of Admiral Lamora, who is
+      killed. Back in port, nobody believes the drunken Argo when he talks of a long-necked beast, until he has
+      its head to decorate his boat.
+  orden: {por: historia, nota: "Primero los oficios y encargos del puerto, luego la bestia y, al final, la guerra con los piratas."}
+  confianza: alta
+  fuentes: ["forever:95119", "forever:95122", "forever:95123", "forever:95165", "forever:95124", "forever:95260", "forever:95261", "forever:95267"]
+  misiones:
+  - 95118: relleno  # Salvajes de agua salada (41)
+  - 95120: relleno  # SE BUSCA: Viejo Podrecarnada (42)
+  - 95121: relleno  # El sabor del mar (40)
+  - 95254: relleno  # SE BUSCA: Garratrampa (42)
+  - 95982: opcional  # No es mi circo ni son mis monos (38)
+  - 96063: opcional  # Oro gaseoso (38)
+  - 96067: opcional  # Prueba sobre el terreno (40)
+  - 95260: {peso: secundaria, nota: "Empieza con un pellejo pintado, en las islas de los múrlocs."}  # Terror en las profundidades (42)
+  - 95261: secundaria  # De tripas corazón (42)
+  - 95267: secundaria  # La bestia asoma (42)
+  - 95119: principal  # Una competencia poco amistosa (43)
+  - 95122: principal  # Una expansión descontrolada (44)
+  - 95123: principal  # ¡A volar, mequetrefes! (44)
+  - 95165: principal  # ¡Adiós, tunantes! (44)
+  - 95124: principal  # El almirante Lamora (45)
+
+- id: clarofluvial-friz
+  titulo: {es: Las lecciones de Friz, en: Friz's lessons}
+  resumen:
+    es: >-
+      Friz Chispachás enseña el oficio de contrabandista. Al capitán Doblamoneda, que le robó lo que ella había
+      robado antes, le envía una bomba, y su sucesor prefiere hacer negocios. En Tanaris, Tazzik se ha jugado su
+      dinero en la arena de Gadgetzan y solo puede pagar con la camisa. En Bahía del Botín, Ruzzgot recupera
+      un cargamento que tenía Ventura y Cía.
+    en: >-
+      Friz Frazzlespark teaches the smuggler's trade. Captain Bentcoin, who stole what she had already stolen,
+      is sent a bomb, and his successor prefers to do business. In Tanaris, Tazzik has gambled her money away at
+      the Gadgetzan arena and can only pay with his shirt. In Booty Bay, Ruzzgot recovers a shipment that had
+      ended up with the Venture Co.
+  orden: {por: cadena, nota: "Los dos viajes, a Tanaris y a Tuercespina, se abren a la vez; el envío a Feralas va suelto al final."}
+  confianza: alta
+  fuentes: ["forever:95288", "forever:95293", "forever:95294", "forever:95296", "forever:95321", "forever:95472", "forever:95322", "forever:95326", "forever:95327"]
+  misiones:
+  - 95059: {peso: opcional, nota: "Se entrega en el Castillo de Farholde."}  # La caja de Friz Chispachás (36)
+  - 95288: secundaria  # El paraíso de los contrabandistas (43)
+  - 95293: secundaria  # El especial de la contrabandista (42)
+  - 95294: secundaria  # La negociación de la contrabandista (42)
+  - 95296: {peso: opcional, nota: "Se entrega en Tanaris."}  # Envíos y portes (40)
+  - 95383: {peso: opcional, nota: "Se hace en Tanaris."}  # Envíos y portes (40)
+  - 95312: {peso: opcional, nota: "Se entrega en Gadgetzan, en Tanaris."}  # Ajuste de cuentas (40)
+  - 95321: {peso: opcional, nota: "Se hace en Tanaris."}  # La deuda de Tazzik (40)
+  - 95472: {peso: opcional, nota: "Vuelve desde Tanaris."}  # Premio de consolación (40)
+  - 95295: {peso: opcional, nota: "Se entrega en Bahía del Botín."}  # Conozco a alguien que... (40)
+  - 95322: {peso: opcional, nota: "Se hace en la Vega de Tuercespina."}  # Conseguir la mercancía (40)
+  - 95325: {peso: opcional, nota: "Se hace en la Vega de Tuercespina."}  # ¡Nos han robado! (40)
+  - 95326: {peso: opcional, nota: "Se hace en la Vega de Tuercespina."}  # Venganza y Cía. (39)
+  - 95327: {peso: opcional, nota: "Vuelve desde Bahía del Botín."}  # Bien está lo que bien acaba (40)
+  - 95219: {peso: opcional, paso: sale, nota: "Se entrega en el Bastión Plumaluna, en Feralas."}  # De puerto a puerto (41)
+
+- id: clarofluvial-clarosol
+  titulo: {es: Bajo las ruinas de Clarosol, en: Beneath Sunnyglade}
+  resumen:
+    es: >-
+      El culto ha arrasado la granja de Elbrim, que entierra a los suyos y reprocha a los soldados que llegaran
+      tarde. Ashe Salámbar cree que los ataques se dirigen desde un mismo lugar. Su aprendiza Claire, vecina de
+      Clarosol, está atrapada en las cuevas donde el Martillo Crepuscular excava en busca de algo desconocido.
+      Quiere vengar a los suyos, y Chogg'Zac muere.
+    en: >-
+      The cult has razed the farm of Elbrim, who buries his family and blames the soldiers for coming too late.
+      Ashe Amberhall believes the attacks are directed from a single place. Her apprentice Claire, whose home
+      was Sunnyglade, is trapped in the caves where the Twilight's Hammer digs for something unknown. She wants
+      vengeance for her village, and Chogg'Zac is killed.
+  orden: {por: historia, nota: "Primero lo que ha hecho el culto, luego lo que averigua Ashe y, al final, lo que hay debajo."}
+  confianza: alta
+  fuentes: ["forever:94829", "forever:94858", "forever:94879", "forever:95642", "forever:95643", "forever:95562", "forever:94884", "forever:94961"]
+  misiones:
+  - 94829: principal  # Lo perdido (40)
+  - 94858: principal  # Todo lo que queda (40)
+  - 94961: {peso: opcional, nota: "La da Fuzzle, un gnoll, en Clarosol."}  # Morder la mano (40)
+  - 94963: opcional  # Morder la mano (40)
+  - 94881: principal  # Abalorios curiosos (38)
+  - 94879: {peso: principal, nota: "Abre el camino al Sudario Crepuscular."}  # Retazos de conocimiento (40)
+  - 95642: principal  # Magias abominables (40)
+  - 95643: principal  # Purga indiscriminada (40)
+  - 95562: principal  # Que les corten la cabeza (41)
+  - 94884: principal  # Un descubrimiento perturbador (41)
+
+- id: clarofluvial-sudario
+  titulo: {es: El Sudario Crepuscular, en: The Twilight's Shroud}
+  resumen:
+    es: >-
+      La patrulla del sargento Riftan no ha desaparecido: vigila la fortaleza del culto y se niega a dejarla.
+      Liberados sus exploradores, cae el señor supremo Kilgar, un orco. Demar manda la cabeza a Ventormenta
+      para pedir ayuda, pero Bolvar Fordragon ve en su campaña una venganza personal y no le da nada. Ashe,
+      mientras tanto, se hace con un siervo del culto para interrogarlo.
+    en: >-
+      Sergeant Riftan's patrol is not lost: it is watching the cult's fortress and refuses to leave. Once his
+      scouts are freed, Overlord Kilgar, an orc, is killed. Demar sends the head to Stormwind to ask for help,
+      but Bolvar Fordragon sees his campaign as a personal vendetta and gives him nothing. Ashe, meanwhile,
+      acquires a cult thrall to question.
+  orden: {por: cadena, nota: "Sigue a las páginas que reunió Ashe en Clarosol."}
+  confianza: alta
+  fuentes: ["forever:94886", "forever:94888", "forever:94889", "forever:94890", "forever:94891", "forever:94894", "forever:94907", "forever:96015"]
+  misiones:
+  - 94886: principal  # El frente occidental (44)
+  - 96015: opcional  # Un problema minero (43)
+  - 94888: principal  # Ningún soldado se queda atrás (44)
+  - 94889: principal  # Labrarse un camino (44)
+  - 94907: {peso: principal, nota: "La da Ashe Salámbar, en el castillo. Abre una misión del Bastión Krol'dok."}  # Un pequeño favor (44)
+  - 94890: principal  # Traedme su cabeza (46)
+  - 94891: principal  # Noticias para Farholde (46)
+  - 94894: {peso: principal, nota: "Se entrega en el Castillo de Ventormenta."}  # La amenaza Crepuscular (45)
+
+- id: clarofluvial-ryan
+  titulo: {es: El registro del mariscal, en: The marshal's logbook}
+  resumen:
+    es: >-
+      Entre los cultores aparece el registro del mariscal Ryan. Lo encuentran moribundo en el Sudario
+      Crepuscular; entrega su blasón y lamenta no haber vuelto con Abigail. Era su prometida: se separaron
+      cuando él, tras perder a su familia a manos de los orcos, se quedó en Clarofluvial para vengarse. Ella
+      recibe el emblema en Ventormenta y llama cobarde a Demar por no ir en persona.
+    en: >-
+      Marshal Ryan's logbook turns up among the cultists. He is found dying in the Twilight's Shroud; he hands
+      over his crest and regrets never going home to Abigail. She was his betrothed: they parted when he, having
+      lost his family to the orcs, stayed in Riverglades for revenge. She receives the crest in Stormwind and
+      calls Demar a coward for not coming himself.
+  orden: {por: cadena, nota: "Transcurre en el mismo lugar que el capítulo anterior y es de más nivel."}
+  confianza: alta
+  fuentes: ["forever:94885", "forever:94887", "forever:94892", "forever:94893"]
+  misiones:
+  - 94885: {peso: principal, nota: "Empieza con un objeto que sueltan los cultores."}  # El registro de Mariscal de campo (40)
+  - 94887: principal  # Salvar al mariscal Ryan (47)
+  - 94892: principal  # Últimas voluntades (47)
+  - 94893: {peso: principal, nota: "Se entrega en la Ciudad de Ventormenta."}  # Cerrando heridas (47)
+
+- id: clarofluvial-kroldok
+  tipo: mazmorra
+  mazmorra: 16842
+  nivel: [40, 45]
+  titulo: {es: Bastión Krol'dok, en: Krol'dok Stronghold}
+  resumen:
+    es: >-
+      El culto tiene otra fortaleza, oculta en las montañas al norte de Clarosol. Demar recibe la prueba de que
+      Mugg, su líder, ha muerto. El siervo de Ashe señala al ogro Nar'gurk, que guardaba un escrito cifrado;
+      leerlo llevará semanas. Ranath Zancanoche paga por la muerte de Zalfan Umbraluna, un Altonato que fue su
+      amigo y puso su saber al servicio del culto.
+    en: >-
+      The cult has another fortress, hidden in the mountains north of Sunnyglade. Demar is brought proof that
+      Mugg, its leader, is dead. Ashe's thrall points to the ogre Nar'gurk, who kept a tome in cipher; reading
+      it will take weeks. Ranath Nightstride pays for the death of Zalfan Moonshadow, a Highborne who was once
+      his friend and put his learning at the cult's service.
+  orden: {por: historia, nota: "Primero lo que piden Demar y Ashe, luego los recuerdos de Riftan y, al final, el encargo que viene de fuera y la llave."}
+  confianza: media
+  fuentes: ["forever:94982", "forever:94984", "forever:94983", "forever:94997", "forever:94998", "forever:96771", "forever:94980", "forever:94981", "web:warcraft.wiki.gg/wiki/Krol'dok_Stronghold (nivel)", "web:warcrafttavern.com/forever/guides/kroldok-stronghold-quests"]
+  misiones:
+  - 94982: {peso: principal, nota: "Se coge en el Castillo de Farholde."}  # El ojo de Mugg (45)
+  - 94984: {peso: principal, nota: "Se coge en el Castillo de Farholde."}  # El escrito del Crepúsculo (44)
+  - 94983: {peso: secundaria, nota: "La da el sargento Riftan, junto al Sudario Crepuscular."}  # Recuerdos Crepusculares (42)
+  - 94997: secundaria  # Esencia persistente (42)
+  - 94998: secundaria  # Curiosidad por los recuerdos (42)
+  - 96771: {peso: secundaria, nota: "Se coge en las Montañas de Alterac, junto a Dalaran."}  # La venganza del Altonato (45)
+  - 94980: {peso: opcional, nota: "Empieza con una moldura que se encuentra dentro."}  # La moldura Krol'Dok (41)
+  - 94981: opcional  # Los ingredientes de la llave (41)
+  - 94969: {peso: secundaria, sin_confirmar: true, nota: "Una escolta. No se sabe quién la da."}  # Krol'dok No More! (42)
+
+apartados:
+- id: otras-tierras
+  titulo: {es: De otras tierras, en: From other lands}
+  misiones:
+  - 94832: {peso: opcional, nota: "El juego la archiva aquí, pero se hace entera en el Monte Hyjal y es parte de una historia de allí."}  # El anillo de Belle (58)
+
+de_otra_zona:
+- 93443: "Vega de Tuercespina. Empieza con un cajón de transporte perdido y se entrega a Friz Chispachás."
+
+excluidas: []
+
+dudas:
+- {pregunta: "¿Sale en el Bastión Krol'dok la misión de escoltar a Marcus Tilwell?", detalle: "Es la 94969, «Krol'dok No More!». No tiene ningún texto ni consta quién la da, y las guías de la mazmorra no la nombran. Si aparece, hace falta saber quién la ofrece y qué dice."}
+
+nota_progreso: "No cuentan las de relleno, la que está sin confirmar, la del Monte Hyjal ni los enlaces a otras zonas."
+comprobado:
+- "He leído la narración de todas menos la 94969: la de unas treinta, total o en parte, en los textos en español guardados al jugar, y el resto en loreforeverwow.com, que la toma del cliente de Forever. A alguna le falta el texto de entrega."
+- "El nivel del Bastión Krol'dok es el que da Warcraft Wiki."
+- "Ningún texto explica qué busca el culto en Clarofluvial ni qué dice el escrito de Nar'gurk, así que los resúmenes tampoco."

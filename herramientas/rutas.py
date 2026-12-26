@@ -2,14 +2,16 @@
 
 1. Valida cada ruta contra QuestieDB. Falla si una misión no existe, está repetida, va antes de otra que
    el juego exige, es de la otra facción, no tiene etiqueta o falta en la ruta, o si falta un texto en un idioma.
-2. Pone los nombres al final de cada línea del YAML y crea la página de revisión en Doc.
+2. Pone los nombres al final de cada línea del YAML y crea las páginas de revisión en Doc, con un índice.
 3. Genera LoreHolder/RutasGeneradas.lua (no se edita nunca) y pasa las pruebas en los dos idiomas.
    Si algo falla, deja el archivo anterior.
+   Antes pone al día la biblioteca de textos (herramientas/textos.py), y genera también los resúmenes de zona y
+   los tesoros (herramientas/logros.py).
 4. Enseña qué ha cambiado desde la vez anterior, en las rutas y en QuestieDB (rutas/ultima_vez.json).
 
 Uso (una vez: .venv\\Scripts\\python -m pip install pyyaml):
   .venv\\Scripts\\python herramientas\\rutas.py              todo
-  .venv\\Scripts\\python herramientas\\rutas.py --validar    solo valida y enseña el recuento
+  .venv\\Scripts\\python herramientas\\rutas.py --validar [archivos]   solo valida y enseña el recuento
 """
 import json, re, subprocess, sys
 from pathlib import Path
@@ -18,7 +20,9 @@ import yaml
 
 RAIZ = Path(__file__).resolve().parents[1]
 PESOS = ("principal", "secundaria", "opcional", "relleno", "repetible", "clase")
-CAMPOS = {"peso", "nota", "paso", "sin_confirmar"}
+INSTANCIAS = ("mazmorra", "banda")  # la banda lleva su propia cuenta y no hace falta para el logro de la zona
+CAMPOS = {"peso", "nota", "paso", "sin_confirmar", "banda"}  # banda: la misión no existe hasta que abra esa banda
+BANDAS = {n: b["abierta"] in (True, "si") for n, b in yaml.safe_load((RAIZ / "rutas" / "bandas.yaml").read_text(encoding="utf-8")).items()}
 # Razas de cada facción en QuestieDB (bits 0-10 clásicos; Forever añade otros por encima, que se ignoran).
 GENERADO = RAIZ / "LoreHolder" / "RutasGeneradas.lua"
 ULTIMA = RAIZ / "rutas" / "ultima_vez.json"
@@ -27,9 +31,11 @@ RAZAS = {"alianza": 1 | 4 | 8 | 64, "horda": 2 | 16 | 32 | 128}
 
 def leer_base():
     """Devuelve {número: ficha} con lo que hace falta de cada misión de QuestieDB."""
-    from questiedb import G, lua
+    from questiedb import G, lua, cargar
+    # Las cuentas de sitios (qué subzona es de qué zona) las hace el propio addon: así coinciden siempre.
+    G.LORE_DATOS = cargar(RAIZ / "LoreHolder", ["Locales/enUS.lua", "Datos.lua"], "LoreHolder")
     lua.execute(r'''
-    local bd=assert(GetLibQuestieDB(7,"LoreHolder")); local Q=bd.Quest
+    local bd=assert(LORE_DATOS.BD()); local Q=bd.Quest
     local campos={"name","zoneOrSort","requiredLevel","questLevel","requiredRaces","requiredClasses","preQuestSingle",
       "preQuestGroup","nextQuestInChain","exclusiveTo","breadcrumbForQuestId","specialFlags"}
     function LEER(f) for _,q in ipairs(Q.GetAllIds()) do for i,c in ipairs(campos) do
@@ -37,7 +43,8 @@ def leer_base():
       if type(v)=="table" then local t={} for _,x in pairs(v) do t[#t+1]=tostring(x) end v="{"..table.concat(t,",") end
       if v~=nil then f(q,c,tostring(v)) end end
       local s=Q.startedBy(q) or {}; local n,o=(s[1] or {})[1],(s[2] or {})[1]
-      f(q,"dador",n and bd.Npc.name(n) or o and bd.Object.name(o) or s[3] and "objeto que se encuentra" or "") end end''')
+      f(q,"dador",n and bd.Npc.name(n) or o and bd.Object.name(o) or s[3] and "objeto que se encuentra" or "")
+      local z=Q.zoneOrSort(q) or 0; f(q,"area",tostring(z>0 and LORE_DATOS.AreaPropia(z) or z)) end end''')
     base = {}
 
     def poner(q, campo, v):
@@ -57,6 +64,11 @@ def es_de(ficha, faccion):
     return ficha.get("requiredRaces", 0) == 0 or bool(r & RAZAS[faccion])
 
 
+def suya(ficha):
+    """La zona o mazmorra de una misión, con las subzonas ya en la suya."""
+    return ficha.get("area")
+
+
 def lineas(misiones):
     """Cada línea «número: etiqueta» o «número: {ficha}», como (número, ficha)."""
     for m in misiones or []:
@@ -66,7 +78,7 @@ def lineas(misiones):
 
 def validar(ruta, base):
     err, avisos = [], []
-    zonas = {ruta["zona"]} | {c["mazmorra"] for c in ruta["capitulos"] if c.get("tipo") == "mazmorra"}
+    zonas = {ruta["zona"], *(ruta.get("subzonas") or {})} | {c["mazmorra"] for c in ruta["capitulos"] if c.get("tipo") in INSTANCIAS}
     faccion = ruta["faccion"]
 
     def textos(d, donde):
@@ -82,16 +94,20 @@ def validar(ruta, base):
             err.append(f"id de capítulo vacío o repetido: {gid}")
         ids.add(gid)
         textos(grupo.get("titulo"), f"{gid}, título")
-        if grupo.get("tipo") == "mazmorra":
+        if grupo.get("tipo") in INSTANCIAS:
             niv = grupo.get("nivel")
             if not (isinstance(niv, list) and len(niv) == 2 and all(isinstance(x, int) for x in niv) and niv[0] <= niv[1]):
                 err.append(f"{gid}: falta el nivel recomendado de la mazmorra (nivel: [de, a])")
+        if grupo.get("tipo") == "banda" and grupo.get("mazmorra") not in BANDAS:
+            err.append(f"{gid}: falta en rutas/bandas.yaml")
         if es_cap:
             textos(grupo.get("resumen"), f"{gid}, resumen")
             if grupo.get("confianza") not in ("alta", "media", "baja"):
                 err.append(f"{gid}: falta la confianza")
             if not grupo.get("fuentes"):
                 err.append(f"{gid}: faltan las fuentes")
+            if "eleccion" in grupo and set(grupo["eleccion"] or {}) != {"grupo", "opcion"}:
+                err.append(f"{gid}: «eleccion» lleva grupo y opcion")
             por = (grupo.get("orden") or {}).get("por")
             if por not in ("historia", "cadena", "nivel", "criterio"):
                 err.append(f"{gid}: falta decir por qué va en ese orden")
@@ -113,13 +129,15 @@ def validar(ruta, base):
                 err.append(f"{n}: campos desconocidos {sorted(set(m) - CAMPOS)}")
             if m.get("paso") not in (None, "entra", "sale"):
                 err.append(f"{n}: «paso» debe ser entra o sale")
+            if "banda" in m and m["banda"] not in BANDAS:
+                err.append(f"{n}: la banda {m['banda']} no está en rutas/bandas.yaml")
             if not es_de(f, faccion):
                 err.append(f"{n}: es de la otra facción")
             if es_cap and m.get("peso") != "clase" and (m.get("peso") == "repetible") != bool(f.get("specialFlags", 0) & 1):
                 err.append(f"{n}: la etiqueta «repetible» no coincide con QuestieDB")
             if es_cap and (m.get("peso") == "clase") != bool(f.get("requiredClasses", 0)):
                 err.append(f"{n}: la etiqueta «clase» no coincide con QuestieDB")
-            if es_cap and f["zoneOrSort"] not in zonas and m.get("peso") != "clase" and not m.get("nota"):
+            if es_cap and suya(f) not in zonas and m.get("peso") != "clase" and not m.get("nota"):
                 err.append(f"{n}: es de otra zona y no tiene nota")
             if es_cap:
                 orden.append(q)
@@ -147,15 +165,18 @@ def validar(ruta, base):
     for x in ruta.get("excluidas") or []:
         if not (isinstance(x, dict) and next(iter(x.values()))):
             err.append(f"excluida sin motivo: {x}")
+    for q in sorted(fuera & set(vistas)):
+        err.append(f"{q}: está en la ruta ({vistas[q]}) y también en excluidas")
     cuenta = {}
     for z in sorted(zonas):
-        todas = [q for q, f in base.items() if f.get("zoneOrSort") == z]
+        todas = [q for q, f in base.items() if (f.get("zoneOrSort") if z in (ruta.get("subzonas") or {}) else
+                                                f.get("area") if f.get("zoneOrSort") not in (ruta.get("subzonas") or {}) else None) == z]
         nuestras = [q for q in todas if es_de(base[q], faccion)]
-        faltan = [q for q in nuestras if q not in pos and q not in fuera]
+        faltan = [q for q in nuestras if q not in vistas and q not in fuera]
         for q in faltan:
             err.append(f"{q} «{base[q]['name']}» es de la zona {z} y no está en la ruta")
         cuenta[z] = {"base": len(todas), "otra": len(todas) - len(nuestras), "nuestras": len(nuestras),
-                     "ruta": sum(q in pos for q in nuestras), "excluidas": sum(q in fuera for q in nuestras)}
+                     "ruta": sum(q in vistas for q in nuestras), "excluidas": sum(q in fuera for q in nuestras)}
     return err, avisos, cuenta, zonas
 
 
@@ -180,8 +201,14 @@ def poner_nombres(archivo, base):
 def recuento(ruta, base, zonas):
     """Lo que cuenta en el progreso: total de la ruta y por personaje."""
     filas = [(q, m) for c in ruta["capitulos"] for q, m in lineas(c["misiones"])]
-    cuentan = [(q, m) for q, m in filas
-               if base[q]["zoneOrSort"] in zonas and m["peso"] not in ("repetible", "clase") and not m.get("sin_confirmar")]
+    grupos = {}  # de los capítulos a elegir cuenta uno; el addon empieza contando el primero
+    for c in ruta["capitulos"]:
+        if c.get("eleccion"):
+            grupos.setdefault(c["eleccion"]["grupo"], c["eleccion"]["opcion"])
+    cuentan = [(q, m) for c in ruta["capitulos"] if c.get("tipo") != "banda"
+               and (not c.get("eleccion") or grupos[c["eleccion"]["grupo"]] == c["eleccion"]["opcion"]) for q, m in lineas(c["misiones"])
+               if suya(base[q]) in zonas and m["peso"] not in ("relleno", "repetible", "clase") and not m.get("sin_confirmar")
+               and BANDAS.get(m.get("banda"), True)]
 
     def personaje(raza):
         hechas, n, p = set(), 0, 0
@@ -196,9 +223,9 @@ def recuento(ruta, base, zonas):
             p += m["peso"] == "principal"
         return {"total": n, "principal": p}
     pesos = {p: sum(m["peso"] == p for q, m in filas
-                    if p == "clase" or base[q]["zoneOrSort"] in zonas) for p in PESOS}
+                    if p == "clase" or suya(base[q]) in zonas) for p in PESOS}
     return {"pesos": pesos, "elfo": personaje(8), "humano": personaje(1),
-            "enlaces": sum(base[q]["zoneOrSort"] not in zonas and m["peso"] != "clase" for q, m in filas)}
+            "enlaces": sum(suya(base[q]) not in zonas and m["peso"] != "clase" for q, m in filas)}
 
 
 def lua_texto(t):
@@ -209,22 +236,31 @@ def lua_idiomas(d):
     return "{ es = " + lua_texto(d["es"]) + ", en = " + lua_texto(d["en"]) + " }"
 
 
-def generar_lua(rutas):
-    """El Lua que lee el addon: solo números, etiquetas y nuestros textos. Las notas se quedan en el YAML."""
+def generar_lua(rutas, cuentas):
+    """El Lua que lee el addon: solo números, etiquetas y nuestros textos. Las notas se quedan en el YAML.
+    Los comentarios PRUEBA llevan los totales (elfo druida y humano brujo), para comprobar que el addon cuenta igual."""
     sal = ["-- GENERADO por herramientas/rutas.py a partir de rutas/zonas/*.yaml. No editar: se sobrescribe.",
-           "local _, ns = ...", "", "ns.RUTAS = {"]
+           "local _, ns = ...", "", "-- Las bandas, y si ya están abiertas en Forever (rutas/bandas.yaml).",
+           "ns.BANDAS = { " + ", ".join(f"[{n}] = {str(a).lower()}" for n, a in BANDAS.items()) + " }", "", "ns.RUTAS = {"]
 
     def misiones(ms):
         for q, m in lineas(ms):
             extra = "".join([f', paso = "{m["paso"]}"' if m.get("paso") else "",
-                             ", sinConfirmar = true" if m.get("sin_confirmar") else ""])
+                             ", sinConfirmar = true" if m.get("sin_confirmar") else "",
+                             f", banda = {m['banda']}" if m.get("banda") else ""])
             sal.append(f'        {{ {q}, "{m["peso"]}"{extra} }},')
 
     for r in rutas:
+        c = cuentas[r["id"]]
+        sal.append(f'  -- PRUEBA {r["id"]} {c["elfo"]["total"]} {c["elfo"]["principal"]} {c["humano"]["total"]} {c["humano"]["principal"]}')
         sal.append(f'  {{ id = "{r["id"]}", zona = {r["zona"]}, faccion = "{r["faccion"]}", titulo = {lua_idiomas(r["titulo"])},')
+        if r.get("subzonas"):
+            sal.append(f'    subzonas = {{ {", ".join(str(z) for z in r["subzonas"])} }},')
         sal.append("    capitulos = {")
         for c in r["capitulos"]:
-            maz = f', mazmorra = {c["mazmorra"]}, nivel = {{ {c["nivel"][0]}, {c["nivel"][1]} }}' if c.get("tipo") == "mazmorra" else ""
+            maz = f', mazmorra = {c["mazmorra"]}, nivel = {{ {c["nivel"][0]}, {c["nivel"][1]} }}' if c.get("tipo") in INSTANCIAS else ""
+            maz += ", banda = true" if c.get("tipo") == "banda" else ""
+            maz += f', grupo = "{c["eleccion"]["grupo"]}", opcion = "{c["eleccion"]["opcion"]}"' if c.get("eleccion") else ""
             sal.append(f'      {{ id = "{c["id"]}"{maz}, titulo = {lua_idiomas(c["titulo"])},')
             sal.append(f'        resumen = {lua_idiomas(c["resumen"])},')
             misiones(c["misiones"])
@@ -306,9 +342,16 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     solo = "--validar" in sys.argv
     base, mal, buenas = leer_base(), 0, []
-    for archivo in sorted((RAIZ / "rutas" / "zonas").glob("*.yaml")):
+    sueltos = [Path(a) for a in sys.argv[1:] if a.endswith(".yaml")] if solo else []
+    ids = {}
+    for archivo in sueltos or sorted((RAIZ / "rutas" / "zonas").glob("*.yaml")):
         ruta = yaml.safe_load(archivo.read_text(encoding="utf-8"))
         err, avisos, cuenta, zonas = validar(ruta, base)
+        for g in ruta["capitulos"] + (ruta.get("apartados") or []):
+            # El addon recuerda por su id qué capítulos ha abierto el jugador: no puede repetirse entre zonas.
+            if g.get("id") in ids and g in ruta["capitulos"]:
+                err.append(f"{g['id']}: ese id ya lo usa {ids[g['id']]}")
+            ids[g.get("id")] = archivo.name
         print(f"== {archivo.name}")
         for z, c in cuenta.items():
             print(f"  zona {z}: {c['base']} en QuestieDB, {c['otra']} de la otra facción, {c['nuestras']} nuestras; "
@@ -328,21 +371,34 @@ def main():
         print("ERRORES:", mal, "" if not mal else "· no se ha generado nada")
         return bool(mal)
 
+    import logros
+    import textos
+    errores, lua_logros = logros.preparar(base)
+    if errores:
+        print("\n".join("  ERROR: " + e for e in errores))
+        print("ERRORES:", len(errores), "· no se ha generado nada")
+        return True
+    anteriores = {a: a.read_bytes() for a in (GENERADO, logros.GENERADO) if a.exists()}
+    textos.actualizar()
     print("== addon")
-    anterior = GENERADO.read_bytes() if GENERADO.exists() else None
-    GENERADO.write_text(generar_lua([x[1] for x in buenas]), encoding="utf-8", newline="\n")
+    # Por el nivel de su misión mediana: el orden «por lore» del rastreador recorre las zonas así.
+    por_nivel = sorted(buenas, key=lambda x: (sorted(base[q].get("questLevel", 0) for c in x[1]["capitulos"] if not c.get("tipo")
+                                                     for q, m in lineas(c["misiones"])) or [99])[sum(len(c["misiones"]) for c in x[1]["capitulos"] if not c.get("tipo")) // 2])
+    GENERADO.write_text(generar_lua([x[1] for x in por_nivel], {x[1]["id"]: x[3] for x in buenas}), encoding="utf-8", newline="\n")
+    logros.GENERADO.write_text(lua_logros, encoding="utf-8", newline="\n")
     fallos = pruebas()
     if fallos:
         print("\n".join(fallos))
-        if anterior is not None:
-            GENERADO.write_bytes(anterior)
+        for archivo, contenido in anteriores.items():
+            archivo.write_bytes(contenido)
         print("Las pruebas fallan: el addon se queda como estaba.")
         return True
 
-    from pagina_ruta import crear
+    from pagina_ruta import crear, indice
     for archivo, ruta, cuenta, r, zonas in buenas:
         poner_nombres(archivo, base)
-        print("  página:", crear(RAIZ, ruta, base, cuenta, r, zonas).name)
+        crear(RAIZ, ruta, base, cuenta, r, zonas)
+    print(f"  {len(buenas)} páginas en Doc/Rutas por zona, y {indice(RAIZ, por_nivel, base).name}")
     ahora = foto([x[1] for x in buenas], base)
     print("== cambios desde la vez anterior")
     lista = cambios(json.loads(ULTIMA.read_text(encoding="utf-8")), ahora, base) if ULTIMA.exists() else ["es la primera vez"]

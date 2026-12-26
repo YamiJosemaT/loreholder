@@ -1,0 +1,18 @@
+# Las bandas y si ya se puede entrar en ellas en Forever. Cuando Blizzard abra una, cambia «no» por «si» y pasa
+# «Generar rutas.bat»: vuelven su capítulo, su sitio en el desplegable, su logro y las misiones que dependen de ella
+# (las que llevan «banda: número» en rutas\zonas).
+#
+# Comprobado el 2026-12-26. Blizzard anunció tres para el 9 de diciembre de 2026:
+#   https://news.blizzard.com/en-us/article/24303009/world-of-warcraft-forever-raid-overviewlocations-raid-sizes-and-attunement
+# Las otras seis no salen en ninguna lista, y Questie las tiene en una fase sin fecha. El usuario confirma que el
+# Núcleo de Magma no está.
+
+16871: {nombre: Cavernas del Túmulo, abierta: si}
+3606: {nombre: Cima Hyjal, abierta: si}
+2159: {nombre: Guarida de Onyxia, abierta: si}
+2717: {nombre: Núcleo de Magma, abierta: no}
+2677: {nombre: Guarida Alanegra, abierta: no}
+1977: {nombre: Zul'Gurub, abierta: no}
+3429: {nombre: Ruinas de Ahn'Qiraj, abierta: no}
+3428: {nombre: Templo de Ahn'Qiraj, abierta: no}
+3456: {nombre: Naxxramas, abierta: no}

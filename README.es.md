@@ -11,8 +11,8 @@ al cambiar de zona. En el registro de misiones, la casilla *Lore* muestra las mi
 el orden de su historia.
 
 > **Descarga:** [LoreHolder en CurseForge](https://www.curseforge.com/wow/addons/loreholder).
-> Este repositorio contiene la versión 0.6.1, todavía en pruebas. La de CurseForge puede ser anterior
-> y no incluir todo lo que se describe aquí, como las rutas de lore.
+> Este repositorio contiene la versión 0.9.4, todavía en pruebas. La de CurseForge puede ser anterior
+> y no incluir todo lo que se describe aquí, como las rutas de lore y los logros.
 
 ## Funciones
 
@@ -39,15 +39,34 @@ el orden de su historia.
   ocultar las que no te interesen.
 - Al hacer clic en una misión se abre su ficha si la tienes, se marca en el mapa quién la da si no la
   tienes, o vuelves a leer su historia si ya la has hecho y su texto está guardado.
+- Al volver de la ficha de una misión, la ruta despliega su capítulo y la señala.
 - Al terminar un capítulo se abre un resumen de su historia.
-- La primera ruta revisada es **Costa Oscura y Cavernas de Brazanegra** (Alianza). Las demás zonas y
-  mazmorras muestran sus misiones en un orden automático, por cadenas y nivel, con el aviso de que
-  está sin revisar.
+- Al abrir el mapa siempre se ve la zona en la que estás. Para mirar otra hay tres menús: Kalimdor,
+  Reinos del Este, y mazmorras y bandas. Las zonas con ruta propia salen en dorado.
+- **Todas las zonas de la Alianza tienen su ruta**, con sus mazmorras y bandas. La de Costa Oscura está revisada
+  jugando; las demás, en pruebas. Las zonas de la Horda y los personajes de la Horda ven un orden automático, por
+  cadenas y nivel, con el aviso de que está sin revisar.
+- Las bandas llevan su propia cuenta: no hacen falta para completar la zona.
+
+### Logros de historia
+
+- El botón del minimapa (o `/loreholder logros`) abre una ventana con tu progreso en todo el mundo, por
+  continente, y en las mazmorras y bandas.
+- Al completar las misiones de una zona consigues su logro, y con él un resumen corto de su historia. Hasta
+  entonces, el resumen no se enseña.
+- No se exigen las misiones sueltas de las zonas, las de relleno, de clase, de profesión ni repetibles, ni las que Questie marca como imposibles de
+  hacer.
+- **Tesoros:** mascotas, monturas, juguetes y objetos curiosos que se consiguen con misiones, y algunos
+  secretos, con el sitio donde empiezan.
+- El botón del minimapa se puede quitar en las opciones.
 
 ### Textos de las misiones
 
 - LoreHolder guarda la narración de las misiones que lees, para que puedas volver a leerla. Los textos
   se quedan en tu equipo y no se envían a nadie. Se puede desactivar en las opciones.
+- Los puede leer cualquiera de tus personajes de ese equipo: si uno hace una misión y otro ya guardó su
+  texto, también lo verá. De una misión que el personaje no ha hecho no se enseña nada.
+- El addon no incluye textos de las misiones. Los resúmenes están escritos para LoreHolder.
 
 El addon está en español y en inglés.
 
@@ -74,6 +93,7 @@ Opciones > Addons > LoreHolder.
 | `/loreholder mazmorra [nombre]` | Sigue una mazmorra; sin nombre, la mazmorra en la que estás o una lista. |
 | `/loreholder anterior` | Vuelve a la selección anterior. |
 | `/loreholder entradas` | Incluye o no las misiones de mazmorra en la zona de su entrada. |
+| `/loreholder logros` | Abre la ventana de logros. |
 | `/loreholder opciones` | Abre las opciones. |
 | `/loreholder textos` | Dice cuántos textos de misiones hay guardados. |
 | `/loreholder informe zona\|registro\|mazmorra` | Lista qué misiones elige cada regla. Útil para avisar de un problema. |
@@ -96,10 +116,13 @@ marcas en el mapa. No acepta, completa ni abandona misiones, y no automatiza nad
 
 - `LoreHolder/`: el addon (Lua). Es la carpeta que se publica.
 - `rutas/zonas/`: fuente de las rutas de lore, un archivo YAML por zona.
+- `rutas/resumenes/` y `rutas/tesoros.yaml`: fuente de los resúmenes de las zonas y de los tesoros.
 - `herramientas/rutas.py` (o `Generar rutas.bat`): comprueba las rutas con QuestieDB, genera
-  `LoreHolder/RutasGeneradas.lua` (no se edita a mano) y pasa las pruebas.
+  `LoreHolder/RutasGeneradas.lua` y `LoreHolder/LogrosGenerados.lua` (no se editan a mano) y pasa las pruebas.
 - `herramientas/pruebas/probar.py`: ejecuta el addon fuera del juego con el QuestieDB instalado.
 - `herramientas/leer_textos.py`: enseña los textos de misiones guardados al jugar.
+- `herramientas/textos.py`: reúne en `textos/` esos textos y los de los archivos que haya en `textos/recibidos/`,
+  para escribir los resúmenes. No se sube a este repositorio ni va en el addon.
 - `herramientas/enlazar_addon.py` (o `Enlazar addon con WoW.bat`): enlaza la carpeta del addon con la
   carpeta `AddOns` del juego mediante una unión de directorio, para ver los cambios con `/reload`.
 - `herramientas/generar_logo.py`: dibuja el logo del proyecto (`arte/logo.png`). Es un dibujo original,
@@ -112,7 +135,8 @@ y QuestieDB instalado en el juego.
 
 ## Licencia
 
-[MIT](LICENSE).
+[MIT](LICENSE). Las librerías de `LoreHolder/Libs/` (LibStub, CallbackHandler, LibDataBroker y LibDBIcon) son de
+sus autores y conservan sus propias licencias.
 
 ## Créditos
 

@@ -1,0 +1,406 @@
+# Ruta de lore: Monte Hyjal, con Saucoancestro, las Cavernas del Túmulo y la Cima Hyjal (Alianza).
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona: títulos, notas y dudas no pueden destripar nada.
+# Toda la zona es nueva de Forever: no se repite en la nota de cada misión.
+
+id: monte-hyjal
+zona: 616
+faccion: alianza
+sin_jugar: true
+titulo: {es: Monte Hyjal, en: Mount Hyjal}
+subzonas: {16848: Saucoancestro}
+
+capitulos:
+
+- id: monte-hyjal-ermitano
+  titulo: {es: El ermitaño de la ladera, en: The hermit on the slopes}
+  resumen:
+    es: >-
+      Pocos años después de la muerte de Archimonde, la magia vil sigue enfermando Hyjal. El druida Ketharas vive solo en una
+      cueva: siembra flores sobre las máquinas de guerra, cuida huevos de búho y honra lo que caza. Más
+      arriba, Jacinto alivia las heridas del anciano Fraxinus. Su amigo Cortezahendida ya no tiene
+      cura; muere y de sus restos brota una planta nueva.
+    en: >-
+      A few years after Archimonde's death, fel magic still sickens Hyjal. The druid Ketharas lives alone in a
+      cave: he sows flowers over old war machines, tends owl eggs and honours what he hunts. Further on,
+      Hyacinth soothes the wounds of the ancient Fraxinus. His friend Sunderbark is past saving; he
+      dies, and something new grows from his remains.
+  orden: {por: historia, nota: "Es la presentación: primero Ketharas, que envía hasta Fraxinus, y al final el encuentro que abre el capítulo del Reino Cinéreo."}
+  confianza: alta
+  fuentes: ["forever:95568", "forever:95569", "forever:94479", "forever:93759", "forever:95611", "forever:93747", "forever:90487", "forever:91754", "forever:91755", "forever:91770", "forever:92959", "forever:91923", "forever:95766"]
+  misiones:
+  - 95568: principal  # Semillas para una nueva estación (56)
+  - 95569: secundaria  # Esperanza para los polluelos (56)
+  - 94479: {peso: secundaria, nota: "Empieza con una pieza que se encuentra en la ladera."}  # La basura de unos... (56)
+  - 93759: secundaria  # La cosecha de la naturaleza (56)
+  - 95611: secundaria  # Ritos de respeto (56)
+  - 93747: principal  # De la violencia al verdor (56)
+  - 90487: principal  # Aliados ancianos (56)
+  - 91754: secundaria  # Frota un poco de tierra (56)
+  - 91755: secundaria  # Hojas para ligaduras (56)
+  - 91770: principal  # Mordisco de corteza (56)
+  - 92959: principal  # Los ancianos moribundos (56)
+  - 91923: opcional  # Celastrus el Amargado (57)
+  - 95766: principal  # Un refinado amigo emplumado (56)
+
+- id: monte-hyjal-taller
+  titulo: {es: Tornillos en el bosque, en: Bolts in the woods}
+  resumen:
+    es: >-
+      La elfa Kaylaena Susurro Primaveral repara lo que dejó la guerra y quiere acabar un lanzagujas que
+      planeó su maestra, Yaely, ya fallecida. Con él ahuyenta a Ghansurok, una quimera vil que había derribado a
+      Quintus Valvano; el arma se lleva la peor parte. Cerca, el gnomo Fenwick cuelga de un árbol tras probar un
+      cohete, y su equipo de supervivencia avisa a los suyos.
+    en: >-
+      The elf Kaylaena Springwhisper repairs what the war left behind and wants to finish a glaive thrower
+      planned by her late mentor, Yaely. With it she drives off Ghansurok, a fel chimaera that had maimed
+      Quintus Wainworth; the weapon takes the worst of it. Nearby, the gnome Fenwick hangs from a tree after
+      a rocket test, and his survival kit alerts his people.
+  orden: {por: historia, nota: "La cadena de Kaylaena manda; el aviso de Quintus va antes de la quimera. Después, el gnomo y un encargo de Cuna del Invierno."}
+  confianza: alta
+  fuentes: ["forever:96796", "forever:92594", "forever:92008", "forever:92009", "forever:92011", "forever:92328", "forever:96833", "forever:92329", "forever:92094", "forever:92702", "forever:92064", "forever:96559", "forever:93383", "forever:97490"]
+  misiones:
+  - 96796: {peso: secundaria, nota: "La da Ketharas."}  # El taller de los bosques (56)
+  - 92594: opcional  # Reducido a astillas (56)
+  - 92008: {peso: secundaria, nota: "Se entrega en Vista Eterna, en Cuna del Invierno."}  # Piezas de primera calidad (56)
+  - 92009: {peso: secundaria, nota: "Se coge en Vista Eterna, en Cuna del Invierno."}  # Es de cajón (56)
+  - 92011: secundaria  # Rebuscar entre escombros (58)
+  - 92328: secundaria  # Máquinas de asedio (56)
+  - 96833: {peso: secundaria, nota: "Se entrega a Ketharas."}  # Fauces venenosas (56)
+  - 92329: secundaria  # Montar un escándalo (60)
+  - 92094: {peso: opcional, nota: "La da el hermano de Fenwick, fuera de la zona."}  # Gnomos cohete (57)
+  - 92702: opcional  # Ramificación (56)
+  - 92064: opcional  # Libre del árbol (56)
+  - 96559: opcional  # Entrega de suministros (57)
+  - 93383: opcional  # Contenido bajo presión (57)
+  - 97490: {peso: opcional, nota: "Se coge y se hace en Cuna del Invierno."}  # Que escampe la granizada (60)
+
+- id: monte-hyjal-reino-cinereo
+  titulo: {es: El Reino Cinéreo, en: The Ashen Reign}
+  resumen:
+    es: >-
+      Un cuervo parlanchín pide ayuda contra los brujos del Reino Cinéreo, que encierran almas en cristales nacidos de las
+      cenizas de Archimonde. Sus mesas vuelan por los aires. El demonio enjaulado
+      Lanzavil delata a los jefes para vengarse; tres mueren, pero Brashann Penaoscura quizá escape gracias a
+      su piedra de alma. Lanzavil sigue preso, y ha nombrado a unos aliados de los brujos: los Endrinos.
+    en: >-
+      A talkative crow wants help against the warlocks of the Ashen Reign, who bind souls in crystals born of
+      Archimonde's ashes. Their workbenches are blown up. A caged demon, Felflick, betrays the leaders for
+      revenge; three die, but Brashann Grimdark may have escaped through his soulstone. Felflick stays locked
+      up, having named some friends of the warlocks: the Blackthorne.
+  orden: {por: historia, nota: "Dos cadenas que da el mismo cuervo: el sabotaje y la del preso. La última lleva a Saucoancestro."}
+  confianza: alta
+  fuentes: ["forever:95317", "forever:95380", "forever:96262", "forever:95316", "forever:95320", "forever:95318", "forever:95319", "forever:95378", "forever:95379", "forever:96435", "forever:96255", "forever:96322", "forever:91881"]
+  misiones:
+  - 95317: principal  # Anotación, anotación, anotación (57)
+  - 95380: principal  # Una fuente prolífica (57)
+  - 96262: principal  # Piñas con púas (57)
+  - 95316: principal  # El método experimental (57)
+  - 95320: principal  # Una pregunta interesante (57)
+  - 95318: principal  # El sabor de la ceniza (57)
+  - 95319: principal  # Recogida de cristales (57)
+  - 95378: principal  # La cabeza de la hidra (58)
+  - 95379: principal  # Una venganza muy dulce (58)
+  - 96435: secundaria  # Un final apropiado (58)
+  - 96255: secundaria  # Amalgama de tuétano (58)
+  - 96322: principal  # Ahora, la venganza es amarga (58)
+  - 91881: {peso: secundaria, nota: "Lleva a la aldea de Saucoancestro."}  # El puesto occidental (57)
+
+- id: monte-hyjal-saucoancestro
+  titulo: {es: La aldea de Saucoancestro, en: The village of Elderwild}
+  resumen:
+    es: >-
+      Los supervivientes de la gran batalla llevan cinco años atrapados en Saucoancestro, cercados por la
+      Plaga. Con la muerte del reanimador respiran al fin. El anillo del difunto Thomas Belle llega a su
+      amada Michelle, en Villadorada. Sefira Brilloeterno pregunta por qué los druidas no acudieron nunca;
+      lo sabían, responde Thisalee Cuervo, pero Fandral Corzocelada les prohibió ayudarlos.
+    en: >-
+      Survivors of the great battle have been trapped in Elderwild for five years, hemmed in by the Scourge.
+      With the lich that raised the dead destroyed, they can breathe at last. The ring of the fallen Thomas
+      Belle reaches his beloved Michelle in Goldshire. Sefira Everbright asks why the druids never came. They
+      knew, Thisalee Crow answers, but Fandral Staghelm forbade them to help.
+  orden: {por: historia, nota: "La vida de la aldea primero; después, el anillo y la lucha contra la Plaga. La última, que lleva a la cima, cierra su historia."}
+  confianza: alta
+  fuentes: ["forever:96674", "forever:92433", "forever:95027", "forever:96601", "forever:90865", "forever:92449", "forever:90702", "forever:90750", "forever:95218", "forever:94832", "forever:96077", "forever:92591", "forever:91688"]
+  misiones:
+  - 96674: opcional  # Borregos a la fuga (56)
+  - 92433: {peso: opcional, nota: "La receta se consigue en Vista Eterna."}  # Nos vamos a poner las botas (57)
+  - 95027: opcional  # Por un puñado de plumas (57)
+  - 96601: {peso: relleno, nota: "Un pollo que se encuentra por la zona. Se le anima con /animar."}  # ¡CO, CO! (54)
+  - 90865: secundaria  # Ojos de los vigías (58)
+  - 92449: principal  # Adiós a la Plaga (58)
+  - 90702: {peso: secundaria, nota: "Empieza en una tumba sin nombre."}  # La tumba perturbada (58)
+  - 90750: secundaria  # ¿Más trabajo? (55)
+  - 95218: secundaria  # Más de lo mismo (56)
+  - 94832: {peso: secundaria, nota: "Se hace aquí, aunque el juego la archiva en Clarofluvial."}  # El anillo de Belle (58)
+  - 96077: {peso: secundaria, nota: "Se entrega en el Bosque de Elwynn."}  # El anillo de Belle (58)
+  - 92591: principal  # Muerte definitiva (59)
+  - 91688: {peso: principal, nota: "Se entrega en la Cima de la Eternidad."}  # A la Cima de la Eternidad (59)
+
+- id: monte-hyjal-veterano
+  titulo: {es: El veterano y su amigo, en: The veteran and his friend}
+  resumen:
+    es: >-
+      Junto a Saucoancestro, el espíritu de un soldado de la Tercera Guerra apenas recuerda quién fue. Su vaina y
+      un lugar de su juventud, donde competía con su amigo Tobin, le devuelven la memoria, y en
+      Reposo del Luto cuenta su derrota. Se marcha en paz. Una carta de Tobin proponía pescar juntos
+      tras la guerra; la vaina queda junto a su cesta.
+    en: >-
+      Near Elderwild, the spirit of a soldier from the Third War barely remembers who he was. His scabbard and
+      a place from his youth, where he competed with his friend Tobin, bring his memory back, and at
+      Mourning's Rest he recounts his defeat. He departs in peace. Tobin's letter had proposed a fishing
+      contest after the war; the scabbard is left beside his basket.
+  orden: {por: cadena, nota: "El lugar que hay que visitar cambia según la raza, así que dos pasos salen por duplicado."}
+  confianza: alta
+  fuentes: ["forever:92100", "forever:96550", "forever:92101", "forever:92102", "forever:93510", "forever:93551", "forever:93567", "forever:96558", "forever:96561"]
+  misiones:
+  - 92100: secundaria  # En cualquier lugar menos aquí (58)
+  - 96550: secundaria  # Recuerdos de batalla (58)
+  - 92101: {peso: secundaria, nota: "Solo elfos de la noche. Se hace en el Gran Elevador, en Las Mil Agujas."}  # Exaltado por el legado (58)
+  - 92102: {peso: secundaria, nota: "Solo elfos de la noche."}  # Alabanza (58)
+  - 93510: {peso: secundaria, nota: "Solo humanos, enanos y gnomos. Se hace en las Montañas Crestagrana."}  # Despertar recuerdos (58)
+  - 93551: {peso: secundaria, nota: "Solo humanos, enanos y gnomos."}  # Alabanza (58)
+  - 93567: secundaria  # Mantenerse a flote (58)
+  - 96558: secundaria  # El consuelo del soldado (60)
+  - 96561: {peso: secundaria, nota: "Empieza con una carta que se encuentra."}  # Últimos deseos (60)
+
+- id: monte-hyjal-tribus
+  titulo: {es: Tribus divididas, en: Divided tribes}
+  resumen:
+    es: >-
+      Los fúrbolgs Pielcorteza resisten a los Muertobosque, que dan brebajes viles a sus crías. Poco a poco
+      aceptan a quien les ayuda. Goma, una matriarca, vuelve a casa con su cachorro, aunque pierde a su pareja, y el
+      jefe Rugeprofundo muere. Entre las arpías pasa algo parecido: las Alagusano mataron a las hermanas de
+      Phoebe Cimapluma, fiel a Aviana, que recupera sus broches.
+    en: >-
+      The Barkskin furbolgs hold out against the Deadwood, who feed foul brews to their young. Slowly they
+      come to accept those who help. Goma, a matriarch, gets home with her cub, though her mate is dead, and
+      Chieftain Deeproar is slain. The harpies are split as well: the Wormwing killed the sisters of
+      Phoebe Highfeather, who is loyal to Aviana, and she recovers their brooches.
+  orden: {por: historia, nota: "Primero la confianza de los Pielcorteza y su guerra; después, las arpías del Santuario de Aviana. Son dos pueblos enfrentados a los de su propia sangre."}
+  confianza: alta
+  fuentes: ["forever:93952", "forever:92111", "forever:93831", "forever:91697", "forever:94504", "forever:93825", "forever:93828", "forever:93834", "forever:93833", "forever:93830", "forever:93827", "forever:93832", "forever:93826", "forever:91698", "forever:91696", "forever:95108", "forever:95107", "forever:95273", "forever:96666", "forever:96145", "forever:92147", "forever:96252", "forever:96296", "forever:91883"]
+  misiones:
+  - 93952: secundaria  # Equilibrio mediante la fuerza (57)
+  - 92111: secundaria  # Amigos peludos (57)
+  - 93831: opcional  # Mermelada patadulce (57)
+  - 91697: secundaria  # Reunión con los ancianos (57)
+  - 94504: {peso: opcional, nota: "Pide reputación neutral con la Madriguera Pielcorteza."}  # Principios Pielcorteza (57)
+  - 93825: opcional  # Bendiciones en la corteza (57)
+  - 93828: opcional  # Hierbas de las oquedades (57)
+  - 93834: relleno  # Alfazaques excavadores (57)
+  - 93833: opcional  # Sabiduría sañosa (57)
+  - 93830: secundaria  # Agua de Hyjal (57)
+  - 93827: opcional  # Resguardos azotados por el viento (58)
+  - 93832: opcional  # Pulverizar a los vigías de piedra (58)
+  - 93826: secundaria  # Muerte a los Muertobosque (57)
+  - 91698: {peso: secundaria, nota: "Se coge dentro del Cubil Muertobosque."}  # Fuga Pielcorteza (58)
+  - 91696: secundaria  # Temporada de caza (58)
+  - 95108: secundaria  # Mezcla mística (58)
+  - 95107: secundaria  # La muerte de Rugeprofundo (58)
+  - 95273: secundaria  # Agua de Hyjal (59)
+  - 96666: {peso: opcional, nota: "Pide reputación amistosa con la Madriguera Pielcorteza."}  # Predilección Pielcorteza (57)
+  - 96145: secundaria  # Con alas y garras (58)
+  - 92147: secundaria  # Ayudante de Cimapluma (58)
+  - 96252: secundaria  # Tesoros deslustrados (58)
+  - 96296: {peso: opcional, nota: "Empieza en un árbol enfermo, cerca del santuario."}  # Corrupción fétida (58)
+  - 91883: secundaria  # La lanza del señor del cielo (59)
+
+- id: monte-hyjal-dioses
+  titulo: {es: La rama del Árbol del Mundo, en: The branch of the World Tree}
+  resumen:
+    es: >-
+      El dios salvaje Velician muere tras traer una rama corrupta de Nordrassil. Ve'han Garfamanos, un druida
+      renegado del Pacto Endrino, ha robado el poder de un dios. Para contrarrestarlo, Ketharas convierte la rama en
+      un bastón nuevo con ayuda de Jereman, de Tuétanis, del zorro Renalard y de Omnuron: vida robada por la
+      Plaga, ceniza de Azgalor y una joya bendecida por Aviana.
+    en: >-
+      The Wild God Velician dies after bringing back a corrupted branch of Nordrassil. Ve'han Talongrasp, a
+      renegade druid of the Blackthorne Pact, has stolen a god's power. To counter it, Ketharas turns the
+      branch into a new staff with help from Jereman, Marrosis, the fox Renalard and Omnuron: life stolen by
+      the Scourge, ash from Azgalor and a jewel blessed by Aviana.
+  orden: {por: historia, nota: "La cadena manda, con un tramo en Claro de la Luna. Los tres ingredientes se pueden buscar en cualquier orden. Los favores a otros dioses salvajes, intercalados donde se les conoce."}
+  confianza: alta
+  fuentes: ["forever:96321", "forever:96131", "forever:92612", "forever:96209", "forever:95006", "forever:93773", "forever:96930", "forever:96931", "forever:96978", "forever:93617", "forever:93615", "forever:96939", "forever:96957", "forever:92317", "forever:96964", "forever:96971", "forever:92335", "forever:92171", "forever:92500"]
+  misiones:
+  - 96321: principal  # El dios moribundo (58)
+  - 96131: principal  # Viejo aburrido, viejo amigo (58)
+  - 92612: {peso: principal, nota: "Lleva a Claro de la Luna."}  # Ayuda de Claro de la Luna (58)
+  - 96209: {peso: principal, nota: "En Claro de la Luna."}  # El anciano Orokai (58)
+  - 95006: {peso: principal, nota: "En Claro de la Luna."}  # Poder robado (58)
+  - 93773: {peso: principal, nota: "Se coge en Claro de la Luna."}  # El pacto (58)
+  - 96930: principal  # El córvido caprichoso (58)
+  - 96931: principal  # Montaña arriba (58)
+  - 96978: secundaria  # Venado violento (57)
+  - 93617: secundaria  # Presa y depredador (57)
+  - 93615: opcional  # Gatitos traviesitos (57)
+  - 96939: principal  # El equilibrio entre la vida y la muerte (58)
+  - 96957: opcional  # Huesos, dulces huesos (58)
+  - 92317: principal  # Vida robada (58)
+  - 96964: principal  # Una astuta criatura (59)
+  - 96971: opcional  # Engañar a un demonio (59)
+  - 92335: principal  # Ascenso de las Cenizas de la Legión (59)
+  - 92171: principal  # Nuevas cotas (58)
+  - 92500: principal  # Un trozo de cielo (58)
+
+- id: monte-hyjal-daegun
+  titulo: {es: Las ruinas de Dae'gun, en: The ruins of Dae'gun}
+  resumen:
+    es: >-
+      La antigua base de la Horda sigue llena de demonios. Cada uno los combate por sus razones: Elaena
+      vuelve contra ellos la energía que robaban, Yashiro llegó tarde a la guerra y Maerion fue abandonado para
+      cubrir una retirada. Desde un puesto oculto, Johun Dillas, del IV:7, observa el camino y descubre cuántos
+      Endrinos guarda la cima. Mathias Shaw ordena infiltrarse.
+    en: >-
+      The old Horde base is still full of demons. Everyone fights them for their own reasons: Elaena turns
+      the power they siphoned against them, Yashiro came too late for the war, and Maerion was left behind to
+      cover a retreat. From a hidden post, Johun Dillas of SI:7 watches the road and learns how many
+      Blackthorne hold the summit. Mathias Shaw orders an infiltration.
+  orden: {por: historia, nota: "Primero el puesto de Johun, que es quien explica el lugar; luego los que luchan en las ruinas y, al final, la que lleva a la cima."}
+  confianza: alta
+  fuentes: ["forever:92015", "forever:92014", "forever:96992", "forever:92593", "forever:96494", "forever:96529", "forever:96676", "forever:95793", "forever:96959", "forever:96983", "forever:97009", "forever:97010", "forever:92960", "forever:96003", "forever:96025"]
+  misiones:
+  - 92015: opcional  # Control de pestes (56)
+  - 92014: opcional  # Pillería zorruna (57)
+  - 96992: opcional  # Reabastecimiento (57)
+  - 92593: principal  # Avalancha de corrupción (59)
+  - 96494: principal  # Tormenta inminente (59)
+  - 96529: {peso: principal, nota: "Se entrega en Ventormenta."}  # El impacto del pacto (59)
+  - 96676: {peso: principal, nota: "Se coge en Ventormenta."}  # Infiltración en el Pacto Endrino (59)
+  - 95793: opcional  # Frenar la marea demoníaca (59)
+  - 96959: secundaria  # Las fogatas del maestro del acero (59)
+  - 96983: secundaria  # La senda del viento de Yashiro (60)
+  - 97009: secundaria  # La miseria de Maerion (59)
+  - 97010: secundaria  # Revancha rúnica (59)
+  - 92960: secundaria  # Esencia efímera extraída (59)
+  - 96003: secundaria  # Mermar la malevolencia (60)
+  - 96025: {peso: secundaria, nota: "Lleva a la Cima de la Eternidad."}  # A vuelo de cuervo (59)
+
+- id: monte-hyjal-cima-eternidad
+  titulo: {es: El campamento de la cima, en: The camp at the summit}
+  resumen:
+    es: >-
+      Los druidas leales resisten cerca de Nordrassil, con pocos medios. Tiala Melenablanca levanta barreras de
+      espinos y Thisalee Cuervo lamenta tener que luchar contra antiguos compañeros. Muere la quimera Ghansurok.
+      Su corazón se purifica en el Pozo de la Eternidad, y Marn Euhorn teme haber dañado las aguas, aunque
+      las raíces más hondas del árbol aún beben de fuentes limpias.
+    en: >-
+      The loyal druids hold on near Nordrassil with little to work with. Tiala Whitemane raises barriers of
+      thorns, and Thisalee Crow regrets having to fight former comrades. The chimaera Ghansurok is killed. Its
+      heart is cleansed in the Well of Eternity, and Marn Euhorn fears the waters have been harmed, though the
+      tree's deepest roots still drink from pure sources.
+  orden: {por: historia, nota: "La llegada y el correo, las defensas y la quimera, y por último los ritos junto al árbol."}
+  confianza: alta
+  fuentes: ["forever:96979", "forever:96991", "forever:93197", "forever:93406", "forever:93269", "forever:93407", "forever:93547", "forever:93127", "forever:93422", "forever:93584", "forever:96303", "forever:92533", "forever:93444", "forever:96301", "forever:92017", "forever:92016", "forever:96302"]
+  misiones:
+  - 96979: opcional  # Refresco sagrado (57)
+  - 96991: opcional  # Ayuda de altas cumbres (59)
+  - 93197: {peso: opcional, nota: "Se entrega en Vista Eterna, en Cuna del Invierno."}  # Comunicación sanadora (58)
+  - 93406: {peso: opcional, nota: "Se hace en Cuna del Invierno."}  # Entregas descongeladas (56)
+  - 93269: {peso: opcional, nota: "Se coge en Vista Eterna, en Cuna del Invierno."}  # Responder al correo (58)
+  - 93407: secundaria  # Una espina en la pata (60)
+  - 93547: secundaria  # Una solución espinosa (60)
+  - 93127: secundaria  # Centinelas de la cima (60)
+  - 93422: secundaria  # Eliminación de Endrinos (60)
+  - 93584: principal  # El final del culto (60)
+  - 96303: secundaria  # Recuerdo borroso (60)
+  - 92533: secundaria  # Herramientas retorcidas (60)
+  - 93444: {peso: secundaria, nota: "Exige haber terminado antes la cadena de Kaylaena, la del taller."}  # Un cebo para la bestia (60)
+  - 96301: principal  # Limpieza a fondo (60)
+  - 92017: secundaria  # Vientos purificadores (59)
+  - 92016: principal  # Trabajar las raíces (60)
+  - 96302: secundaria  # Archiabsolución (60)
+
+- id: monte-hyjal-vehan
+  titulo: {es: El bastón de la montaña, en: The Staff of the Mountain}
+  resumen:
+    es: >-
+      El bastón rompe las protecciones de los Endrinos, que culpan a Malfurion de haber perdido la inmortalidad. Ve'han
+      muere bajo el gran árbol y Jereman, su prisionero, queda libre. Sus notas revelan el origen de esa magia:
+      el Rey Salvaje, su señor, la obtuvo en un trato con el Reino Cinéreo, y la domina mucho
+      mejor. A Ketharas le ofrecen volver con los druidas.
+    en: >-
+      The staff breaks the wards of the Blackthorne, who blame Malfurion for their lost immortality. Ve'han
+      dies beneath the great tree, and Jereman, his prisoner, goes free. His notes reveal where the magic came
+      from: his master, the Wild King, gained it in a bargain with the Ashen Reign, and wields it far better.
+      Ketharas is offered a place among the druids again.
+  orden: {por: cadena, nota: "Es el desenlace de la historia principal de la zona, así que va después de todo lo demás."}
+  confianza: alta
+  fuentes: ["forever:90647", "forever:92169", "forever:92833", "forever:93521", "forever:99670", "forever:93848"]
+  misiones:
+  - 90647: principal  # El bastón de la montaña (57)
+  - 92169: principal  # El Pacto debe pagar (59)
+  - 92833: principal  # La caída de Ve'han (60)
+  - 93521: {peso: principal, nota: "Empieza en una estantería, en el sitio donde se hace «La caída de Ve'han»."}  # Desafío a los dioses (60)
+  - 99670: principal  # Vuelve con Jereman (60)
+  - 93848: principal  # Un trabajo bien hecho (60)
+
+- id: monte-hyjal-cavernas-del-tumulo
+  tipo: banda
+  mazmorra: 16871
+  nivel: [60, 60]
+  titulo: {es: Cavernas del Túmulo, en: The Barrow Deeps}
+  resumen:
+    es: >-
+      En las Cavernas del Túmulo, una antigua prisión, hay centinelas de piedra con forma de búho que vigilan donde las celadoras
+      no llegan. Los presos los destrozan siempre que pueden. Uno conserva todavía algo de luz en sus ojos de
+      zafiro. Thera Susurro del Anochecer, que monta guardia en el exterior, lo recibe y encarga a Nelanna que
+      lo restaure.
+    en: >-
+      In the Barrow Deeps, an ancient prison, stone sentinels shaped like owls keep watch wherever the wardens
+      cannot. The prisoners smash them at every opportunity. One still has a little light left in its sapphire
+      eyes. Thera Duskwhisper, standing guard outside, takes it in and will have Nelanna restore it.
+  orden: {por: criterio, nota: "Es una banda de nivel 60 y va tras el desenlace de la zona. Solo tiene una misión propia; las demás se cogen en Cuna del Invierno y son de clase."}
+  confianza: alta
+  fuentes: ["forever:97267", "forever:96265", "https://news.blizzard.com/es-es/article/24320506"]
+  misiones:
+  - 97267: {peso: secundaria, nota: "Empieza con un objeto que se encuentra dentro y se entrega en Cuna del Invierno."}  # Unsullied Owl Statuette (60)
+
+- id: monte-hyjal-cima
+  tipo: banda
+  mazmorra: 3606
+  nivel: [60, 60]
+  titulo: {es: Cima Hyjal, en: Hyjal Summit}
+  resumen:
+    es: >-
+      Jereman sube a detener al Rey Salvaje, que consume a los dioses salvajes de la cima. Gharalis y
+      Stormwraith mueren; Al'aro quizá se recupere. Bajo la montaña, las raíces retienen desde hace siglos al
+      dragón verde Nythus, y también a él lo han explotado. El Rey Salvaje muere y los dioses podrán regresar,
+      pero Jereman siente que algo ha quedado pendiente.
+    en: >-
+      Jereman climbs to stop the Wild King, who is draining the Wild Gods of the summit. Gharalis and
+      Stormwraith die; Al'aro may yet recover. Beneath the mountain, roots have held the green dragon Nythus
+      for ages, and he too has been exploited. The Wild King dies and the gods will be able to return, but
+      Jereman senses that something has been left unfinished.
+  orden: {por: cadena, nota: "Es el final de toda la historia de Hyjal."}
+  confianza: alta
+  fuentes: ["forever:93314", "forever:99600", "forever:99602", "https://news.blizzard.com/es-es/article/24320506"]
+  misiones:
+  - 93314: principal  # The Gods of the Summit (60)
+  - 99600: principal  # The Darkness Below (60)
+  - 99602: principal  # The Wild King Must Die (60)
+
+apartados:
+- id: profesiones
+  titulo: {es: Profesiones, en: Professions}
+  misiones:
+  - 91564: {peso: opcional, nota: "Ingeniería. En Saucoancestro."}  # Itching for a Fixing (57)
+  - 92189: {peso: opcional, nota: "Herrería. En Saucoancestro."}  # De vuelta al tajo (57)
+  - 96351: {peso: clase, nota: "Todas las clases menos pícaro. Pide 300 en herrería, peletería o sastrería."}  # Skill Issue (60)
+
+de_otra_zona:
+- 92020: "Cráter de Un'Goro. Trae un libro a la cima."
+- 91877: "Azshara. Trae hasta Maerion Thaelemaches."
+- 93925: "Frondavil. Es repetible y la da Brerufa, de los Pielcorteza."
+- 96265: "Cuna del Invierno. De clase; tiene que ver con las Cavernas del Túmulo."
+- 96266: "Cuna del Invierno. De clase; sigue a la anterior."
+
+excluidas: []
+
+dudas: []
+
+nota_progreso: "No cuentan las de relleno, las de clase ni los enlaces a otras zonas. Las dos bandas llevan su propia cuenta."
+comprobado:
+- "He leído en inglés la narración de todas en loreforeverwow.com, que la toma del cliente de Forever. A 93521, 95793 y 99602 les falta el texto al ofrecerla, pero tienen el de entrega. No hay ninguna misión del juego clásico."
+- "Las Cavernas del Túmulo y la Cima Hyjal son bandas de nivel 60, de 10 y 20 jugadores, según la web oficial de Blizzard."
+- "Lo que el veterano cuenta de viva voz en Reposo del Luto (93567) no está en el texto de la misión, así que el resumen tampoco lo detalla."

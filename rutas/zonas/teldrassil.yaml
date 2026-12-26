@@ -1,0 +1,231 @@
+# Ruta de lore: Teldrassil y Cañada Umbría (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: teldrassil
+zona: 141
+faccion: alianza
+sin_jugar: true
+titulo: {es: Teldrassil, en: Teldrassil}
+
+capitulos:
+
+- id: teldrassil-canada-umbria
+  titulo: {es: Algo cambia en la cañada, en: A change in the glen}
+  resumen:
+    es: >-
+      La dríade Tarindrella regresa a Cañada Umbría tras años sin dejarse ver. Los grells están contaminados
+      de musgovil, y ella teme que eso explique la marcha de los Tuercepinos, unos fúrbolgs antes pacíficos.
+      Los tótems que dejaron lo cuentan: soñaban con una sombra que acababa con ellos. El miedo se volvió
+      rabia, y la sombra tomó la cara de sus amigos, los elfos.
+    en: >-
+      The dryad Tarindrella returns to Shadowglen after years without a trace. The grells are tainted with fel
+      moss, and she fears this explains why the Gnarlpine left, a furbolg tribe once known as peaceful. The
+      totems they abandoned tell the story: they dreamed of a shadow that would destroy them. Fear became
+      rage, and the shadow took on the face of their elven friends.
+  orden: {por: historia, nota: "Primero los recados de la cañada y luego Tarindrella, que presenta la amenaza de toda la zona."}
+  confianza: alta
+  fuentes: [narracion, "forever:97977"]
+  misiones:
+  - 5842: {peso: relleno, nota: "Regalo de la edición de coleccionista."}  # ¡Bienvenido! (1)
+  - 456: opcional  # El equilibrio de la naturaleza (2)
+  - 457: opcional  # El equilibrio de la naturaleza (3)
+  - 458: principal  # La protectora de los bosques (1)
+  - 459: principal  # La protectora de los bosques (3)
+  - 97977: {peso: principal, nota: "Misión nueva de Forever."}  # La llamada de la naturaleza (3)
+  - 2159: {peso: opcional, nota: "Lleva de Cañada Umbría a Dolanaar."}  # Envío desde Dolanaar (5)
+
+- id: teldrassil-tejemaderas
+  titulo: {es: La cueva de las tejemaderas, en: The webwood cave}
+  resumen:
+    es: >-
+      Gilshalan Caminaviento sospecha que el Árbol del Mundo ha agrandado a las tejemaderas, parientes de una
+      araña mucho más pequeña, y reúne veneno y un huevo para estudiarlos en Darnassus. En esa misma cueva,
+      Githyiss ha mordido a Iverron. Su amiga Dirania, inquieta porque él no acudía a su visita diaria,
+      prepara un antídoto que enseguida pierde su efecto, y llega a tiempo.
+    en: >-
+      Gilshalan Windwalker suspects that the World Tree has made giants of the webwood spiders, cousins of a
+      far smaller kind, and collects venom and an egg to study in Darnassus. In that same cave, Githyiss has
+      bitten Iverron. His friend Dirania, worried when he missed his daily visit, brews an antidote that soon
+      loses its strength, and it reaches him in time.
+  orden: {por: criterio, nota: "Las dos historias ocurren en la misma cueva, al norte de Aldrassil, y son del mismo nivel."}
+  confianza: alta
+  fuentes: [narracion, "forever:97236"]
+  misiones:
+  - 916: secundaria  # El veneno de la Tejemadera (4)
+  - 4495: secundaria  # Un buen amigo (4)
+  - 3519: secundaria  # Un amigo en apuros (4)
+  - 3521: secundaria  # En antídoto de Iverron (4)
+  - 3522: secundaria  # En antídoto de Iverron (4)
+  - 917: secundaria  # Huevo de Tejemadera (5)
+  - 97236: {peso: opcional, nota: "Misión nueva de Forever. Empieza con un objeto que suelta Githyiss."}  # Colmillo de Githyiss (5)
+
+- id: teldrassil-dolanaar
+  titulo: {es: Asuntos discretos en Dolanaar, en: Quiet business in Dolanaar}
+  resumen:
+    es: >-
+      Hay sátiros muy cerca de Dolanaar. Zenn Nauseapezuña se sirve de ingenuos para conseguir reactivos, y el
+      Consejo del Bosque lo castiga con unos conos corrompidos que él toma por un regalo. Más grave es lo de
+      Lord Melenas, que muere en su cueva: obedecía a Xethorr, que deformaba a las arañas con musgovil.
+      Tallonkai Cruzarraíz pide silencio para proteger al pueblo.
+    en: >-
+      There are satyrs very close to Dolanaar. Zenn Foulhoof uses the gullible to gather his reagents, and the
+      Council of the Forest punishes him with corrupted cones he takes for a treat. Lord Melenas is a graver
+      matter. He dies in his cave, but he served Xethorr, who was warping the spiders with fel moss. Tallonkai
+      Swiftroot asks for silence to protect the village.
+  orden: {por: historia, nota: "De menor a mayor gravedad y nivel."}
+  confianza: alta
+  fuentes: [narracion, "forever:87288", "forever:98403"]
+  misiones:
+  - 87288: {peso: relleno, nota: "Misión nueva de Forever. Pieles para una comerciante."}  # Los pelambres de sable de la noche suaves (7)
+  - 488: secundaria  # Las apuestas de Zenn (5)
+  - 489: secundaria  # ¡Búsqueda de redención! (7)
+  - 932: secundaria  # Odio enraizado (8)
+  - 98403: {peso: secundaria, nota: "Misión nueva de Forever. Conviene ir acompañado."}  # Odio enraizado (12)
+
+- id: teldrassil-brezomaderas
+  titulo: {es: El jardín de Denalan, en: Denalan's garden}
+  resumen:
+    es: >-
+      Junto al Lago Al'Ameth, Denalan estudia por qué los brezomaderas, elementales de la naturaleza, se han
+      vuelto agresivos. Rellian Verdeguja ve que las semillas heredan la corrupción. Hay que quemar los
+      tumores que les crecen y matar a Roblegüello, que fue un gran jefe de los suyos. La causa sigue sin
+      conocerse, pero un corazón cubierto de musgo sale limpio de la maceta de Denalan.
+    en: >-
+      Beside Lake Al'Ameth, Denalan studies why the timberlings, elementals of plant life, have turned hostile.
+      Rellian Greenspyre finds that the seeds inherit their parents' corruption. The tumors growing on them
+      have to be burned, and Oakenscowl, once a great leader of his kind, has to die. The cause remains
+      unknown, but a heart smothered in moss comes out of Denalan's planter clean.
+  orden: {por: historia, nota: "La cadena de los tumores manda. Las plantas extrañas van en medio y el corazón, que es un hallazgo suelto, cierra el capítulo."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 997: opcional  # Las tierras de Denalan (5)
+  - 918: secundaria  # Semillas de Brezomadera (7)
+  - 919: opcional  # Brotes de Brezomadera (7)
+  - 922: secundaria  # Rellian Verdeguja (7)
+  - 923: secundaria  # Los tumores (9)
+  - 2498: secundaria  # El regreso a Denalan (9)
+  - 2499: secundaria  # Roblegüello (9)
+  - 930: {peso: opcional, nota: "Una planta extraña, lejos del lago."}  # El fruto resplandeciente (10)
+  - 931: {peso: opcional, nota: "Otra planta extraña, lejos del lago."}  # Flora luminosa (10)
+  - 2399: {peso: relleno, nota: "Se recoge en el jardín de Denalan, tras la anterior."}  # Flora en brote (10)
+  - 927: {peso: secundaria, nota: "Empieza con un objeto que suelta un enemigo poco común."}  # El corazón musgoso (12)
+  - 941: secundaria  # Plantar el corazón (12)
+
+- id: teldrassil-tuercepinos
+  titulo: {es: Los durmientes de Ban'ethil, en: The sleepers of Ban'ethil}
+  resumen:
+    es: >-
+      Ursal el Violento ha enloquecido a los Tuercepinos con musgovil. Saquean la Aldea Brisa Estelar, hieren
+      a su guardián, Gaerolas, y ocupan el túmulo donde duermen los druidas. Oben Garrafuria, separado de su
+      cuerpo por los chamanes, pide que se lo destruyan para poder descansar. Athridas recupera las reliquias
+      que despiertan a los demás, y con Ursal muerto se cumple la última condición del ritual.
+    en: >-
+      Ursal the Mauler has driven the Gnarlpine mad with fel moss. They sack Starbreeze Village, wound the
+      druids' warden, Gaerolas, and overrun the barrow where his charges sleep. Oben Rageclaw, cut off from
+      his body by the shamans, asks for it to be destroyed so he can rest. Athridas regains the relics that
+      wake the others, and Ursal's death completes the ritual.
+  orden: {por: historia, nota: "La cadena de Athridas manda. Las del túmulo van juntas, antes de la última."}
+  confianza: alta
+  fuentes: [narracion, "forever:99053"]
+  misiones:
+  - 475: principal  # Una brisa problemática (6)
+  - 476: principal  # Corrupción en Tuercepinos (6)
+  - 2438: {peso: secundaria, nota: "En la Aldea Brisa Estelar, igual que la primera."}  # EL cazasueños esmeralda (6)
+  - 2459: secundaria  # Ferocitas el Comesueños (8)
+  - 487: opcional  # El camino a Darnassus (8)
+  - 490: {peso: relleno, sin_confirmar: true, nota: "Sin narración. No está claro que se pueda coger en Forever."}  # Recompensa: Fúrbolg Tuercepino (8)
+  - 483: {peso: principal, nota: "En el Túmulo de Ban'ethil, como las tres siguientes."}  # Las Reliquias del Despertar (9)
+  - 2541: {peso: secundaria, nota: "Se coge dentro del túmulo."}  # El druida durmiente (8)
+  - 2561: secundaria  # El druida de la garra (10)
+  - 99053: {peso: secundaria, nota: "Misión nueva de Forever. Se coge dentro del túmulo."}  # Fuga de Ban'ethil (10)
+  - 486: principal  # Ursal el Violento (12)
+
+- id: teldrassil-corona
+  titulo: {es: La corona de la Tierra, en: Crown of the Earth}
+  resumen:
+    es: >-
+      De poza en poza se oye la historia del árbol. Tras el Monte Hyjal los elfos perdieron la inmortalidad, y
+      Malfurion desapareció. Fandral Corzocelada quiso recuperarla creando Teldrassil, pero Nozdormu y
+      Alexstrasza le negaron su bendición y el árbol creció con defectos. En Darnassus, Fandral desecha el agua reunida.
+      Tyrande guarda las últimas gotas y recuerda que el gobierno de la ciudad es suyo.
+    en: >-
+      From moonwell to moonwell, the tree's history unfolds. After Mount Hyjal the elves lost their
+      immortality, and Malfurion disappeared. Fandral Staghelm meant to win it back by growing Teldrassil, but
+      Nozdormu and Alexstrasza refused their blessing and the tree grew flawed. In Darnassus, Fandral
+      discards the water collected for him. Tyrande keeps the last drops and makes clear that the city is hers to rule.
+  orden: {por: cadena, nota: "Empieza en Aldrassil y recorre la zona entera: conviene llevarla a la vez que los demás capítulos."}
+  confianza: alta
+  fuentes: [narracion, "forever:98046", "forever:98065"]
+  misiones:
+  - 920: principal  # Las invocaciones de Tenaron (5)
+  - 921: principal  # La corona de la Tierra (5)
+  - 928: principal  # La corona de la Tierra (5)
+  - 929: principal  # La corona de la Tierra (5)
+  - 933: principal  # La corona de la Tierra (9)
+  - 7383: principal  # La corona de la Tierra (11)
+  - 935: {peso: principal, nota: "Termina en Darnassus."}  # La corona de la Tierra (11)
+  - 98046: {peso: principal, nota: "Misión nueva de Forever. En Darnassus."}  # La corona de la Tierra (11)
+  - 98065: {peso: principal, nota: "Misión nueva de Forever. En Darnassus."}  # La corona de la Tierra (11)
+
+- id: teldrassil-oraculo
+  titulo: {es: El Claro del Oráculo, en: The Oracle Glade}
+  resumen:
+    es: >-
+      Las arpías atacan a quienes llevan los mensajes del Árbol del Oráculo. Eralya, una centinela en
+      formación, queda malherida; el bálsamo de Byancie le quita el dolor, aunque quizá no la salve. Arynia
+      recupera a su sable, Niebla, y halla musgovil en los amuletos de las jefas arpías. Libre el claro, el
+      árbol habla por fin con Fandral, que teme no acabar nunca su obra.
+    en: >-
+      Harpies attack anyone carrying messages from the Oracle Tree. Eralya, a sentinel still in training, is
+      gravely hurt; Byancie's salve takes away the pain, though it may not save her. Arynia gets her sabercat
+      Mist back and finds fel moss in the amulets of the harpy leaders. With the glade safer, the tree at last
+      reaches Fandral, who fears his work will never be done.
+  orden: {por: historia, nota: "Primero lo que ocurre en el camino y después el claro. El mensaje del árbol cierra la historia de la zona."}
+  confianza: alta
+  fuentes: [narracion, "forever:98392", "forever:98398", "forever:99046", "forever:99047", "forever:99050", "forever:99073"]
+  misiones:
+  - 99046: {peso: secundaria, nota: "Misión nueva de Forever."}  # La mensajera perdida (9)
+  - 99047: {peso: secundaria, nota: "Misión nueva de Forever."}  # Aún con vida (9)
+  - 99050: {peso: secundaria, nota: "Misión nueva de Forever."}  # El Gran Árbol provee (10)
+  - 99073: {peso: secundaria, nota: "Misión nueva de Forever."}  # Aliviar el sufrimiento (10)
+  - 937: principal  # El claro encantado (11)
+  - 938: {peso: secundaria, nota: "Hay que acompañar a Niebla por el claro."}  # Niebla (12)
+  - 98392: {peso: principal, nota: "Misión nueva de Forever."}  # Oscuridad en el claro (12)
+  - 98398: {peso: principal, nota: "Misión nueva de Forever."}  # El Árbol del Oráculo (12)
+  - 940: {peso: principal, nota: "Termina en Darnassus y abre «El Páramo de los Ancianos», de Costa Oscura."}  # Teldrassil (11)
+
+- id: teldrassil-lechucicos
+  titulo: {es: Las preguntas de Erelas, en: Erelas's questions}
+  resumen:
+    es: >-
+      En la Aldea Rut'theran, Erelas Cieloámbar quiere saber si Elune creó a los ferálicos, mansos unas veces
+      y feroces otras. Las plumas de las Tierras del Interior y las de Cuna del Invierno guardan la misma
+      magia, que parece formar parte de ellos. Ranshalla busca la respuesta en el norte. Junto a Darnassus,
+      una brizna del bosque transmite un encargo urgente de Malfurion.
+    en: >-
+      In Rut'theran Village, Erelas Ambersky wants to know whether Elune created the wildkin, tame one moment
+      and savage the next. Feathers from the Hinterlands and from Winterspring hold the same magic, which
+      seems to be simply part of them. Ranshalla is seeking the answer in the north. Near Darnassus, a forest
+      wisp passes on an urgent errand from Malfurion.
+  orden: {por: nivel, nota: "Son de nivel 47 en adelante: se vuelve a Teldrassil mucho después de acabar la zona."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 3661: {peso: secundaria, nota: "Las plumas están en las Tierras del Interior."}  # ¿Creados por Elune? (47)
+  - 978: {peso: secundaria, nota: "Las plumas están en Cuna del Invierno."}  # Lechúcico Lunadón (55)
+  - 979: {peso: secundaria, paso: sale, nota: "Continúa en Cuna del Invierno."}  # Encuentra a Ranshalla (57)
+  - 5250: {peso: opcional, paso: sale, nota: "Lleva a Cuna del Invierno. Excluye la 5249, de Frondavil, que lleva al mismo sitio."}  # Estrella Fugaz (56)
+  - 8734: {peso: opcional, paso: sale, nota: "Parte de una cadena larga de nivel 60. Continúa en Claro de la Luna.", banda: 3428}  # Tyrande y Rémulos (60)
+
+excluidas:
+- 934: "Repite 7383, con el mismo texto. QuestieDB no sabe quién la da."
+
+dudas:
+- pregunta: "¿Se puede coger «Recompensa: Fúrbolg Tuercepino» (490)?"
+  detalle: "La daría la centinela Shayla Brisa Nocturna, en el camino a las afueras de Darnassus, desde el nivel 5. No hay narración en ninguna de las fuentes. Si la ofrece, basta con leerla."
+
+nota_progreso: "No cuentan las de relleno ni la que está sin confirmar."
+comprobado:
+- "He leído en inglés la narración de todas menos dos (490 y 2399, que solo tiene el texto de entrega): la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "Dos asuntos quedan sin cerrar en los propios textos (99073 y la cadena de Denalan), y los resúmenes lo dejan igual."

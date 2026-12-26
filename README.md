@@ -11,8 +11,8 @@ itself when you change zone. In the quest log, the *Lore* checkbox shows the que
 order of its story.
 
 > **Download:** [LoreHolder on CurseForge](https://www.curseforge.com/wow/addons/loreholder).
-> This repository holds version 0.6.1, still being tested. The version on CurseForge may be older
-> and not include everything described here, such as the lore routes.
+> This repository holds version 0.9.4, still being tested. The version on CurseForge may be older
+> and not include everything described here, such as the lore routes and the achievements.
 
 ## Features
 
@@ -39,14 +39,34 @@ order of its story.
   don't care about.
 - Click a quest to open its details if you have it, to mark on the map who gives it if you don't, or
   to read its story again if you have done it and its text was saved.
+- When you go back from the details of a quest, the route opens its chapter and highlights it.
 - Finishing a chapter opens a summary of its story.
-- The first reviewed route is **Darkshore and Blackfathom Deeps** (Alliance). Other zones and dungeons
-  show their quests in an automatic order, by chain and level, marked as not reviewed.
+- Opening the map always shows the zone you are in. To look at another one there are three menus:
+  Kalimdor, Eastern Kingdoms, and dungeons and raids. Zones with their own route are shown in gold.
+- **Every Alliance zone has its own route**, with its dungeons and raids. Darkshore has been reviewed in play; the
+  others are being tested. Horde zones, and Horde characters, get an automatic order, by chain and level, marked as
+  not reviewed.
+- Raids keep their own count: you do not need them to complete the zone.
+
+### Story achievements
+
+- The minimap button (or `/loreholder achievements`) opens a window with your progress across the world, by
+  continent, and in dungeons and raids.
+- Completing the quests of a zone earns its achievement and, with it, a short summary of its story. The
+  summary stays hidden until then.
+- Single quests of a zone, and filler, class, profession and repeatable quests are not required, nor are the ones Questie marks as impossible to
+  do.
+- **Treasures:** pets, mounts, toys and curious items that come from quests, and a few secrets, with the place
+  where each one starts.
+- The minimap button can be turned off in the options.
 
 ### Quest texts
 
 - LoreHolder saves the story text of the quests you read, so you can read it again later. The texts
   stay on your computer and are not sent to anyone. Can be turned off in the options.
+- Any of your characters on that computer can read them: if one completes a quest whose text another one
+  saved, it shows too. Nothing is shown for a quest the character has not done.
+- The addon contains no quest texts. The summaries are written for LoreHolder.
 
 The addon is in English and Spanish.
 
@@ -72,6 +92,7 @@ and the previous selection. All the options are in Options > AddOns > LoreHolder
 | `/loreholder dungeon [name]` | Track a dungeon; without a name, the one you are in, or a list. |
 | `/loreholder previous` | Go back to the previous selection. |
 | `/loreholder entrances` | Include or leave out dungeon quests in the zone of their entrance. |
+| `/loreholder achievements` | Open the achievements window. |
 | `/loreholder options` | Open the options. |
 | `/loreholder texts` | Tell how many quest texts have been saved. |
 | `/loreholder report zone\|log\|dungeon` | List which quests each rule picks. Useful for reporting a problem. |
@@ -95,10 +116,13 @@ gameplay.
 
 - `LoreHolder/`: the addon itself (Lua). This is the folder that gets published.
 - `rutas/zonas/`: source of the lore routes, one YAML file per zone.
+- `rutas/resumenes/` and `rutas/tesoros.yaml`: source of the zone summaries and the treasures.
 - `herramientas/rutas.py` (or `Generar rutas.bat`): checks the routes against QuestieDB, generates
-  `LoreHolder/RutasGeneradas.lua` (don't edit it by hand) and runs the tests.
+  `LoreHolder/RutasGeneradas.lua` and `LoreHolder/LogrosGenerados.lua` (don't edit them by hand) and runs the tests.
 - `herramientas/pruebas/probar.py`: runs the addon outside the game with the installed QuestieDB.
 - `herramientas/leer_textos.py`: shows the quest texts saved while playing.
+- `herramientas/textos.py`: gathers in `textos/` those texts and the ones from any file placed in
+  `textos/recibidos/`, to write the summaries. It is not uploaded to this repository or included in the addon.
 - `herramientas/enlazar_addon.py` (or `Enlazar addon con WoW.bat`): links the addon folder into the
   game's `AddOns` folder with a directory junction, so changes show up with `/reload`.
 - `herramientas/generar_logo.py`: draws the project logo (`arte/logo.png`). It's an original drawing,
@@ -111,7 +135,8 @@ QuestieDB installed in the game.
 
 ## License
 
-[MIT](LICENSE).
+[MIT](LICENSE). The libraries in `LoreHolder/Libs/` (LibStub, CallbackHandler, LibDataBroker and LibDBIcon) belong
+to their authors and keep their own licenses.
 
 ## Credits
 

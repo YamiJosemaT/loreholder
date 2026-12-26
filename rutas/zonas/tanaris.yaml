@@ -1,0 +1,301 @@
+# Ruta de lore: Tanaris y Zul'Farrak (Alianza).
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona: títulos, notas y dudas no pueden destripar nada.
+
+id: tanaris
+zona: 440
+faccion: alianza
+sin_jugar: true
+titulo: {es: Tanaris, en: Tanaris}
+
+capitulos:
+
+- id: tanaris-agua
+  titulo: {es: Los dueños del agua, en: Who owns the water}
+  resumen:
+    es: >-
+      Gadgetzan se queda sin agua. Los nómadas Deambuladores han ocupado casi todos los pozos del desierto, y
+      la compañía que abastece la ciudad paga por echarlos. El ingeniero jefe Silvaina va reduciendo sus filas y
+      Luglunket recompra las bolsas robadas. Cae por fin Caliph Escorpijón, el jefe de los forajidos, y los
+      goblins confían en recuperar los pozos.
+    en: >-
+      Gadgetzan is running out of water. Wastewander nomads hold nearly every well in the desert, and the
+      company that supplies the town pays to have them driven off. Chief Engineer Bilgewhizzle has their ranks
+      thinned while Luglunket buys back the stolen pouches. At last Caliph Scorpidsting, who led the outlaws,
+      is killed, and the goblins expect to take back their wells.
+  orden: {por: nivel}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1690: principal  # Justicia para bandidos (43)
+  - 1691: principal  # Más justicia para bandidos (44)
+  - 1707: opcional  # Cazador de bolsas de agua (44)
+  - 1878: repetible  # Cazador de bolsas de agua (44)
+  - 2781: principal  # SE BUSCA: Caliph Escorpijón (46)
+
+- id: tanaris-piratas
+  titulo: {es: Piratas del Mar del Sur, en: Southsea pirates}
+  resumen:
+    es: >-
+      El cártel goblin paga a los piratas del Mar del Sur para que respeten Puerto Bonvapor; ellos cobran y
+      atacan igual. Un pergamino hallado en su poder explica cómo eligen sus presas: contiene las fechas de
+      todos los barcos. Silvaina responde con dureza y Andre Barbafuego pierde la cabeza. De paso, Stoley
+      recupera el ron que le robó el capitán Cuergo y salda su apuesta.
+    en: >-
+      The goblin cartel pays the Southsea pirates to leave Steamwheedle Port alone; they take the money and
+      raid regardless. A scroll found on one of them shows how they pick their targets: it lists the dates of
+      every ship. Security Chief Bilgewhizzle hits back hard, and Andre Firebeard loses his head. Along the way
+      Stoley recovers the rum Captain Cuergo stole and settles his bet.
+  orden: {por: criterio, nota: "Son misiones sueltas en la misma cala: primero el ron de Stoley, que lleva hasta allí, y al final el ajuste de cuentas."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 2872: {peso: opcional, paso: entra, nota: "Trae desde Bahía del Botín."}  # La deuda de Stoley (45)
+  - 2873: opcional  # el Cargamento de Stoley (45)
+  - 2874: {peso: opcional, nota: "Se entrega en Bahía del Botín."}  # Un envío para MacKinley (45)
+  - 8365: opcional  # ¡Sombreros de pirata da babor! (45)
+  - 2882: {peso: repetible, nota: "Empieza con un mapa que sueltan los piratas."}  # El oro de Cuergo (45)
+  - 2876: {peso: secundaria, nota: "Empieza con un pergamino que sueltan los piratas."}  # El registro náutico (45)
+  - 8366: secundaria  # Mamporros en el Mar del Sur (45)
+  - 2875: secundaria  # SE BUSCA: Andre Barbafuego (45)
+
+- id: tanaris-ruinas
+  titulo: {es: Lo que guarda la arena, en: What the sand keeps}
+  resumen:
+    es: >-
+      Los Machacaduna, unos ogros recién llegados, ocupan las viejas ruinas trol y asaltan caravanas. Con la
+      muerte de Gor'marok pierden a su jefe. Marvon reúne los adornos que los trols tallaron en honor de
+      Gahz'rilla, la hidra a la que adoraban. Más al sur, los discos de Uldaman despiertan al guardapiedras
+      de Uldum, que niega el paso: faltan unas placas que nadie sabe dónde buscar.
+    en: >-
+      The Dunemaul, ogres new to the desert, are spreading through the old troll ruins and robbing caravans.
+      Gor'marok's death leaves them without a chief. Marvon collects the ornaments that trolls once carved for
+      Gahz'rilla, the hydra they worshipped. Farther south, the discs from Uldaman wake the Stone Watcher of
+      Uldum, who refuses entry: certain plates are missing, and no one knows where to look.
+  orden: {por: criterio, nota: "Ogros, reliquias trol y Uldum son historias sueltas en las mismas arenas; van por nivel."}
+  confianza: alta
+  fuentes: [narracion, "forever:97530"]
+  misiones:
+  - 97530: {peso: opcional, nota: "Misión nueva de Forever."}  # Machacadunas deudores (47)
+  - 5863: secundaria  # El Territorio Machacaduna (49)
+  - 3161: secundaria  # Gahz'rilo (48)
+  - 2946: {peso: principal, nota: "De Forjaz. Continúa la historia de los discos de Uldaman."}  # A ver qué pasa (50)
+  - 2954: principal  # El guardapiedras (50)
+  - 2977: {peso: principal, nota: "De Forjaz. Es la vuelta para contarlo."}  # El regreso a Forjaz (50)
+
+- id: tanaris-zul-farrak
+  tipo: mazmorra
+  mazmorra: 1176
+  nivel: [44, 54]
+  titulo: {es: Zul'Farrak, en: Zul'Farrak}
+  resumen:
+    es: >-
+      Yeh'kinya habla de una profecía que enseña a contener al dios muerto Hakkar. Está escrita en dos tablillas, y las
+      guardan en Zul'Farrak la hidromántica Velratha y Theka el Mártir. Los trols Furiarena pierden además a
+      Gahz'rilla, su bestia sagrada, y a Zum'rah, cuya cabeza se lleva el archimago Lan'dalock para
+      interrogarla. Yeh'kinya une las tablillas y se marcha a estudiarlas, muy agradecido.
+    en: >-
+      Yeh'kinya speaks of a prophecy that teaches how to contain the dead god Hakkar. It is written on two
+      tablets, kept in Zul'Farrak by Hydromancer Velratha and Theka the Martyr. The Sandfury trolls also lose
+      Gahz'rilla, their sacred beast, and Zum'rah, whose head Archmage Lan'dalock keeps for questioning.
+      A grateful Yeh'kinya joins the tablets together and sets about studying them.
+  orden: {por: historia, nota: "Primero lo que se coge fuera, de lo menor a lo mayor; las tablillas, al final, porque la historia sigue en el capítulo siguiente."}
+  confianza: alta
+  fuentes: [narracion, "forever:96770", "web:bindonforever.com/dungeons/zulfarrak (nivel)"]
+  misiones:
+  - 2864: {peso: opcional, paso: entra, nota: "Trae desde Bahía del Botín."}  # Tran'rek (45)
+  - 2865: opcional  # Caparazones de escarabajo (45)
+  - 3042: opcional  # Temple trol (45)
+  - 2768: secundaria  # Cetro Divinomático (47)
+  - 2861: {peso: opcional, nota: "Se coge en una capital y lleva al Marjal Revolcafango."}  # La tarea de Tabetha (46)
+  - 2846: {peso: secundaria, nota: "Se coge en el Marjal Revolcafango."}  # Tiara de la Profundidad (46)
+  - 2991: {peso: secundaria, nota: "Se coge en Las Tierras Devastadas. Parte de la historia de Picoafilado, de Tierras del Interior."}  # Medallón de Nekrum (47)
+  - 96770: {peso: secundaria, nota: "Se coge en Dalaran. Misión nueva de Forever."}  # La cabeza del médico brujo (46)
+  - 2770: {peso: secundaria, nota: "Se coge en El Desierto de Sal, en Las Mil Agujas."}  # Gahz'rilla (50)
+  - 3520: {peso: principal, nota: "Se coge en Puerto Bonvapor y se hace en Feralas."}  # Los espíritus de los estriadores (44)
+  - 3527: principal  # La profecía de Mosh'aru (47)
+
+- id: tanaris-hakkar
+  titulo: {es: El encargo de Yeh'kinya, en: Yeh'kinya's errand}
+  resumen:
+    es: >-
+      Yeh'kinya pide un huevo antiguo y la esencia de Hakkar para encerrarla en él. Ferrobota estudia las otras tablillas
+      y descubre el engaño: el huevo no contiene al dios, lo hace renacer. Ya es tarde. Hakkar crece en
+      Zul'Gurub y Yeh'kinya da las gracias por la ayuda. En la isla de Yojamba, los trols Zandalar que dirige
+      Molthor dicen conocer una forma de vencerlo.
+    en: >-
+      Yeh'kinya asks for an ancient egg and for the essence of Hakkar to seal inside it. Prospector Ironboot
+      studies the remaining tablets and uncovers the lie: the egg does not hold the god, it lets him be reborn.
+      It is too late. Hakkar is growing in Zul'Gurub, and Yeh'kinya offers his thanks. On Yojamba Isle, Molthor's
+      Zandalarian trolls may know how to defeat him.
+  orden: {por: historia, nota: "Sigue a las tablillas de Zul'Farrak. Casi todo se hace fuera, entre los niveles 50 y 58. El Círculo de Piedras lleva al mismo Templo Sumergido."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 4787: {peso: principal, nota: "De Tierras del Interior. Se coge en Puerto Bonvapor."}  # El huevo antiguo (50)
+  - 3444: {peso: secundaria, nota: "La abre una misión que lleva hasta Marvon desde Feralas. Hay que ir a Trinquete."}  # El Círculo de Piedras (51)
+  - 3528: {peso: principal, nota: "Del Templo Sumergido. Se coge en Puerto Bonvapor."}  # El dios Hakkar (53)
+  - 5065: {peso: principal, nota: "Se coge en Puerto Bonvapor y se hace en otra zona."}  # Las tablillas perdidas de Mosh'aru (58)
+  - 4788: {peso: principal, nota: "De la Cumbre de Roca Negra. Se coge en Puerto Bonvapor."}  # Las últimas tablillas (58)
+  - 8181: {peso: principal, nota: "De Tuercespina. Se hace en Puerto Bonvapor."}  # La confrontación con Yeh'kinya (58)
+  - 8182: {peso: principal, paso: sale, nota: "Lleva a Tuercespina, donde empieza Zul'Gurub."}  # La mano de Rastakhan (58)
+
+- id: tanaris-vida
+  titulo: {es: Negocios de Gadgetzan, en: Gadgetzan business}
+  resumen:
+    es: >-
+      En Gadgetzan todos tienen un invento o un problema. Marin busca una bebida que le quite la sed y crea
+      el elixir de Tragonublo, con el que piensa hacerse rico. Curgle envía huevos de hipogrifo a los
+      druidas. Un robot averiado llega escoltado a Puerto Bonvapor, para alegría de Oglethorpe, y Tooga, la
+      tortuga que se perdió buscando la cena, vuelve con su esposa.
+    en: >-
+      Everyone in Gadgetzan has an invention or a problem. Marin wants a drink to quench his thirst and ends up
+      with the Noggenfogger Elixir, which he expects to make him rich. Curgle ships hippogryph eggs
+      to the druids. A damaged robot is escorted to Steamwheedle Port, to Oglethorpe's delight, and Tooga, the
+      tortoise who got lost fetching dinner, finds his way back to his wife.
+  orden: {por: nivel}
+  confianza: alta
+  fuentes: [narracion, "forever:95144", "forever:97536", "forever:97540"]
+  misiones:
+  - 95144: {peso: opcional, paso: sale, nota: "Misión nueva de Forever. Lleva a Puerto Polvofusil, en Clarofluvial."}  # Entrega de ultramar (38)
+  - 97536: {peso: opcional, nota: "Misión nueva de Forever."}  # Basura gnómica (45)
+  - 3022: {peso: opcional, nota: "Se entrega en Aldea Rut'theran, en Teldrassil."}  # Un envío frágil (47)
+  - 2741: {peso: opcional, nota: "Los huevos se encuentran en Feralas."}  # El Superhuevomático (60)
+  - 8893: {peso: repetible, nota: "La misma, a partir de la segunda vez."}  # El Superhuevomático (47)
+  - 2747: repetible  # Un huevo muy especial (60)
+  - 2748: repetible  # Un huevo de primera (60)
+  - 2749: repetible  # Un huevo normal (60)
+  - 2750: repetible  # Un huevo pasado (60)
+  - 351: {peso: opcional, nota: "Empieza con un localizador que sueltan enemigos de la zona."}  # ¡Encontrar a OOX-17/TN! (48)
+  - 648: {peso: opcional, nota: "Se entrega en Bahía del Botín."}  # ¡Rescatar a OOX-17/TN! (48)
+  - 2605: opcional  # El goblin sediento (49)
+  - 2606: opcional  # Un buen sabor (49)
+  - 2641: {peso: opcional, nota: "Se hace en Tierras del Interior."}  # El ingrediente secreto de Roxio (49)
+  - 2661: opcional  # Un envío para Marin (49)
+  - 2662: opcional  # El elixir de Tragonublo (49)
+  - 1560: opcional  # La misión de Tooga (50)
+  - 97540: {peso: opcional, nota: "Misión nueva de Forever. Continúa el paseo con Tooga."}  # Oasis (50)
+  - 3362: opcional  # El Valle Cardizal (50)
+  - 4504: {peso: opcional, nota: "Se hace en el Cráter de Un'Goro."}  # Superpegajoso (54)
+  - 9268: {peso: repetible, nota: "Solo sirve para recuperar la reputación con Gadgetzan."}  # Guerra en el mar (60)
+  - 96912: {peso: relleno, nota: "Duelos contra otros jugadores. Misión nueva de Forever."}  # Campo de honor: semana 1 (60)
+
+- id: tanaris-silitidos
+  titulo: {es: Los insectos del desierto, en: Insects in the desert}
+  resumen:
+    es: >-
+      Una prueba de agua acaba en emboscada: los insectos secan las pozas. Patagolpe muere investigándolos en
+      la Sima Abierta, y los análisis apuntan a que alguien los dirige. Gracina Poderespíritu les pone nombre, silítidos, y
+      cree que su origen está en Un'Goro. Allí cae la reina de la colmena. Morterozugg duda que baste, y
+      en Darnassus los superiores de Gracina siguen sin escucharla.
+    en: >-
+      A water survey ends in an ambush: insects are draining the pools. Scrimshank dies studying them in the
+      Gaping Chasm, and the tests suggest something is directing them. Gracina Spiritmight names them, silithid,
+      and suspects Un'Goro is their source. The hive queen is killed there. Pestlezugg doubts that is enough,
+      and in Darnassus Gracina's superiors still will not listen.
+  orden: {por: cadena, nota: "Es la historia grande de la zona. Se para en el nivel 49 y sigue en el 53, con Un'Goro."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 992: principal  # Un estudio de agua de Gadgetzan (46)
+  - 82: principal  # Investigación en la Guarida Ponzoñosa (47)
+  - 10: principal  # La redención de Patagolpe (48)
+  - 110: principal  # Análisis de trozos de insecto (48)
+  - 113: principal  # Análisis de trozos de insecto (48)
+  - 162: {peso: principal, nota: "Se entrega en Darnassus."}  # La sublevación de los silítidos (49)
+  - 4493: {peso: principal, nota: "De Darnassus. Trae de vuelta a Gadgetzan."}  # La marcha de los silítidos (53)
+  - 4496: {peso: principal, nota: "Se hace en el Cráter de Un'Goro."}  # Que jungla tan chunga (53)
+  - 4507: {peso: principal, nota: "Se hace en el Cráter de Un'Goro."}  # El señuelo atrapa a la reina (54)
+  - 4508: {peso: principal, nota: "Se entrega en Darnassus."}  # La calma que precede a la tormenta (54)
+
+- id: tanaris-maquinas
+  titulo: {es: Máquinas imposibles, en: Impossible machines}
+  resumen:
+    es: >-
+      Krinkle vende el molde para forjar una llave destinada a la guerra contra la Plaga. Mux Montamaná
+      destila la esencia de los fantasmas para un aparato con el que hablar con los muertos. En una playa, un
+      robot varado conduce hasta el doctor Jurgens, que quiere abrir una puerta a otras dimensiones. Su
+      experimento acaba en caos: Jurgens desaparece y su máquina queda destrozada.
+    en: >-
+      Krinkle sells the mold for a key meant for the war against the Scourge. Mux Manascrambler distils the
+      substance of ghosts for a device that will let people talk to the dead. On a beach, a stranded robot
+      leads to Dr. Jurgens, who wants to open a gateway to other dimensions. His experiment ends in chaos:
+      Jurgens vanishes and his machine is left in pieces.
+  orden: {por: criterio, nota: "Tres encargos de nivel alto con inventores de Tanaris; van por nivel."}
+  confianza: alta
+  fuentes: [narracion, "forever:84135", "forever:84137", "forever:84138", "forever:84146", "forever:84212", "forever:84213"]
+  misiones:
+  - 5801: {peso: secundaria, nota: "Parte de la llave de Scholomance, de las Tierras de la Peste del Oeste. Se hace en Un'Goro."}  # La forja del Penacho en Llamas (57)
+  - 8922: {peso: opcional, nota: "Viene de Forjaz: es parte de la cadena para mejorar el conjunto de mazmorra."}  # Un artefacto sobrenatural (60)
+  - 8921: opcional  # El destilador ectoplásmico (60)
+  - 8924: {peso: opcional, nota: "Se hace en Silithus, Cuna del Invierno y las Tierras de la Peste del Este."}  # Caza de ectoplasmas (60)
+  - 8925: {peso: opcional, nota: "Se hace en Las Estepas Ardientes."}  # Fuente de energía portátil (60)
+  - 8928: {peso: opcional, nota: "Se hace en Cuna del Invierno. La cadena sigue en Forjaz."}  # Un mercader sospechoso (60)
+  - 84135: {peso: secundaria, nota: "Misión nueva de Forever."}  # El robot de la playa (60)
+  - 84137: {peso: secundaria, nota: "Misión nueva de Forever."}  # Romance mecánico (60)
+  - 84138: {peso: secundaria, nota: "Misión nueva de Forever. Lleva a Cuna del Invierno, donde sigue la cadena."}  # Favores helados (60)
+  - 84212: {peso: secundaria, nota: "De Cuna del Invierno. Misión nueva de Forever; devuelve la historia a Jurgens."}  # Devolución de libros (60)
+  - 84213: {peso: secundaria, nota: "Misión nueva de Forever. Se hace en los Claros de Tirisfal o los Páramos de Poniente."}  # Falla allá (62)
+
+- id: tanaris-cetro
+  titulo: {es: Las Cavernas del Tiempo, en: The Caverns of Time}
+  resumen:
+    es: >-
+      Anacronos repartió el cetro del Mar de Dunas entre los Vuelos, pero sus guardianes han caído en desgracia. Para
+      llegar al fragmento de Azuregos, Narain Sabelotodo debe leer un libro en dracónico. Eso exige
+      recuperar sus gafas, que robó su antiguo amigo Guisón, un pollo enorme y un manual que destrozó el doctor
+      Weavil. Con los fragmentos reunidos, Anacronos rehace el cetro que abrirá Ahn'Qiraj.
+    en: >-
+      Anachronos divided the Scepter of the Shifting Sands among the Dragonflights, but its guardians have come to grief.
+      To reach Azuregos's shard, Narain Soothfancy must read a ledger in Draconic. That calls for the goggles
+      his old friend Stewvul stole, a gigantic chicken and a manual torn apart by Doctor Weavil. With the
+      shards gathered, Anachronos restores the scepter that will open Ahn'Qiraj.
+  orden: {por: historia, nota: "Es el tramo de Tanaris de la apertura de Ahn'Qiraj, que empieza y acaba en Silithus. Los anillos de Anacronos, de reputación, al final."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 8555: {peso: principal, nota: "Viene de Silithus. Abre tres búsquedas, una por cada fragmento.", banda: 3428}  # Encomienda a los Vuelos (60)
+  - 8575: {peso: principal, nota: "De Azshara. Trae el libro hasta Narain.", banda: 3428}  # El libro de contabilidad mágico de Azuregos (60)
+  - 8576: {peso: principal, banda: 3428}  # La traducción del libro de contabilidad (60)
+  - 8577: {peso: secundaria, nota: "Continúa en el Núcleo de Magma.", banda: 3428}  # Stewvul, ex mejor amigo (60)
+  - 8584: {peso: secundaria, banda: 3428}  # ¡Nunca me preguntes por mi negocio! (60)
+  - 8585: {peso: secundaria, nota: "Se hace en Feralas.", banda: 3428}  # La Isla del Terror (60)
+  - 8586: {peso: secundaria, banda: 3428}  # Pinchos quimerok potentes de Dirge (60)
+  - 8587: {peso: secundaria, banda: 3428}  # Regresa junto a Narain (60)
+  - 8597: {peso: secundaria, banda: 3428}  # Dracónico para torpes (60)
+  - 8599: {peso: opcional, nota: "Se coge en la isla donde está enterrado el libro.", banda: 3428}  # Una canción de amor para Narain (60)
+  - 8598: {peso: secundaria, banda: 3428}  # ReScaTe (60)
+  - 8606: {peso: secundaria, nota: "Se hace en Cuna del Invierno.", banda: 3428}  # ¡Señuelo! (60)
+  - 8620: {peso: secundaria, banda: 3428}  # La única receta (60)
+  - 8728: {peso: principal, nota: "Continúa en Azshara.", banda: 3428}  # Buenas y malas noticias (60)
+  - 8742: {peso: principal, nota: "Exige los tres fragmentos. El final está en Silithus.", banda: 3428}  # El poder de Kalimdor (60)
+  - 8747: {peso: relleno, nota: "Anillo por reputación con el Linaje de Nozdormu. Solo se puede seguir uno de los tres caminos.", banda: 3428}  # El camino del protector (60)
+  - 8748: {peso: relleno, banda: 3428}  # El camino del protector (60)
+  - 8749: {peso: relleno, banda: 3428}  # El camino del protector (60)
+  - 8750: {peso: relleno, banda: 3428}  # El camino del protector (60)
+  - 8751: {peso: relleno, banda: 3428}  # El protector de Kalimdor (60)
+  - 8764: {peso: repetible, banda: 3428}  # Cambio de ruta: protector, nunca más (60)
+  - 8752: {peso: relleno, nota: "Anillo por reputación con el Linaje de Nozdormu. Solo se puede seguir uno de los tres caminos.", banda: 3428}  # El camino del conquistador (60)
+  - 8753: {peso: relleno, banda: 3428}  # El camino del conquistador (60)
+  - 8754: {peso: relleno, banda: 3428}  # El camino del conquistador (60)
+  - 8755: {peso: relleno, banda: 3428}  # El camino del conquistador (60)
+  - 8756: {peso: relleno, banda: 3428}  # El conquistador qiraji (60)
+  - 8766: {peso: repetible, banda: 3428}  # Cambio de ruta: conquistador, nunca más (60)
+  - 8757: {peso: relleno, nota: "Anillo por reputación con el Linaje de Nozdormu. Solo se puede seguir uno de los tres caminos.", banda: 3428}  # El camino del conjurador (60)
+  - 8758: {peso: relleno, banda: 3428}  # El camino del conjurador (60)
+  - 8759: {peso: relleno, banda: 3428}  # El camino del conjurador (60)
+  - 8760: {peso: relleno, banda: 3428}  # El camino del conjurador (60)
+  - 8761: {peso: relleno, banda: 3428}  # El gran convocador (60)
+  - 8765: {peso: repetible, banda: 3428}  # Cambio de ruta: convocador, nunca más (60)
+
+de_otra_zona:
+- 3445: "Feralas. Lleva hasta Marvon y abre «El Círculo de Piedras»."
+
+excluidas: []
+
+dudas: []
+
+nota_progreso: "No cuentan las de relleno, las repetibles, los anillos de Anacronos ni los enlaces a otras zonas."
+comprobado:
+- "He leído la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), en inglés, y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "El nivel recomendado de Zul'Farrak es el del buscador de grupos que recoge Bind on Forever."

@@ -1,0 +1,291 @@
+405:
+  nombre: Desolace
+  comun:
+    es: |-
+      Desolace es un páramo de huesos que se disputan los clanes centauros. Descienden de Zaetar, hijo de Cenarius, y de la princesa elemental Theradras; mataron a su padre y no han dejado de matarse entre ellos. Los Gelkis confían en la magia de la tierra y los Magram, en la fuerza. Quien se alía con unos se enemista con los otros, y ambos quieren ver caer a Hratha, khan de los Maraudine. En el Valle de los Huesos, los Magram han aprendido algo peor: la nigromancia, capaz de devolverles incluso a su khan Jehn.
+
+      Los brujos del Filo Ardiente ocupan la Fortaleza del Hacha de Trueno y abren el paso a los demonios. El mago Azore Aldamort logra apartar de ellos el Cetro de la Luz, un arma naga de la que se dice que hunde ciudades.
+    en: |-
+      Desolace is a wasteland of bones fought over by the centaur clans. They descend from Zaetar, son of Cenarius, and the elemental princess Theradras; they killed their father and have been killing one another ever since. The Gelkis trust in earth magic, the Magram in brute strength. To befriend one is to make an enemy of the other, and both want to see Hratha, Khan of the Maraudine, brought down. In the Valley of Bones the Magram have learned something worse: necromancy, strong enough to give them back even their own Khan Jehn.
+
+      The warlocks of the Burning Blade hold Thunder Axe Fortress and let demons through. The mage Azore Aldamort manages to keep the Sceptre of Light from them, a naga weapon said to sink whole cities.
+  alianza:
+    es: |-
+      Desde Punta de Nijel, Vahlarriel busca a Tyranis y Dalinda Malem, dos hermanos nobles de Darnassus capturados por el Filo Ardiente. Dalinda sale viva de la fortaleza. Tyranis no: ansiaba el saber arcano y quiso ganarse a sus captores. También allí, el hermano Antón recluta para la Cruzada Escarlata.
+    en: |-
+      From Nijel's Point, Vahlarriel searches for Tyranis and Dalinda Malem, noble siblings from Darnassus taken by the Burning Blade. Dalinda leaves the fortress alive. Tyranis does not: he hungered for arcane knowledge and tried to win over his captors. There too, Brother Anton recruits for the Scarlet Crusade.
+  horda:
+    es: |-
+      En la Aldea Cazasombras, el brujo Maurin Partehuesos descubre que Lord Azrethoc, un señor demoníaco, quiere someter al Filo Ardiente. Mueren él y su siervo Jugkar Grim'rod. Taiga Melenasabia usa después la Mano de Iruxos, robada a los orcos, para cerrar los portales del Aquelarre Mannoroc.
+    en: |-
+      In Shadowprey Village, the warlock Maurin Bonesplitter learns that a demon lord named Azrethoc means to bend the Burning Blade to his will. He dies, and so does his servant Jugkar Grim'rod. Taiga Wisemane then has the Hand of Iruxos, stolen from the orcs, used to close the portals of Mannoroc Coven.
+  confianza: alta
+  fuentes: [261, 1370, 1373, 1374, 1380, 1381, 1437, 1438, 1439, 1440, 1457, 1467, 1481, 1482, 1484, 1488, 5381, 5581, 5741, 6027, 7064, 92743, 92841, 93034, 93044, 93045, 93128, 93196, 93465, 93678, 97265, 97284, "https://github.com/cmangos/classic-db", "https://outof.games/realms/forever/quest/93196-khan-jehn/"]
+  dudas: "De las misiones nuevas de los clanes (92743, 92841, 93034, 93044, 93045, 93128, 93196) solo hay el texto de inicio, no el de entrega: no consta si el ritual de 93196 deja vivo a Jehn mucho tiempo ni cómo acaba 93128. No he leído cómo se resuelve 79242."
+
+357:
+  nombre: Feralas
+  comun:
+    es: |-
+      Feralas es una selva antigua donde los árboles han crecido sobre las ruinas de los elfos de la noche. En ellas viven ahora los ogros Gordunni, los gnolls Zarpaleña y las arpías Nortearroyo. Una de sus antiguas ciudades, Eldre'Thalas, se llama hoy La Masacre.
+
+      Los gnolls parecen el gran peligro, pero también ellos luchan contra algo que avanza desde el sur. En las Entrañas Retorcidas anida una colmena de silítidos, insectos al servicio de una amenaza mucho mayor. La Alianza y la Horda lo descubren cada una por su lado, y ambas llevan la noticia a sus capitales. Los tauren Tótem Siniestro, mientras tanto, enjaulan dragones feéricos con un fin que nadie conoce.
+    en: |-
+      Feralas is an ancient jungle where the trees have grown over night elf ruins. The Gordunni ogres, the Woodpaw gnolls and the Northspring harpies live among them now. One of the elves' old cities, Eldre'Thalas, is known today as Dire Maul.
+
+      The gnolls look like the main danger, but they too are fighting something that pushes up from the south. In the Writhing Deep lies a hive of silithid, insects that serve a far greater threat. The Alliance and the Horde find this out separately, and both carry the news to their capitals. The Grimtotem tauren, meanwhile, are caging faerie dragons for a purpose no one knows.
+  alianza:
+    es: |-
+      Desde el Bastión Plumaluna se frena a los naga que excavaban en Solarsal, aunque nadie sabe qué reliquia desenterraron. El mensajero Raschal vuelve vivo de una vaina silítida. Y Troyas Brisaluna encuentra en el Monolito de Equinex la Piedra del mañana, que alguien se molestó en esconder.
+    en: |-
+      From Feathermoon Stronghold the elves stop the naga digging at Solarsal, though no one can say what relic they unearthed. The courier Raschal comes back alive from a silithid pod. And inside the Equinex Monolith Troyas Moonbreeze finds the Morrow Stone, which someone took care to hide.
+  horda:
+    es: |-
+      En el Campamento Mojache, Hadoken Zancoveloz combate a gnolls e insectos, y Rok Orhan envía a Orgrimmar un orbe peligroso de los Gordunni. Talo Pezuñahendida se venga de Edana Garraodio, la reina arpía. El médico brujo Uzer'i encierra en armas el espíritu de los aliados de los elfos.
+    en: |-
+      At Camp Mojache, Hadoken Swiftstrider fights gnolls and insects, and Rok Orhan sends a dangerous Gordunni orb to Orgrimmar. Talo Thornhoof has his revenge on Edana Hatetalon, the harpy queen. The witch doctor Uzer'i binds the spirits of the elves' allies into weapons.
+  confianza: alta
+  fuentes: ["rutas/zonas/feralas.yaml", 2903, 2976, 2979, 3002, 3062, 3063, 3121, 3122, 3126, 3127, 3129, 4120, 7732, 92878, "https://github.com/cmangos/classic-db"]
+  dudas: "La narración de la Horda está leída en inglés (salvo nombres). 92878 solo tiene texto de inicio y no se usa. Sin narración: 92858 en la ruta y 95599."
+
+15:
+  nombre: Marjal Revolcafango
+  comun:
+    es: |-
+      El Marjal Revolcafango separa Theramore, la ciudad humana de Jaina Valiente, del Poblado Murohelecho, de los ogros. En su linde con Los Baldíos ardió la posada Reposo Umbrío, y en el fuego murieron la mujer y el hijo del posadero, James Hyal. Los dos bandos investigan las mismas pistas: unas huellas de pezuña, la insignia del desertor Paval Reethe y un escudo ennegrecido, obra de Mosarn, un herrero de Cima del Trueno. Ninguna lleva hasta el culpable, y el crimen queda sin resolver.
+
+      Al sur, en la Ciénaga de Fuego, crían los dragones negros de Onyxia, hija de Alamuerte. Y frente a la costa, la isla de Alcaz esconde una prisión cuya existencia casi nadie conocía.
+    en: |-
+      Dustwallow Marsh lies between Theramore, the human city of Jaina Proudmoore, and Brackenwall Village, home to ogres. On its border with the Barrens the Shady Rest Inn burned down, and the wife and child of the innkeeper, James Hyal, died in the fire. Both sides follow the same clues: some hoofprints, the badge of the deserter Paval Reethe and a blackened shield made by Mosarn, a smith from Thunder Bluff. None of them leads to the culprit, and the crime remains unsolved.
+
+      To the south, in the Wyrmbog, breed the black dragons of Onyxia, daughter of Deathwing. And off the coast, Alcaz Island hides a prison that hardly anyone knew existed.
+  alianza:
+    es: |-
+      El mar arroja a la costa de Theramore a un hombre que dice ser Varian Wrynn, el rey desaparecido de Ventormenta. El IV:7 no se fía de lo que Jaina pueda callar, así que manda espiar su torre. Lo que se oye allí apunta a Alcaz.
+    en: |-
+      The sea casts up on Theramore's shore a man who claims to be Varian Wrynn, the missing king of Stormwind. SI:7 does not trust Jaina to tell all she knows, and has her tower spied upon. What is overheard there points to Alcaz.
+  horda:
+    es: |-
+      Los hijos de Onyxia echaron de su hogar a los ogros Quebrantarrocas, y su jefe, Mok'Morokk, no quiere oír hablar de dragones. Draz'Zilb logra que lo derroten y que huya. Además, una patrulla de Kor'kron ha desaparecido en Alcaz; la sargento Ulka sobrevive para contarlo.
+    en: |-
+      Onyxia's brood drove the Stonemaul ogres from their home, and their chief, Mok'Morokk, will not hear a word about dragons. Draz'Zilb has him beaten and sent running. A Kor'kron patrol has also vanished on Alcaz; Sergeant Ulka lives to tell of it.
+  confianza: media
+  fuentes: [1170, 1172, 1173, 1219, 1240, 1261, 1262, 1268, 1273, 1276, 1286, 1287, 1320, 1323, 7541, 95194, 95196, 95198, 95262, 95283, 95284, 95285, 95309, "https://github.com/cmangos/classic-db", "https://www.warcrafttavern.com/forever/guides/alcaz-island-prison-quests/"]
+  dudas: "De la trama nueva solo hay textos de inicio (95194, 95196, 95198, 95262, 95283, 95284, 95285, 95309): faltan las entregas y lo que se oye en la torre. Que la torre apunta a Alcaz se deduce del inicio de 95262. El final está en la mazmorra de Alcaz. Nombre español de Wyrmbog: El Pantano del Dragón o Ciénaga de Fuego según el texto."
+
+400:
+  nombre: Las Mil Agujas
+  comun:
+    es: |-
+      Las Mil Agujas es un cañón de columnas de piedra que termina en El Desierto de Sal, una llanura blanca donde gnomos y goblins compiten con coches cohete. Los hermanos Pernolatón corren para los gnomos, y Pozík, para los goblins.
+
+      En esa carrera casi nadie juega limpio. El coche gnomo mejora sin explicación hasta que alguien roba los planos de Rizzle: el secreto es el indurio, un metal que sale de la excavación de Uldaman, en las Tierras Inhóspitas. Mientras tanto, Kravel Karbarbán compra piezas para los dos equipos, se queda con alguna y emborracha a los mecánicos con un brebaje de Zanzil para ganar sus apuestas.
+    en: |-
+      Thousand Needles is a canyon of stone pillars that ends in the Shimmering Flats, a white plain where gnomes and goblins race rocket cars. The Brassbolts brothers run the gnomish team, and Pozzik the goblin one.
+
+      Hardly anyone plays fair. The gnomish car keeps getting faster for no clear reason, until someone steals Rizzle's plans: the secret is indurium, a metal that comes from the Uldaman dig in the Badlands. Kravel Koalbeard, meanwhile, buys parts for both teams, keeps a few for himself and gets the mechanics drunk on one of Zanzil's brews so that he can win his bets.
+  alianza:
+    es: |-
+      Un enano muerto, Henrig Soliceja, lleva encima un diario con un aviso para Díscolo Falfildel, en Thalanaar: la vieja Charlga Filonavaja reúne a los jabaespines en Horado Rajacieno. Había venido a estudiar el pasado de su pueblo y murió intentando advertir a la Alianza.
+    en: |-
+      A dead dwarf, Henrig Lonebrow, carries a journal with a warning for Falfindel Waywarder in Thalanaar: the crone Charlga Razorflank is stirring in Razorfen Kraul. He had come to study his people's past and died trying to warn the Alliance.
+  horda:
+    es: |-
+      Los tauren del Poblado Viento Libre resisten a los centauros Galak y a los Tótem Siniestro de Arnak, que secuestran y matan. Magatha hace despertar y abatir a Arikara, un espíritu de venganza que, según ella, perseguía a Cairne. A Motega Pirocabello no le cuadra. Al sur, los silítidos ya asoman.
+    en: |-
+      The tauren of Freewind Post hold out against the Galak centaur and Arnak's Grimtotem, who kidnap and kill. Magatha has Arikara, a spirit of vengeance, called up and slain, claiming it was hunting Cairne. Motega Firemane finds that hard to believe. To the south, the silithid are already surfacing.
+  confianza: alta
+  fuentes: [1100, 1101, 1112, 1122, 1147, 1152, 1184, 1190, 1194, 1394, 4841, 4865, 4881, 4966, 5062, 5064, 5088, 5147, 98069, 98155, "https://github.com/cmangos/classic-db"]
+  dudas: "No he encontrado el texto de las tres notas secretas de 5064 (qué trama Tótem Siniestro). El nombre español de Falfindel aparece en QuestieDB como «Díscolo Falfildel»."
+
+440:
+  nombre: Tanaris
+  comun:
+    es: |-
+      Tanaris es un desierto con un solo dueño respetado: el dinero de los goblins de Gadgetzan. El agua vale tanto como el oro, y los nómadas Deambuladores han tomado los pozos. En la costa, los piratas del Mar del Sur cobran por no asaltar y luego asaltan igual. Más al sur, los ogros Machacaduna de Gor'marok invaden las ruinas trol, llenas de adornos de Gahz'rilla, la hidra que aquel pueblo adoraba.
+
+      El perito jefe Picoflojo analiza unos insectos extraños y pierde a su ayudante Patagolpe en la Sima Abierta. Son silítidos, y parece que alguien los dirige. En Darnassus, Gracina Poderespíritu reconoce el peligro, pero sus superiores apenas la escuchan.
+
+      La arena guarda otros misterios. El guardapiedras de Norgannon custodia la entrada de Uldum y no abre a quien no traiga las placas que faltan. En las Cavernas del Tiempo vela Anacronos, del Vuelo de Bronce.
+    en: |-
+      Tanaris is a desert with one respected master: the money of the Gadgetzan goblins. Water is worth as much as gold, and the Wastewander nomads have seized the wells. On the coast, the Southsea pirates take payment not to raid and then raid anyway. Farther south, Gor'marok's Dunemaul ogres are moving into the troll ruins, full of ornaments made for Gahz'rilla, the hydra those trolls worshipped.
+
+      Senior Surveyor Fizzledowser studies some strange insects and loses his assistant, Scrimshank, in the Gaping Chasm. They are silithid, and something seems to be directing them. In Darnassus, Gracina Spiritmight knows the danger for what it is, but her superiors barely listen.
+
+      The sands keep other mysteries. The Stone Watcher of Norgannon guards the way into Uldum and will not open it without the missing plates. In the Caverns of Time, Anachronos of the Bronze Dragonflight keeps watch.
+  confianza: alta
+  fuentes: [10, 113, 162, 654, 1560, 1691, 2662, 2954, 2967, 2977, 3161, 3444, 4507, 4508, 5863, 8366, 8555, 97530, 97534, 97536, "https://github.com/cmangos/classic-db"]
+  dudas: "Nada importante. 97540 no tiene narración leída."
+
+490:
+  nombre: Cráter de Un'Goro
+  comun:
+    es: |-
+      Un'Goro es una selva hundida entre paredes de roca donde siguen vivos los dinosaurios. La expedición de Williden Marshal vino a estudiarla y casi no lo cuenta: perdió sus campamentos y resiste en un refugio del norte. A su alrededor crecen cristales de colores y unas torres que J.D. Collie consigue hacer funcionar, sin que se sepa quién las levantó. Los tauren tienen el lugar por sagrado, y Torwa Abrecaminos honra en él a la Madre Tierra dando caza a sus bestias, como Lar'korwi.
+
+      Al sur excavan los silítidos Gorishi. Su reina cae, aunque en Gadgetzan nadie cree que sea el final. En la gran guerra de Silithus, sus amos nunca lograron tomar estas tierras.
+
+      Linken naufragó aquí sin memoria. Su espada, una tumba y un tótem le devuelven el pasado: venía a arrebatarle a Correfuego la Llama Dorada, que podrá volver por fin a su tierra.
+    en: |-
+      Un'Goro is a jungle sunk between walls of rock where dinosaurs still live. Williden Marshal's expedition came to study it and barely survived: it lost its camps and now holds out in a refuge to the north. All around grow coloured crystals and a set of pylons that J.D. Collie manages to put to use, though no one knows who raised them. To the tauren the crater is holy ground, and Torwa Pathfinder honours the Earth Mother there by hunting its beasts, Lar'korwi among them.
+
+      In the south dig the Gorishi silithid. Their queen falls, but nobody in Gadgetzan believes that is the end of it. In the great war of Silithus, their masters never managed to take this land.
+
+      Linken was washed up here without his memory. His sword, a grave and a totem give him back his past: he had come to take the Golden Flame from Blazerunner, and at last it can return to his homeland.
+  confianza: alta
+  fuentes: [974, 3881, 3913, 3942, 3962, 4144, 4243, 4245, 4284, 4289, 4292, 4321, 4491, 4507, 87492, 87494, 92020, "https://github.com/cmangos/classic-db"]
+  dudas: "Que Linken naufragó se deduce de la balsa rota de 3844-3845 (solo objetivos). De los cristales, 87492 y 87494 son nuevas y no he leído la entrega: podrían explicar algo de su origen. 94399-94401 son repetibles de la Horda sin narración."
+
+1377:
+  nombre: Silithus
+  comun:
+    es: |-
+      Las colmenas de Silithus despiertan. El Círculo Cenarion resiste en el Fuerte Cenarion y combate también al culto del Martillo Crepuscular, cuyos códigos descifra un desertor, el ermitaño Ortell. Natalia, la amada del comandante Mar'alith, tocó un cristal en Colmen'Regal y perdió la razón. Al morir deja un nombre que nadie entiende: C'Thun.
+    en: |-
+      The hives of Silithus are waking. The Cenarion Circle holds out at Cenarion Hold and also fights the Twilight's Hammer cult, whose codes are broken by a deserter, the hermit Ortell. Natalia, Commander Mar'alith's beloved, touched a crystal in Hive'Regal and lost her mind. Her death leaves behind a name no one understands: C'Thun.
+  con_banda:
+    banda: 3428  # no se enseña hasta que abra
+    es: |-
+      Hace mil años, los elfos de la noche libraron aquí la Guerra del Mar de Dunas contra los qiraji, señores de los silítidos. Los qiraji capturaron a Valstann, hijo de Fandral Corzocelada, y lo mataron ante su padre. Solo con ayuda de los dragones pudieron los elfos encerrar al enemigo en Ahn'Qiraj. Anacronos le confió a Fandral el cetro capaz de abrir la barrera, y él lo rompió, harto de dragones y de guerra.
+
+      C'Thun es un dios antiguo, y manda sobre los qiraji. Para llegar hasta él hay que rehacer el cetro y tocar el gong del Escarabajo.
+    en: |-
+      A thousand years ago the night elves fought the War of the Shifting Sands here against the qiraji, lords of the silithid. The qiraji captured Valstann, son of Fandral Staghelm, and killed him in front of his father. Only with the dragons' help could the elves seal the enemy inside Ahn'Qiraj. Anachronos entrusted Fandral with the scepter that could open the barrier, and he shattered it, sick of dragons and of war.
+
+      C'Thun is an Old God, and it rules the qiraji. To reach it, the scepter must be made whole and the Scarab Gong rung.
+  confianza: alta
+  fuentes: [1124, 1126, 6845, 8279, 8285, 8286, 8287, 8304, 8305, 8306, 8310, 8315, 8321, 8332, 8519, 8555, 8742, "https://github.com/cmangos/classic-db"]
+  dudas: "Natalia lleva el apellido del comandante, pero ningún texto leído dice que sea su esposa. El contenido de la visión de 8519 sale de los diálogos y del libro del juego en la base de datos."
+
+3:
+  nombre: Tierras Inhóspitas
+  comun:
+    es: |-
+      En las Tierras Inhóspitas, los enanos buscan su origen entre las ruinas de Uldaman. Los Hierro Negro del clan Forjatiniebla buscan lo mismo, pero para usarlo contra Forjaz. Los troggs infestan las excavaciones, los ogros vagan por el polvo y los dragones negros anidan en un barranco del este. Allí, bajo un sello de tres runas, duermen dos lugartenientes de Alamuerte, los gemelos Blacklash y Hematus.
+
+      Theldurin el Perdido parece loco, pero acierta. Recompone un pergamino roto para volver a encadenar a Myzrael, una princesa de las profundidades que los gigantes apresaron y que engaña a los viajeros en Arathi para que la liberen. Lotwil Veriatus, más optimista, forja unos grilletes para dominar elementales; el primero que invoca se le va de las manos.
+    en: |-
+      In the Badlands the dwarves look for their origins among the ruins of Uldaman. The Dark Irons of the Shadowforge clan look for the same thing, but to use it against Ironforge. Troggs infest the digs, ogres roam the dust and black dragons nest in Lethlor Ravine to the east. There, under a seal of three runestones, sleep two of Deathwing's lieutenants, the twins Blacklash and Hematus.
+
+      Theldurin the Lost seems mad, but he is right. He mends a torn scroll in order to chain Myzrael again, a princess of the depths whom the giants imprisoned and who tricks travellers in Arathi into setting her free. Lotwil Veriatus, more of an optimist, forges shackles to master elementals; the first one he summons gets out of hand.
+  alianza:
+    es: |-
+      El prospector Dedomaza muere sin acabar la obra de su vida, pero su amuleto llega a Forjaz con un aviso. Ragnaros ha enviado al embajador Infernus a vigilar la búsqueda en Uldaman, y cae en la Fortaleza de Angor. Garek, agente del Kirin Tor, hace matar a los dos dragones presos.
+    en: |-
+      The prospector Hammertoe Grez dies with his life's work unfinished, but his amulet reaches Ironforge with a warning. Ragnaros has sent Ambassador Infernus to oversee the search at Uldaman, and he falls at Angor Fortress. Garek, an agent of the Kirin Tor, has the two captive dragons killed.
+  horda:
+    es: |-
+      En la Segunda Guerra, la Horda luchó junto a Alamuerte, y a Gorn, de Kargath, le pesa. Quiere romper el sello solo para matar a sus antiguos aliados. El ogro mercenario Tho'grun le roba la llave y muere por ello; después mueren los dragones, y Kargath vuelve la vista a Roca Negra.
+    en: |-
+      In the Second War the Horde fought beside Deathwing, and that weighs on Gorn of Kargath. He wants the seal broken only so that his old allies can be killed. The ogre mercenary Tho'grun steals the key and dies for it; then the dragons die, and Kargath turns its eyes to Blackrock.
+  confianza: alta
+  fuentes: [706, 710, 656, 692, 717, 723, 725, 726, 732, 737, 739, 762, 778, 782, 793, 4063, 78823, 81900, 97617, 97663, 97821, "https://github.com/cmangos/classic-db"]
+  dudas: "Sin nombre español confirmado: el barranco Lethlor y los dragones Blacklash y Hematus (dejados en inglés). «Dedomaza» es Grez Dedomaza en QuestieDB."
+
+51:
+  nombre: La Garganta de Fuego
+  comun:
+    es: |-
+      Al norte de Roca Negra, los enanos Hierro Negro explotan La Caldera, una mina abierta sobre lava, para su amo Ragnaros. Sus rivales de la Hermandad del Torio los espían desde un puesto en lo alto y ponen precio a sus capataces. Entre estos figura Maltorius, que antes era de los suyos.
+
+      Velarok Espada del Viento cuenta que los Hierro Negro mataron a su padre y pide ayuda para vengarlo. Con su Antorcha de Reprensión arden las cuatro torres de los centinelas. Entonces se quita el disfraz: es un dragón negro, y ha dejado la garganta sin defensas para la legión de Roca Negra. Paga con un cofre y se marcha riendo.
+
+      Zamael Cardolún, enjaulado entre los que adoran al fuego, ha recuperado la fe después de una vida de maldades. No espera perdón. Su oración llega a Darnassus, y Elune la escucha.
+    en: |-
+      North of Blackrock, the Dark Iron dwarves work the Cauldron, a mine open over lava, for their master Ragnaros. Their rivals of the Thorium Brotherhood spy on them from a post high above and put prices on their overseers. One of these is Maltorius, who used to be one of their own.
+
+      Kalaran Windblade says the Dark Irons killed his father and asks for help to avenge him. His Torch of Retribution sets the four sentry towers ablaze. Then he drops the disguise: he is a black dragon, and he has stripped the gorge of its defences for the legion of Blackrock. He pays with a chest and leaves laughing.
+
+      Zamael Lunthistle, caged among fire worshippers, has found his faith again after a life of evil deeds. He expects no forgiveness. His prayer reaches Darnassus, and Elune hears it.
+  alianza:
+    es: |-
+      Dorius Tienrroca muere, al parecer, por revelar que los Hierro Negro esclavizan a su equipo con las piedras de Suntara. Todo es mentira. Dorius es Lathoric el Negro, siervo de Ragnaros, y necesitaba la última piedra para su gólem Obsidion. Su hermano Thorius recibe la cabeza en Forjaz.
+    en: |-
+      Dorius Stonetender dies, it seems, for revealing that the Dark Irons are enslaving his team with the Suntara stones. It is all a lie. Dorius is Lathoric the Black, a servant of Ragnaros, and he needed the last stone for his golem Obsidion. His brother Thorius receives the head in Ironforge.
+  horda:
+    es: |-
+      La Horda apenas tiene causa propia en la garganta: sus aventureros pasan por ella de camino a Roca Negra y trabajan para la Hermandad del Torio, que paga igual a los dos bandos por golpear a los Hierro Negro.
+    en: |-
+      The Horde has little cause of its own in the gorge: its adventurers pass through on the way to Blackrock and work for the Thorium Brotherhood, which pays both sides alike for striking at the Dark Irons.
+  confianza: alta
+  fuentes: [3367, 3368, 3371, 3372, 3377, 3378, 3441, 3463, 3481, 3566, 4022, 4451, 7701, 7728, "https://github.com/cmangos/classic-db"]
+  dudas: "No he encontrado el relato que Zamael cuenta en 3377 (es diálogo): solo lo que dicen 3377 y 3378. «Tienrroca» es el apellido de QuestieDB."
+
+46:
+  nombre: Las Estepas Ardientes
+  comun:
+    es: |-
+      Las Estepas Ardientes fueron parte de las Montañas Crestagrana hasta que el enano Thaurissan invocó a Ragnaros, hace unos trescientos años, y la tierra se abrió. Queda la ceniza, la ciudad en ruinas que lleva su nombre y una tablilla de los Siete, los antiguos enanos, que Maxwort Suprandor quiere copiar para hacerse rico.
+
+      Sobre las estepas se alza Roca Negra. Arriba manda el dragón Nefarian, hijo de Alamuerte, con los orcos Roca Negra; abajo, Ragnaros y sus Hierro Negro. Los ogros Pirontraña guardan la Roca Machacamiedo para los orcos. También hay quien trabaja sin saber para quién: Tinkee Vaporio, estudiosa de las crías de dragón, sirve a un amo que quiere los huevos para algo siniestro.
+    en: |-
+      The Burning Steppes were part of the Redridge Mountains until the dwarf Thaurissan summoned Ragnaros, some three hundred years ago, and the land broke open. What remains is ash, the ruined city that bears his name and a tablet of the Seven, the ancient dwarves, which Maxwort Uberglint wants copied so that he can get rich.
+
+      Above the steppes rises Blackrock. At the top rules the dragon Nefarian, son of Deathwing, with the Blackrock orcs; below, Ragnaros and his Dark Irons. The Firegut ogres guard Dreadmaul Rock for the orcs. And some work without knowing for whom: Tinkee Steamboil, a student of dragon whelps, serves a master who wants the eggs for something sinister.
+  alianza:
+    es: |-
+      Helendis Rivacuerno descubre que los dragones negros manejan a los orcos. El aviso llega a Ventormenta, donde Bolvar consulta a Lady Prestor y no manda tropas. Solo el alguacil Windsor, preso en Roca Negra, tiene las pruebas. Con ellas se sabrá por qué: Prestor es Onyxia.
+    en: |-
+      Helendis Riverhorn discovers that the black dragons control the orcs. The warning reaches Stormwind, where Bolvar consults Lady Prestor and sends no troops. Only Marshal Windsor, a prisoner in Blackrock, holds the proof. It will show the reason why: Prestor is Onyxia.
+  horda:
+    es: |-
+      Sha'ni Colminilludo llegó con su pelotón para investigar los rituales de los ogros. Krom'Grul la torturó hasta matarla y se quedó su alianza. Su fantasma pide que se la devuelvan a su marido, Thal'trak, en Kargath. Iban a retirarse juntos a las Tierras del Interior.
+    en: |-
+      Sha'ni Proudtusk came with her platoon to look into the ogres' rituals. Krom'Grul tortured her to death and kept her wedding ring. Her ghost asks that it be taken to her husband, Thal'trak, in Kargath. They were going to retire together to the Hinterlands.
+  confianza: alta
+  fuentes: [3821, 3822, 3823, 3825, 4022, 4024, 4182, 4183, 4184, 4185, 4186, 4224, 4241, 4283, 4296, 4726, 5522, 6403, "https://github.com/cmangos/classic-db"]
+  dudas: "84211 (Forever) solo tiene un texto de inicio suelto; no se usa. Thaurissan y los trescientos años salen de un diálogo de Núcleo de Magma en la base de datos."
+
+4:
+  nombre: Las Tierras Devastadas
+  comun:
+    es: |-
+      Alrededor del Portal Oscuro, la tierra es roja y está muerta. Cuando la Legión fue derrotada, su señor Kazzak se retiró a la Escara Impía y dejó el lugar en manos de Razelikh el Rapiñador, que unió a los brujos Sombra Jurada y a los ogros Machacamiedo.
+
+      Un espectro orco vela en la frontera. Trebor mandaba a los veinte mejores soldados de Thrall y, cansado de esperar órdenes, avanzó sin ellas. Razelikh arrancó el alma a sus hombres. Las órdenes, perdidas en una emboscada múrloc, los habrían salvado. Con ayuda del cazador de demonios Loramus, los dos bandos liberan a los soldados, y al fin cae Razelikh.
+
+      El draenei Kum'isha busca una esfera perfecta de draenetista. Cuando la tiene, abre una grieta y varios refugiados de su pueblo la cruzan para volver a su mundo.
+    en: |-
+      Around the Dark Portal the land is red and dead. When the Legion was defeated, its lord Kazzak withdrew to the Tainted Scar and left the place to Razelikh the Defiler, who united the Shadowsworn warlocks and the Dreadmaul ogres.
+
+      An orc spectre keeps vigil at the border. Trebor commanded Thrall's twenty finest soldiers and, tired of waiting for orders, marched without them. Razelikh tore the souls from his men. The orders, lost in a murloc ambush, would have saved them. With the help of the demon hunter Loramus, both sides set the soldiers free, and Razelikh falls at last.
+
+      The draenei Kum'isha is looking for a flawless sphere of draenethyst. Once he has it, he opens a rift, and draenei refugees go home to their own world.
+  alianza:
+    es: |-
+      El Castillo de Nethergarde vigila el portal. El embajador Ardalan sostiene que pelear con la Horda es ayudar a la Legión. El sargento Danneth, apresado por un culto en Serpiente Enroscada, sale con vida y acepta criar a Randal, un sobrino huérfano al que no conocía.
+    en: |-
+      Nethergarde Keep watches over the portal. Ambassador Ardalan holds that fighting the Horde only helps the Legion. Sergeant Danneth, captured by a cult in Serpent's Coil, comes out alive and agrees to raise Randal, an orphaned nephew he had never met.
+  horda:
+    es: |-
+      Antes de los ogros, hubo aquí un pueblo orco llamado Pedral. De él queda una talla de piedra con una familia, que vuelve a los supervivientes de Rocal. En Orgrimmar, el brujo Zevrost quiere el corazón del demonio Vek'zol y no explica del todo para qué.
+    en: |-
+      Before the ogres there was an orc town here called Rockard. All that is left of it is a stone carving of a family, which goes back to the survivors at Stonard. In Orgrimmar, the warlock Zevrost wants the heart of the demon Vek'zol and does not quite explain why.
+  confianza: media
+  fuentes: [2521, 2621, 2622, 2623, 2681, 2702, 2721, 2743, 2744, 2783, 2784, 2801, 3141, 3508, 3511, 3626, 3627, 3628, 81917, 81919, 87451, 91548, 91882, 93572, 93684, 96797, 96798, 96799, 96811, 96812, "https://github.com/cmangos/classic-db", "https://outof.games/realms/forever/quest/93572/"]
+  dudas: "Lo clásico es seguro; lo nuevo (87451, 91548, 93572, 96797-96812) solo tiene textos de inicio. En 93572 no he leído la entrega: que los refugiados lleguen a Terrallende se apoya en el objetivo. QuestieDB en español llama «Pedral» a Rockard."
+
+8:
+  nombre: Pantano de las Penas
+  comun:
+    es: |-
+      Bajo la Charca de Lágrimas yace el Templo de Atal'Hakkar. Los trols Atal'ai quisieron traer de vuelta a su dios Hakkar, y el Vuelo Verde custodia desde entonces el templo hundido. Eranikus, su guardián, ha caído en la corrupción que debía contener. Itharius, disfrazado de elfo en una cueva del pantano, acepta buscar el modo de salvar a su hermano de esa pesadilla.
+
+      Aquí se refugian unos draenei que el viaje a Azeroth no enloqueció. Otros de su raza, los Perdidos del Retiro Fangoso, ya solo saben matar. A los primeros los protege la draenetista, un cristal de su mundo. Magtoor, su líder, quiere entenderla, y una visión del anciano Onku lo pone tras la pista de otro draenei, solo en las Tierras Devastadas.
+    en: |-
+      Beneath the Pool of Tears lies the Temple of Atal'Hakkar. The Atal'ai trolls tried to bring back their god Hakkar, and the green dragonflight has guarded the sunken temple ever since. Eranikus, its warden, has fallen to the corruption he was meant to contain. Itharius, disguised as an elf in a cave in the swamp, agrees to look for a way to save his brother from that nightmare.
+
+      Here live a few draenei who were not driven mad by the journey to Azeroth. Others of their kind, the Lost Ones of the Fallow Sanctuary, now know only how to kill. The first are kept sane by draenethyst, a crystal from their world. Magtoor, their leader, wants to understand it, and a vision granted to the old seer Onku sets him on the trail of another draenei, alone in the Blasted Lands.
+  alianza:
+    es: |-
+      Los Perdidos arrasaron una caravana que iba hacia el este. El vigilante Biggs, el único superviviente, recupera los componentes que esperaban los magos del Castillo de Nethergarde para sus estudios sobre el Portal Oscuro. La Iglesia de la Luz envía al padre Tuttle a tratar con los draenei.
+    en: |-
+      The Lost Ones destroyed a caravan bound for the east. Watcher Biggs, the only survivor, recovers the reagents that the wizards of Nethergarde Keep were waiting for in their work on the Dark Portal. The Church of the Holy Light sends Father Tuttle to treat with the draenei.
+  horda:
+    es: |-
+      Thrall envió a Fel'zerul a Rocal a averiguar qué hundió el templo. Un sacerdote desterrado a las Tierras del Interior da la respuesta: el profeta Jammal'an ofrece a los suyos la inmortalidad a cambio de traer a Hakkar. En la costa, Katar libra su propia guerra contra los múrlocs.
+    en: |-
+      Thrall sent Fel'zerul to Stonard to find out what sank the temple. A priest exiled to the Hinterlands has the answer: the prophet Jammal'an promises his people immortality if they bring Hakkar back. On the coast, Katar wages a war of his own against the murlocs.
+  confianza: media
+  fuentes: [698, 1389, 1392, 1393, 1396, 1421, 1424, 1428, 1429, 1444, 1445, 3373, 3374, 3512, 93429, 93464, 93585, 93663, 93678, 93679, 93684, "https://github.com/cmangos/classic-db", "https://outof.games/realms/forever/quest/93679/"]
+  dudas: "La trama nueva de los draenei (93464, 93679, 93684, 93585) solo tiene textos de inicio; de la visión de Onku solo se sabe lo que cuenta 93684. El poblado draenei figura como «El Malecón» en las misiones clásicas y «el Puerto» en las nuevas: falta ver cuál usa el mapa. El rango del padre Tuttle y el nombre español de su Iglesia, sin confirmar."

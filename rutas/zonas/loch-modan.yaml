@@ -1,0 +1,204 @@
+# Ruta de lore: Loch Modan (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona. Los títulos, las notas y las dudas no pueden destripar nada.
+
+id: loch-modan
+zona: 38
+faccion: alianza
+sin_jugar: true
+titulo: {es: Loch Modan, en: Loch Modan}
+
+capitulos:
+
+- id: loch-modan-thelsamar
+  titulo: {es: Un pueblo junto al lago, en: A town by the lake}
+  resumen:
+    es: >-
+      Thelsamar es un pueblo de mineros, conocido también por sus morcillas. Cerca del agua vive Norric, un
+      chamán que esperaba ver a su antigua alumna Grenhild y recibe de ella solo un tarro de nieve. El gnomo
+      Bingles se estrelló en el lago y los troggs le robaron los explosivos; los recupera y sigue
+      preparando un ataque aéreo para liberar Gnomeregan.
+    en: >-
+      Thelsamar is a mining town, known too for its blood sausages. By the water lives Norric, a shaman who
+      hoped to see his old pupil Grenhild and gets only a jar of snow from her. Bingles, a gnome, crashed into
+      the lake and had his explosives stolen by troggs; he gets them back and carries on planning an air
+      assault to free Gnomeregan.
+  orden: {por: criterio, nota: "Es la presentación del lugar: historias sueltas de sus vecinos, de menor a mayor nivel."}
+  confianza: alta
+  fuentes: [narracion, "forever:86667", "forever:86614", "forever:86776"]
+  misiones:
+  - 6387: {peso: opcional, nota: "Enanos y gnomos."}  # Estudiantes de honor (10)
+  - 6391: {peso: opcional, nota: "Enanos y gnomos."}  # Vuela a Forjaz (10)
+  - 6388: {peso: opcional, nota: "Enanos y gnomos."}  # Gryth Thurden (10)
+  - 6392: {peso: opcional, nota: "Enanos y gnomos."}  # Vuelve con Brock (10)
+  - 86667: {peso: opcional, nota: "Misión nueva de Forever."}  # Recogida de nieve (10)
+  - 418: opcional  # Morcillas de Thelsamar (11)
+  - 416: relleno  # Mata ratas (11)
+  - 2038: opcional  # Suministros de Bingles (15)
+  - 86614: {peso: opcional, nota: "Misión nueva de Forever. Empieza en una caja de pesca abandonada."}  # El plateado de las olas (20)
+  - 86776: {peso: relleno, nota: "Misión nueva de Forever. Pide una profesión."}  # Ingredientes para la forja (30)
+
+- id: loch-modan-torre-sur
+  titulo: {es: La torre del sur, en: The southern tower}
+  resumen:
+    es: >-
+      Con la reserva de Forjaz en el frente de la Alianza, los montaraces de la torre sur se enfrentan casi
+      solos a los troggs Rompecantos, que excavan túneles por toda la región. Los refuerzos prometidos no
+      llegan: las bajas son enormes. Ylva muere buscando a una patrulla perdida, y su estandarte vuelve a la
+      torre. Al final cae Grawmug, el jefe de los troggs.
+    en: >-
+      With Ironforge's reserves away at the Alliance front, the mountaineers of the southern tower face the
+      Stonesplinter troggs almost alone as they tunnel up across the region. The promised reinforcements never
+      come: losses have been terrible. Ylva dies looking for a missing patrol, and her standard is brought back
+      to the tower. In the end Grawmug, the trogg chieftain, falls.
+  orden: {por: historia, nota: "Manda la cadena de los montaraces. La del estandarte es independiente y va antes del final, por nivel."}
+  confianza: alta
+  fuentes: [narracion, "forever:86585"]
+  misiones:
+  - 224: principal  # En defensa de las tierras del rey (12)
+  - 267: principal  # La amenaza trogg (12)
+  - 237: principal  # En defensa de las tierras del rey (15)
+  - 263: principal  # En defensa de las tierras del rey (15)
+  - 86585: {peso: secundaria, nota: "Misión nueva de Forever. Se coge en el territorio de los troggs."}  # Estandarte de los Caídos (17)
+  - 217: principal  # En defensa de las tierras del rey (17)
+
+- id: loch-modan-errante
+  titulo: {es: Cazadores de la Cabaña del Errante, en: Hunters of the Farstrider Lodge}
+  resumen:
+    es: >-
+      En la Cabaña del Errante sobran las historias de caza. Marek cuenta que casi perdió la mano ante un
+      crocolisco, y resulta ser cierto: el animal aún lleva su cuchillo. Daryl presume de una cicatriz y
+      desprecia a los demás. Vyrin, harto de él, hace que le enseñen la cabeza de Ol' Sooty, el oso que se
+      la hizo, y Daryl se echa a temblar.
+    en: >-
+      The Farstrider Lodge is never short of hunting stories. Marek says he nearly lost a hand to a crocolisk,
+      and it turns out to be true: the beast still has his knife. Daryl flaunts a scar and scorns
+      everyone. Vyrin, fed up, has him shown the head of Ol' Sooty, the bear that gave it to him, and
+      Daryl starts to shake.
+  orden: {por: historia, nota: "Primero los encargos de Marek, que van uno tras otro aunque el juego no lo exija; después, la cadena de Daryl."}
+  confianza: alta
+  fuentes: [narracion, "forever:86758"]
+  misiones:
+  - 385: opcional  # La caza de crocoliscos (15)
+  - 86758: {peso: opcional, nota: "Misión nueva de Forever."}  # Retorcer el cuchillo (16)
+  - 257: secundaria  # La fanfarronada de un cazador (16)
+  - 258: secundaria  # El reto de un cazador (17)
+  - 271: secundaria  # La venganza de Vyrin (20)
+  - 531: secundaria  # La venganza de Vyrin (20)
+
+- id: loch-modan-excavacion
+  titulo: {es: La excavación de Vetaferro, en: Ironband's Excavation}
+  resumen:
+    es: >-
+      El prospector Vetaferro excava unas ruinas antiguas. Los enanos hallaron allí ídolos que enloquecen a los
+      troggs, y estos los expulsaron antes de poder estudiarlos. Además, la pólvora enviada desaparece. Saean,
+      un porteador, resulta ser cómplice de los Hierro Negro, que asaltan el siguiente envío. Miran logra
+      llevar su carga a la excavación, pero queda sin aclarar quién más los abastece.
+    en: >-
+      Prospector Ironband is digging up ancient ruins. The dwarves found idols there that drive troggs into a
+      frenzy, and were chased out before they could study them. Their blasting powder also keeps
+      vanishing. Saean, a porter, turns out to side with the Dark Irons, who ambush the next shipment. Miran gets
+      his load through, but the wider supply ring goes uninvestigated.
+  orden: {por: historia, nota: "Primero, qué pasa en la excavación; luego, el informe que sale de allí y abre la cadena de la pólvora."}
+  confianza: alta
+  fuentes: [narracion, "forever:86613"]
+  misiones:
+  - 436: principal  # La excavación de Vetaferro (18)
+  - 297: principal  # Recoger ídolos (18)
+  - 86613: {peso: opcional, nota: "Misión nueva de Forever. Empieza con un objeto que se encuentra en la excavación."}  # Herramientas de excavación (18)
+  - 298: principal  # Un informe sobre el avance de la excavación (15)
+  - 301: {peso: principal, nota: "Se entrega en Forjaz."}  # Informe a Forjaz (15)
+  - 302: principal  # Pólvora para Vetaferro (15)
+  - 273: principal  # Aprovisionar la excavación (15)
+  - 454: principal  # Tras la emboscada (15)
+  - 309: principal  # Proteger el envío (15)
+
+- id: loch-modan-ogros
+  titulo: {es: Un pueblo sin soldados, en: A town without soldiers}
+  resumen:
+    es: >-
+      Forjaz tardó dos meses en prometer un puñado de soldados y tardará otros dos en mandarlos. Los
+      kóbolds ocupan la mina que la Liga de Mineros usaba de almacén, y los ogros Mo'grosh amenazan Thelsamar.
+      El magistrado Romonariz opta por pagar mercenarios. Muere Chok'sul, el ogro al que se atribuyen los
+      ataques contra el pueblo, la excavación y la Presa.
+    en: >-
+      Ironforge took two months to promise a handful of soldiers and will need two more to send them. Kobolds
+      hold the mine the Miners' League used as a storehouse, and the Mo'grosh ogres threaten Thelsamar.
+      Magistrate Bluntnose decides to pay for hired arms. Chok'sul dies: he was the ogre blamed for the attacks
+      on the town, the excavation and the Dam.
+  orden: {por: nivel, nota: "Va tras la excavación porque los ogros amenazan también ese lugar."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 307: opcional  # Zarpas asquerosas (15)
+  - 255: secundaria  # Mercenarios (19)
+  - 256: secundaria  # SE BUSCAN: Chok'sul (22)
+
+- id: loch-modan-presa
+  titulo: {es: Se aproxima una oscura amenaza, en: A dark threat looms}
+  resumen:
+    es: >-
+      Los Hierro Negro ya destruyeron el puente Thandol y saquearon Dun Modr, y el ingeniero jefe Hinderweir
+      teme que la Presa sea la siguiente. Ashlan Risapétrea identifica la pólvora hallada allí: es inofensiva
+      hasta que se moja. Los saboteadores hunden un barril al pie del muro, pero la mezcla neutralizadora llega
+      a tiempo. Hinderweir la da por salvada, de momento.
+    en: >-
+      The Dark Irons have already destroyed the Thandol Span and sacked Dun Modr, and Chief Engineer Hinderweir
+      fears the Dam is next. Ashlan Stonesmirk identifies the powder found there: it is harmless until it gets
+      wet. The saboteurs sink a keg at the foot of the wall, but the disarming mixture reaches it in time.
+      Hinderweir calls the Dam safe, for now.
+  orden: {por: cadena, nota: "Cierra la zona: es su mayor peligro y enlaza con la guerra de Los Humedales."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 250: principal  # Se aproxima una oscura amenaza (18)
+  - 199: principal  # Se aproxima una oscura amenaza (18)
+  - 161: {peso: principal, nota: "Ashlan está en Dun Modr, al norte de Los Humedales: es territorio de más nivel."}  # Se aproxima una oscura amenaza (18)
+  - 274: principal  # Se aproxima una oscura amenaza (18)
+  - 278: principal  # Se aproxima una oscura amenaza (18)
+  - 280: principal  # Se aproxima una oscura amenaza (18)
+  - 283: principal  # Se aproxima una oscura amenaza (20)
+
+- id: loch-modan-caminos
+  titulo: {es: Caminos que salen del lago, en: Roads leading from the lake}
+  resumen:
+    es: >-
+      Desde el lago salen encargos a tierras lejanas. El montaraz Pico Tormenta quiere un escudo de Furen
+      Barbalarga, un armero enano que trabaja en Ventormenta. El alquimista Ghak Sanadón necesita
+      ingredientes de las Tierras Inhóspitas y de Uldaman. Y la montaraz Guijarro no cree que el cuerno que
+      le enseñan sea de Margol; en Forjaz, el comisario Torio lo reconoce como auténtico.
+    en: >-
+      Errands lead from the lake to distant lands. Mountaineer Stormpike wants a shield from Furen Longbeard, a
+      dwarven armorsmith working in Stormwind. The alchemist Ghak Healtouch needs reagents from the Badlands
+      and Uldaman. And Mountaineer Pebblebitty refuses to believe the horn he is shown is Margol's; in
+      Ironforge, Curator Thorius recognises it as genuine.
+  orden: {por: nivel, nota: "Son encargos sin relación entre sí. Casi todos piden volver con mucho más nivel, por eso van tras el desenlace."}
+  confianza: alta
+  fuentes: [narracion, "forever:79975"]
+  misiones:
+  - 1339: opcional  # El montaraz de Picos Tormenta (15)
+  - 1338: {peso: opcional, nota: "Se entrega en Ventormenta."}  # Un pedido de Pico Tormenta (14)
+  - 79975: {peso: opcional, sin_confirmar: true, nota: "Continúa una búsqueda que viene de Sierra Espolón y sigue en las Tierras Altas de Arathi."}  # El puño del águila (32)
+  - 2500: {peso: opcional, nota: "Se hace en las Tierras Inhóspitas."}  # Componentes de Tierras Inhóspitas (39)
+  - 17: {peso: opcional, nota: "De Uldaman. Hace falta para la siguiente."}  # Componentes de Uldaman (42)
+  - 3182: {peso: opcional, nota: "Sigue a «El cuerno de la bestia», de La Garganta de Fuego, y se entrega en Forjaz."}  # Certificado de autenticidad (48)
+
+apartados:
+- id: profesiones-loch-modan
+  titulo: {es: Profesiones, en: Professions}
+  misiones:
+  - 2501: {peso: opcional, nota: "Pide alquimia. Sigue a la 17."}  # Componentes de Tierras Inhóspitas II (44)
+
+de_otra_zona:
+- 468: "Los Humedales. Se coge en Thelsamar y lleva a la zona siguiente."
+- 3181: "La Garganta de Fuego. Se entrega aquí y abre «Certificado de autenticidad»."
+- 3201: "Forjaz. Termina aquí la historia del cuerno."
+
+excluidas: []
+
+dudas:
+- pregunta: "¿Te sale en el juego «El puño del águila» (79975)?"
+  detalle: "Empieza en una figurilla tallada, después de «Un trabajo sucio», que se hace en Sierra Espolón. Su número es anterior a los de Forever, así que no cuenta en el progreso hasta que la veas."
+
+nota_progreso: "No cuentan las de relleno, la que falta por confirmar ni los enlaces a otras zonas."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."

@@ -1,0 +1,272 @@
+# Ruta de lore: Bosque del Ocaso (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona. Los títulos, las notas y las dudas no pueden destripar nada.
+
+id: bosque-del-ocaso
+zona: 10
+faccion: alianza
+sin_jugar: true
+titulo: {es: Bosque del Ocaso, en: Duskwood}
+
+capitulos:
+
+- id: ocaso-guardia-nocturna
+  titulo: {es: La Guardia Nocturna, en: The Night Watch}
+  resumen:
+    es: >-
+      Ventormenta ha retirado a sus soldados de Villa Oscura, y la comandante Althea Cerranegro la defiende
+      con la Guardia Nocturna. Los muertos se levantan en los cementerios del sur del pueblo y del
+      Cerro del Cuervo; en la frontera oeste, las arañas matan a varios vigilantes. Althea consigue frenar a
+      los esqueletos y a los propagadores de la Peste, pero le falta gente.
+    en: >-
+      Stormwind has pulled its soldiers out of Darkshire, and Commander Althea Ebonlocke defends the town with
+      the Night Watch. The dead are rising in the cemetery to the south and in the one at Raven Hill, while
+      spiders on the western border have killed several watchmen. Althea manages to hold back the skeletons
+      and the plague spreaders, but she is still short of people.
+  orden: {por: historia, nota: "Es la presentación: quién defiende el pueblo y de qué. Lo de la frontera oeste va primero por nivel."}
+  confianza: alta
+  fuentes: [narracion, "forever:98372"]
+  misiones:
+  - 98372: {peso: opcional, nota: "Misión nueva de Forever. Se encuentra por el bosque y se puede hacer desde el principio."}  # Un final desafortunado (60)
+  - 245: opcional  # Las amenazas de ocho patas (21)
+  - 56: principal  # Vigilancia nocturna (24)
+  - 57: principal  # Vigilancia nocturna (26)
+  - 58: principal  # Vigilancia nocturna (30)
+
+- id: ocaso-villa-oscura
+  titulo: {es: Vivir en Villa Oscura, en: Life in Darkshire}
+  resumen:
+    es: >-
+      Lady Eva encanta tótems contra los peligros que
+      presiente. Viktori Prism'Antras construye un aparato para observar las estrellas, pues cree que la
+      transformación del bosque tiene una explicación ajena a la magia. Avette Bosquevil guarda la carta
+      destinada a Jeremy, su hijo adoptivo, que no habla desde el ataque a Lordaeron: se la dará cuando
+      crezca.
+    en: >-
+      Everyone in Darkshire copes in their own way. Madame Eva enchants totems against the dangers she
+      foresees. Viktori Prism'Antras builds a stargazing device, convinced that something other than magic
+      explains what happened to the forest. Avette Fellwood keeps back a letter meant for Jeremy, her adopted
+      son, who has not spoken since the attack on Lordaeron: he will have it when he is older.
+  orden: {por: criterio, nota: "Es la vida del pueblo: historias sueltas, de menor a mayor nivel. Presenta a varios vecinos que reaparecen después."}
+  confianza: alta
+  fuentes: [narracion, "forever:92415", "forever:95161"]
+  misiones:
+  - 92415: {peso: secundaria, nota: "Archivada en Ventormenta. Empieza con un pergamino que se encuentra en un cementerio. Misión nueva de Forever."}  # Recuerda el amor que te tengo (22)
+  - 95161: {peso: secundaria, nota: "Misión nueva de Forever."}  # Recuerda el amor que te tengo (22)
+  - 101: opcional  # El Tótem de castigo (25)
+  - 90: {peso: relleno, nota: "De cocina."}  # Kebab de lobo salpimentado (25)
+  - 174: opcional  # Mira las estrellas (25)
+  - 175: opcional  # Mira las estrellas (25)
+  - 177: opcional  # Mira las estrellas (25)
+  - 181: opcional  # Mira las estrellas (30)
+  - 337: {peso: opcional, nota: "Empieza con un libro que se encuentra y se entrega en Ventormenta."}  # Un libro de Historia viejo (25)
+  - 1395: {peso: opcional, nota: "Se entrega en Las Tierras Devastadas."}  # Suministros para Nethergarde (45)
+
+- id: ocaso-ermitano
+  titulo: {es: Favores para un ermitaño, en: Favours for a hermit}
+  resumen:
+    es: >-
+      Abercrombie, un anciano que vive junto al cementerio, pide hilo, licor y costillas de necrófago. Una
+      nota suya, traducida por Sirra Von'Indi, revela quién es: el embalsamador de los cuentos infantiles.
+      Puso su propio corazón en el pecho de Eliza, su esposa muerta, y ella revivió con hambre de carne
+      humana. Ello Cerranegro obtiene ese corazón para proteger Villa Oscura.
+    en: >-
+      Abercrombie, an old man living by the cemetery, asks for thread, liquor and ghoul ribs. A note of his,
+      translated by Sirra Von'Indi, reveals who he is: the Embalmer of the children's tales. He placed his own
+      heart in the breast of Eliza, his dead wife, and she came back hungering for human flesh. Ello Ebonlocke
+      obtains that heart to protect Darkshire.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 165: principal  # El ermitaño (25)
+  - 148: principal  # Suministros de Villa Oscura (24)
+  - 149: principal  # Hilo de pelo de fantasma (24)
+  - 154: principal  # Devuelve el peine (24)
+  - 157: principal  # Devolver el pelo (24)
+  - 158: principal  # Zumo de zombi (24)
+  - 156: principal  # Busca flores podridas (24)
+  - 159: principal  # Entrega de zumo (24)
+  - 133: principal  # Un espantapájaros para necrófagos (27)
+  - 134: principal  # Ladrones ogros (30)
+  - 160: principal  # Nota para el alcalde (30)
+  - 251: principal  # Traduce la nota de Abercrombie (30)
+  - 401: principal  # Espera a que Sirra acabe (30)
+  - 252: principal  # Una traducción para Ello (30)
+  - 253: principal  # La novia del embalsamador (30)
+  - 254: {peso: repetible, nota: "Es parte de la anterior: se activa en el mismo sitio."}  # Escavar la tierra (35)
+
+- id: ocaso-sven
+  titulo: {es: La granja de Sven, en: Sven's farm}
+  resumen:
+    es: >-
+      Unos jinetes oscuros mataron a la familia de Sven Yorgen. El testigo que huyó es Gato, un
+      hombre asustado oculto en Cerro del Cuervo. Su diario pone a Sven tras ellos y tras su aliado, el
+      nigromante Morbent Vil. Con hierro Forjaluz rescatado de un naufragio en Los Humedales se forja un arma que anula su
+      magia. Morbent muere, pero los jinetes siguen libres.
+    en: >-
+      Dark riders killed Sven Yorgen's family. The witness who fled his farm is Jitters, the frightened man
+      hiding at Raven Hill. His journal sets Sven after them and their ally, the necromancer Morbent Fel. Lightforge iron salvaged
+      from a shipwreck in the Wetlands is forged into a weapon able to strip away his magic. Morbent dies, but
+      the riders remain at large.
+  orden: {por: historia, nota: "Primero lo que pasa en Cerro del Cuervo, que presenta a un personaje de la cadena; después manda la cadena de Sven."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 163: secundaria  # Cerro del Cuervo (20)
+  - 5: opcional  # La hambruna de Gato (20)
+  - 93: opcional  # Las croquetas de cangrejo (20)
+  - 240: opcional  # Entrega para Gato (20)
+  - 164: secundaria  # Entrega a Sven (23)
+  - 226: opcional  # Con los lobos en los talones (21)
+  - 95: principal  # La venganza de Sven (25)
+  - 230: principal  # El campamento de Sven (25)
+  - 262: principal  # La figura en las sombras (25)
+  - 265: principal  # La búsqueda de la figura continúa (25)
+  - 266: principal  # Busqueda en la posada (25)
+  - 453: principal  # Encuentra a la figura (25)
+  - 268: principal  # Entrega para Sven (25)
+  - 323: principal  # Prueba de valor (28)
+  - 269: {peso: principal, nota: "Lleva a la Catedral de Ventormenta."}  # En busca de sabiduría (29)
+  - 270: {peso: principal, nota: "Sigue en el Puerto de Menethil, en Los Humedales."}  # La flota maldita (29)
+  - 321: {peso: principal, nota: "Se hace en la costa de Los Humedales."}  # Hierro Forjaluz (29)
+  - 324: {peso: principal, nota: "Se coge en el cofre. Es la misma que 526: solo se puede hacer una."}  # Los lingotes perdidos (29)
+  - 526: {peso: principal, nota: "La misma que la anterior, si se coge hablando con Glorin."}  # Lingotes Forjaluz (29)
+  - 322: principal  # Brazo bendito (29)
+  - 325: principal  # Armado y listo (29)
+  - 55: principal  # Morbent Vil (32)
+
+- id: ocaso-familia-valor
+  titulo: {es: La familia Valor, en: The Valor family}
+  resumen:
+    es: >-
+      La historia de Cerro del Cuervo se perdió con sus habitantes. Sirra Von'Indi recupera un libro sobre los
+      Valor, que los defendieron: Grant, el padre, lisiado por un esqueleto; Silvia, guardia del lugar; Ira,
+      guardabosques por su cuenta, y Merrick, vigilante de los caminos. Sus espíritus aún rondan el bosque.
+      Sirra guarda y estudia las armas que dejaron.
+    en: >-
+      The history of Raven Hill was lost along with its people. Sirra Von'Indi recovers a book about the
+      Valors, who defended them: Grant, the father, crippled by a skeleton; Silvia, a town guard; Ira, a
+      self-appointed ranger; and Merrick, a Watcher who kept the roads safe. Their spirits still wander the
+      forest. Sirra keeps and studies the weapons they left behind.
+  orden: {por: historia, nota: "Primero el encargo de Sirra, que explica quiénes son; las otras cuatro son independientes y van por nivel."}
+  confianza: alta
+  fuentes: [narracion, "forever:96139", "forever:79362", "forever:96137", "forever:79363", "forever:96138"]
+  misiones:
+  - 96139: {peso: secundaria, nota: "Misión nueva de Forever."}  # La familia Valor (23)
+  - 79362: {peso: secundaria, sin_confirmar: true, nota: "Empieza con un objeto que se encuentra."}  # Escudo de Grant (25)
+  - 96137: {peso: secundaria, nota: "Misión nueva de Forever. Empieza con un objeto que se encuentra."}  # Daga de Ira (25)
+  - 79363: {peso: secundaria, sin_confirmar: true, nota: "Empieza con un objeto que se encuentra."}  # Espada de Silvia (27)
+  - 96138: {peso: secundaria, nota: "Misión nueva de Forever. Empieza con un objeto que se encuentra."}  # Arco de Merrick (30)
+
+- id: ocaso-ferocanis
+  titulo: {es: Ferocanis en el bosque, en: Worgen in the woods}
+  resumen:
+    es: >-
+      Los ferocanis aparecieron de la nada y ya ocupan la mina del sur, los huertos y las cuevas. Calor, que
+      dejó la Guardia por parecerle demasiado conformista, los caza para Jonathan Carevin, cuya familia
+      combate a demonios y no-muertos. Por muchos que mate, siempre llegan más. Carevin acepta la ayuda
+      ofrecida y pide desconfiar de quien no apoye su causa.
+    en: >-
+      The worgen came out of nowhere and now hold the southern mine, the orchard and the caves. Calor, who
+      left the Watch because he found it too complacent, hunts them for Jonathan Carevin, whose family fights
+      demons and the undead. However many he kills, more keep coming. Carevin accepts the help he is offered
+      and warns against trusting anyone who will not support his cause.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 173: secundaria  # Ferocanis en el bosque (28)
+  - 221: secundaria  # Ferocanis en el bosque (29)
+  - 222: secundaria  # Ferocanis en el bosque (31)
+  - 223: secundaria  # Ferocanis en el bosque (31)
+
+- id: ocaso-stalvan
+  titulo: {es: La leyenda de Stalvan, en: The Legend of Stalvan}
+  resumen:
+    es: >-
+      Lady Eva presiente un peligro para su nieta Alyssa y oye un nombre: Stalvan. Cartas y páginas de diario
+      repartidas entre Páramos de Poniente, Elwynn y Ventormenta cuentan que fue maestro y luego tutor de una
+      familia noble. Se enamoró de la hija, Tilloa, y al saberla prometida los mató a todos. La letra lo
+      delata, y Stalvan muere en su casa.
+    en: >-
+      Madame Eva senses danger to her granddaughter Alyssa and hears a name: Stalvan. Letters and journal pages
+      scattered across Westfall, Elwynn and Stormwind show he was a schoolteacher, then tutor to a noble
+      family. He fell in love with the daughter, Tilloa, and killed them all when he learned she was engaged.
+      His handwriting gives him away, and Stalvan dies in his cottage.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion, "web:engadget.com, Know Your Lore: Stalvan Mistmantle (cartas y diario)"]
+  misiones:
+  - 66: secundaria  # La leyenda de Stalvan (28)
+  - 67: {peso: secundaria, nota: "Se hace en Arroyo de la Luna, en Páramos de Poniente."}  # La leyenda de Stalvan (28)
+  - 68: {peso: secundaria, nota: "Conviene leer la carta, y también las páginas que salen después: cuentan casi toda la historia."}  # La leyenda de Stalvan (28)
+  - 69: secundaria  # La leyenda de Stalvan (28)
+  - 70: secundaria  # La leyenda de Stalvan (28)
+  - 72: secundaria  # La leyenda de Stalvan (28)
+  - 74: secundaria  # La leyenda de Stalvan (28)
+  - 75: secundaria  # La leyenda de Stalvan (28)
+  - 78: secundaria  # La leyenda de Stalvan (28)
+  - 79: secundaria  # La leyenda de Stalvan (28)
+  - 80: secundaria  # La leyenda de Stalvan (28)
+  - 97: secundaria  # La leyenda de Stalvan (28)
+  - 98: secundaria  # La leyenda de Stalvan (35)
+
+- id: ocaso-ladimor
+  titulo: {es: La lápida desgastada, en: The weathered grave}
+  resumen:
+    es: >-
+      La tumba de Morgan Ladimor está removida. Fue un hombre noble que marchó a la guerra y acabó mal;
+      convencido de que toda su familia había muerto, vaga ahora como Mor'Ladim y mata a los vigilantes. Tras
+      derrotarlo, Althea revela que su hija Sarah vive y sirve en la Guardia. El anillo de ella, puesto sobre
+      la tumba, le da por fin descanso.
+    en: >-
+      The grave of Morgan Ladimore has been disturbed. He was a noble man who went off to war and came to a bad
+      end; believing his whole family dead, he now wanders as Mor'Ladim and kills watchmen. Once he is
+      defeated, Althea reveals that his daughter Sarah is alive and serves in the Watch. Her ring, laid on the
+      grave, finally brings him rest.
+  orden: {por: cadena, nota: "Cierra la zona por nivel."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 225: {peso: secundaria, nota: "Se coge en una tumba, no la da nadie."}  # La lápida desgastada (35)
+  - 227: {peso: secundaria, nota: "Sirra da un libro que conviene leer."}  # Morgan Ladimor (35)
+  - 228: secundaria  # Mor'Ladim (35)
+  - 229: secundaria  # La hija superviviente (35)
+  - 231: secundaria  # El amor de una hija (35)
+
+de_otra_zona:
+- 1041: "Vallefresno. La búsqueda de Velinde llega hasta Villa Oscura; sigue con 1042."
+- 1042: "Vallefresno. Pasa por la casa de los Carevin."
+- 1043: "Vallefresno. Se hace en una mina de este bosque."
+- 1044: "Vallefresno. Cierra esa historia en Darnassus."
+- 538: "Ventormenta. Sigue a «Un libro de Historia viejo» y lleva a Costasur."
+
+excluidas:
+- 99267: "Repite 98372: es para quien no cogió el objeto la primera vez."
+- 81730: "Incursión de la Pesadilla, de la Temporada de Descubrimiento. Sin nombre en español ni narración."
+- 81731: "Igual que 81730."
+- 81732: "Igual que 81730."
+- 81733: "Igual que 81730."
+- 81734: "Igual que 81730."
+- 81735: "Igual que 81730."
+- 81736: "Igual que 81730."
+- 81737: "Igual que 81730."
+- 81738: "Igual que 81730."
+- 81739: "Igual que 81730."
+- 81740: "Igual que 81730."
+- 81741: "Igual que 81730."
+- 81742: "Igual que 81730."
+- 81743: "Igual que 81730."
+- 81744: "Igual que 81730."
+- 81745: "Igual que 81730."
+- 81746: "Igual que 81730."
+- 81747: "Igual que 81730."
+
+dudas:
+- pregunta: "¿Salen en tu juego «Escudo de Grant» (79362) y «Espada de Silvia» (79363)?"
+  detalle: "Empiezan con un objeto que se encuentra y se entregan a Sirra Von'Indi, en Villa Oscura. Su número es anterior a los de Forever, así que no cuentan en el progreso hasta que las veas."
+
+nota_progreso: "No cuentan las de relleno, las repetibles, las que faltan por confirmar ni los enlaces a otras zonas."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "Las cartas y el diario de «La leyenda de Stalvan» son objetos y no vienen en esos textos: su contenido sale de un resumen publicado en Engadget. El libro sobre Morgan Ladimor y el de la familia Valor no los he podido leer."

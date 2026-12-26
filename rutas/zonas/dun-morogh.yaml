@@ -1,0 +1,215 @@
+# Ruta de lore: Dun Morogh (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: dun-morogh
+zona: 1
+faccion: alianza
+sin_jugar: true
+titulo: {es: Dun Morogh, en: Dun Morogh}
+
+capitulos:
+
+- id: dun-morogh-crestanevada
+  titulo: {es: El valle bajo la nieve, en: The snowbound valley}
+  resumen:
+    es: >-
+      En el Valle de Crestanevada, los troggs han tomado el túnel de salida y los trols Peloescarcha se
+      esconden en las cuevas. Grelin Barbablanca los estudia hasta que le roban el diario. Recuperado tras
+      la muerte de Grik'nir el Frío, su informe viaja hasta su hermano Senir, en Kharanos. Félix Rayaullido,
+      un gnomo huido de Gnomeregan, recobra las pertenencias que los trols le quitaron.
+    en: >-
+      In Coldridge Valley, troggs hold the tunnel out and Frostmane trolls hide in the caves. Grelin
+      Whitebeard is studying the trolls when they steal his journal. Once Grik'nir the Cold is dead and the
+      journal recovered, his report travels to his brother Senir in Kharanos. Felix Whindlebolt, a gnome who
+      fled Gnomeregan, gets back the belongings the trolls had taken from him.
+  orden: {por: historia, nota: "Los encargos de Yunquemar presentan el valle; los hermanos Barbablanca llevan luego a Kharanos."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 179: opcional  # Los enanos modistos (1)
+  - 170: principal  # Una nueva amenaza (2)
+  - 233: opcional  # Entrega de correo en el Valle de Crestanevada (3)
+  - 234: opcional  # Entrega de correo en el Valle de Crestanevada (4)
+  - 183: opcional  # Cazador de jabalíes (3)
+  - 5841: {peso: relleno, nota: "Solo enanos y gnomos. Regalo de la edición de coleccionista."}  # ¡Bienvenido! (1)
+  - 3361: secundaria  # Las penurias de un refugiado (3)
+  - 3364: opcional  # Entrega una infusión de albaza hirviendo (5)
+  - 3365: opcional  # Devuelve la taza (5)
+  - 182: principal  # La cueva de los trols (4)
+  - 218: principal  # El diario robado (5)
+  - 282: principal  # Las observaciones de Senir (5)
+  - 420: principal  # Las observaciones de Senir (5)
+  - 2160: opcional  # Suministros para Tannok (5)
+
+- id: dun-morogh-cerveza
+  titulo: {es: Cerveza y motores, en: Ale and engines}
+  resumen:
+    es: >-
+      En Las Birras, los Cebadiz viven para la cerveza: Marleth cuela un barril suyo en la bodega de los
+      Cebatruenos y Rejold logra una receta nueva con una planta de los trols. Entre sus clientes están los
+      pilotos de asedio de Kharanos. Uno, Mori Hildelve, murió buscando un mineral para explosivos. Lo mató
+      el oso Zarpasarnosa, y su diario pedía venganza. El oso muere también.
+    en: >-
+      In Brewnall Village the Barleybrews live for ale: Marleth has one of her barrels slipped into the
+      Thunderbrew cellar, and Rejold creates a new brew using a plant grown by trolls. Their customers
+      include siege engine pilots from Kharanos. One of them, Mori Hildelve, died searching for a rare ore.
+      The bear Mangeclaw killed him, and his journal asked for revenge. The bear dies too.
+  orden: {por: historia, nota: "La vida de Kharanos y Las Birras: primero los cerveceros y sus clientes, y al final los encargos de los pilotos."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 400: opcional  # Herramientas para Brasacerada (5)
+  - 308: {peso: repetible, nota: "Sirve para distraer al guardia del sótano."}  # Distraer a Jarven (7)
+  - 403: repetible  # El barril de Cebatruenos custodiado (1)
+  - 310: opcional  # Cerveza rivales (6)
+  - 311: opcional  # Vuleve con Marleth (7)
+  - 317: opcional  # Los suministros del reactor a vapor (6)
+  - 318: opcional  # La tajada (7)
+  - 319: opcional  # Un favor a cambio de un barril de tajada (8)
+  - 320: opcional  # Vuelve con Bramiz (8)
+  - 315: opcional  # La cerveza perfecta (9)
+  - 415: opcional  # La nueva bebida de Rejold (10)
+  - 413: opcional  # Cerveza negra Brillante (10)
+  - 414: {peso: opcional, nota: "Se entrega en Thelsamar, en Loch Modan."}  # Cerveza negra para Kadrell (10)
+  - 419: secundaria  # El piloto perdido (10)
+  - 417: secundaria  # Vengar al piloto (11)
+  - 467: {peso: opcional, nota: "Se coge en Loch Modan, ya con nivel 20."}  # La búsqueda de los Roscapiedra (23)
+  - 466: {peso: opcional, nota: "El mineral está en los Humedales."}  # Búsqueda de incendicita (22)
+  - 6722: {peso: clase, nota: "Cazadores elfos de la noche. Lleva a Dolanaar."}  # El camino del cazador (10)
+
+- id: dun-morogh-informes
+  titulo: {es: Los informes de Senir, en: "Senir's reports"}
+  resumen:
+    es: >-
+      Senir Barbablanca prepara en Kharanos un informe sobre los peligros de la montaña. El montaraz
+      Cornelius entró solo en El Cubil Pardo, invadido por wendigos, y no vuelve; su compañera Gretchen da
+      la cueva por perdida. Más allá está la guarida de los trols, el Poblado Peloescarcha. En Forjaz, al
+      senador Barin Rocaroja le indigna el informe: Senir invoca en él la autoridad del rey.
+    en: >-
+      In Kharanos, Senir Whitebeard is writing a report on the dangers of the mountains. Mountaineer
+      Cornelius charged alone into the Grizzled Den, overrun by wendigos, and never returns; his partner
+      Gretchen gives the cave up for lost. Beyond it lies the trolls' lair, Frostmane Hold. In Ironforge,
+      Senator Barin Redstone is outraged by the report, because Senir invokes the king's authority in it.
+  orden: {por: historia, nota: "Primero El Cubil Pardo y después el Poblado Peloescarcha: el juego pide las dos cosas antes del informe final."}
+  confianza: alta
+  fuentes: [narracion, "forever:98319", "forever:98321", "forever:98322", "forever:98323", "forever:98326"]
+  misiones:
+  - 98322: {peso: principal, nota: "Misión nueva de Forever, como las dos siguientes."}  # Asegurar la montaña (8)
+  - 5541: opcional  # Municiones para Estruendo (6)
+  - 313: opcional  # El Cubil Pardo (7)
+  - 98321: {peso: opcional, nota: "Misión nueva de Forever."}  # Envío de Fuegosílex (7)
+  - 98326: {peso: opcional, nota: "Misión nueva de Forever. Se coge en Las Birras y se hace en El Cubil Pardo."}  # Aúllaescarcha (9)
+  - 98319: principal  # Asegurar la montaña (8)
+  - 98323: principal  # Asegurar la montaña (8)
+  - 287: principal  # Poblado Peloescarcha (9)
+  - 291: {peso: principal, nota: "Se entrega en Forjaz."}  # Los informes (10)
+
+- id: dun-morogh-refugio
+  titulo: {es: Un fuego en las montañas, en: A fire in the mountains}
+  resumen:
+    es: >-
+      El padre Gavin, sacerdote del Alba Argenta, ha arreglado un viejo edificio para acoger a viajeros: el
+      Refugio Pinobruma. Un desprendimiento alteró a los elementales de hielo cercanos, y el mayor, Avala,
+      causaba nuevos aludes hasta que es destruido. Los rifles de los montaraces sepultados volverán a sus
+      familias. En otra ladera, la bestia Vagash, que mataba los carneros de los Calmámbar, muere.
+    en: >-
+      Father Gavin, a priest of the Argent Dawn, has repaired an old building to shelter travellers: Misty
+      Pine Refuge. A rockslide stirred up the ice elementals nearby, and the largest, Avala, was causing new
+      slides until it is destroyed. The rifles of the buried mountaineers will go back to their families.
+      Elsewhere, the beast Vagash, which preyed on the Amberstill rams, is killed.
+  orden: {por: historia, nota: "El refugio primero; después, otros encargos de quienes viven a la intemperie, por nivel."}
+  confianza: alta
+  fuentes: [narracion, "forever:99158", "forever:99159", "forever:99160", "forever:99161", "forever:99162", "forever:97277", "forever:95212"]
+  misiones:
+  - 99158: {peso: secundaria, nota: "Misión nueva de Forever, como las cuatro siguientes."}  # El alba en las montañas (8)
+  - 99159: secundaria  # En busca de calor (8)
+  - 99160: secundaria  # Cólera escarchada (8)
+  - 99161: secundaria  # Cólera escarchada (8)
+  - 99162: secundaria  # Frío traicionero (8)
+  - 97277: {peso: opcional, nota: "Misión nueva de Forever."}  # Grund y Gozwin (6)
+  - 95212: {peso: opcional, nota: "Misión nueva de Forever."}  # La calidad nunca es «sen-silla» (10)
+  - 314: opcional  # La protección del rebaño (12)
+  - 312: opcional  # La reserva robada de Tundra MacGrann (12)
+
+- id: dun-morogh-troggs
+  titulo: {es: Lo que salió de la tierra, en: What came out of the ground}
+  resumen:
+    es: >-
+      Al excavar la Cantera de Gol'Bolar, los enanos abrieron paso a los troggs, que destrozaron las
+      herramientas, robaron pólvora y echaron a los mineros. El senador Mehr Piedrasanta espera recuperarla
+      con ayuda de los montaraces. A los gnomos les fue peor: su intento de librar Gnomeregan de troggs
+      enfermó y enloqueció a casi todo su pueblo. Razzle Energiodentado construye una máquina para curarlos,
+      el Recombobulador.
+    en: >-
+      Digging at Gol'Bolar Quarry, the dwarves let the troggs through, who wrecked the equipment, stole
+      blasting powder and drove the miners out. Senator Mehr Stonehallow hopes to secure the site with
+      mountaineers. The gnomes fared worse: their attempt to rid Gnomeregan of troggs turned most of their
+      people into crazed leper gnomes. Razzle Sprysprocket is building a machine to cure them, the
+      Recombobulator.
+  orden: {por: historia, nota: "Primero la cantera y después Gnomeregan, que sufrió la misma plaga."}
+  confianza: alta
+  fuentes: [narracion, "forever:95041", "forever:95213", "forever:95214"]
+  misiones:
+  - 432: secundaria  # ¡Malditos troggs! (9)
+  - 433: principal  # El servidor público (11)
+  - 95213: {peso: secundaria, nota: "Misión nueva de Forever. La empieza un tonel vacío que tienen los troggs."}  # Pólvora robada (10)
+  - 95214: {peso: secundaria, nota: "Misión nueva de Forever."}  # Pólvora robada (10)
+  - 412: principal  # Operación Recombobulador (10)
+  - 95041: {peso: secundaria, nota: "Misión nueva de Forever. Se hace junto a Gnomeregan y se entrega en Forjaz."}  # Acaparadores de datos (10)
+
+- id: dun-morogh-hierro-negro
+  titulo: {es: Una hoguera sobre la cantera, en: A campfire above the quarry}
+  resumen:
+    es: >-
+      Quien acampa sobre la Cantera de Gol'Bolar es Farsen, un videnterra de Pico Nidal. Su magia muestra a
+      los espías Hierro Negro repartidos por Dun Morogh. Un mapa de túneles que confluyen bajo Forjaz le
+      hace pensar que eran solo la avanzada. En una cámara aparece un viejo tratado: los Barbabronce y los
+      Martillo Salvaje firmaron la paz tras su guerra; los Hierro Negro, no.
+    en: >-
+      The stranger camped above Gol'Bolar Quarry is Farsen, an earthseer from Aerie Peak. His magic reveals
+      Dark Iron spies all over Dun Morogh. A map of tunnels converging beneath Ironforge convinces him that
+      they were only a scouting force. An old treaty also turns up in a vault: the Bronzebeards and the
+      Wildhammers made peace after their war, but the Dark Irons never signed.
+  orden: {por: historia, nota: "Es la historia de mayor nivel y la que lleva a la mazmorra de El Salón de los Feudales."}
+  confianza: alta
+  fuentes: ["forever:96408", "forever:96392", "forever:96390", "forever:96391", "forever:96393", "forever:98423"]
+  misiones:
+  - 96408: {peso: principal, nota: "Misión nueva de Forever, como el resto del capítulo."}  # Un visitante en Dun Morogh (13)
+  - 96392: principal  # La vigilancia de Farsen (13)
+  - 96390: principal  # Arráncalos de raíz (13)
+  - 96391: {peso: principal, nota: "La empieza un mapa que se encuentra."}  # Mapa subterráneo (15)
+  - 96393: {peso: principal, nota: "Es de la mazmorra El Salón de los Feudales. Se entrega en Forjaz."}  # Incursión en la Antigua Forjaz (16)
+  - 98423: {peso: secundaria, nota: "La empieza un objeto que se encuentra. Se entrega en Forjaz."}  # El tratado de entendimiento (16)
+
+# No cuentan en el progreso de la zona.
+apartados:
+- id: profesiones
+  titulo: {es: Profesiones, en: Professions}
+  misiones:
+  - 95217: {peso: opcional, nota: "Herrería. Misión nueva de Forever."}  # El herrero de la cantera (10)
+- id: monturas
+  titulo: {es: Monturas, en: Mounts}
+  misiones:
+  - 97018: {peso: relleno, nota: "Solo enanos."}  # Lecciones de monta (40)
+  - 97017: {peso: relleno, nota: "Solo enanos."}  # Tu primer carnero de montar (40)
+  - 97188: {peso: relleno, nota: "Solo gnomos."}  # Lecciones de monta (40)
+  - 97046: {peso: relleno, nota: "Solo gnomos."}  # Tu primer mecazancudo (40)
+  - 99209: {peso: relleno, nota: "Solo enanos."}  # Swift as the Wind (60)
+  - 99210: {peso: relleno, nota: "Solo enanos."}  # An Epic Ride (60)
+  - 99207: {peso: relleno, nota: "Solo gnomos."}  # Swift as the Wind (60)
+  - 99212: {peso: relleno, nota: "Solo gnomos."}  # An Epic Ride (60)
+  - 7673: repetible  # Intercambio de carnero de escarcha (1)
+  - 7674: repetible  # Intercambio de carnero negro (1)
+  - 7675: repetible  # Sustitución de mecazancudo azul hielo (1)
+  - 7676: repetible  # Sustitución de mecazancudo blanco (1)
+
+excluidas: []
+
+dudas:
+- pregunta: "¿Dónde aparece el objeto que empieza «El tratado de entendimiento» (98423)?"
+  detalle: "El texto solo habla de una cámara y ninguna fuente dice cuál. Puede estar en la mazmorra de El Salón de los Feudales. Si la encuentras, apunta el sitio."
+
+nota_progreso: "No cuentan las de relleno, las repetibles, las de clase, las de profesión, las de monturas ni la de El Salón de los Feudales."
+comprobado:
+- "He leído en inglés la narración de todas las que cuentan: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "Ningún texto dice qué buscan los Hierro Negro ni si funcionó la máquina de Razzle (412), así que los resúmenes tampoco."

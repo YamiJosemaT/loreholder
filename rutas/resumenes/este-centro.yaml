@@ -1,0 +1,179 @@
+12:
+  nombre: Bosque de Elwynn
+  comun:
+    es: |-
+      El Bosque de Elwynn rodea Ventormenta y debería ser su rincón más tranquilo. Pero los kóbolds han ocupado la Mina del Eco, junto a la Abadía de Villanorte, y después las otras minas del bosque. También roban los libros del hermano Paxton, y al menos un aprendiz kóbold ha aprendido en ellos a invocar un elemental.
+
+      Al alguacil Dughan, de Villadorada, le faltan hombres. Los guardias Rolf y Malakai mueren a manos de los múrlocs del este, y el gnoll Hogger se burla de sus captores hasta que alguien logra matarlo. La vida sigue pese a todo: Maybell Maclure consigue una poción de invisibilidad para verse con Tommy Joe Pedregosa a espaldas de su familia.
+
+      Los bandidos Defias se llevan el oro de las minas. Quien lo recogía, el Coleccionista, lucía un anillo de la antigua hermandad de albañiles de Ventormenta. Dughan no sabe explicarlo. La respuesta está en los Páramos de Poniente.
+    en: |-
+      Elwynn Forest surrounds Stormwind and ought to be its quietest corner. But kobolds have taken over Echo Ridge Mine, beside Northshire Abbey, and then the other mines in the forest. They are stealing Brother Paxton's books as well, and at least one kobold apprentice has learned from them how to summon an elemental.
+
+      Marshal Dughan of Goldshire is short of men. The guards Rolf and Malakai die at the hands of the murlocs to the east, and the gnoll Hogger shrugs off every attempt to catch him until someone finally kills him. Life goes on regardless: Maybell Maclure gets hold of an invisibility potion so she can see Tommy Joe Stonefield behind her family's back.
+
+      Defias bandits are carrying off the gold from the mines. The man who gathered it for them, the Collector, wore a ring of Stormwind's old masons' guild. Dughan cannot explain it. The answer lies in Westfall.
+  confianza: alta
+  fuentes: [21, 71, 114, 147, 176, 91752, 91758, 91772, 91775, 91777, 99131, "https://www.wowhead.com/classic/es/quest=147", "https://outof.games/realms/forever/quest/91777/"]
+40:
+  nombre: Páramos de Poniente
+  comun:
+    es: |-
+      Los campos de los Páramos de Poniente se han quedado sin campesinos. El ejército de Ventormenta se retiró, los bandidos de la Hermandad Defias ocuparon las granjas y los gólems cosechadores atacan a quien se acerca. Los Cejade huyeron dejando atrás hasta el reloj de su boda. Gryan Mantorrecio resiste en la Colina del Centinela con una milicia.
+
+      Una nota de Wiley, un pícaro de Villa del Lago, avisa de que los Defias se han aliado con gnolls, kóbolds y goblins. El mensaje de un correo confirma quién los dirige: Edwin VanCleef. Un ladrón capturado cambia su vida por enseñar la guarida, en las Minas de la Muerte, bajo Arroyo de la Luna. Allí muere VanCleef.
+
+      Alba Lunajusta investiga otro daño: los pozos llevan metales tóxicos. El veneno sale de una forja escondida en esas mismas minas, y una carga de explosivos acaba con ella. La tierra puede empezar a curarse.
+    en: |-
+      The fields of Westfall have lost their farmers. Stormwind's army pulled out, the bandits of the Defias Brotherhood took over the farms, and the harvest golems attack anyone who comes near. The Furlbrows fled and left even their wedding watch behind. Gryan Stoutmantle holds out on Sentinel Hill with a volunteer militia.
+
+      A note from Wiley, a rogue in Lakeshire, warns that the Defias have allied with gnolls, kobolds and goblins. A courier's message confirms who leads them: Edwin VanCleef. A captured thief trades his life for the way to the hideout, in the Deadmines beneath Moonbrook. VanCleef dies there.
+
+      Alba Fairmoon is looking into a different harm: the wells carry toxic metals. The poison comes from a forge hidden in those same mines, and a load of explosives puts an end to it. The land can begin to heal.
+  confianza: alta
+  fuentes: [13, 64, 65, 132, 135, 142, 144, 155, 166, 92745, 92747, 92748, 92753, 92819, 92909, "https://classicdb.ch/?quest=135", "https://outof.games/realms/forever/quest/92753/"]
+  dudas: "166 y 92753 transcurren en Las Minas de la Muerte, pero cierran las dos historias de la zona."
+44:
+  nombre: Montañas Crestagrana
+  comun:
+    es: |-
+      Villa del Lago vive sitiada. Los orcos Roca Negra bajaron de las Estepas Ardientes, tomaron el Fuerte de Petravista y desde allí acosan el pueblo. El puente está roto y los suministros no llegan.
+
+      El magistrado Solomon pide ayuda a todos. El general Marcus Jonathan espera una orden del rey. Los Páramos de Poniente y Villa Oscura responden que Ventormenta también los ha abandonado, y Solomon empieza a sospechar que algo va muy mal en la capital. El pueblo tiene que defenderse solo: rescatan al cabo Keeshan, cautivo de los orcos, y caen el emboscador Tharil'zun y Gath'Ilzogg, que dirigía los ataques. El fuerte sigue por reconquistar.
+
+      En la Torre de Ilgalar, el mago Morganth busca la Guadaña de Elune. Su rival Theocritus lo vigila desde Elwynn con glifos ocultos y consigue que lo maten. No llega a saberse por qué Morganth estaba enfrentado con los orcos.
+    en: |-
+      Lakeshire lives under siege. The Blackrock orcs came down from the Burning Steppes, seized Stonewatch Keep and harry the town from there. The bridge is broken and supplies are not getting through.
+
+      Magistrate Solomon asks everyone for help. General Marcus Jonathan is waiting for an order from the king. Westfall and Darkshire answer that Stormwind has abandoned them too, and Solomon begins to suspect that something is very wrong in the capital. The town has to fend for itself: Corporal Keeshan is rescued from the orcs, and both the ambusher Tharil'zun and Gath'Ilzogg, who led the attacks, are killed. The keep has yet to be retaken.
+
+      In the Tower of Ilgalar, the mage Morganth is searching for the Scythe of Elune. His rival Theocritus watches him from Elwynn through hidden glyphs and sees to it that he is killed. Why Morganth was at odds with the orcs is never made clear.
+  confianza: alta
+  fuentes: [19, 20, 94, 120, 125, 144, 146, 169, 219, 248, 249, 95999, 98386, 98387, "https://www.wowhead.com/classic/es/quest=146", "https://classicdb.ch/?quest=248"]
+10:
+  nombre: Bosque del Ocaso
+  comun:
+    es: |-
+      Una magia inmunda cubrió este bosque y Ventormenta lo dejó a su suerte. Villa Oscura se protege con la Guardia Nocturna de Althea Cerranegro, mientras los muertos salen del Cerro del Cuervo y los ferocanis acechan entre los árboles.
+
+      Casi todo mal tiene aquí un nombre. Lady Eva presiente un peligro para su nieta, y un rastro de cartas y diarios señala a Stalvan Mantoniebla, asesino de unos nobles que estaban de visita. El anciano Abercrombie, que pedía favores inocentes, es el embalsamador de los cuentos: puso su corazón en el pecho de su esposa muerta, Eliza, y la condenó a comer carne humana. Morgan Ladimor vaga como Mor'Ladim creyendo que perdió a toda su familia; descansa al recibir el anillo de su hija Sarah.
+
+      Sven Yorgen logra vengarse del nigromante Morbent Vil. Los jinetes oscuros que hablaban con él siguen libres.
+    en: |-
+      A foul magic settled over this forest and Stormwind left it to its fate. Darkshire is guarded by Althea Ebonlocke's Night Watch, while the dead walk out of Raven Hill and worgen stalk among the trees.
+
+      Almost every evil here has a name. Madame Eva senses danger to her granddaughter, and a trail of letters and journals points to Stalvan Mistmantle, who murdered a party of visiting nobles. Old Abercrombie, who asked for such harmless favours, is the Embalmer of the children's tales: he set his own heart in the breast of his dead wife, Eliza, and doomed her to crave human flesh. Morgan Ladimore wanders as Mor'Ladim, believing he lost his whole family; he finds rest when his daughter Sarah's ring is laid on his grave.
+
+      Sven Yorgen gets his revenge on the necromancer Morbent Fel. The dark riders seen talking with him are still at large.
+  confianza: alta
+  fuentes: [55, 58, 66, 67, 70, 74, 79, 97, 98, 146, 160, 165, 223, 225, 227, 228, 229, 231, 252, 253, 268, 96139, "https://classicdb.ch/?quest=253", "https://classicdb.ch/?quest=231"]
+  dudas: "Sin leer: las cartas y páginas del diario de Stalvan y la nota traducida de Abercrombie (son objetos, no texto de misión). Tampoco se sabe si 81730-81747, 1372, 1383, 1388 y 1391 están de verdad en esta zona en Forever: no se han usado."
+33:
+  nombre: Vega de Tuercespina
+  comun:
+    es: |-
+      La selva cubre lo que queda del imperio trol de los Gurubashi. Entre sus ruinas, los Sangrapellejo y los Machacacráneos se hacen la guerra. En el sur manda el dinero: Bahía del Botín, el puerto goblin del barón Revilgaz, descubre a tiempo un ataque de los bucaneros Velasangre y mata a sus capitanes. Hemet Nesingwary solo ha venido a cazar, y obtiene su gran pieza, el tigre blanco Bangalash.
+
+      En los montes del este, el ogro mago Mai'Zoth somete voluntades con un artefacto, el Ojo de la Mente. Y frente a la costa ha aparecido I'lalai, la ciudad que los trols daban por perdida bajo el mar. Los naga ya vigilan su entrada.
+    en: |-
+      The jungle covers what is left of the Gurubashi troll empire. Among its ruins, the Bloodscalp and the Skullsplitter tribes make war on each other. In the south, money rules: Booty Bay, Baron Revilgaz's goblin port, uncovers a Bloodsail Buccaneer attack in time and kills their captains. Hemet Nesingwary has come only to hunt, and gets his great prize, the white tiger Bangalash.
+
+      In the eastern hills, the ogre mage Mai'Zoth bends minds with an artifact called the Mind's Eye. And off the coast I'lalai has been found, the city the trolls believed lost beneath the sea. Naga already guard the way in.
+  alianza:
+    es: "El coronel Kurzen era un hombre noble hasta que la selva lo cambió. Sus propios soldados se rebelaron, descubrieron a un espía entre ellos, Merle, y acabaron con el coronel. El hermano Nimetz halló al culpable: Mai'Zoth había corrompido a Kurzen, y murió por ello."
+    en: "Colonel Kurzen was a noble man until the jungle changed him. His own soldiers rebelled, found a spy among them, Merle, and brought the colonel down. Brother Nimetz traced the cause: Mai'Zoth had corrupted Kurzen, and he died for it."
+  horda:
+    es: "En Grom'gol, los Lanza Negra buscan a Yenniku, hijo de su jefe. Las cabezas de dos enemigos, obligadas a hablar en un caldero, revelan que es esclavo del médico brujo Zanzil. Kin'weelay convierte el Ojo de la Mente en una gema que atrapa su alma y lo libera."
+    en: "At Grom'gol, the Darkspear are searching for Yenniku, their chief's son. The heads of two enemies, made to speak in a cauldron, reveal that he is a slave of the witch doctor Zanzil. Kin'weelay reshapes the Mind's Eye into a gem that captures his soul and frees him."
+  confianza: alta
+  fuentes: [202, 205, 206, 207, 208, 329, 331, 569, 582, 584, 585, 586, 588, 592, 599, 608, 629, 95748, 95770, 95773, 95775, 95786, 95787, 97386, "https://classicdb.ch/?quest=588", "https://outof.games/realms/forever/quest/95787/"]
+  dudas: "Lo que cuentan las tablillas de I'lalai no se ha encontrado (95775, 95787, 95799, 96078: solo el encargo, no la traducción)."
+1519:
+  nombre: Ciudad de Ventormenta
+  comun:
+    es: |-
+      Ventormenta se reconstruyó tras la guerra, y ahí empezó buena parte de sus males. Los nobles no pagaron a los albañiles. Edwin VanCleef rechazó el cargo que le ofrecían, se marchó jurando venganza y acabó al frente de la Hermandad Defias. Tras su muerte, el rastro lleva a un noble de la corte, Lord Lescovar, a quien su rango pone por encima de la ley. Lo matan en secreto.
+
+      El rey Varian Wrynn no está. La corte habla de un viaje diplomático, pero los Defias lo raptaron cuando iba a Theramore a ver a Jaina Valiente, y alguien más poderoso los ayudó. Jaina atrapa a uno de los traidores, Hendel. El rey sigue sin aparecer.
+
+      La última máscara es la de Lady Katrana Prestor, la dragona Onyxia, que dominaba la mente del alto señor Bolvar Fordragon. Reginald Windsor la desenmascara y paga con su vida. Más tarde, la cabeza de Onyxia llega a la ciudad.
+    en: |-
+      Stormwind was rebuilt after the war, and many of its troubles began there. The nobles never paid the stonemasons. Edwin VanCleef turned down the post he was offered, left swearing revenge and ended up leading the Defias Brotherhood. After his death the trail leads to a noble at court, Lord Lescovar, whose rank puts him above the law. He is killed in secret.
+
+      King Varian Wrynn is gone. The court speaks of a diplomatic journey, but the Defias seized him on his way to Theramore to meet Jaina Proudmoore, and someone more powerful helped them. Jaina captures one of the traitors, Hendel. The king is still missing.
+
+      The last mask belongs to Lady Katrana Prestor, the dragon Onyxia, who held the mind of Highlord Bolvar Fordragon. Reginald Windsor exposes her and pays with his life. Later, Onyxia's head is brought to the city.
+  confianza: alta
+  fuentes: [350, 373, 389, 391, 392, 393, 394, 395, 396, 434, 1243, 1250, 1264, 1266, 1267, 1274, 1324, 2745, 6403, 7495, 84377, 98190, 98191, "https://classicdb.ch/?quest=1250", "https://classicdb.ch/?quest=6403"]
+  dudas: "95264 (Shaw tiene que saberlo) anuncia una noticia grave para Ventormenta que no se ha encontrado: su cadena empieza fuera de la zona."
+1:
+  nombre: Dun Morogh
+  comun:
+    es: |-
+      Las montañas nevadas de Dun Morogh protegen Forjaz, pero sus peligros vienen de dentro. Los trols Peloescarcha se esconden en cuevas y llegan a robar el diario de quien los estudiaba, Grelin Barbablanca. Los troggs brotaron al excavar la Cantera de Gol'Bolar. El montaraz Cornelius entra solo en El Cubil Pardo, lleno de wendigos, y no vuelve; la cueva se da por perdida.
+
+      Los gnomos lo han perdido todo. Expulsaron a los troggs de Gnomeregan a costa de contaminar la ciudad, y muchos de los suyos han enfermado y perdido la razón. Razzle Energiodentado aún confía en curarlos con una máquina.
+
+      El videnterra Farsen descubre algo peor: espías Hierro Negro y un mapa de túneles que confluyen bajo Forjaz. Entre tanto, el padre Gavin, del Alba Argenta, abre un refugio para viajeros. Y una tablilla olvidada recuerda que los clanes Barbabronce y Martillo Salvaje firmaron una vez la paz.
+    en: |-
+      The snowy mountains of Dun Morogh shield Ironforge, but their dangers come from within. The Frostmane trolls hide in caves and even steal the journal of the dwarf who was studying them, Grelin Whitebeard. Troggs poured out when Gol'Bolar Quarry was dug. Mountaineer Cornelius charges alone into the Grizzled Den, full of wendigos, and never returns; the cave is given up for lost.
+
+      The gnomes have lost everything. They drove the troggs out of Gnomeregan at the cost of poisoning the city, and many of their own are now leper gnomes. Razzle Sprysprocket still hopes to cure them with a machine.
+
+      Earthseer Farsen uncovers something worse: Dark Iron spies, and a map of tunnels that all meet beneath Ironforge. Meanwhile Father Gavin of the Argent Dawn opens a refuge for travellers. And a forgotten tablet recalls that the Bronzebeard and Wildhammer clans once made peace.
+  confianza: alta
+  fuentes: [218, 282, 287, 291, 412, 417, 433, 3361, 96390, 96391, 96393, 96408, 98322, 98323, 98423, 99158, 99160, 99161, "https://classicdb.ch/?quest=412", "https://outof.games/realms/forever/quest/96391/"]
+  dudas: "Incluye el Valle de Crestanevada (área 132). La muerte de Cornelius se deduce de 98323; no se ha leído la entrega de 98319."
+38:
+  nombre: Loch Modan
+  comun:
+    es: |-
+      Loch Modan es el paso entre Forjaz y las tierras del norte, y sus soldados están lejos, en otros frentes. Los troggs Rompecantos lo aprovechan y salen de cada grieta. Los montaraces de la torre sur los contienen hasta que cae su jefe, Grawmug.
+
+      Los troggs también ocuparon la excavación del prospector Vetaferro, poco después de que los enanos hallaran allí unos ídolos de piedra que los vuelven frenéticos. Nadie sabe todavía qué son. La pólvora destinada a la excavación desaparecía por el camino: los Hierro Negro tienen cómplices que se la consiguen.
+
+      Con otra clase de pólvora, inofensiva hasta que se moja, preparaban su gran golpe: volar la Presa. El ingeniero jefe Hinderweir lo descubre y la carga se neutraliza a tiempo. En la Cabaña del Errante, Vyrin se burla del presumido Daryl enseñándole la cabeza del oso que le dejó la cicatriz.
+    en: |-
+      Loch Modan is the way between Ironforge and the lands to the north, and its soldiers are far off on other fronts. The Stonesplinter troggs take advantage and crawl out of every crack. The mountaineers of the southern tower hold them back until their chieftain, Grawmug, falls.
+
+      Troggs also overran Prospector Ironband's excavation, soon after the dwarves had found stone idols there that drive the creatures into a frenzy. No one yet knows what they are. The powder meant for the dig kept going missing on the way: the Dark Irons have accomplices who get it for them.
+
+      With another kind of powder, harmless until it gets wet, they were preparing their great blow: destroying the Dam. Chief Engineer Hinderweir finds out and the charge is neutralised in time. At the Farstrider Lodge, Vyrin gets even with the boastful Daryl by having him shown the head of the bear that gave him his scar.
+  confianza: alta
+  fuentes: [161, 217, 224, 250, 271, 274, 283, 297, 298, 309, 531, 86613, "https://classicdb.ch/?quest=274", "https://classicdb.ch/?quest=297"]
+11:
+  nombre: Los Humedales
+  comun:
+    es: |-
+      El Puerto de Menethil es un refugio pequeño en un pantano lleno de enemigos. Los orcos Faucedraco preparan catapultas para asediarlo; arden, y su jefe Nek'rosh muere. Un libro quemado revela que quería recuperar los ritos con que el clan esclavizó dragones, y menciona un Consejo de la Sombra. Howin Plumamable, enano Martillo Salvaje que sueña con reconquistar Grim Batol, prefiere dar muerte a un dragauro antes que verlo sometido.
+
+      En el norte, los Hierro Negro destruyeron uno de los puentes Thandol y tomaron Dun Modr. Muere su cabecilla, Balgaras, y se salva el otro puente.
+
+      Los raptores arrasaron la excavación de Whelgar. La piedra que él traduce habla de dioses antiguos encadenados bajo la tierra y despierta a los gólems de los titanes. Sus hallazgos viajan a Forjaz, aún sin explicación. En la costa, un ojo maldito retenía a los marineros muertos de la Tercera Flota; el arzobispo Benedictus lo purifica.
+    en: |-
+      Menethil Harbor is a small haven in a marsh full of enemies. The Dragonmaw orcs are building catapults to besiege it; the catapults burn, and their chieftain Nek'rosh dies. A burned book shows he hoped to recover the rites his clan once used to enslave dragons, and it mentions a Shadow Council. Howin Kindfeather, a Wildhammer dwarf who dreams of winning back Grim Batol, would sooner see a dragonspawn killed than enslaved.
+
+      In the north, the Dark Irons destroyed one of the Thandol bridges and took Dun Modr. Their ringleader, Balgaras, is killed, and the remaining bridge is saved.
+
+      Raptors overran Whelgar's excavation. The stone he is translating speaks of Old Gods chained under the land, and it wakes the golems of the Titans. His finds travel to Ironforge without anyone fully understanding them. On the coast, a cursed eye held the drowned sailors of the Third Fleet; Archbishop Benedictus cleanses it.
+  confianza: alta
+  fuentes: [275, 286, 290, 292, 293, 299, 303, 304, 306, 463, 465, 474, 632, 633, 87491, 98189, 98216, 98223, 98230, 98291, 98297, 98300, 98310, 98313, "https://classicdb.ch/?quest=299", "https://outof.games/realms/forever/quest/98216-understanding-our-present/"]
+  dudas: "No se ha encontrado qué dice la Piedra de Goaz completa ni la respuesta de Karnik (98313). 98291-98297: solo se ha leído el encargo. «Consejo de la Sombra» (Shadow Council) y «dioses antiguos»: contrastar con el cliente esES."
+1537:
+  nombre: Forjaz
+  comun:
+    es: |-
+      Bajo la montaña, Forjaz mira a la vez a su pasado y a sus muertos. El rey Magni Barbabronce manda levantar un monumento para Sully Balloo, un soldado caído, después de leer la súplica de su viuda, Sara.
+
+      La Liga de Expedicionarios persigue el origen de los enanos. Unos discos hallados en Uldaman llevan hasta las puertas de Uldum, en Tanaris, que no se abren: faltan unas placas que nadie sabe dónde buscar. Al historiador Karnik le llegan también las reliquias titánicas de Los Humedales y las tablillas de una ciudad trol sumergida.
+
+      La vieja guerra con los Hierro Negro no ha terminado. Su emperador, Dagran Thaurissan, retiene a Moira, la hija de Magni, y el rey está seguro de que la ha hechizado. Thaurissan muere, pero Moira lo llora y no quiere volver: espera un hijo suyo. El heredero de Forjaz será un Hierro Negro.
+    en: |-
+      Under the mountain, Ironforge looks both to its past and to its dead. King Magni Bronzebeard has a memorial raised to Sully Balloo, a fallen soldier, after reading the plea of his widow, Sara.
+
+      The Explorers' League is chasing the origins of the dwarves. A set of discs found in Uldaman leads to the gates of Uldum, in Tanaris, which will not open: certain plates are missing, and nobody knows where to look for them. Historian Karnik also receives the Titan relics from the Wetlands and the tablets of a sunken troll city.
+
+      The old war with the Dark Irons is not over. Their emperor, Dagran Thaurissan, holds Magni's daughter Moira, and the king is certain he has put her under a spell. Thaurissan dies, but Moira mourns him and refuses to come home: she is carrying his child. The heir to Ironforge will be a Dark Iron.
+  confianza: alta
+  fuentes: [637, 683, 700, 2946, 2963, 2964, 3371, 3701, 3702, 4341, 4361, 4362, 4363, 95799, 98313, "https://classicdb.ch/?quest=2964", "https://classicdb.ch/?quest=4363"]
+  dudas: "4341-4363 terminan en las Profundidades de Roca Negra; se cuentan aquí porque las da el rey en Forjaz. El relato completo de Archesonus (3702) no se ha encontrado: se narra dentro del juego."

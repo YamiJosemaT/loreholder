@@ -133,11 +133,33 @@ function ns.MazmorraDeArea(area)
     return areaAMazmorra[area] or areaAMazmorra[areaAMadre[area] or 0]
 end
 
--- Los campos de batalla están en la misma tabla que las mazmorras.
-local CAMPOS_DE_BATALLA = { [2597] = true, [3277] = true, [3358] = true }
+-- La zona o mazmorra a la que pertenece un área. El juego da categoría propia a algunos sitios (Villanorte, el
+-- Bastión Plumaluna…), pero son parte de su zona.
+function ns.AreaPropia(area)
+    local mazmorra = ns.MazmorraDeArea(area)
+    if mazmorra then
+        return mazmorra
+    end
+    for _ = 1, 5 do
+        local madre = areaAMadre[area]
+        if not madre or madre == 0 or madre == area then
+            break
+        end
+        area = madre
+    end
+    return area
+end
 
-function ns.EsCampoDeBatalla(area)
-    return CAMPOS_DE_BATALLA[area] or false
+-- Los campos de batalla y el Tranvía Subterráneo están en la misma tabla que las mazmorras.
+local NO_SON_MAZMORRAS = { [2597] = true, [3277] = true, [3358] = true, [2257] = true }
+
+-- ¿Se puede entrar hoy? Las bandas que Forever aún no ha abierto no se enseñan en ningún sitio.
+function ns.BandaCerrada(area)
+    return ns.BANDAS[area] == false
+end
+
+function ns.EsMazmorraAbierta(area)
+    return ns.MazmorraDeArea(area) ~= nil and not NO_SON_MAZMORRAS[area] and not ns.BandaCerrada(area)
 end
 
 function ns.NombreDeMazmorra(area)
@@ -255,6 +277,31 @@ function ns.MapaDeZona(area)
     for _, entrada in pairs((mazmorras[area] or mazmorras[mazmorra])[4] or {}) do
         return MapaDeArea(entrada[1])
     end
+end
+
+-- «kalimdor», «este» o «ambos». Lo dice el resumen de la zona; si no tiene, el mapa del que cuelga.
+local CONTINENTES = { [1414] = "kalimdor", [1415] = "este" }
+
+function ns.ContinenteDeZona(area)
+    local ficha = ns.RESUMENES[area]
+    if ficha and ficha.continente then
+        return ficha.continente
+    end
+    local info = C_Map.GetMapInfo(MapaDeArea(area) or 0)
+    while info and info.mapType > Enum.UIMapType.Continent do
+        info = C_Map.GetMapInfo(info.parentMapID or 0)
+    end
+    return info and CONTINENTES[info.mapID] or "este"
+end
+
+function ns.EnContinente(zona, cual)
+    return zona.continente == cual or zona.continente == "ambos"
+end
+
+-- El mapa exacto de un área, sin subir a su zona: para las marcas.
+function ns.MapaExacto(area)
+    local mapa = areaAMapa[area]
+    return mapa ~= 0 and mapa or nil
 end
 
 -- Entrada de una mazmorra: mapa, x, y (de 0 a 100). Nil si no se sabe.

@@ -1,0 +1,382 @@
+# Ruta de lore: Silithus, Ruinas y Templo de Ahn'Qiraj (Alianza).
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona: títulos, notas y dudas no pueden destripar nada.
+
+id: silithus
+zona: 1377
+faccion: alianza
+sin_jugar: true
+titulo: {es: Silithus, en: Silithus}
+
+capitulos:
+
+- id: silithus-viento-del-sur
+  titulo: {es: La Aldea del Viento del Sur, en: Southwind Village}
+  resumen:
+    es: >-
+      El Círculo Cenarion investiga el desierto donde se libró una guerra antigua. La Aldea del Viento del
+      Sur, base de los elfos de la noche, cayó ante las colmenas, y sus druidas y centinelas siguen allí
+      como espíritus atormentados. Tras liberarlos, en la torre aparece un objeto cubierto de quitina. Umber
+      lo abre en el Claro de la Luna: un diario en darnassiano muy antiguo.
+    en: >-
+      The Cenarion Circle is exploring the desert where an ancient war was fought. Southwind Village, once a
+      night elf base, fell to the hives, and its druids and sentinels linger as tortured spirits. Once they
+      are freed, an object coated in chitin turns up in the tower. Umber opens it in Moonglade: a journal in
+      a very old form of Darnassian.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1124: {peso: principal, paso: entra, nota: "Del Claro de la Luna. Trae hasta Silithus."}  # Páramo (55)
+  - 1125: principal  # Los espíritus de Viento del Sur (55)
+  - 1126: principal  # Una colmena en la torre (57)
+  - 6844: {peso: principal, nota: "Se entrega en el Claro de la Luna."}  # Umber, el archivista (57)
+  - 6845: {peso: principal, nota: "Del Claro de la Luna, donde termina la cadena."}  # El descubrimiento de los secretos del pasado (57)
+  - 1185: {peso: opcional, nota: "Del Claro de la Luna. Cuenta qué era el objeto."}  # Debajo de la quitina había… (57)
+
+- id: silithus-fuerte
+  titulo: {es: El Fuerte Cenarion, en: Cenarion Hold}
+  resumen:
+    es: >-
+      El Fuerte Cenarion se prepara para la guerra contra los silítidos, pero los gusanos del desierto
+      destrozan sus caravanas de suministros hasta que se les hace retroceder. Noggle, que busca hierbas
+      para los alquimistas, vuelve envenenado; su prima Beetix acierta con el antídoto al segundo intento.
+      Pinzamorten, el escórpido gigante del que huía, muere, y el paso del sur queda libre.
+    en: >-
+      Cenarion Hold is preparing for war with the silithid and depends on what crosses the desert. Sand
+      worms wreck the caravans until they are driven back. Noggle, who gathers herbs for the alchemists,
+      comes home poisoned; his cousin Beetix gets the antidote right at the second attempt. Deathclasp, the
+      giant scorpid he was fleeing, is killed, and the southern pass is open again.
+  orden: {por: nivel}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 8280: secundaria  # Asegurar las rutas de suministros (55)
+  - 8281: secundaria  # Intensificar la seguridad (57)
+  - 8277: secundaria  # Veneno mortal del desierto (55)
+  - 8278: secundaria  # La última esperanza de Noggle (57)
+  - 8282: secundaria  # La cartera perdida de Noggle (58)
+  - 8283: secundaria  # SE BUSCA: Pinzamorten el Terror de las arenas (59)
+
+- id: silithus-martillo
+  titulo: {es: El Martillo Crepuscular, en: The Twilight's Hammer}
+  resumen:
+    es: >-
+      El culto del Martillo Crepuscular acampa en Silithus y escribe en clave. La geóloga Trotuina reúne los
+      trozos de una tablilla y Ortell, un desertor que vive escondido, la descifra con el Lexicón arrebatado
+      a sus antiguos compañeros. El mensaje llega al comandante Mar'alith. Mientras tanto, Huum y Bor
+      Bravacrín mandan atacar a los jefes del culto, y Vyral el Vil muere en su cueva.
+    en: >-
+      The Twilight's Hammer cult camps in Silithus and writes in code. Geologist Larksbane pieces together a
+      broken tablet, and Ortell, a deserter living in hiding, deciphers it with the Lexicon taken from his
+      former companions. The message reaches Commander Mar'alith. Meanwhile Huum and Bor Wildmane have the
+      cult's leaders hunted, and Vyral the Vile is killed in his cave.
+  orden: {por: historia, nota: "Primero la tablilla, que presenta el culto; después, los golpes contra sus jefes, que llevan al capítulo siguiente."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 8284: principal  # El misterio del Crepúsculo (58)
+  - 8285: principal  # El desertor (59)
+  - 8279: principal  # El Lexicón del Crepúsculo (60)
+  - 8287: principal  # Un propósito terrible (60)
+  - 8323: secundaria  # El creyente verdadero (59)
+  - 8324: repetible  # Seguir creyendo (59)
+  - 8318: opcional  # Mensajes secretos (60)
+  - 8319: {peso: repetible, banda: 3428}  # Textos Crepusculares encriptados (60)
+  - 8320: secundaria  # Geoseñores Crepusculares (60)
+  - 8321: secundaria  # Vyral el Vil (60)
+
+- id: silithus-consejo
+  titulo: {es: El Consejo Abisal, en: The Abyssal Council}
+  resumen:
+    es: >-
+      El culto obedece a unos nobles elementales, el Consejo Abisal, con los que habla mediante piedras de
+      viento. Aurel Hojaurea encuentra el modo de engañarlos: con un disfraz, un medallón y un anillo
+      falsos, el consejo cree recibir a uno de sus siervos y acude a la llamada. Así caen primero los
+      templarios, luego los duques y, por fin, uno de los señores.
+    en: >-
+      The cult obeys a circle of elemental nobles, the Abyssal Council, and speaks to them through wind
+      stones. Aurel Goldleaf finds a way to deceive them: with a disguise, a false medallion and a false
+      ring, the council believes one of its servants is calling, and answers. First the templars fall, then
+      the dukes and, at last, one of the lords.
+  orden: {por: historia, nota: "De menor a mayor rango: templarios, duques y señores."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 8361: {peso: secundaria, banda: 3428}  # Contactos Abisales (60)
+  - 8362: {peso: repetible, banda: 3428}  # Emblemas Abisales (60)
+  - 8331: secundaria  # Aurel Hojaurea (60)
+  - 8332: secundaria  # Duques del Consejo (60)
+  - 8333: {peso: repetible, banda: 3428}  # Medallón de estatus (60)
+  - 8349: {peso: opcional, banda: 3428}  # Bor Bravacrín (60)
+  - 8348: {peso: secundaria, banda: 3428}  # Sellos de los Duques (60)
+  - 8363: {peso: repetible, banda: 3428}  # Sellos Abisales (60)
+  - 8343: {peso: secundaria, banda: 3428}  # El descubrimiento de Hojaurea (60)
+  - 8341: {peso: secundaria, banda: 3428}  # Señores del Consejo (60)
+  - 8342: {peso: repetible, banda: 3428}  # Anillo de nobleza Crepuscular (60)
+  - 8351: {peso: opcional, banda: 3428}  # Bor quiere hablar contigo (60)
+  - 8352: {peso: secundaria, nota: "Hace falta un grupo grande.", banda: 3428}  # Cetro del Consejo (60)
+  - 8364: {peso: repetible, banda: 3428}  # Cetros Abisales (60)
+  - 9248: {peso: opcional, nota: "Pide reputación con el Círculo Cenarion.", banda: 3428}  # Una humilde ofrenda (60)
+
+- id: silithus-natalia
+  titulo: {es: La voz de los cristales, en: The voice in the crystals}
+  resumen:
+    es: >-
+      Natalia, la amada del comandante Mar'alith, desaparece tras semanas hablando sola. Los enanos del
+      campamento Barbabronce cuentan que enloqueció al entrar en las colmenas. Muere en Colmen'Regal y deja
+      un nombre desconocido: C'Thun. Los glifos de los cristales son mensajes de los qiraji a los silítidos;
+      Trotuina logra leerlos y palidece ante la profecía. Brann Barbabronce ya escribió sobre un dios
+      antiguo.
+    en: >-
+      Natalia, Commander Mar'alith's beloved, vanishes after weeks of talking to herself. The dwarves at
+      Bronzebeard's camp say she went mad after entering the hives. She dies in Hive'Regal, leaving an
+      unknown name: C'Thun. The glyphs on the crystals are qiraji messages to the silithid; Larksbane
+      manages to read them, and the prophecy turns her pale. Brann Bronzebeard had already written of an Old
+      God.
+  orden: {por: historia, nota: "La búsqueda de Natalia abre la investigación de los cristales. La carta, que se encuentra por azar, va al final."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 8304: principal  # Queridísima Natalia (60)
+  - 8306: principal  # En las fauces de la locura (60)
+  - 8309: principal  # Los grabados de los glifos (60)
+  - 8310: principal  # Descifrar el código (60)
+  - 8314: principal  # Desentrañar el misterio (60)
+  - 8315: {peso: principal, nota: "Hace falta un grupo grande."}  # La llamada (60)
+  - 8316: {peso: clase, nota: "Guerreros."}  # Armamentos de guerra (60)
+  - 8376: {peso: clase, nota: "Paladines."}  # Armamentos de guerra (60)
+  - 8377: {peso: clase, nota: "Cazadores."}  # Armamentos de guerra (60)
+  - 8378: {peso: clase, nota: "Pícaros."}  # Armamentos de guerra (60)
+  - 8379: {peso: clase, nota: "Sacerdotes."}  # Armamentos de guerra (60)
+  - 8380: {peso: clase, nota: "Chamanes."}  # Armamentos de guerra (60)
+  - 8381: {peso: clase, nota: "Magos y brujos."}  # Armamentos de guerra (60)
+  - 8382: {peso: clase, nota: "Druidas."}  # Armamentos de guerra (60)
+  - 8308: {peso: secundaria, nota: "Empieza con una carta que se encuentra."}  # La carta perdida de Brann Barbabronce (60)
+
+- id: silithus-guerra
+  titulo: {es: La guerra de las colmenas, en: War on the hives}
+  resumen:
+    es: >-
+      El Fuerte Cenarion organiza la guerra contra las tres colmenas, Ashi, Zora y Regal, y reparte tareas
+      de combate, táctica y abastecimiento. La Brigada de Forjaz vigila Colmen'Zora, lejos de la legión de
+      Orgrimmar, porque no se soportan. En otro campamento, el alguacil Murazul compite con la Horda por la
+      silitista del desierto. Ni frente a los silítidos se unen los dos bandos.
+    en: >-
+      Cenarion Hold runs the war against the three hives, Ashi, Zora and Regal, handing out combat, tactical
+      and supply assignments. The Ironforge Brigade watches Hive'Zora, kept well away from the Orgrimmar
+      Legion because the two cannot stand each other. At another camp, Marshal Bluewall races the Horde for
+      the desert's silithyst. Even facing the silithid, the two sides will not join forces.
+  orden: {por: criterio, nota: "Primero lo que se hace una vez; después, las órdenes que se repiten, agrupadas por combate, táctica y suministros."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 9415: {peso: opcional, banda: 3428}  # Preséntate ante el alguacil Murazul (60)
+  - 9419: {peso: opcional, nota: "Recogida de silitista, con jugadores de la Horda de por medio.", banda: 3428}  # Peinando el desierto (60)
+  - 8800: {peso: opcional, nota: "Abre las recompensas por distintivos.", banda: 3428}  # Equipamiento de Cenarion (60)
+  - 8507: {peso: repetible, nota: "Da acceso a las órdenes de combate, táctica y suministros.", banda: 3428}  # Servicio de campo (60)
+  - 8508: {peso: repetible, banda: 3428}  # Documentación de instrucción de campo (60)
+  - 8770: {peso: repetible, banda: 3428}  # Objetivo: los defensores de Colmen'Ashi (60)
+  - 8771: {peso: repetible, banda: 3428}  # Objetivo: los acecharenas de Colmen'Ashi (60)
+  - 8502: {peso: repetible, banda: 3428}  # Objetivo: los trabajadores de Colmen'Ashi (60)
+  - 8501: {peso: repetible, banda: 3428}  # Objetivo: los aguijoneros de Colmen'Ashi (60)
+  - 8773: {peso: repetible, banda: 3428}  # Objetivo: los atracadores de Colmen'Zora (60)
+  - 8539: {peso: repetible, banda: 3428}  # Objetivo: las hermanas de la colmena de Colmen'Zora (60)
+  - 8772: {peso: repetible, banda: 3428}  # Objetivo: los oteadores de Colmen'Zora (60)
+  - 8687: {peso: repetible, banda: 3428}  # Objetivo: los tuneladores de Colmen'Zora (60)
+  - 8774: {peso: repetible, banda: 3428}  # Objetivo: los emboscadores de Colmen'Regal (60)
+  - 8775: {peso: repetible, banda: 3428}  # Objetivo: los escupefuego de Colmen'Regal (60)
+  - 8776: {peso: repetible, banda: 3428}  # Objetivo: los esclavizadores de Colmen'Regal (60)
+  - 8777: {peso: repetible, banda: 3428}  # Objetivo: los hurgadores de Colmen'Regal (60)
+  - 8737: {peso: repetible, banda: 3428}  # Templario azur (60)
+  - 8537: {peso: repetible, banda: 3428}  # Templario carmesí (60)
+  - 8536: {peso: repetible, banda: 3428}  # Templario de tierra (60)
+  - 8535: {peso: repetible, banda: 3428}  # Templario vetusto (60)
+  - 8538: {peso: repetible, banda: 3428}  # Los cuatro Duques (60)
+  - 8534: {peso: repetible, banda: 3428}  # Informe de exploración de Colmen'Zora (60)
+  - 8738: {peso: repetible, banda: 3428}  # Informe de exploración de Colmen'Regal (60)
+  - 8739: {peso: repetible, banda: 3428}  # Informe de exploración de Colmen'Ashi (60)
+  - 8740: {peso: repetible, banda: 3428}  # Los merodeadores Crepusculares (60)
+  - 8498: {peso: repetible, banda: 3428}  # Órdenes de batalla de Crepusculares (60)
+  - 8497: {peso: repetible, banda: 3428}  # Material de supervivencia en el desierto (60)
+  - 8540: {peso: repetible, banda: 3428}  # Botas para la guardia (60)
+  - 8541: {peso: repetible, banda: 3428}  # Piedra de pulir para la guardia (60)
+  - 8778: {peso: repetible, banda: 3428}  # La Brigada de Forjaz necesita explosivos (60)
+  - 8779: {peso: repetible, banda: 3428}  # Materiales de visión (60)
+  - 8781: {peso: repetible, banda: 3428}  # Armas para el campo de batalla (60)
+  - 8780: {peso: repetible, banda: 3428}  # Refuerzos para armadura para el campo de batalla (60)
+  - 8782: {peso: repetible, banda: 3428}  # Suministros para uniformes (60)
+  - 8783: {peso: repetible, banda: 3428}  # Materiales encantados (60)
+  - 8496: {peso: repetible, banda: 3428}  # Vendas para el campo de batalla (60)
+  - 8829: {peso: repetible, banda: 3428}  # El último engaño (60)
+  - 8548: {peso: repetible, banda: 3428}  # Equipamiento de Voluntario (60)
+  - 8572: {peso: repetible, banda: 3428}  # Equipamiento de Veterano (60)
+  - 8574: {peso: repetible, banda: 3428}  # Equipamiento de adepto (60)
+  - 8573: {peso: repetible, banda: 3428}  # Equipamiento de Campeón (60)
+  - 9338: {peso: repetible, banda: 3428}  # Lealtad al Círculo Cenarion (60)
+
+- id: silithus-cetro
+  titulo: {es: El gong del Escarabajo, en: The Scarab Gong}
+  resumen:
+    es: >-
+      Baristolth, a quien Anacronos salvó de la muerte, busca un héroe. Una lágrima de cristal guarda el
+      recuerdo de la Guerra del Mar de Dunas: Corzocelada traicionó a sus aliados y Anacronos recogió los
+      pedazos del cetro. Los repartió entre los dragones, y ahora hay que reunirlos. Con el cetro entero
+      suena el gong y se abren las puertas de Ahn'Qiraj.
+    en: >-
+      Baristolth, saved from death by Anachronos, is looking for a hero. A crystalline tear holds a memory
+      of the War of the Shifting Sands: Staghelm betrayed his allies, and Anachronos gathered the pieces of
+      the scepter. He shared them among the dragons, and now they must be brought together. With the scepter
+      whole, the gong sounds and the gates of Ahn'Qiraj open.
+  orden: {por: historia, nota: "Es la historia grande de la zona. A mitad sale hacia Tanaris y otras zonas para reunir los fragmentos y vuelve para el final."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 8286: {peso: principal, nota: "Lleva a las Cavernas del Tiempo, en Tanaris.", banda: 3428}  # Lo que nos depara el futuro (60)
+  - 8288: {peso: principal, nota: "De la Guarida Alanegra. Se coge en el Fuerte Cenarion.", banda: 3428}  # Solo uno puede alzarse (60)
+  - 8301: {peso: principal, banda: 3428}  # El buen camino (60)
+  - 8302: {peso: repetible, banda: 3428}  # Una buena mano (60)
+  - 8303: {peso: principal, nota: "Se entrega en Tanaris.", banda: 3428}  # Anacronos (60)
+  - 8305: {peso: principal, banda: 3428}  # Recuerdos olvidados (60)
+  - 8519: {peso: principal, paso: sale, nota: "Se entrega en Tanaris, donde sigue la historia.", banda: 3428}  # Un peón en el ajedrez de la vida (60)
+  - 8555: {peso: principal, nota: "De Tanaris. Abre la búsqueda de los tres fragmentos.", banda: 3428}  # Encomienda a los Vuelos (60)
+  - 8742: {peso: principal, nota: "De Tanaris. Exige los tres fragmentos.", banda: 3428}  # El poder de Kalimdor (60)
+  - 8743: {peso: principal, sin_confirmar: true, nota: "Puede que solo esté disponible durante la apertura de Ahn'Qiraj.", banda: 3428}  # Golpear el gong (60)
+  - 8745: {peso: relleno, nota: "Recompensa tras el gong. No tiene narración.", banda: 3428}  # El tesoro del Atemporal (60)
+  - 8857: {peso: opcional, sin_confirmar: true, nota: "Tras la apertura. Se entrega en Bahía del Botín.", banda: 3428}  # Los secretos de los Colosos: Ashi (60)
+  - 8858: {peso: opcional, sin_confirmar: true, nota: "Tras la apertura. Se entrega en La Garganta de Fuego.", banda: 3428}  # Los secretos de los Colosos: Regal (60)
+  - 8859: {peso: opcional, sin_confirmar: true, nota: "Tras la apertura. Se entrega en las Tierras de la Peste del Este.", banda: 3428}  # Los secretos de los Colosos: Zora (60)
+
+- id: silithus-ruinas
+  tipo: banda
+  mazmorra: 3429
+  nivel: [60, 60]
+  titulo: {es: Ruinas de Ahn'Qiraj, en: Ruins of Ahn'Qiraj}
+  resumen:
+    es: >-
+      Tras las puertas del desierto queda la vieja ciudad de los qiraji, y sus criaturas vuelven a la
+      guerra. En las ruinas vive Kurinnaxx, cuyo veneno codicia la casa Ravenholdt. Allí muere Osirio el
+      Sinmarcas, temido por su crueldad. Su cabeza llega al Fuerte Cenarion, y el comandante Mar'alith
+      agradece el servicio en nombre de todo Kalimdor.
+    en: >-
+      Beyond the desert gates lies the old city of the qiraji, whose creatures are back at war. Among the
+      ruins lives Kurinnaxx, whose venom House Ravenholdt covets. There Ossirian the Unscarred, feared for
+      his cruelty, meets his end. His head is taken to Cenarion Hold, where Commander Mar'alith gives thanks
+      on behalf of all Kalimdor.
+  orden: {por: criterio, nota: "Lo que se coge en el Fuerte Cenarion, la misión del jefe final y, detrás, las piezas de conjunto de cada clase."}
+  confianza: media
+  fuentes: [narracion, "resumenes:3429"]
+  misiones:
+  - 9023: {peso: opcional, nota: "Se coge en el Fuerte Cenarion. Pide también ir a Zul'Gurub."}  # El veneno perfecto (60)
+  - 8791: principal  # La caída de Osirio (60)
+  - 8556: {peso: clase, nota: "Guerreros."}  # El anillo con sello de fuerza implacable (60)
+  - 8697: {peso: clase, nota: "Sacerdotes."}  # El anillo de infinitia sabiduría (60)
+  - 8699: {peso: clase, nota: "Magos."}  # La sortija de secretos oscuros (60)
+  - 8700: {peso: clase, nota: "Druidas."}  # La sortija de vida inagotable (60)
+  - 8701: {peso: clase, nota: "Pícaros."}  # La sortija de las sombras ocultas (60)
+  - 8702: {peso: clase, nota: "Brujos."}  # El anillo de los nombres prohibidos (60)
+  - 8703: {peso: clase, nota: "Paladines."}  # El anillo de justicia eterna (60)
+  - 8704: {peso: clase, nota: "Cazadores."}  # El anillo con sello de la senda oculta (60)
+  - 8557: {peso: clase, nota: "Guerreros."}  # El mantón de fuerza implacable (60)
+  - 8689: {peso: clase, nota: "Sacerdotes."}  # El sayo de infinita sabiduría (60)
+  - 8691: {peso: clase, nota: "Magos."}  # El mantón de secretos oscuros (60)
+  - 8692: {peso: clase, nota: "Druidas."}  # Capa de vida inagotable (60)
+  - 8693: {peso: clase, nota: "Pícaros."}  # La capa de las sombras ocultas (60)
+  - 8694: {peso: clase, nota: "Brujos."}  # El sayo de los nombres prohibidos (60)
+  - 8695: {peso: clase, nota: "Paladines."}  # El manteo de justicia eterna (60)
+  - 8696: {peso: clase, nota: "Cazadores."}  # La capa de la senda oculta (60)
+  - 8558: {peso: clase, nota: "Guerreros."}  # La hoz de fuerza implacable (60)
+  - 8705: {peso: clase, nota: "Sacerdotes."}  # El mazo de infinita sabiduría (60)
+  - 8707: {peso: clase, nota: "Magos."}  # La espada de secretos oscuros (60)
+  - 8708: {peso: clase, nota: "Druidas."}  # La maza de vida inagotable (60)
+  - 8709: {peso: clase, nota: "Pícaros."}  # La daga de las sombras ocultas (60)
+  - 8710: {peso: clase, nota: "Brujos."}  # El kris de los nombres prohibidos (60)
+  - 8711: {peso: clase, nota: "Paladines."}  # La espada de justicia eterna (60)
+  - 8712: {peso: clase, nota: "Cazadores."}  # La guadaña de la Senda Oculta (60)
+
+- id: silithus-templo
+  tipo: banda
+  mazmorra: 3428
+  nivel: [60, 60]
+  titulo: {es: Templo de Ahn'Qiraj, en: Temple of Ahn'Qiraj}
+  resumen:
+    es: >-
+      Tres dragones aguardan a la entrada del templo: si avanzan, C'Thun los dominará como a los que ya
+      tiene presos. Pactan con los mortales, a quienes el dios antiguo no espera. Caen los emperadores
+      gemelos y cae C'Thun. Caelestrasz y los demás cautivos quedan libres, aunque no se irán hasta
+      comprobar que el mal ha desaparecido. El ojo del dios acaba en manos de Anacronos.
+    en: >-
+      Three dragons wait at the temple entrance: if they go further, C'Thun will control them, like those he
+      already holds captive. So they make a pact with mortals, whom the Old God does not expect. The twin
+      emperors and C'Thun fall. Caelestrasz and the other prisoners are free, though they stay until they
+      are sure no evil survives. The god's eye ends up with Anachronos.
+  orden: {por: historia, nota: "El pacto con los dragones, lo que piden los cautivos y el desenlace. Las piezas de conjunto, por clases, al final."}
+  confianza: alta
+  fuentes: [narracion, "resumenes:3428"]
+  misiones:
+  - 8579: principal  # Campeones mortales (60)
+  - 8595: repetible  # Campeones mortales (60)
+  - 8784: repetible  # Los secretos de los qiraji (60)
+  - 8789: repetible  # Armamentos imperiales qiraji (60)
+  - 8790: repetible  # Regalos imperiales Qiraji (60)
+  - 8801: principal  # El legado de C'Thun (60)
+  - 8802: {peso: principal, nota: "Se entrega en las Cavernas del Tiempo, en Tanaris."}  # La salvación de Kalimdor (60)
+  - 8544: {peso: clase, nota: "Guerreros."}  # Las hombreras de conquistador (60)
+  - 8559: {peso: clase, nota: "Guerreros."}  # Las grebas de conquistador (60)
+  - 8560: {peso: clase, nota: "Guerreros."}  # Los leotardos de conquistador (60)
+  - 8561: {peso: clase, nota: "Guerreros."}  # La corona de conquistador (60)
+  - 8562: {peso: clase, nota: "Guerreros."}  # La coraza de conquistador (60)
+  - 8627: {peso: clase, nota: "Paladines."}  # La coraza del Vengador (60)
+  - 8628: {peso: clase, nota: "Paladines."}  # La corona de vengador (60)
+  - 8629: {peso: clase, nota: "Paladines."}  # Los leotardos de vengador (60)
+  - 8630: {peso: clase, nota: "Paladines."}  # Los espaldares del Vengador (60)
+  - 8655: {peso: clase, nota: "Paladines."}  # Las grebas de vengador (60)
+  - 8626: {peso: clase, nota: "Cazadores."}  # Las botas de artillero (60)
+  - 8656: {peso: clase, nota: "Cazadores."}  # El camisote de asediador (60)
+  - 8657: {peso: clase, nota: "Cazadores."}  # La diadema de artillero (60)
+  - 8658: {peso: clase, nota: "Cazadores."}  # Los leotardos de artillero (60)
+  - 8659: {peso: clase, nota: "Cazadores."}  # Los espaldares de artillero (60)
+  - 8637: {peso: clase, nota: "Pícaros."}  # Las botas de mortífero (60)
+  - 8638: {peso: clase, nota: "Pícaros."}  # El jubón de mortífero (60)
+  - 8639: {peso: clase, nota: "Pícaros."}  # El casco de mortífero (60)
+  - 8640: {peso: clase, nota: "Pícaros."}  # Los leotardos de mortífero (60)
+  - 8641: {peso: clase, nota: "Pícaros."}  # Las hombreras de mortífero (60)
+  - 8592: {peso: clase, nota: "Sacerdotes."}  # La tiara del Oráculo (60)
+  - 8593: {peso: clase, nota: "Sacerdotes."}  # Los pantalones del Oráculo (60)
+  - 8594: {peso: clase, nota: "Sacerdotes."}  # El manto del Oráculo (60)
+  - 8596: {peso: clase, nota: "Sacerdotes."}  # Las botas del Oráculo (60)
+  - 8603: {peso: clase, nota: "Sacerdotes."}  # Las vestimentas del Oráculo (60)
+  - 8625: {peso: clase, nota: "Magos."}  # Las hombreras Enigma (60)
+  - 8631: {peso: clase, nota: "Magos."}  # Los leotardos Enigma (60)
+  - 8632: {peso: clase, nota: "Magos."}  # El aro Enigma (60)
+  - 8633: {peso: clase, nota: "Magos."}  # Togas Enigma (60)
+  - 8634: {peso: clase, nota: "Magos."}  # Las botas Enigma (60)
+  - 8660: {peso: clase, nota: "Brujos."}  # Las botas de clamacondenas (60)
+  - 8661: {peso: clase, nota: "Brujos."}  # Las togas clamacondenas (60)
+  - 8662: {peso: clase, nota: "Brujos."}  # El aro de clamacondenas (60)
+  - 8663: {peso: clase, nota: "Brujos."}  # Los pantalones de clamacondenas (60)
+  - 8664: {peso: clase, nota: "Brujos."}  # El manto de clamacondenas (60)
+  - 8665: {peso: clase, nota: "Druidas."}  # Las botas del Génesis (60)
+  - 8666: {peso: clase, nota: "Druidas."}  # El jubón del Génesis (60)
+  - 8667: {peso: clase, nota: "Druidas."}  # El casco del Génesis (60)
+  - 8668: {peso: clase, nota: "Druidas."}  # Los pantalones del Génesis (60)
+  - 8669: {peso: clase, nota: "Druidas."}  # Las hombreras del Génesis (60)
+
+de_otra_zona:
+- 8924: "Tanaris. Parte de los ectoplasmas se consigue en la Aldea del Viento del Sur."
+
+excluidas:
+- 8856: "Repite 8497 («Material de supervivencia en el desierto»), que es la que se puede hacer. QuestieDB no sabe quién la da."
+
+dudas:
+- pregunta: "¿Se puede hacer «Golpear el gong» (8743) cuando llegues a ella?"
+  detalle: "En el juego original solo estaba disponible durante la apertura de Ahn'Qiraj en cada reino. No he confirmado cómo funciona en Forever. Hasta saberlo, no cuenta en el progreso."
+- pregunta: "¿Siguen en Silithus los tres investigadores de los Colosos (8857, 8858 y 8859)?"
+  detalle: "Se llaman Nestor, Eazel y Sofía, y puede que solo aparezcan en la apertura de Ahn'Qiraj. Hasta saberlo, no cuentan."
+- pregunta: "¿Dice algo «El tesoro del Atemporal» (8745)?"
+  detalle: "La da Jonathan el Apocalíptico y no he encontrado ningún texto suyo. De momento no cuenta."
+
+nota_progreso: "No cuentan las de relleno, las repetibles, las de clase ni los enlaces a otras zonas."
+comprobado:
+- "He leído la narración de todas en la base de datos de CMaNGOS (juego clásico 1.12), en inglés, salvo 8745, que no tiene texto. No hay ninguna misión nueva de Forever en la zona."
+- "Lo que se ve en la lágrima de cristal (8519) no está en el texto de la misión: el resumen solo usa lo que Anacronos cuenta al entregarla."

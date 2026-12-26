@@ -28,7 +28,14 @@ local leyendo         -- misión hecha cuya historia se está releyendo
 local elegida         -- misión pendiente pulsada: enseña quién la da
 local buscada         -- misión hasta la que hay que bajar al pintar
 local capituloBuscado -- lo mismo, con un capítulo
+local senalada        -- misión de la ficha que se acaba de cerrar: sale con el brillo del juego
+local visita          -- zona elegida o la de la misión señalada: solo mientras el mapa siga abierto
+local enFicha         -- misión de la ficha abierta
+local delLore         -- misión cuya ficha se ha abierto desde el panel
 local marca           -- marca del mapa puesta por nosotros: { mision, mapa, x, y }
+
+-- Los tres desplegables de zonas, con su ancho: juntos ocupan el de la lista.
+local SELECTORES = { { "kalimdor", 88 }, { "este", 122 }, { "mazmorras", 98 } }
 
 local function Lore()
     return LoreHolderCharDB.lore
@@ -37,6 +44,7 @@ end
 function ns.PrepararLore()
     LoreHolderCharDB.lore = LoreHolderCharDB.lore or {}
     local lore = Lore()
+    lore.zona = nil                     -- hasta la 0.7.2 se guardaba la zona elegida
     lore.ocultas = lore.ocultas or {}   -- etiquetas que no se quieren ver
     lore.abiertos = lore.abiertos or {} -- [id de capítulo] = desplegado o no, si lo ha tocado
 end
@@ -125,6 +133,26 @@ local function Donde(persona)
     return persona.nombre
 end
 
+local MAX_NOMBRES = 3
+
+-- «Lo sueltan: Discípula Crepuscular, Matón Crepuscular (Costa Oscura, hacia 38, 87)»
+local function DondeBuscar(origen)
+    if not origen then
+        return L["LORE_ITEM_UNKNOWN"]
+    end
+    local texto = table.concat(origen.nombres, ", ", 1, math.min(#origen.nombres, MAX_NOMBRES))
+    if #origen.nombres > MAX_NOMBRES then
+        texto = L["LORE_ITEM_MORE"]:format(texto)
+    end
+    texto = L["LORE_ITEM_" .. origen.como]:format(texto)
+    if origen.mazmorra then
+        texto = texto .. " (" .. ns.NombreDeMazmorra(origen.mazmorra) .. ")"
+    elseif origen.mapa then
+        texto = texto .. " (" .. L["LORE_AROUND"]:format(ns.NombreDeMapa(origen.mapa), origen.x, origen.y) .. ")"
+    end
+    return texto
+end
+
 local function Detalle(fila)
     local lineas, estado = {}, fila.estado
     local function Linea(texto)
@@ -152,7 +180,11 @@ local function Detalle(fila)
         end
     end
     if estado.tipo == "disponible" or (estado.tipo == "espera" and (elegida == fila.id or estado.condicion)) then
-        Linea(Donde(ns.PersonaDeMision(fila.id, "startedBy", panel.area)))
+        local persona = ns.PersonaDeMision(fila.id, "startedBy", panel.area)
+        Linea(Donde(persona))
+        if persona.objeto then
+            Linea(DondeBuscar(persona.origen))
+        end
     end
     if fila.alternativa and estado.tipo ~= "registro" then
         Linea(L["LORE_CHOOSE"]:format(ns.NombreDeMision(fila.alternativa)))
@@ -185,19 +217,26 @@ local function QuitarMarca()
     marca = nil
 end
 
-local function Marcar(mision)
-    local persona = ns.PersonaDeMision(mision, "startedBy", panel.area)
+-- Pone la marca del mapa y, fuera de combate, lo abre. `mision`: la que la quita al aceptarla, si es de una.
+function ns.MarcarPunto(mapa, x, y, mision)
     QuitarMarca()
-    if not persona.mapa then
-        return
+    if not mapa then
+        return false
     end
-    if C_Map.CanSetUserWaypointOnMap(persona.mapa) then
-        C_Map.SetUserWaypoint(UiMapPoint.CreateFromCoordinates(persona.mapa, persona.x / 100, persona.y / 100))
-        marca = { mision = mision, mapa = persona.mapa, x = persona.x, y = persona.y }
+    if C_Map.CanSetUserWaypointOnMap(mapa) then
+        C_Map.SetUserWaypoint(UiMapPoint.CreateFromCoordinates(mapa, x / 100, y / 100))
+        marca = { mision = mision, mapa = mapa, x = x, y = y }
     end
     if not InCombatLockdown() then
-        C_Map.OpenWorldMap(persona.mapa)
+        C_Map.OpenWorldMap(mapa)
     end
+    return true
+end
+
+-- Marca quién da una misión (o quién la recibe, con de = «finishedBy»). Devuelve si se sabe dónde está.
+function ns.MarcarMision(mision, area, de)
+    local persona = ns.PersonaDeMision(mision, de or "startedBy", area)
+    return ns.MarcarPunto(persona.mapa, persona.x, persona.y, mision)
 end
 
 function ns.AlAceptarMision(mision)
@@ -208,22 +247,23 @@ end
 
 local function Pulsar(linea)
     local fila = linea.fila
+    senalada = nil
     PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
-    if fila.estado.tipo == "registro" then
+    if fila.estado.tipo == "hecha" then -- solo si la ha hecho este personaje, aunque otro guardara su texto
+        leyendo = fila.id
+        panel.lista:SetVerticalScroll(0)
+    elseif fila.estado.tipo == "registro" then
         -- Aquí solo se llega si el botón seguro no se puede usar: en combate. Se deja a la vista la lista
         -- del juego, donde un clic más abre la ficha.
         aparte = true
         return Ajustar()
-    elseif fila.estado.tipo == "hecha" then
-        leyendo = fila.id
-        panel.lista:SetVerticalScroll(0)
     elseif elegida == fila.id then
         elegida = nil
         QuitarMarca()
     else
         elegida = fila.id
         if fila.estado.tipo ~= "cerrada" then
-            Marcar(fila.id)
+            ns.MarcarMision(fila.id, panel.area)
         end
     end
     panel.sucio = true
@@ -326,6 +366,7 @@ local function CrearSeguro()
         local mision = self.linea and self.linea.fila.id
         local titulo = mision and TituloDelJuego(mision)
         if titulo then
+            delLore = mision
             self:SetAttribute("clickbutton", titulo)
             self:SetAttribute("type", "click")
         elseif mision then
@@ -355,6 +396,10 @@ end
 local function CrearFila()
     local linea = CreateFrame("Button", nil, panel.contenido)
     linea:SetWidth(ANCHO)
+    linea:RegisterForClicks("LeftButtonUp")
+    -- El brillo con el que el juego señala una misión en su lista.
+    linea.brillo = linea:CreateTexture(nil, "BORDER")
+    linea.brillo:SetAtlas("questlog-quest-glow-yellow", true)
     linea.icono = linea:CreateTexture(nil, "ARTWORK")
     linea.icono:SetSize(16, 16)
     linea.icono:SetPoint("TOPLEFT", 10, -6)
@@ -366,6 +411,8 @@ local function CrearFila()
     linea.detalle:SetJustifyH("LEFT")
     linea.detalle:SetPoint("TOPLEFT", linea.titulo, "BOTTOMLEFT", 0, -3)
     linea.detalle:SetWidth(ANCHO - 31 - HUECO_CASILLA)
+    linea.brillo:SetPoint("TOP", linea.titulo, "TOP", 0, 4)
+    linea.brillo:SetPoint("BOTTOM", linea.titulo, "BOTTOM", 0, -4)
 
     -- La casilla de seguimiento, con las texturas de la del registro.
     linea.seguir = CreateFrame("Button", nil, linea)
@@ -433,6 +480,7 @@ local function PonerFila(fila)
     local detalle = Detalle(fila)
     linea.detalle:SetText(detalle)
     linea.detalle:SetShown(detalle ~= "")
+    linea.brillo:SetShown(senalada == fila.id)
     linea.seguir:SetShown(tipo == "registro")
     linea.seguir.marca:SetShown(fila.seguida)
 
@@ -454,25 +502,23 @@ end
 
 local function PintarRuta()
     local lore = Lore()
-    local area = lore.zona or ns.AreaDeLoreActual()
+    local area = visita or ns.AreaDeLoreActual()
     panel.area = area
     if not area then
-        panel.cuenta:SetText("")
         return PonerTexto(L["NO_MAP"], nil, 20, true)
     end
     local vista = ns.VistaDeLore(area, lore.ocultas)
-    if panel.zona.OverrideText then
-        panel.zona:OverrideText(vista.titulo)
-    end
+    PonerTexto(vista.titulo, "GameFontNormalLarge", 8, true)
     if vista.automatica then
-        panel.cuenta:SetText(("%d/%d"):format(vista.hechas, vista.total))
+        altura = altura - 8 -- la cuenta, pegada al nombre
+        PonerTexto(L["LORE_TOTAL"]:format(vista.hechas, vista.total), "GameFontHighlightSmall", 8, true)
         PonerTexto(L[vista.mazmorra and "LORE_AUTO_DUNGEON" or "LORE_AUTO"], nil, 14, true)
         local mapa, x, y = ns.EntradaDeMazmorra(vista.mazmorra)
         if mapa then
             PonerTexto(L["LORE_ENTRANCE"]:format(ns.NombreDeMapa(mapa), x, y), nil, 14, true)
         end
     else
-        panel.cuenta:SetText(L["LORE_COUNT"]:format(vista.principales, vista.totalPrincipales))
+        altura = altura - 8
         PonerTexto(L["LORE_PROGRESS"]:format(vista.numeroActual, vista.numCapitulos, vista.principales,
             vista.totalPrincipales, vista.hechas, vista.total), "GameFontHighlightSmall", 8, true)
     end
@@ -490,6 +536,10 @@ local function PintarRuta()
         PonerTexto(L["LORE_LEVEL_UP"]:format(vista.subir, vista.alSubir.titulo))
     elseif vista.hechas == vista.total then
         PonerTexto(L["LORE_FINISHED"])
+        local resumen = ns.ResumenDeZona(area)
+        if resumen then
+            PonerTexto(resumen)
+        end
     else
         PonerTexto(L["LORE_NO_NEXT"])
     end
@@ -510,6 +560,11 @@ local function PintarRuta()
                 panel.sucio = true
             end)
         if abierto then
+            if capitulo.otroBando then
+                PonerTexto(L["LORE_CHOICE_NOTE"]:format(capitulo.otroBando))
+            elseif capitulo.aparte then
+                PonerTexto(L[capitulo.banda and "LORE_RAID_NOTE" or "LORE_LOOSE_NOTE"])
+            end
             if capitulo.nivel then
                 PonerTexto(L["LORE_DUNGEON_LEVEL"]:format(capitulo.nivel[1], capitulo.nivel[2]))
             end
@@ -518,7 +573,7 @@ local function PintarRuta()
             end
             local alguna = false
             for _, fila in ipairs(capitulo.filas) do
-                if not fila.oculta then
+                if not fila.oculta or senalada == fila.id then
                     alguna = true
                     PonerFila(fila)
                 end
@@ -527,7 +582,7 @@ local function PintarRuta()
                 PonerTexto(L["LORE_ALL_HIDDEN"])
             end
             if capitulo.conResumen and not capitulo.resumen then
-                PonerTexto(L["LORE_SUMMARY_LATER"])
+                PonerTexto(L[capitulo.incompleto and "LORE_SUMMARY_RAID" or "LORE_SUMMARY_LATER"])
             end
         end
     end
@@ -557,9 +612,10 @@ local function Pintar()
     for tipo in pairs(usadas) do
         usadas[tipo] = 0
     end
-    for _, pieza in ipairs({ "zona", "caja", "filtro" }) do
-        panel[pieza]:SetShown(not leyendo)
+    for _, selector in ipairs(SELECTORES) do
+        panel[selector[1]]:SetShown(not leyendo)
     end
+    panel.filtro:SetShown(not leyendo)
     panel.fondo:SetShown(not leyendo)
     panel.pergamino:SetShown(leyendo ~= nil)
     panel.atras:SetShown(leyendo ~= nil)
@@ -596,61 +652,77 @@ end
 -- Crear el panel
 -- ---------------------------------------------------------------------------
 
--- Una mazmorra del menú: su capítulo, si está en una ruta; si no, sus misiones. Y el mapa, en la zona de
--- su entrada.
-local function IrAMazmorra(area)
-    local lore = Lore()
-    local zona, capitulo = ns.RutaConMazmorra(area)
-    lore.zona = zona or area
-    elegida = nil
+-- Enseña una zona o mazmorra (nil: la actual) hasta que se cierre el mapa. Una mazmorra que está en una ruta
+-- abre allí su capítulo.
+local function Ensenar(area)
+    local zona, capitulo
+    if area then
+        zona, capitulo = ns.RutaConMazmorra(area)
+    end
+    visita, senalada, elegida, leyendo = zona or area, nil, nil, nil
     panel.lista:SetVerticalScroll(0)
     if capitulo then
-        lore.abiertos[capitulo] = true
+        Lore().abiertos[capitulo] = true
         capituloBuscado = capitulo
     end
     panel.sucio = true
+end
+
+-- De una mazmorra se abre además el mapa, en la zona de su entrada.
+local function IrAMazmorra(area)
     local mapa = ns.EntradaDeMazmorra(area)
     if mapa and not InCombatLockdown() then
         C_Map.OpenWorldMap(mapa)
     end
+    Ensenar(area)
 end
 
-local function MenuDeZonas(_, raiz)
-    local lore = Lore()
-    local function Radio(padre, texto, area)
-        padre:CreateRadio(texto, function()
-            return lore.zona == area
-        end, function()
-            lore.zona = area
-            elegida = nil
-            panel.lista:SetVerticalScroll(0)
-            panel.sucio = true
-        end)
-    end
-    if not ns.BD() then
+-- Desde la ventana de logros: abre el mapa con las misiones de una zona o mazmorra. En combate no se puede.
+function ns.VerZonaEnLore(area)
+    local mapa = ns.EntradaDeMazmorra(area) or ns.MapaDeZona(area)
+    if not casilla or not mapa then
         return
+    elseif InCombatLockdown() then
+        return ns.Imprimir(L["LOGROS_COMBAT"])
     end
-    Radio(raiz, L["LORE_CURRENT_ZONE"], nil)
-    local con, sin = ns.ZonasDeLore()
-    if #con > 0 then
-        raiz:CreateTitle(L["LORE_WITH_ROUTE"])
-    end
-    for _, zona in ipairs(con) do
-        Radio(raiz, zona.nombre, zona.area)
-    end
-    local otras = raiz:CreateButton(L["LORE_WITHOUT_ROUTE"])
-    otras:SetScrollMode(400)
-    for _, zona in ipairs(sin) do
-        Radio(otras, zona.nombre, zona.area)
-    end
-    local mazmorras = raiz:CreateButton(L["LORE_DUNGEONS"])
-    mazmorras:SetScrollMode(400)
-    for _, mazmorra in ipairs(ns.MazmorrasDeLore()) do
-        mazmorras:CreateRadio(mazmorra.nombre, function()
-            return lore.zona == mazmorra.area
+    C_Map.OpenWorldMap(mapa)
+    Lore().activo = true
+    aparte, encima = false, true
+    Ajustar()
+    Ensenar(area)
+end
+
+-- Las zonas con ruta revisada van en dorado, el resto en blanco.
+local function MenuDe(cual)
+    return function(_, raiz)
+        if not ns.BD() then
+            return
+        end
+        raiz:SetScrollMode(440)
+        raiz:CreateRadio(L["LORE_CURRENT_ZONE"], function()
+            return visita == nil
         end, function()
-            IrAMazmorra(mazmorra.area)
+            Ensenar(nil)
         end)
+        local mazmorras = cual == "mazmorras"
+        if not mazmorras then
+            raiz:CreateTitle(L["LORE_GOLD_ROUTE"])
+        end
+        local grupo
+        for _, zona in ipairs(mazmorras and ns.MazmorrasDeLore() or ns.ZonasDeLore()) do
+            if mazmorras and grupo ~= zona.banda then
+                grupo = zona.banda
+                raiz:CreateDivider()
+                raiz:CreateTitle(L[grupo and "LORE_RAIDS" or "MENU_DUNGEON"])
+            end
+            if mazmorras or ns.EnContinente(zona, cual) then
+                raiz:CreateRadio(zona.ruta and "|cffffd100" .. zona.nombre .. "|r" or zona.nombre, function()
+                    return visita == zona.area
+                end, function()
+                    (mazmorras and IrAMazmorra or Ensenar)(zona.area)
+                end)
+            end
+        end
     end
 end
 
@@ -667,26 +739,15 @@ local function MenuDeFiltro(_, raiz)
     end
 end
 
--- La caja del contador, con el borde de la del registro.
-local function CrearCaja()
-    local caja = CreateFrame("Frame", nil, panel)
-    caja:SetSize(112, 20)
-    local izquierda = caja:CreateTexture(nil, "BACKGROUND")
-    izquierda:SetAtlas("common-search-border-left")
-    izquierda:SetSize(8, 20)
-    izquierda:SetPoint("LEFT", -5, 0)
-    local derecha = caja:CreateTexture(nil, "BACKGROUND")
-    derecha:SetAtlas("common-search-border-right")
-    derecha:SetSize(8, 20)
-    derecha:SetPoint("RIGHT")
-    local medio = caja:CreateTexture(nil, "BACKGROUND")
-    medio:SetAtlas("common-search-border-middle")
-    medio:SetHeight(20)
-    medio:SetPoint("LEFT", izquierda, "RIGHT")
-    medio:SetPoint("RIGHT", derecha, "LEFT")
-    panel.cuenta = caja:CreateFontString(nil, "ARTWORK", "GameFontNormalSmall")
-    panel.cuenta:SetPoint("CENTER", -2, 0)
-    return caja
+-- El dibujo del fondo es más alto que el registro en algunas ventanas: se recorta por abajo para que no sobresalga.
+local function RecortarFondo()
+    local alto = panel.lista:GetHeight()
+    if alto <= 0 then
+        return
+    end
+    local visible = math.min(alto, panel.altoFondo)
+    panel.fondo:SetHeight(visible)
+    panel.fondo:SetTexCoord(0, 1, 0, visible / panel.altoFondo)
 end
 
 local function CrearPanel()
@@ -720,6 +781,9 @@ local function CrearPanel()
     panel.fondo = lista:CreateTexture(nil, "BACKGROUND")
     panel.fondo:SetAtlas("QuestLog-main-background", true)
     panel.fondo:SetPoint("TOPLEFT")
+    panel.altoFondo = panel.fondo:GetHeight()
+    lista:HookScript("OnSizeChanged", RecortarFondo)
+    RecortarFondo()
     panel.pergamino = lista:CreateTexture(nil, "BACKGROUND")
     panel.pergamino:SetAtlas("QuestDetailsBackgrounds")
     panel.pergamino:SetAllPoints()
@@ -727,12 +791,20 @@ local function CrearPanel()
     local borde = CreateFrame("Frame", nil, lista, "QuestLogBorderFrameTemplate")
     borde:SetFrameLevel(NIVEL_PANEL + 40)
 
-    panel.zona = CreateFrame("DropdownButton", nil, panel, "WowStyle1DropdownTemplate")
-    panel.zona:SetWidth(172)
-    panel.zona:SetPoint("BOTTOMLEFT", lista, "TOPLEFT", 4, 5)
-    panel.zona:SetupMenu(MenuDeZonas)
-    panel.caja = CrearCaja()
-    panel.caja:SetPoint("LEFT", panel.zona, "RIGHT", 10, 0)
+    local x = 0
+    for _, selector in ipairs(SELECTORES) do
+        local cual, ancho = selector[1], selector[2]
+        local boton = CreateFrame("DropdownButton", nil, panel, "WowStyle1DropdownTemplate")
+        boton:SetWidth(ancho - 2)
+        boton:SetPoint("BOTTOMLEFT", lista, "TOPLEFT", x, 5)
+        if boton.Text then
+            boton.Text:SetFontObject("GameFontHighlightSmall") -- «Reinos del Este» no cabe con la letra normal
+        end
+        boton:OverrideText(L["LORE_MENU_" .. cual]) -- siempre el mismo texto, se elija lo que se elija
+        boton:SetupMenu(MenuDe(cual))
+        panel[cual] = boton
+        x = x + ancho
+    end
     panel.filtro = CreateFrame("DropdownButton", nil, panel, "UIPanelIconDropdownButtonTemplate")
     panel.filtro:SetPoint("TOPRIGHT", lista, "TOPRIGHT", 19, 25)
     panel.filtro:SetupMenu(MenuDeFiltro)
@@ -747,6 +819,7 @@ local function CrearPanel()
     end)
 
     panel:SetScript("OnShow", function(self)
+        RecortarFondo()
         self.sucio = true
     end)
     panel:SetScript("OnUpdate", function(self)
@@ -765,6 +838,29 @@ function Ajustar()
     end
     if panel then
         panel:SetShown(activo and not aparte and (encima or not Ficha():IsShown()))
+    end
+end
+
+-- Se ha cerrado la ficha de una misión: se busca en la ruta, se despliega su capítulo y se señala. Si no
+-- sale en la zona a la vista, se enseña la suya hasta que se cierre el mapa.
+local function Senalar(mision)
+    local desdeElPanel = delLore == mision
+    senalada, delLore = nil, nil
+    if not mision or not Lore().activo or not ns.BD() then
+        return
+    end
+    senalada = mision
+    if desdeElPanel then
+        return -- la lista sigue donde estaba, con la misión a la vista
+    end
+    local vista = visita or ns.AreaDeLoreActual()
+    local area, capitulo = ns.DondeSale(mision, vista)
+    if area then
+        if area ~= vista then
+            visita = area
+        end
+        Lore().abiertos[capitulo] = true
+        buscada = mision
     end
 end
 
@@ -802,7 +898,18 @@ function ns.CrearLore()
     -- Al abrir una ficha, se ve la ficha; al cerrarla con el «Volver» del juego, vuelve el lore.
     local function AlCambiarFicha()
         encima, aparte = false, false
+        if Ficha():IsShown() then
+            enFicha = Ficha().questID or enFicha
+        elseif enFicha then
+            local mision = enFicha
+            enFicha = nil
+            -- Al cerrar el mapa también se cierra la ficha: entonces no hay nada que señalar.
+            if QuestMapFrame:IsVisible() then
+                Senalar(mision)
+            end
+        end
         Ajustar()
+        ns.RefrescarLore()
     end
     Ficha():HookScript("OnShow", AlCambiarFicha)
     Ficha():HookScript("OnHide", AlCambiarFicha)
@@ -811,7 +918,9 @@ function ns.CrearLore()
     end
     QuestMapFrame:HookScript("OnHide", function()
         encima, aparte, leyendo = false, false, nil
+        senalada, visita, enFicha, delLore, buscada = nil, nil, nil, nil, nil
         Ajustar()
+        ns.RefrescarLore()
     end)
     Ajustar()
 end

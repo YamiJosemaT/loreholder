@@ -1,0 +1,167 @@
+# Ruta de lore: Las Tierras Devastadas (Alianza).
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona: títulos, notas y dudas no pueden destripar nada.
+
+id: las-tierras-devastadas
+zona: 4
+faccion: alianza
+sin_jugar: true
+titulo: {es: Las Tierras Devastadas, en: Blasted Lands}
+
+capitulos:
+
+- id: devastadas-nethergarde
+  titulo: {es: El Castillo de Nethergarde, en: Nethergarde Keep}
+  resumen:
+    es: >-
+      En Dalaran, la supervisora Aria busca familia para Randal, un huérfano. Su tío, el sargento Danneth,
+      sirve en Nethergarde, pero cayó en una emboscada junto a Serpiente Enroscada y lo dan por muerto. Sigue
+      vivo en las cuevas de un culto, sale de allí escoltado y se entera de que su hermano tuvo un hijo. El
+      teniente Connar le da permiso para ir a buscarlo.
+    en: >-
+      In Dalaran, Matron Aria is looking for relatives of Randal, an orphan. His uncle, Sergeant Danneth,
+      serves at Nethergarde, but he was ambushed near Serpent's Coil and is presumed dead. He is still alive in
+      a cult's caves, is escorted out and learns that his brother had a son. Lieutenant Connar gives him leave
+      to go and collect the boy.
+  orden: {por: historia, nota: "Presenta el castillo con la historia de uno de sus soldados. La que lleva al Monte Hyjal, de nivel 55, va al final."}
+  confianza: alta
+  fuentes: ["forever:96797", "forever:96798", "forever:96811", "forever:96799", "forever:87295", "forever:91882"]
+  misiones:
+  - 87295: {peso: opcional, nota: "Misión nueva de Forever."}  # Superficie reflectora (52)
+  - 96797: {peso: secundaria, paso: entra, nota: "Trae desde Dalaran. Misión nueva de Forever."}  # El huérfano (54)
+  - 96798: {peso: secundaria, nota: "Misión nueva de Forever."}  # Hacia la oscuridad (54)
+  - 96811: {peso: secundaria, nota: "Misión nueva de Forever."}  # Escapar de las sombras (54)
+  - 96799: {peso: secundaria, nota: "Continúa en Dalaran. Misión nueva de Forever."}  # Una seria responsabilidad (54)
+  - 91882: {peso: opcional, paso: sale, nota: "Lleva al Monte Hyjal. Misión nueva de Forever."}  # La Gran Alianza (55)
+
+- id: devastadas-magos
+  titulo: {es: Los magos sangrientos, en: The blood mages}
+  resumen:
+    es: >-
+      Drazial y Lynnore, dos magos sangrientos, estudian cómo sobreviven los animales en esta tierra muerta. De
+      hienas, jabalíes, scorpoks, basiliscos y buitres sacan brebajes que dan fuerza, aguante, agilidad, lucidez
+      o ánimo por un rato, y prueban cada uno en quien les trae los órganos. Drazial habla de ciencia, aunque se
+      le escapa que también piensa en hacerse rico.
+    en: >-
+      Drazial and Lynnore, two blood mages, study how animals survive in this dead land. From hyenas, boars,
+      scorpoks, basilisks and vultures they draw concoctions that lend strength, stamina, agility, clarity or
+      spirit for a while, testing each one on whoever brings them the organs. Drazial talks of science, though
+      he lets slip that he is also thinking of getting rich.
+  orden: {por: nivel, nota: "Son experimentos sueltos del mismo nivel, cada uno con su repetición detrás."}
+  confianza: alta
+  fuentes: [narracion, "forever:81917", "forever:81919"]
+  misiones:
+  - 2581: opcional  # Papadas de hiena risita (50)
+  - 2582: repetible  # La cólera de las edades (50)
+  - 2583: opcional  # La vitalidad del jabalí (50)
+  - 2584: repetible  # El espíritud del jabalí (50)
+  - 2585: opcional  # El golpe decisivo (50)
+  - 2586: repetible  # La sal del Scorpok (50)
+  - 2601: opcional  # El bocado de basilisco (50)
+  - 2602: repetible  # La mente infalible (50)
+  - 2603: opcional  # El vigor del buitre (50)
+  - 2604: repetible  # Dominación espiritual (50)
+  - 81917: {peso: secundaria, sin_confirmar: true, nota: "Continúa una búsqueda que empieza en las Tierras Inhóspitas."}  # Cadenas que someten (54)
+  - 81919: {peso: secundaria, sin_confirmar: true}  # La bestia domada (54)
+
+- id: devastadas-kumisha
+  titulo: {es: El coleccionista, en: The Collector}
+  resumen:
+    es: >-
+      Magtoor, líder de los draenei del Pantano de las Penas, sigue la visión de su vidente y manda buscar a
+      otro de los suyos en este desierto. Es Kum'isha, arisco y despectivo, que lleva toda la vida tras una
+      esfera perfecta de draenetista. Con ella espera abrir una grieta hacia su mundo. Al conseguirla lo
+      intenta, y varios refugiados draenei se disponen a cruzarla.
+    en: >-
+      Magtoor, leader of the draenei in the Swamp of Sorrows, follows his seer's vision and sends for another
+      of his kind in this wasteland. It is Kum'isha, surly and scornful, who has spent his life hunting for a
+      flawless sphere of draenethyst. With it he hopes to open a rift to their homeland. He finally
+      tries it, and draenei refugees prepare to cross.
+  orden: {por: cadena, nota: "Continúa la historia de los draenei del Pantano de las Penas. Los fragmentos sueltos, al final."}
+  confianza: media
+  fuentes: [narracion, "forever:93684", "forever:93685"]
+  misiones:
+  - 93684: {peso: principal, nota: "Se coge en el Pantano de las Penas. Misión nueva de Forever."}  # El Encontrado (55)
+  - 93685: {peso: principal, nota: "La esfera la puede soltar cualquier criatura de la zona. Misión nueva de Forever."}  # Al servicio de Kum'isha (55)
+  - 93572: {peso: principal, nota: "Misión nueva de Forever, sin narración."}  # To Serve The Draenei (55)
+  - 93686: {peso: repetible, nota: "Otra esfera. Misión nueva de Forever."}  # Kum'isha's Endeavors (55)
+  - 3501: opcional  # Todo cuenta en grandes cantidades (55)
+  - 3502: repetible  # Un trasto de Draenei… (55)
+
+- id: devastadas-heroe
+  titulo: {es: El Héroe Caído, en: The Fallen Hero}
+  resumen:
+    es: >-
+      El embajador Ardalan cree que pelear con la Horda solo ayuda a la Legión, y envía a hablar con un
+      espectro orco que vela en la frontera. Es Trebor, que perdió a sus hombres frente al demonio Razelikh.
+      Sus almas siguen atadas a unas piedras, al servicio del demonio y de sus tres lugartenientes. Rotas las
+      piedras, los soldados descansan y dan las gracias.
+    en: >-
+      Ambassador Ardalan believes that fighting the Horde only helps the Legion, and sends word to an orc
+      spectre who keeps watch at the border. This is Trebor, who lost his men to the demon Razelikh. Their
+      souls are still bound to stones, serving the demon and his three lieutenants. Once the stones are
+      shattered, the soldiers find rest and offer their thanks.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion, "wiki:Fallen Hero of the Horde"]
+  misiones:
+  - 2783: {peso: principal, nota: "Se coge en el Castillo de Nethergarde."}  # Peleas mezquinas (57)
+  - 2801: {peso: principal, nota: "Conviene escuchar el relato entero: explica la zona."}  # Un historia triste (57)
+  - 2681: {peso: principal, nota: "Hace falta un grupo."}  # Las piedras que nos vinculan (57)
+  - 2702: principal  # Los héroes de los antiguos (57)
+  - 2701: principal  # Los héroes de los antiguos (57)
+
+- id: devastadas-triada
+  titulo: {es: La tríada, en: The triad}
+  resumen:
+    es: >-
+      Falta un soldado, Kirith. Su espíritu cuenta que a Razelikh solo se le invoca con un amuleto partido
+      entre Grol, Sevine y Allistarj, inmortales en esta tierra. El cazador de demonios Loramus, en Azshara,
+      sabe herirlos: con armas forjadas con el nombre verdadero de su señor, Rakh'likh. Mueren los tres, y
+      después el demonio. Trebor recibe su cuerno como señal de esperanza.
+    en: >-
+      One soldier is missing, Kirith. His spirit explains that Razelikh can only be summoned with an amulet
+      split between Grol, Sevine and Allistarj, who are immortal in this land. The demon hunter Loramus, in
+      Azshara, knows how to hurt them: with weapons forged with their master's true name, Rakh'likh. All three
+      die, and then the demon. Trebor receives his horn as a sign of hope.
+  orden: {por: cadena, nota: "Es el desenlace de la zona. La parte central se hace en Azshara y termina en la Vega de Tuercespina."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 2721: principal  # Kirith (58)
+  - 2743: principal  # La cubierta de la Oscuridad (60)
+  - 2744: {peso: principal, nota: "Lleva a Azshara."}  # El cazademonios (60)
+  - 3141: {peso: principal, nota: "De Azshara."}  # Loramus (57)
+  - 3508: {peso: principal, nota: "De Azshara."}  # Romper el amuleto (58)
+  - 3509: {peso: principal, nota: "De Azshara."}  # El nombre de la bestia (58)
+  - 3510: {peso: principal, nota: "De Azshara."}  # El nombre de la bestia (58)
+  - 3511: {peso: principal, nota: "De Azshara."}  # El nombre de la bestia (58)
+  - 3602: {peso: principal, nota: "De Azshara."}  # Azsharita (58)
+  - 3621: {peso: principal, nota: "De Azshara. Se entrega en la Vega de Tuercespina."}  # La formación de Felbane (58)
+  - 3625: {peso: principal, nota: "De la Vega de Tuercespina."}  # Armas Fel en Azsharita encantada (58)
+  - 3626: {peso: principal, nota: "De la Vega de Tuercespina. Trae de vuelta."}  # El regreso a Las Tierras Devastadas (58)
+  - 3627: {peso: principal, nota: "Hace falta un grupo."}  # Juntar pedazos del amuleto (60)
+  - 3628: {peso: principal, nota: "Hace falta un grupo."}  # Eres Rakh'likh, demonio (60)
+
+de_otra_zona:
+- 81900: "Tierras Inhóspitas. Trae hasta la maga sangrienta Lynnore; está sin confirmar."
+- 93679: "Pantano de las Penas. Abre la historia de Kum'isha."
+- 96812: "Dalaran. Continúa la historia del sargento Danneth."
+- 1425: "Pantano de las Penas. Termina en el Castillo de Nethergarde."
+
+excluidas:
+- 2521: "Es la versión antigua de 93685 («Al servicio de Kum'isha»), con el mismo título y casi el mismo texto."
+- 2522: "Es la versión antigua de 93686 («Kum'isha's Endeavors»)."
+
+dudas:
+- pregunta: "¿Qué se cuenta en «To Serve The Draenei» (93572)?"
+  detalle: "La da Kum'isha después de «Al servicio de Kum'isha» (93685). Solo tengo el objetivo: falta su texto, y también el de la entrega de 93685. El final del resumen está sin confirmar."
+- pregunta: "¿Te ofrece Kum'isha dos misiones llamadas «Al servicio de Kum'isha»?"
+  detalle: "Hay una antigua (2521) y una nueva (93685). He dejado solo la nueva, creyendo que la sustituye."
+- pregunta: "¿Has podido hacer «Cadenas que someten» (81917) y «La bestia domada» (81919)?"
+  detalle: "Las da la maga sangrienta Lynnore tras una misión de las Tierras Inhóspitas. Sus textos están en Forever, pero no he confirmado que se puedan hacer. Hasta entonces no cuentan ni salen en el resumen."
+
+nota_progreso: "No cuentan las repetibles, las que están sin confirmar ni los enlaces a otras zonas."
+comprobado:
+- "He leído la narración de las originales en la base de datos de CMaNGOS (juego clásico 1.12), en inglés, y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever. Faltan las de 93572 y 93686."
+- "El relato de Trebor (2801) y el de Loramus (3141) no están en el texto de la misión, sino en la conversación: del primero he usado el resumen de Warcraft Wiki."

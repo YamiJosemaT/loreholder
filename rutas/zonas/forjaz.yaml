@@ -1,0 +1,396 @@
+# Ruta de lore: Forjaz, con Gnomeregan y El Salón de los Feudales (Alianza).
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona: títulos, notas y dudas no pueden destripar nada.
+
+id: forjaz
+zona: 1537
+faccion: alianza
+sin_jugar: true
+titulo: {es: Forjaz, en: Ironforge}
+
+capitulos:
+
+- id: forjaz-gentes
+  titulo: {es: Vecinos de la montaña, en: Neighbours under the mountain}
+  resumen:
+    es: >-
+      Eldrun Rompetormentas, de Pico Nidal, busca cada día un paquete en el buzón del banco, pero lo han
+      dejado en otro. La gnoma Laris Cadenartida estudia los limos y descubre que toman los rasgos del
+      lugar donde viven. Sospecha que están ligados al origen del mundo. Espera demostrar así a los
+      enanos que acertaron al acoger a los gnomos tras lo ocurrido en Gnomeregan.
+    en: >-
+      Every day Eldrun Stormbreaker, from Aerie Peak, checks the mailbox by the bank for a parcel left
+      at a different one. The gnome Laris Geardawdle studies oozes and finds that they take on the
+      traits of the place they live in. She suspects a link with the world's origins, and hopes to show
+      the dwarves they were right to take in the gnomes after Gnomeregan.
+  orden: {por: nivel, nota: "Es la vida de la ciudad: dos historias sueltas, por nivel."}
+  confianza: alta
+  fuentes: [narracion, "forever:97263"]
+  misiones:
+  - 97263: {peso: opcional, nota: "Empieza en unos paquetes extraviados. Misión nueva de Forever."}  # Ha llegado tu paquete (2)
+  - 4512: {peso: secundaria, nota: "Se hace en Frondavil."}  # Un largo camino para unas babosas (52)
+  - 4513: {peso: secundaria, nota: "Se hace fuera de la ciudad; Laris orienta sobre dónde buscar."}  # Un largo camino para unas babosas (54)
+  - 7342: {peso: repetible, nota: "Cambio de munición por flechas."}  # Las flechas no valen para nada (60)
+
+- id: forjaz-feudales
+  tipo: mazmorra
+  mazmorra: 16919
+  nivel: [13, 18]
+  titulo: {es: El Salón de los Feudales, en: Hall of Thanes}
+  resumen:
+    es: >-
+      Los Hierro Negro irrumpen con máquinas perforadoras en las tumbas de la Antigua Forjaz, y los
+      muertos despiertan. El gnomo Thom Filch reúne reliquias con un interés sospechoso. Un sirviente
+      fantasmal pide descanso para su señor, Faldrim Yunquemar, consumido por un viejo rencor. Muere el
+      comandante Durgen Martillo Funesto y Magni promete sellar las brechas. El aviso venía de Farsen,
+      un viejo amigo Martillo Salvaje.
+    en: >-
+      Dark Irons break into the tombs of Old Ironforge with mole machines, and the dead awaken. The
+      gnome Thom Filch gathers relics with suspicious eagerness. A ghostly servant begs for rest for his
+      thane, Faldrim Anvilmar, consumed by an ancient grudge. Commander Durgen Dirgehammer is killed,
+      and King Magni promises to seal the breaches. The warning came from Farsen, an old Wildhammer
+      friend.
+  orden: {por: historia, nota: "Primero el mapa que da el aviso y los encargos de la entrada; la del comandante, que es el desenlace, al final."}
+  confianza: alta
+  fuentes: ["forever:96391", "forever:96393", "forever:96394", "forever:96395", "forever:96403", "web:method.gg/wow-forever/dungeons/hall-of-thanes (nivel)"]
+  misiones:
+  - 96391: {peso: principal, nota: "De Dun Morogh: empieza con un mapa que se encuentra allí. Misión nueva de Forever, como el resto del capítulo."}  # Mapa subterráneo (15)
+  - 96403: secundaria  # Reliquias importantes (15)
+  - 96394: principal  # Los muertos sin descanso (15)
+  - 96395: {peso: secundaria, nota: "Se coge dentro."}  # Un agravio antiguo (15)
+  - 96393: {peso: principal, nota: "Se coge en Dun Morogh, tras el mapa, y se entrega en Forjaz."}  # Incursión en la Antigua Forjaz (16)
+
+- id: forjaz-balloo
+  titulo: {es: La carta de Sully Balloo, en: Sully Balloo's letter}
+  resumen:
+    es: >-
+      Bajo el agua helada yace Sully Balloo, un soldado muerto en la tragedia del puente Thandol, con
+      una carta para su mujer. Sara, rota de dolor, no quiere presentarse así ante el rey y le envía una
+      nota. Magni Barbabronce, a quien pesa cada enano caído, encarga un monumento al gran mampostero
+      Marmolez. El rey espera que sirva de recuerdo a los que vengan.
+    en: >-
+      Beneath icy water lies Sully Balloo, a soldier killed in the Thandol Span tragedy, with a letter
+      for his wife. Sara, broken by grief, will not go before the king in such a state and sends a note.
+      Magni Bronzebeard, who feels the weight of every fallen dwarf, commissions a memorial, and Grand
+      Mason Marblesten uses Alterac granite. The king hopes later generations will remember.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 637: {peso: principal, nota: "Empieza con una carta que se encuentra bajo el puente Thandol, en Los Humedales."}  # La carta de Sully Balloo (30)
+  - 683: principal  # Un favor a Sara Balloo (30)
+  - 686: principal  # Un homenaje real (30)
+  - 689: {peso: principal, nota: "Se hace en las Laderas de Trabalomas."}  # Un homenaje real (31)
+  - 700: principal  # Un homenaje real (31)
+
+- id: forjaz-gnomeregan
+  tipo: mazmorra
+  mazmorra: 721
+  nivel: [29, 38]
+  titulo: {es: Gnomeregan, en: Gnomeregan}
+  resumen:
+    es: >-
+      Los gnomos perdieron su ciudad por los troggs y la radiación. Desde el exilio recuperan datos,
+      piezas y la memoria de Techrobot, un autómata enloquecido. Oci Voltiflop busca una cura con restos
+      radiactivos. Kernobee, preso de los Hierro Negro, escapa y los acusa de participar en una enorme
+      máquina. Mekkatorque pide la muerte de Termochufe, en quien confiaba y que los traicionó. La
+      ciudad sigue perdida.
+    en: >-
+      Troggs and radiation cost the gnomes their city. From exile they recover data, parts and the
+      memory core of Techbot, a robot gone mad. Ozzie Togglevolt seeks a cure using radioactive fallout.
+      Kernobee, captured by Dark Irons, escapes and accuses them of helping to build a super rig.
+      Mekkatorque asks for the death of Thermaplugg, whom he trusted and who betrayed them. The city
+      remains lost.
+  orden: {por: historia, nota: "Primero los avisos de Gnoarn y lo que se coge fuera; después, lo que se encuentra dentro; el desenlace, al final."}
+  confianza: alta
+  fuentes: [narracion, "web:wowhead.com/forever/guide/dungeons-overview-locations-details (nivel)", "web:icy-veins.com/wow-forever/gnomeregan-guide (nivel)"]
+  misiones:
+  - 2039: {peso: opcional, paso: sale, nota: "Lleva a Loch Modan. Se puede hacer mucho antes que la mazmorra."}  # Encuentra a Bingles (15)
+  - 2041: {peso: opcional, paso: sale, nota: "Lleva a Ventormenta y a Las Minas de la Muerte. Se puede hacer mucho antes que la mazmorra."}  # Habla con Shoni (15)
+  - 2927: {peso: secundaria, nota: "Se coge en Forjaz y se entrega en Kharanos."}  # Al día siguiente (27)
+  - 2926: {peso: principal, nota: "Se coge en Kharanos."}  # Gnogaine (27)
+  - 2962: {peso: principal, nota: "Se coge en Kharanos."}  # Necesitamos más material verdoso (30)
+  - 2928: {peso: opcional, nota: "Se coge en Ventormenta."}  # Gyrodrillmatic Excavationators (30)
+  - 2923: {peso: opcional, nota: "Se coge en Ventormenta."}  # Maestro manitas Sobrechispa (26)
+  - 2922: {peso: secundaria, nota: "Se coge en Forjaz."}  # ¡Salva el cerebro de Techrobot! (26)
+  - 2925: {peso: opcional, nota: "Se coge en Darnassus."}  # Klockmort Palmalicate (30)
+  - 2924: {peso: opcional, nota: "Se coge en Forjaz."}  # Esencias artificiales (30)
+  - 2931: {peso: opcional, nota: "Se coge en Sierra Espolón."}  # Trabajar para Funditubo (28)
+  - 2930: {peso: secundaria, nota: "Se coge en Forjaz."}  # Rescatar los datos (30)
+  - 2904: {peso: secundaria, nota: "Escolta. Se coge dentro y se entrega en Bahía del Botín."}  # Un buen lío (30)
+  - 2951: {peso: relleno, nota: "La máquina que limpia objetos sucios."}  # ¡El Destellamatic 5200! (30)
+  - 2952: relleno  # ¡El Destellamatic 5200! (30)
+  - 2953: repetible  # El Destellamatic en acción (30)
+  - 2945: {peso: secundaria, nota: "Empieza con un anillo que suelta un enemigo de dentro."}  # Un anillo sucio (34)
+  - 2947: {peso: secundaria, nota: "Se entrega en Forjaz."}  # La devolución del anillo (34)
+  - 2948: opcional  # Mejora gnómica (35)
+  - 2929: {peso: principal, nota: "Se coge en Forjaz."}  # La gran traición (35)
+
+- id: forjaz-liga
+  titulo: {es: La Liga de Expedicionarios, en: The Explorers' League}
+  resumen:
+    es: >-
+      De Los Humedales llega una piedra que habla de una maldición de la carne; de Costasur, leyendas de
+      I'lalai, una ciudad trol perdida, y Karnik el Historiador organiza una expedición. El comisario
+      Torio certifica el cuerno de la bestia Margol. Más tarde sabe que han asesinado a su hermano
+      Dorius y jura liberar a su equipo, esclavo de los Hierro Negro en La Garganta de Fuego.
+    en: >-
+      The Wetlands send a stone that speaks of a curse of flesh; Southshore sends legends of I'lalai, a
+      lost troll city, and Historian Karnik organizes an expedition. Curator Thorius certifies the horn
+      of the beast Margol. Later he learns that his brother Dorius has been murdered, and he vows to
+      free the excavation team the Dark Irons have enslaved in the Searing Gorge.
+  orden: {por: nivel, nota: "Son historias que llegan de otras zonas a la Sala de los Exploradores."}
+  confianza: alta
+  fuentes: [narracion, "forever:98310", "forever:98313", "forever:95787", "forever:95799"]
+  misiones:
+  - 98313: {peso: secundaria, paso: entra, nota: "Viene de Los Humedales. Misión nueva de Forever."}  # Un estudio más exhaustivo (32)
+  - 707: {peso: opcional, paso: sale, nota: "Lleva a la excavación de Vetaferro, en Loch Modan, y a las Tierras Inhóspitas."}  # ¡Vetaferro te necesita! (37)
+  - 95799: {peso: secundaria, paso: entra, nota: "Viene de Costasur, tras la Ciudad Sumergida. Misión nueva de Forever."}  # Descubrimientos para la Liga de Expedicionarios (40)
+  - 3182: {peso: opcional, nota: "De Loch Modan. Se entrega en Forjaz."}  # Certificado de autenticidad (48)
+  - 3201: {peso: secundaria, nota: "Se entrega en Loch Modan."}  # ¡Al fin! (48)
+  - 3368: {peso: principal, nota: "De La Garganta de Fuego. Se entrega en Forjaz."}  # Piedras de Suntara (48)
+  - 3371: {peso: principal, paso: sale, nota: "Devuelve a La Garganta de Fuego, donde sigue la historia."}  # La justicia de los enanos (55)
+
+- id: forjaz-magni
+  titulo: {es: Las preocupaciones del rey Magni, en: King Magni's worries}
+  resumen:
+    es: >-
+      Howin Plumamable, de los Martillo Salvaje, avisa de lo que ocurre en Los Humedales, y Magni
+      prepara la defensa del norte, cerca de Grim Batol. El historiador Archesonus cuenta que
+      Thaurissan, la ciudad de los Hierro Negro, desapareció en una explosión inexplicada; los
+      supervivientes levantaron otro reino en la montaña. Sus reliquias aclaran parte del pasado. Magni
+      revela entonces que su hija ha desaparecido.
+    en: >-
+      Howin Kindfeather of the Wildhammers reports on events in the Wetlands, and Magni prepares to
+      defend the north, near Grim Batol. Historian Archesonus tells how Thaurissan, city of the Dark
+      Irons, was lost in an unexplained explosion; its survivors raised a new realm inside the mountain.
+      Relics from the ruins clear up part of that past. Magni then reveals that his daughter is missing.
+  orden: {por: nivel, nota: "Dos amenazas distintas para el reino. La segunda abre una historia que sigue en las Profundidades de Roca Negra."}
+  confianza: alta
+  fuentes: [narracion, "forever:98300", "wiki:The Smoldering Ruins of Thaurissan"]
+  misiones:
+  - 98300: {peso: secundaria, paso: entra, nota: "Viene de Los Humedales. Misión nueva de Forever."}  # Mensaje a Forjaz (34)
+  - 3702: {peso: principal, nota: "Se escucha conversando con el historiador."}  # Las ruinas humeantes de Thaurissan (54)
+  - 3701: {peso: principal, nota: "Se hace en Las Estepas Ardientes."}  # Las ruinas humeantes de Thaurissan (54)
+  - 4341: {peso: principal, nota: "De las Profundidades de Roca Negra, donde sigue la historia. Se coge en Forjaz."}  # Kharan Martillazo (59)
+
+- id: forjaz-uldum
+  titulo: {es: Los discos de platino, en: The platinum discs}
+  resumen:
+    es: >-
+      Los discos hallados en Uldaman vinculan, según el alto expedicionario Magellas, la creación de los
+      enanos con los titanes. Karnik cree que hay más archivos y envía las copias a Uldum, en Tanaris.
+      Ante las puertas aparece un guardapiedras: sin otras placas, nadie entra. Karnik se entusiasma,
+      pero no sabe dónde buscarlas. La Liga aplaza la expedición y Uldum sigue cerrado.
+    en: >-
+      According to High Explorer Magellas, the discs found in Uldaman link the dwarves' creation to the
+      Titans. Karnik believes there are more archives and sends the copies to Uldum, in Tanaris. A stone
+      watcher appears at the gates: without certain plates, nobody may enter. Karnik is thrilled, but
+      does not know where to look for them. The League postpones the expedition, and Uldum stays shut.
+  orden: {por: cadena, nota: "Continúa el final de Uldaman, en las Tierras Inhóspitas."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 2439: {peso: principal, nota: "Exige haber terminado Uldaman."}  # Los discos de platino (47)
+  - 2963: principal  # Presagios de Uldum (50)
+  - 2946: {peso: principal, nota: "Se hace en Tanaris."}  # A ver qué pasa (50)
+  - 2954: {peso: principal, nota: "De Tanaris."}  # El guardapiedras (50)
+  - 2977: {peso: principal, nota: "Se coge en Tanaris."}  # El regreso a Forjaz (50)
+  - 2964: principal  # Un tarea futura (50)
+
+- id: forjaz-runas
+  titulo: {es: Las runas de Azshara, en: The runes of Azshara}
+  resumen:
+    es: >-
+      Karnik debe investigar Azshara y recurre a Tymor, estudioso de la magia. Hace mucho, los elfos de
+      la noche practicaban las artes arcanas, y sus magos dejaron lecciones grabadas en lugares
+      públicos. Tymor encarga calcos de cuatro runas de las Ruinas de Eldarath. El piloto Xiggs
+      Luzfusil, que le debe un favor, los recoge en una isla. Tymor está impaciente por estudiarlos en
+      su torre.
+    en: >-
+      Karnik has to investigate Azshara and turns to Tymor, a student of magic. Long ago the night elves
+      practised the arcane arts, and their mages left lessons carved in public places. Tymor wants
+      rubbings of four runes from the Ruins of Eldarath. Xiggs Fuselighter, a pilot who owes him a
+      favour, collects them on an island. Tymor cannot wait to study them in his tower.
+  orden: {por: cadena, nota: "El encargo del piloto va antes de viajar a Azshara, porque sin él no se pueden enviar los calcos."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 3448: principal  # Encargarse de la investigación (52)
+  - 3450: secundaria  # Un simple envío (52)
+  - 3451: secundaria  # Una señal para el envío (52)
+  - 3483: {peso: repetible, nota: "Otra pistola de bengalas, si hace falta."}  # Una señal para el envío (52)
+  - 3449: {peso: principal, nota: "Se hace en Azshara."}  # Runas arcanas (52)
+  - 3461: {peso: principal, nota: "Se coge en Azshara."}  # Vuelve con Tymor (52)
+
+- id: forjaz-llamadas
+  titulo: {es: Emisarios y pregoneros, en: Emissaries and criers}
+  resumen:
+    es: >-
+      Los Reivindicadores buscan trabajadores en Desolace: por un precio justo, recuperan lo que otros
+      han perdido. El tabernero Brebefuego habla de una investigación de Fandral Corzocelada que él
+      mismo no conoce bien. Un mensajero pide voluntarios contra la Plaga, en el norte, y para explorar
+      las tierras al oeste de Tanaris. El Círculo Cenarion avisa de que los silítidos llevan tiempo
+      preparando su expansión.
+    en: >-
+      The Reclaimers want workers in Desolace: for the right price, they recover what others have lost.
+      Innkeeper Firebrew mentions some research of Fandral Staghelm's that he knows little about. A
+      courier calls for volunteers against the Scourge in the north, and to explore the lands west of
+      Tanaris. The Cenarion Circle warns that the silithid have long been preparing to expand.
+  orden: {por: nivel, nota: "Todas son la entrada a otra zona: conviene hacerlas al ir hacia ella."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 6721: {peso: clase, nota: "Cazadores elfos de la noche. Lleva a Teldrassil."}  # El camino del cazador (10)
+  - 1453: {peso: opcional, paso: sale, nota: "Lleva a Desolace."}  # Los negocios de los Reivindicadores en Desolace (33)
+  - 3790: {peso: opcional, paso: sale, nota: "Lleva a Darnassus. En Ventormenta y Darnassus hay otras iguales: se hace una."}  # Ayuda al archidruida Corzocelada (50)
+  - 5090: {peso: opcional, paso: sale, nota: "Lleva a las Tierras de la Peste del Oeste. En Ventormenta y Darnassus hay otras iguales: se hace una."}  # Un llamamiento a las armas: las Tierras de la Peste (50)
+  - 1019: {peso: opcional, paso: sale, nota: "Lleva a Darnassus. En Ventormenta y Darnassus hay otras iguales: se hace una."}  # La nueva frontera (55)
+  - 8275: {peso: opcional, paso: sale, nota: "Lleva a Silithus."}  # La reconquista de Silithus (55)
+
+- id: forjaz-deliana
+  titulo: {es: El trato de Deliana, en: Deliana's bargain}
+  resumen:
+    es: >-
+      Deliana ofrece una magnífica armadura a cambio de ayuda. Ella y sus compañeros robaron el amuleto
+      de Lord Valthalak y lo partieron en tres, sin saber que encerraba su alma; ahora los persigue una
+      maldición. Un aparato permite hablar con los fantasmas de Anthion y Bodley, que explican cómo
+      reunirlo. Valthalak lo recupera y deja en paz a los supervivientes. Deliana espera dormir por fin
+      tranquila.
+    en: >-
+      Deliana offers splendid armor in return for help. She and her companions stole Lord Valthalak's
+      amulet and split it in three, unaware that it held his soul, and now a curse hunts them. A device
+      lets the ghosts of Anthion and Bodley explain how to restore it. Valthalak gets it back and leaves
+      the survivors alone. Deliana hopes to sleep soundly at last.
+  orden: {por: cadena, nota: "Cada clase tiene su versión de cada paso. Entre uno y otro, la cadena recorre Tanaris, las Tierras de la Peste del Este y Roca Negra."}
+  confianza: alta
+  fuentes: [narracion, "forever:84147", "forever:84163", "forever:84179", "forever:84195", "forever:97447", "web:Questie (sustitución de las clásicas)"]
+  misiones:
+  - 84147: {peso: clase, nota: "Druidas."}  # Una propuesta seria (60)
+  - 84148: {peso: clase, nota: "Cazadores."}  # Una propuesta seria (60)
+  - 84149: {peso: clase, nota: "Magos."}  # Una propuesta seria (60)
+  - 84150: {peso: clase, nota: "Paladines."}  # Una propuesta seria (60)
+  - 84151: {peso: clase, nota: "Sacerdotes."}  # Una propuesta seria (60)
+  - 84152: {peso: clase, nota: "Pícaros."}  # An Earnest Proposition (60)
+  - 84153: {peso: clase, nota: "Brujos."}  # An Earnest Proposition (60)
+  - 84154: {peso: clase, nota: "Guerreros."}  # Una propuesta seria (60)
+  - 97447: {peso: clase, nota: "Chamanes."}  # Una propuesta seria (60)
+  - 8977: {peso: opcional, nota: "Se coge en Tanaris."}  # Vuelve con Deliana (60)
+  - 84163: {peso: clase, nota: "Druidas."}  # Just Compensation (60)
+  - 84164: {peso: clase, nota: "Cazadores."}  # Just Compensation (60)
+  - 84165: {peso: clase, nota: "Magos."}  # Una compensación justa (60)
+  - 84166: {peso: clase, nota: "Paladines."}  # Just Compensation (60)
+  - 84167: {peso: clase, nota: "Sacerdotes."}  # Just Compensation (60)
+  - 84168: {peso: clase, nota: "Pícaros."}  # Una compensación justa (60)
+  - 84169: {peso: clase, nota: "Brujos."}  # Just Compensation (60)
+  - 84170: {peso: clase, nota: "Guerreros."}  # Una compensación justa (60)
+  - 97448: {peso: clase, nota: "Chamanes."}  # Just Compensation (60)
+  - 84179: {peso: clase, nota: "Druidas."}  # Anthion's Parting Words (60)
+  - 84180: {peso: clase, nota: "Cazadores."}  # Anthion's Parting Words (60)
+  - 84181: {peso: clase, nota: "Magos."}  # Anthion's Parting Words (60)
+  - 84182: {peso: clase, nota: "Paladines."}  # Anthion's Parting Words (60)
+  - 84183: {peso: clase, nota: "Sacerdotes."}  # Anthion's Parting Words (60)
+  - 84184: {peso: clase, nota: "Pícaros."}  # Anthion's Parting Words (60)
+  - 84185: {peso: clase, nota: "Brujos."}  # Anthion's Parting Words (60)
+  - 84186: {peso: clase, nota: "Guerreros."}  # La despedida de Anthion (60)
+  - 97449: {peso: clase, nota: "Chamanes."}  # Anthion's Parting Words (60)
+  - 8997: {peso: opcional, nota: "Se coge en la montaña Roca Negra."}  # Regreso al principio (60)
+  - 84195: {peso: clase, nota: "Druidas."}  # Saving the Best for Last (60)
+  - 84196: {peso: clase, nota: "Cazadores."}  # Saving the Best for Last (60)
+  - 84197: {peso: clase, nota: "Magos."}  # Saving the Best for Last (60)
+  - 84198: {peso: clase, nota: "Paladines."}  # Saving the Best for Last (60)
+  - 84199: {peso: clase, nota: "Sacerdotes."}  # Saving the Best for Last (60)
+  - 84200: {peso: clase, nota: "Pícaros."}  # Saving the Best for Last (60)
+  - 84201: {peso: clase, nota: "Brujos."}  # Saving the Best for Last (60)
+  - 84202: {peso: clase, nota: "Guerreros."}  # Saving the Best for Last (60)
+  - 97450: {peso: clase, nota: "Chamanes."}  # Saving the Best for Last (60)
+
+# No cuentan en el progreso de la zona.
+apartados:
+- id: forjaz-telas
+  titulo: {es: Donativos de tela, en: Cloth donations}
+  misiones:
+  - 7802: {peso: relleno, nota: "Para Forjaz, como las cuatro siguientes."}  # Un donativo de lana (60)
+  - 7803: relleno  # Un donativo de seda (60)
+  - 7804: relleno  # Un donativo de paño mágico (60)
+  - 7805: relleno  # Un donativo de paño rúnico (60)
+  - 7806: repetible  # Un donativo extra de paño rúnico (60)
+  - 7807: {peso: relleno, nota: "Para los exiliados de Gnomeregan, como las cuatro siguientes."}  # Un donativo de lana (60)
+  - 7808: relleno  # Un donativo de seda (60)
+  - 7809: relleno  # Un donativo de paño mágico (60)
+  - 7811: relleno  # Un donativo de paño rúnico (60)
+  - 7812: repetible  # Un donativo extra de paño rúnico (60)
+- id: forjaz-batallas
+  titulo: {es: Campos de batalla, en: Battlegrounds}
+  misiones:
+  - 8371: relleno  # Esfuerzos concertados (60)
+  - 8385: repetible  # Esfuerzos concertados (60)
+- id: forjaz-festividades
+  titulo: {es: Festividades, en: Holidays}
+  misiones:
+  - 7905: {peso: relleno, nota: "Solo mientras se anuncia la Feria de la Luna Negra."}  # La Feria de la Luna Negra (60)
+- id: forjaz-comercio
+  titulo: {es: Autoridad Comercial de Azeroth, en: Azeroth Commerce Authority}
+  misiones:
+  - 95817: {peso: relleno, nota: "Viene de las Montañas Crestagrana. Misión nueva de Forever, como la siguiente."}  # Rotgath Stonebeard (60)
+  - 95818: relleno  # A Quick Craft (60)
+
+de_otra_zona:
+- 6661: "Tranvía Subterráneo. Las ratas del andén de Forjaz. El juego lo trata como una instancia aparte."
+- 6662: "Tranvía Subterráneo. Sigue a la anterior y se entrega en el andén de Ventormenta."
+- 98423: "Dun Morogh. Se entrega al rey Magni."
+- 95924: "Bancal del Creador. Se coge en Forjaz; su capítulo está en la ruta del Cráter de Un'Goro."
+- 2279: "Uldaman. Se entrega en Forjaz y abre «Los discos de platino»."
+- 4342: "Profundidades de Roca Negra. Continúa la historia del rey Magni; su capítulo está en la ruta de Las Estepas Ardientes."
+- 8922: "Tanaris. Sigue a «Una propuesta seria»."
+- 8929: "Tierras de la Peste del Este. Sigue a «Una compensación justa»."
+- 8960: "Las Estepas Ardientes. Sigue a «La despedida de Anthion»; su capítulo está en esa ruta."
+
+excluidas:
+- 4601: "Repite 2951: el juego da una de las tres."
+- 4602: "Repite 2951: el juego da una de las tres."
+- 4603: "Repite 2953, con el mismo texto."
+- 4604: "Repite 2953, con el mismo texto."
+- 4605: "Repite 2952, con el mismo texto."
+- 4606: "Repite 2952, con el mismo texto."
+- 80324: "De la Temporada de Descubrimiento: Questie la limita a ella. Nadie la da y no tiene texto en el cliente de Forever."
+- 8905: "Repite 84147, la que la sustituye en Forever según Questie."
+- 8906: "Repite 84148, la que la sustituye en Forever según Questie."
+- 8907: "Repite 84149, la que la sustituye en Forever según Questie."
+- 8908: "Repite 84150, la que la sustituye en Forever según Questie."
+- 8909: "Repite 84151, la que la sustituye en Forever según Questie."
+- 8910: "Repite 84152, la que la sustituye en Forever según Questie."
+- 8911: "Repite 84153, la que la sustituye en Forever según Questie."
+- 8912: "Repite 84154, la que la sustituye en Forever según Questie."
+- 8926: "Repite 84163, la que la sustituye en Forever según Questie."
+- 8931: "Repite 84164, la que la sustituye en Forever según Questie."
+- 8932: "Repite 84165, la que la sustituye en Forever según Questie."
+- 8933: "Repite 84166, la que la sustituye en Forever según Questie."
+- 8934: "Repite 84167, la que la sustituye en Forever según Questie."
+- 8935: "Repite 84168, la que la sustituye en Forever según Questie."
+- 8936: "Repite 84169, la que la sustituye en Forever según Questie."
+- 8937: "Repite 84170, la que la sustituye en Forever según Questie."
+- 8951: "Repite 84179, la que la sustituye en Forever según Questie."
+- 8952: "Repite 84180, la que la sustituye en Forever según Questie."
+- 8953: "Repite 84181, la que la sustituye en Forever según Questie."
+- 8954: "Repite 84182, la que la sustituye en Forever según Questie."
+- 8955: "Repite 84183, la que la sustituye en Forever según Questie."
+- 8956: "Repite 84184, la que la sustituye en Forever según Questie."
+- 8958: "Repite 84185, la que la sustituye en Forever según Questie."
+- 8959: "Repite 84186, la que la sustituye en Forever según Questie."
+- 8999: "Repite 84195, la que la sustituye en Forever según Questie."
+- 9000: "Repite 84196, la que la sustituye en Forever según Questie."
+- 9001: "Repite 84197, la que la sustituye en Forever según Questie."
+- 9002: "Repite 84198, la que la sustituye en Forever según Questie."
+- 9003: "Repite 84199, la que la sustituye en Forever según Questie."
+- 9004: "Repite 84200, la que la sustituye en Forever según Questie."
+- 9005: "Repite 84201, la que la sustituye en Forever según Questie."
+- 9006: "Repite 84202, la que la sustituye en Forever según Questie."
+
+dudas: []
+
+nota_progreso: "No cuentan las de clase, las de relleno, las repetibles ni los apartados. Del Tranvía Subterráneo, que el juego trata como un sitio aparte, tampoco."
+comprobado:
+- "He leído la narración de todas las que cuentan: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), en inglés, y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever. El relato de Archesonus (3702) se cuenta conversando y lo he leído en Warcraft Wiki."
+- "Las misiones del conjunto de mazmorra están dos veces en QuestieDB; Questie indica que en Forever valen las nuevas (84147 y siguientes). Ocho de ellas (84180, 84181, 84183, 84196 a 84199 y 84201) salen sin texto: son la misma misión que la de las otras clases, y no cuentan. Tampoco lo tienen las dos de la Autoridad Comercial."
+- "Los niveles de las mazmorras son los que recomiendan las guías de Forever de Method, Wowhead e Icy Veins; las misiones se cogen antes."

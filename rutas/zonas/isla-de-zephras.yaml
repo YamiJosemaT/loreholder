@@ -1,0 +1,275 @@
+# Ruta de lore: Isla de Zephras (Alianza), zona nueva de Forever.
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona: títulos, notas y dudas no pueden destripar nada.
+
+id: isla-de-zephras
+zona: 16593
+faccion: alianza
+sin_jugar: true
+titulo: {es: Isla de Zephras, en: Zephras Isle}
+
+capitulos:
+
+- id: zephras-thendal
+  titulo: {es: La reliquia de los mayores, en: An heirloom of the elders}
+  resumen:
+    es: >-
+      Al hacerse adultos, los cielonatos reciben una reliquia que ya llevaron otros antes. Rorian el Buscadía
+      entrega la suya a una nueva generación en la Arboleda Thendal, donde los animales se alteran porque falla
+      la magia del viento. El culto Al'Aketh, adorador de Al'Akir, enfurece además a los espíritus menores.
+      Aetheen, del consejo de ancianos, pide ayuda para la Aldea Shen'dar.
+    en: >-
+      When the Skyborne come of age they receive an heirloom that others carried before them. Rorian the
+      Dayseeker hands them to a new generation in Thendal Grove, where animals grow restless as the wind magic
+      falters. The Al'Aketh, a cult devoted to Al'Akir, is also stirring up the lesser wind sprites. Aetheen,
+      of the Council of Elders, asks for help for Shen'dar Village.
+  orden: {por: cadena, nota: "Es el comienzo de la isla. Los maleantes del camino van justo antes de salir de la arboleda."}
+  confianza: alta
+  fuentes: ["forever:92460", "forever:92465", "forever:92469", "forever:92471", "forever:92472", "forever:94414"]
+  misiones:
+  - 92460: principal  # Edad adulta (1)
+  - 92461: opcional  # Armonía en el equilibrio (1)
+  - 94414: secundaria  # Los anclajes de Zephras (2)
+  - 93552: {peso: secundaria, nota: "Explica qué son las piedras de viento."}  # Cosecha de piedras de viento (4)
+  - 92462: relleno  # Investigación de plagas (2)
+  - 92463: relleno  # La reina mosca de cirro (3)
+  - 92464: principal  # Agitación elemental (3)
+  - 92465: principal  # Agitadores (3)
+  - 92469: principal  # Vuelve con Rorian (4)
+  - 92471: principal  # Aetheen de los Vendavales (4)
+  - 92473: opcional  # Invasión agresiva (4)
+  - 92470: secundaria  # Matriarca funesta (5)
+  - 92544: opcional  # Maleantes Al'Aketh (5)
+  - 92472: principal  # El paso siguiente (5)
+
+- id: zephras-shendar
+  titulo: {es: Dos maneras de ver el viento, en: Two ways of reading the wind}
+  resumen:
+    es: >-
+      En la Aldea Shen'dar conviven la Orden Eminente y los Formavientos. Rathiril Lanzasol, de la primera,
+      defiende el saber arcano de sus antepasados; los otros consideran una herida las líneas
+      de magia que afloran, y él manda expulsarlos de una. La escasez empuja a algunos al robo. Cae el bandido
+      «Malabrisa» Bennic, pero la condestable Aonda teme que sus hombres acaben en el culto.
+    en: >-
+      The High Order and the Windshapers live side by side in Shen'dar Village. Rathiril Sunlance, of the
+      Order, upholds the arcane learning of their ancestors from Eldre'Thalas; the others see the surfacing
+      leylines as wounds, and he has them driven away from one. Scarcity turns some to theft. The bandit
+      "Badwind" Bennic is killed, though Constable Aonda fears his men will join the cult.
+  orden: {por: historia, nota: "Primero quién es quién en la aldea, luego sus problemas diarios y, al final, los bandidos, que dan paso al culto."}
+  confianza: alta
+  fuentes: ["forever:93461", "forever:92596", "forever:94413", "forever:92517", "forever:93319"]
+  misiones:
+  - 93461: principal  # La Aldea Shen'dar (6)
+  - 92596: {peso: principal, nota: "Hay que sentarse a escuchar a Rathiril."}  # La Orden Eminente (6)
+  - 94413: secundaria  # Una afrenta mágica (6)
+  - 92553: opcional  # Reponer la alacena (6)
+  - 92515: relleno  # El problema con las garramanadas (6)
+  - 92516: opcional  # Incordio hipogrífico (7)
+  - 93951: opcional  # Belleza de un plumazo (7)
+  - 93318: {peso: opcional, nota: "Se coge en un cartel de recompensa."}  # SE BUSCA: Vulgara el Insaciable (9)
+  - 93319: secundaria  # Piedras de viento birladas (7)
+  - 92517: principal  # El elemento criminal (7)
+
+- id: zephras-falaath
+  titulo: {es: Entre los fieles de Al'Akir, en: Among the faithful of Al'Akir}
+  resumen:
+    es: >-
+      Aonda infiltra a un falso recluta en la Aldea Falaath, y allí aparece la mismísima Lorthuna, suma
+      sacerdotisa del culto. Avisada de que atacarán, la condestable golpea primero y el comandante Cyclas
+      muere. En la torre occidental no quedan defensores vivos: el culto manipulaba el pilón con piedras de
+      viento. Entre los caídos está el sobrino de Talaanis Cantosombrío, el sumo anciano de Valanaar.
+    en: >-
+      Aonda sends a false recruit into Falaath Village, where Lorthuna herself, the cult's high priestess,
+      turns up. Warned of an attack, the constable strikes first and Commander Cyclas is killed. At the western
+      watchtower no defender is left alive: the cult was using windstones to tamper with the pylon. Among
+      the dead is the nephew of Talaanis Shadowsong, High Elder of Zephras.
+  orden: {por: cadena, nota: "Termina con la llegada a Valanaar, la ciudad donde sigue la historia."}
+  confianza: alta
+  fuentes: ["forever:93036", "forever:92528", "forever:92550", "forever:93926", "forever:93927", "forever:92701", "forever:93948"]
+  misiones:
+  - 93036: principal  # Infiltrarse en el culto (8)
+  - 92529: principal  # Aldea Falaath (8)
+  - 92528: principal  # Entre los fieles (8)
+  - 92551: opcional  # Suministros robados (8)
+  - 92550: principal  # Caos en las Tierras Altas (8)
+  - 93926: principal  # La torre occidental (8)
+  - 93927: {peso: principal, nota: "Conviene leer la nota que se encuentra."}  # Una última petición (8)
+  - 92701: principal  # A Valanaar (9)
+  - 93948: secundaria  # Entrega el sello (9)
+  - 93949: opcional  # Vigilados (8)
+
+- id: zephras-campovento
+  titulo: {es: El Huerto de los Campovento, en: The Windfield orchard}
+  resumen:
+    es: >-
+      Alvarion Campovento busca en Valanaar quien defienda su huerto del bandido Ferauu, que se queda con
+      parte de la cosecha. Su mujer, Aamelia, no espera nada bueno, pero recobra el ánimo cuando los
+      bandidos empiezan a caer. En el enfrentamiento la salva un viejo ensamblaje averiado que se pone en
+      marcha. Alvarion llora al saberlo; ella le oculta, de momento, algo sobre la familia.
+    en: >-
+      Alvarion Windfield is in Valanaar looking for someone to defend his orchard from Ferauu, a bandit who
+      takes a cut of the harvest. His wife Aamelia expects the worst, but takes heart as the bandits begin to
+      fall. In the final clash an old broken construct stirs and saves her. Alvarion weeps at the news; for
+      now, she keeps something about the family from him.
+  orden: {por: cadena, nota: "Es una historia aparte, que se coge al llegar a Valanaar y es de su mismo nivel."}
+  confianza: alta
+  fuentes: ["forever:92679", "forever:92682", "forever:92685", "forever:92693", "forever:92698", "forever:92703"]
+  misiones:
+  - 92679: secundaria  # Diezmo de sangre (9)
+  - 92682: secundaria  # Prestar tus servicios (9)
+  - 92683: opcional  # Polvo de alabatiente (9)
+  - 92684: opcional  # Unos zancavendavales muy malhumorados (9)
+  - 92685: secundaria  # Las colinas tienen ojos (9)
+  - 92693: secundaria  # Nos mantenemos firmes (9)
+  - 92698: {peso: secundaria, nota: "La da una máquina averiada del huerto. Su texto se entiende mejor después de la anterior."}  # ¿Cuál es mi propósito? (9)
+  - 92703: secundaria  # La entrega de las noticias (9)
+
+- id: zephras-orden-eminente
+  titulo: {es: Los sabios de Valanaar, en: The scholars of Valanaar}
+  resumen:
+    es: >-
+      Elaadrin Vendaval del Atardecer, magister supremo de la Orden Eminente, quiere abrir rutas hacia Azeroth
+      para recuperar la magia perdida. Los Formavientos dejan medio muerto al erudito Fillion;
+      conseguir los datos que buscaba cuesta la vida a varios de ellos. Al culto le ofreció diálogo por medio de
+      su amigo Belathaan; le devuelven su lengua en una caja. Desde entonces, Elaadrin apoya la guerra.
+    en: >-
+      Elaadrin Evengale, Supreme Magister of the High Order, wants to open routes to Azeroth and recover lost
+      magic. Windshapers leave his scholar Fillion half dead, and gathering the data he was after costs several
+      of them their lives. Elaadrin had sent his friend Belathaan to talk with the cult; it sends back his
+      tongue in a box. From then on, Elaadrin supports the war.
+  orden: {por: cadena, nota: "Los encargos sueltos de la ciudad van al principio; el final enlaza con la defensa de las torres."}
+  confianza: alta
+  fuentes: ["forever:92699", "forever:92709", "forever:92849", "forever:99260", "forever:92840", "forever:92834", "forever:92860"]
+  misiones:
+  - 92699: principal  # El magister supremo (9)
+  - 92709: {peso: principal, nota: "Hay que quedarse a escuchar a Elaadrin."}  # Una gran aventura (12)
+  - 93317: opcional  # Temporada de cangrejo (9)
+  - 92741: opcional  # Visitas inoportunas (13)
+  - 92727: principal  # El erudito desaparecido (10)
+  - 92849: principal  # El erudito desaparecido (10)
+  - 92850: principal  # El erudito desaparecido (10)
+  - 99260: principal  # La misión de Fillion (10)
+  - 92840: principal  # Estudiar el viento (11)
+  - 92834: secundaria  # Venganza desmedida (11)
+  - 92860: principal  # Al servicio de Zephras (12)
+
+- id: zephras-banaethal
+  titulo: {es: Lo que quedó en Ban'aethal, en: What was left in Ban'aethal}
+  resumen:
+    es: >-
+      Una noche, Ban'aethal empezó a caer al cielo y sus vecinos huyeron con lo puesto. Ealaane
+      Caminanimbo recupera algunas pertenencias, y también la reliquia de su amado Resaan, que había vuelto a
+      por víveres y murió. En las ruinas aparece la empuñadura de una espada de Luminarian, herrero del éxodo
+      de Kalimdor. Un
+      ermitaño oye cantar a unos espíritus atrapados y quiere liberarlos.
+    en: >-
+      One night Ban'aethal began to fall into the sky, and its people fled with what they were wearing. Ealaane
+      Nimbuswalker recovers some belongings, and the heirloom of her beloved Resaan, who went back for supplies
+      and died. The ruins also yield a sword hilt made by Luminarian, a smith of the exodus from Kalimdor. A hermit
+      hears trapped spirits singing and wants them freed.
+  orden: {por: criterio, nota: "Son las historias del Bosque Ventosombra: primero las de los refugiados y su aldea, y luego la del ermitaño."}
+  confianza: alta
+  fuentes: ["forever:94896", "forever:94897", "forever:93161", "forever:97029", "forever:93159", "forever:93172"]
+  misiones:
+  - 94896: secundaria  # Ayuda para los refugiados (11)
+  - 94897: secundaria  # El destino de un amado (11)
+  - 93161: {peso: secundaria, nota: "Empieza con un objeto que se encuentra en las Ruinas de Ban'aethal."}  # La empuñadura ancestral (-1)
+  - 97029: {peso: secundaria, nota: "Hace falta encontrar otra espada antigua."}  # Eluuvi'anaa (-1)
+  - 93159: opcional  # El ermitaño extraño (13)
+  - 93160: opcional  # La recompensa del bosque (13)
+  - 93172: secundaria  # Libera a los huecos (13)
+
+- id: zephras-garranoche
+  titulo: {es: El silencio del cubil, en: Silence from the den}
+  resumen:
+    es: >-
+      Los druidas del Cubil Garranoche no contestan porque el culto los ha atacado por sorpresa. Elegael
+      Pataespina prepara cataplasmas para los heridos, pero muchos no se salvan, y las noticias sobre su
+      compañero Jorel la destrozan. Haalien, su primo, se había pasado al enemigo y muere. Sus órdenes
+      revelan que solo les interesaba el pilón, y que en Valanaar hay un traidor.
+    en: >-
+      The Nightclaw druids have gone quiet because the cult took them by surprise. Elegael Thornpaw
+      makes poultices for the wounded, but many are beyond saving, and the news of her mate Jorel breaks her.
+      Her cousin Haalien had gone over to the enemy and is killed. His orders reveal that the cult only wanted
+      the pylon, and that there is a traitor in Valanaar.
+  orden: {por: cadena, nota: "Va antes de la ofensiva final porque muestra qué busca el culto fuera de las torres."}
+  confianza: alta
+  fuentes: ["forever:94484", "forever:94487", "forever:94488", "forever:94489", "forever:94490", "forever:94491", "forever:93165"]
+  misiones:
+  - 94484: {peso: principal, nota: "Se coge en Valanaar."}  # Un silencio inquietante (11)
+  - 94493: {peso: principal, nota: "Sustituye a la anterior si se llega al cubil sin el aviso de Valanaar."}  # A Sacrifice in Vain (11)
+  - 94485: secundaria  # Lágrimas de doncella (12)
+  - 94486: secundaria  # Vendas plumíferas (11)
+  - 94487: secundaria  # Indeseados e indignos (11)
+  - 94489: principal  # Las heridas de la traición (12)
+  - 94488: principal  # Los lazos que nos unen (11)
+  - 94490: {peso: principal, nota: "Empieza con una nota que se encuentra durante la anterior."}  # La misiva rasgada (12)
+  - 94491: principal  # El destino del cubil (12)
+  - 93165: opcional  # La misericordia no existe (13)
+  - 93459: repetible  # Más orejas Al'Aketh (13)
+
+- id: zephras-torres
+  titulo: {es: La torre oriental, en: The eastern watchtower}
+  resumen:
+    es: >-
+      El culto asalta la otra torre. Yorana Juncoventoso resiste, y la muerte de Belguilos, una antigua
+      pacificadora convertida en comandante enemiga, salva la posición. Talaanis sospecha que el objetivo son
+      los pilones. Un desertor prometía explicarlo todo, pero llegan antes los asesinos y solo deja un cristal
+      dañado. Sin fuerzas para una batalla abierta, Talaanis decide atacar el santuario de Lorthuna.
+    en: >-
+      The cult storms the other tower. Yorana Windyreed holds on, and the death of Belguilos, a former
+      peacekeeper turned enemy commander, saves the position. Talaanis suspects that the pylons are the target.
+      A defector had promised to explain everything, but assassins reach him first and only a damaged crystal
+      remains. Too weak for open battle, Talaanis chooses to strike at Lorthuna's shrine.
+  orden: {por: cadena, nota: "Continúa el final de «Los sabios de Valanaar»."}
+  confianza: alta
+  fuentes: ["forever:93320", "forever:92645", "forever:92881", "forever:92643", "forever:92644", "forever:94568", "forever:92640"]
+  misiones:
+  - 93320: principal  # Defender las torres (11)
+  - 92642: principal  # Ataque a la logística (11)
+  - 92645: principal  # Romper a la Rompedora (11)
+  - 92880: principal  # Regreso a Valanaar (11)
+  - 92881: principal  # La petición del sumo anciano (11)
+  - 98512: {peso: opcional, nota: "Se hace en la misma casa que la siguiente."}  # Asesinos Al'Aketh (11)
+  - 92643: principal  # Cambiacapas (11)
+  - 92644: principal  # Malas noticias (11)
+  - 94568: {peso: principal, nota: "Hay que quedarse a ver la conversación."}  # Las verdaderas intenciones del culto (11)
+  - 92640: principal  # Tiempos desesperados (11)
+
+- id: zephras-santuario
+  titulo: {es: El Santuario de Akir, en: The Shrine of Akir}
+  resumen:
+    es: >-
+      Valennia Puñotormenta lleva juntos a la batalla a la Orden Eminente y a los Formavientos. Herida, deja que
+      Elaadrin y Ayessa Cantoalba persigan a Lorthuna hasta las Agujas Rohashi. La suma sacerdotisa cae, pero
+      también las protecciones que ocultaban la isla a Al'Akir. Con ayuda de Ansirem, del Kirin Tor, los
+      primeros cielonatos viajan a Dalaran para buscar cómo salvar su hogar.
+    en: >-
+      Valennia Stormfist leads the High Order and the Windshapers into battle together. Wounded, she leaves
+      Elaadrin and Ayessa Dawnsinger to pursue Lorthuna to the Rohashi Spires. The high priestess falls, but so
+      do the wards that hid the isle from Al'Akir. With help from Ansirem of the Kirin Tor, the first Skyborne
+      travel to Dalaran to look for a way to save their home.
+  orden: {por: cadena, nota: "Es el desenlace de la isla y el viaje a Azeroth."}
+  confianza: alta
+  fuentes: ["forever:93065", "forever:92947", "forever:93835", "forever:94369", "forever:93089", "forever:94946"]
+  misiones:
+  - 93065: principal  # Preparativos para la batalla (12)
+  - 92947: principal  # Es nuestro turno (12)
+  - 93958: principal  # El Sagrario Interior (12)
+  - 93835: principal  # La confrontación con Lorthuna (12)
+  - 94369: principal  # El destino de Zephras (12)
+  - 93089: principal  # Lo que está por venir (13)
+  - 94946: {peso: principal, paso: sale, nota: "Lleva a la Ciudad de Dalaran."}  # La ciudad mágica de Dalaran (13)
+
+de_otra_zona:
+- 94947: "Ventormenta. Se coge en Dalaran, al terminar la isla."
+
+excluidas: []
+
+dudas:
+- {pregunta: "¿Qué se dice en las conversaciones de «La Orden Eminente», «Una gran aventura» y «Las verdaderas intenciones del culto»?", detalle: "Son la 92596, la 92709 y la 94568: las dan Rathiril Lanzasol, en la Aldea Shen'dar, y Elaadrin Vendaval del Atardecer y Talaanis Cantosombrío, en Valanaar. El encargo y la entrega están leídos, pero lo que se habla en medio no."}
+
+nota_progreso: "No cuentan las de relleno, la repetible ni los enlaces a otras zonas; de las dos que abren la historia del cubil cuenta una."
+comprobado:
+- "He leído la narración de todas en loreforeverwow.com, que la toma del cliente de Forever. A la 93958 le falta el texto de entrega, y a la 93459 (repetible), el objetivo."
+- "No están las conversaciones habladas ni las notas que se leen aparte, así que los resúmenes no cuentan nada que solo salga ahí."

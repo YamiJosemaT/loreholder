@@ -1,0 +1,277 @@
+# Ruta de lore: Feralas y La Masacre (Alianza).
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona. La página de revisión esconde los resúmenes, y los
+# títulos, las notas y las dudas no pueden destripar nada. Quitarlo cuando la termine.
+
+id: feralas
+zona: 357
+subzonas: {1116: Bastión Plumaluna}
+faccion: alianza
+sin_jugar: true
+titulo: {es: Feralas, en: Feralas}
+
+capitulos:
+
+- id: naga
+  titulo: {es: Los naga de Isla Sardor, en: The naga of Sardor Isle}
+  resumen:
+    es: >-
+      Los naga Crestafuria ocupan Solarsal, unas ruinas donde los elfos no habían hallado nada. En su centro hay una
+      glorieta más nueva que todo lo demás, con glifos que nadie sabe leer y la piedra caliente. Muerto
+      Shalzaru, el señor que dirigía la excavación, queda la reliquia que desenterró. Vestia Lanzaluna cree
+      que no la hicieron los naga ni pertenece a las ruinas. Qué es, nadie llega a decirlo.
+    en: >-
+      The Hatecrest naga have taken Solarsal, ruins where the night elves had found nothing of note. At its heart stands a
+      gazebo newer than everything around it, with glyphs nobody can read and stone warm to the touch. With
+      Shalzaru dead, the lord who led the digging, the relic he unearthed remains. Vestia Moonspear believes
+      the naga did not make it, nor does it belong to the ruins. What it is, no one ever says.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion, "guardado:95219"]
+  misiones:
+  - 95219: {peso: opcional, paso: entra, nota: "Misión nueva de Forever. Trae desde Puerto Polvofusil. Ya la tienes en el registro."}  # De puerto a puerto (41)
+  - 2866: principal  # Las Ruinas de Solarsal (43)
+  - 2867: principal  # Vuelve al Bastión Plumaluna (43)
+  - 3130: principal  # En contra de los Crestafuria (43)
+  - 2869: principal  # En contra de los Crestafuria (43)
+  - 2870: principal  # En contra del Señor Shalzaru (45)
+  - 2871: principal  # Entrega la reliquia (45)
+
+- id: mensajero
+  titulo: {es: El mensajero desaparecido, en: The missing courier}
+  resumen:
+    es: >-
+      Raschal salió hacia Thalanaar y no llegó. Su bote deshecho, un cuchillo y las visiones de un druida
+      apuntaban a los gnolls, pero ellos solo tenían sus mochilas. Él había seguido hacia el sur, tras unos
+      insectos que le parecieron un peligro para todo Feralas, y acabó encerrado vivo en una de sus vainas.
+      En Darnassus les ponen nombre: silítidos, herramientas de una amenaza mucho mayor.
+    en: >-
+      Raschal set out for Thalanaar and never arrived. His wrecked boat, a knife and a druid's visions
+      pointed to the gnolls, but all they had were his packs. He had gone on south, after insects he judged a
+      danger to all of Feralas, and ended up sealed alive in one of their pods. In Darnassus they are given a
+      name: silithid, the tools of a far greater threat.
+  orden: {por: cadena, nota: "4281 va antes de 4135 porque el paquete sale en el mismo sitio y quien lo recibe habla del mensajero."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 4124: principal  # El mensajero desaparecido (43)
+  - 4125: principal  # El mensajero desaparecido (43)
+  - 4127: principal  # Los restos del bote (44)
+  - 4129: principal  # La revelación del cuchillo (44)
+  - 4130: principal  # Lectura psicométrica (44)
+  - 4131: principal  # Los gnolls Zarpaleña (44)
+  - 4281: {peso: secundaria, nota: "Empieza con un paquete que se encuentra en los campamentos gnoll."}  # Una entrega en Thalanaar (44)
+  - 4135: principal  # Las Entrañas Retorcidas (46)
+  - 4265: principal  # Liberado de la colmena (46)
+  - 4266: principal  # La bienvenida de un héroe (46)
+  - 4267: {peso: principal, nota: "Se entrega en Darnassus y cierra la historia."}  # El alzamiento de los silítidos (46)
+
+- id: ruinas
+  titulo: {es: Lo que guardan las ruinas, en: What the ruins keep}
+  resumen:
+    es: >-
+      Entre escombros y ogros, Troyas Brisaluna halló un bastón corriente que no lo era. Nadie le tomaba en
+      serio, y el libro que podía darle la razón costó un viaje por medio mundo y el retrato de una tortuga.
+      Cargado con cuatro llamas que aún arden, el bastón abrió el Monolito de Equinex. Dentro estaba la
+      Piedra del mañana. Alguien se molestó en esconderla, pero Troyas todavía no sabe para qué sirve.
+    en: >-
+      Amid rubble and ogres, Troyas Moonbreeze found an ordinary stave that was anything but. No one took
+      him seriously, and the book that could prove him right cost a journey across half the world and a
+      turtle's portrait. Charged with four flames that still burn, the stave opened the Equinex Monolith.
+      Inside lay the Morrow Stone. Someone took care to hide it, but Troyas does not yet know what it is for.
+  orden: {por: historia, nota: "Primero los ogros que ocupan las ruinas; luego, la investigación. 3445 va al final porque lleva a otra zona."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 2982: secundaria  # Las Altas Tierras Salvajes (44)
+  - 92858: {peso: opcional, nota: "Misión nueva de Forever, de élite."}  # SE BUSCA: Ohk'zi (43)
+  - 2939: {peso: secundaria, nota: "La cadena sale de Feralas: Rut'theran, Tanaris y las Tierras del Interior, y vuelve."}  # La búsqueda del conocimiento (47)
+  - 2940: secundaria  # Feralas: una historia (47)
+  - 2941: secundaria  # El préstamo (48)
+  - 2944: secundaria  # Superistánea FX (48)
+  - 2943: secundaria  # Vuelva con Troyas (48)
+  - 2879: secundaria  # El Bastón de Equinex (50)
+  - 2942: secundaria  # La Piedra del mañana (50)
+  - 3445: {peso: opcional, paso: sale, nota: "Lleva a Tanaris, donde empieza la historia del Templo Sumergido."}  # El Templo Sumergido (51)
+
+- id: tejeluna
+  titulo: {es: Los Tejeluna, en: The Moonweavers}
+  resumen:
+    es: >-
+      Los tauren Tótem Siniestro enjaulaban dragones feéricos, sin que se sepa con qué fin. Kindal y Jer'kai
+      Tejeluna los liberaron y devolvieron el golpe, y Tyrande prometió que sus exploradores lo
+      investigarían. De un nido sin madre salió un huevo que cruzó medio mundo, de Las Mil Agujas a las
+      Tierras del Interior, para que la cría naciera a salvo.
+    en: >-
+      The Grimtotem tauren were caging faerie dragons, to what end no one knows. Kindal and Jer'kai
+      Moonweaver freed them and struck back, and Tyrande promised that her scouts would look into it. From a
+      nest left without a mother came an egg that crossed half the world, from Thousand Needles to the
+      Hinterlands, so that the hatchling could be born safe.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 2969: {peso: secundaria, nota: "Tiene límite de tiempo, y quien la da aconseja ir en grupo."}  # Libertad para todas las criaturas (47)
+  - 2970: secundaria  # La justicia del castigo (47)
+  - 2972: {peso: secundaria, nota: "Se entrega en Darnassus. Puedes juntar el viaje con el del capítulo del mensajero."}  # La justicia del castigo (47)
+  - 3841: {peso: opcional, nota: "Desde aquí la cadena sale de Feralas: Las Mil Agujas y las Tierras del Interior."}  # Un huérfano que busca un hogar (47)
+  - 3842: opcional  # Una corta incubación (47)
+  - 3843: {peso: opcional, nota: "Tiene límite de tiempo: una hora para llegar a las Tierras del Interior."}  # Un nuevo miembro en la familia (47)
+  - 4297: opcional  # Comida para el bebé (47)
+  - 4298: opcional  # El amor parental (48)
+
+- id: vecinos
+  titulo: {es: Vecinos del bosque, en: Neighbors of the forest}
+  resumen:
+    es: >-
+      No todo en Feralas es guerra. Un gigante de piedra cuida de una elfa que se pierde sin parar, Pratt
+      persigue la piel de yeti perfecta, y un goblin quiere abrir tienda en una costa llena de gigantes. Pero
+      Quintis Jonguja estudia en secreto la mañagrana que Corzocelada acapara en nombre del Círculo
+      Cenarion. Es experto en maldiciones, y lo que ve no le gusta nada.
+    en: >-
+      Not everything in Feralas is war. A stone giant looks after an elf who keeps wandering off, Pratt is
+      chasing the perfect yeti hide, and a goblin wants to open shop on a coast full of giants. But Quintis
+      Jonespyre is secretly studying the morrowgrain that Staghelm hoards in the name of the Cenarion Circle.
+      Curses are his field, and he does not like what he sees.
+  orden: {por: criterio, nota: "Son historias sueltas: van por nivel y por sitio. Puedes hacerlas cuando te pillen de camino."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 95599: {peso: opcional, nota: "Misión nueva de Forever. La llave está en una caja vieja (77, 48) y el cofre que abre, cerca (79, 49), junto al Campamento Mojache, que es de la Horda. No he encontrado su narración."}  # The Old Key (42)
+  - 2821: {peso: relleno, nota: "Pieles de yeti."}  # La marca de la calidad (46)
+  - 7733: relleno  # Calidad mejorada (48)
+  - 7735: {peso: repetible, nota: "Solo si te sale la piel."}  # Pellejo de yeti prístino (48)
+  - 2766: {peso: opcional, nota: "Empieza con un localizador que suelta algún enemigo."}  # ¡Encuentra a OOX-22/FE! (45)
+  - 2767: {peso: opcional, nota: "Se entrega en Bahía del Botín. Es una de las tres que pide «Tu propio OOX»."}  # ¡Escolta a OOX-22/FE! (45)
+  - 2844: opcional  # El guardián gigante (49)
+  - 2845: opcional  # Las andanzas de Shay (49)
+  - 7003: opcional  # Gigantes reducidos (48)
+  - 7721: relleno  # Combustible para el Ultra-reductor (48)
+  - 7725: {peso: repetible, nota: "Para el goblin de la costa. Según su texto, la reputación es con el Cártel Bonvapor."}  # Encoge más gigantes (55)
+  - 7726: {peso: repetible, nota: "Igual que la anterior."}  # Más combustible para el Ultra-reductor (55)
+  - 3567: {peso: repetible, nota: "Marli te sube a uno de los Colosos Gemelos, solo de ida."}  # A la cima (25)
+  - 4041: {peso: repetible, nota: "Un elixir a cambio de una raíz del mal."}  # El Elixir de Videre (52)
+  - 81924: {peso: clase, nota: "Druidas. Visto por ti en las Ruinas de Isildien. También lleva a Azshara y a las Tierras del Interior."}  # La sabiduría de los guardianes (50)
+  - 3787: {peso: secundaria, paso: entra, nota: "Trae desde Ventormenta. Es la misma que la siguiente: se hace una."}  # La petición de Jonguja (50)
+  - 3788: {peso: secundaria, nota: "Exige «Investigar la mañagrana», que se hace en Darnassus."}  # La petición de Jonguja (50)
+  - 3791: {peso: secundaria, nota: "La planta se cultiva en Un'Goro."}  # El misterio de mañagrana (50)
+  - 3792: repetible  # Mañagrana a Bastión Plumaluna (55)
+
+- id: masacre
+  tipo: mazmorra
+  mazmorra: 2557
+  nivel: [54, 60]
+  titulo: {es: La Masacre, en: Dire Maul}
+  resumen:
+    es: >-
+      Antes de los ogros, La Masacre fue Eldre'Thalas, una ciudad de altonatos. Para no perder la
+      inmortalidad, el príncipe Tortheldrin apresó al demonio Immol'thar y vivió de su energía durante
+      milenios, hasta enloquecer. Con los dos muertos, el espíritu de la ciudad descansa. La red de
+      Lethtendris vuelve a Plumaluna, los ogros Gordok tienen nuevo rey y lo que traía Telmius se ha perdido.
+    en: >-
+      Before the ogres, Dire Maul was Eldre'Thalas, a Highborne city. To keep his immortality, Prince
+      Tortheldrin imprisoned the demon Immol'thar and lived off its energy for millennia, until he went mad.
+      With both of them dead, the spirit of the city can rest. Lethtendris's web returns to Feathermoon, the
+      Gordok ogres have a new king, and what Telmius carried is lost.
+  orden: {por: criterio, nota: "Primero lo que se coge fuera; luego, por alas: este, norte y oeste, que es el desenlace. Los libros y encargos de la biblioteca, al final."}
+  confianza: alta
+  fuentes: [narracion, "wiki:Prince Tortheldrin", "web:bindonforever.com/dungeons/dire-maul (nivel)"]
+  misiones:
+  - 7494: {peso: opcional, paso: entra, nota: "Trae desde Ventormenta, Forjaz o Darnassus."}  # Bastión Plumaluna (57)
+  - 7488: {peso: principal, nota: "Ala este. Se coge en el Bastión Plumaluna."}  # La Membrana de Lethtendris (57)
+  - 7441: {peso: secundaria, nota: "Ala este. Se coge fuera, en el Pabellón Lariss."}  # Pusillín y el ancestro Azj'Tordin (58)
+  - 7482: {peso: secundaria, nota: "Se coge en el Bastión Plumaluna. Abre los encargos de la biblioteca."}  # Leyendas élficas (60)
+  - 1193: {peso: repetible, nota: "Ala norte."}  # Una trampa rota (60)
+  - 5525: {peso: opcional, nota: "Ala norte."}  # ¡Libera a Knot! (60)
+  - 7429: {peso: repetible, nota: "La misma, a partir de la segunda vez."}  # ¡Libera a Knot! (60)
+  - 5518: {peso: opcional, nota: "Ala norte."}  # El traje de orgo Gordok (60)
+  - 5519: {peso: repetible, nota: "La misma, a partir de la segunda vez."}  # El disfraz de ogro Gordok (60)
+  - 5528: {peso: opcional, nota: "Ala norte."}  # La cata de los Gordok (60)
+  - 99233: {peso: relleno, nota: "Combates de la arena de La Masacre. Misión nueva de Forever."}  # Brawl at the Maul (60)
+  - 97271: {peso: relleno, nota: "Continúa los combates de la arena. Misión nueva de Forever."}  # Maul or Nothing! (60)
+  - 7703: {peso: secundaria, nota: "Se coge en el ala norte, pero el objeto está en el ala oeste."}  # El aunto inacabado de Gordok (60)
+  - 7461: {peso: principal, nota: "Ala oeste."}  # Locura interior (60)
+  - 7877: principal  # El tesoro de los Shen'dralar (60)
+  - 7483: {peso: repetible, nota: "Encantamiento de la biblioteca."}  # El Tratado de Prontitud (60)
+  - 7484: {peso: repetible, nota: "Encantamiento de la biblioteca."}  # El Tratado de Concentración (60)
+  - 7485: {peso: repetible, nota: "Encantamiento de la biblioteca."}  # El Tratado de Protección (60)
+  - 98685: {peso: repetible, nota: "Encantamiento de la biblioteca. Añadida en QuestieDB para Forever, sin narración."}  # Libram of Binding (60)
+  - 7498: {peso: clase, nota: "Pícaros."}  # Garona: un estudio acerca de la discreción y la traición (60)
+  - 7499: {peso: clase, nota: "Guerreros."}  # Códice de Defensa (60)
+  - 7500: {peso: clase, nota: "Magos."}  # El Recetario del Arcanista (60)
+  - 7501: {peso: clase, nota: "Paladines."}  # La Luz y cómo alterarla (60)
+  - 7502: {peso: clase, nota: "Brujos."}  # Controlar las Sombras (60)
+  - 7503: {peso: clase, nota: "Cazadores."}  # La mayor raza de cazadores (60)
+  - 7504: {peso: clase, nota: "Sacerdotes."}  # Sagrada Bologna: lo que la Luz nunca te dirá (60)
+  - 7505: {peso: clase, nota: "Chamanes."}  # El choque de Escarcha y tú (60)
+  - 7506: {peso: clase, nota: "Druidas."}  # El Sueño Esmeralda (60)
+  - 7507: {peso: clase, nota: "Guerreros y paladines."}  # Compendio de Nostro (60)
+  - 7508: {peso: clase, nota: "Guerreros y paladines."}  # Forjar Quel'Serrar (60)
+  - 8948: {peso: opcional, nota: "Parte de una cadena larga que empieza fuera, en las Tierras de la Peste del Este."}  # Un viejo amigo de Anthion (60)
+  - 8949: opcional  # La vendetta de Falrin (60)
+  - 8950: opcional  # El encantamiento del provocador (60)
+  - 8967: {peso: clase, nota: "Druidas y brujos. Parte de la cadena del amuleto de Lord Valthalak, de Roca Negra."}  # La parte izquierda del amuleto de Lord Valthalak (60)
+  - 8990: {peso: clase, nota: "Guerreros y pícaros. La misma cadena."}  # La parte derecha del amuleto de Lord Valthalak (60)
+
+apartados:
+- id: profesiones
+  titulo: {es: Profesiones, en: Professions}
+  misiones:
+  - 2847: opcional  # Armadura de cuero salvaje (45)
+  - 2848: opcional  # Hombreras de cuero salvaje (45)
+  - 2849: opcional  # Jubones de cuero salvaje (45)
+  - 2850: opcional  # Casco de cuero salvaje (45)
+  - 2851: opcional  # Botas de cuero salvaje (45)
+  - 2852: opcional  # Leotardos de cuero salvaje (45)
+  - 2853: opcional  # Maestro de cuero salvaje (45)
+  - 5143: opcional  # Peletería tribal (55)
+- id: festividad
+  titulo: {es: Festival Lunar, en: Lunar Festival}
+  misiones:
+  - 8679: opcional  # Tótem Siniestro el Ancestro (60)
+
+de_otra_zona:
+- 1059: "Sierra Espolón. Solo se entrega aquí."
+- 1100: "Las Mil Agujas. Se entrega en Thalanaar y abre la siguiente."
+- 1101: "Horado Rajacieno. Se coge y se entrega en Thalanaar."
+- 98155: "Las Mil Agujas. Nueva de Forever: se coge y se entrega en Thalanaar."
+- 98156: "Las Mil Agujas. Sigue a la anterior y termina en Ventormenta."
+- 4142: "Cráter de Un'Goro. Pasa por Feralas para ver a Gregan."
+- 4143: "Cráter de Un'Goro. Sigue a la anterior."
+- 3721: "Vega de Tuercespina. Se hace en Bahía del Botín, tras rescatar los tres robots OOX."
+- 94260: "Libranza de artesano. Solo se entrega en Feralas, igual que 94272, 94284 y 94296."
+
+excluidas:
+- 81855: "Incursión de la Pesadilla, de la Temporada de Descubrimiento. QuestieDB dice que ya no está en el juego."
+- 81856: "Igual que 81855."
+- 81857: "Igual que 81855."
+- 81858: "Igual que 81855."
+- 81859: "Igual que 81855."
+- 81860: "Igual que 81855."
+- 81861: "Igual que 81855."
+- 81863: "Igual que 81855."
+- 81864: "Igual que 81855."
+- 81865: "Igual que 81855."
+- 81866: "Igual que 81855."
+- 81867: "Igual que 81855."
+- 81868: "Igual que 81855."
+- 81870: "Igual que 81855."
+- 81871: "Igual que 81855."
+- 81872: "Igual que 81855."
+- 81873: "Igual que 81855."
+- 81874: "Igual que 81855."
+- 97270: "Repite 99233, que es la que tiene texto en el cliente de Forever."
+- 99234: "Otra copia de 99233. QuestieDB no sabe quién la da."
+- 1318: "Repite 7703. QuestieDB no sabe quién la da."
+- 7462: "Repite 7877, que es la que QuestieDB pone a continuación de 7461. Sin confirmar en Forever."
+- 84555: "Repite 7507 sin límite de clase. QuestieDB no sabe quién la da."
+- 82657: "De peletería, por clase. Repite 2849 y es de la misma época."
+
+dudas: []
+
+nota_progreso: "No cuentan las de relleno, las repetibles, las de clase ni los enlaces a otras zonas."
+comprobado:
+- "He leído la narración completa de las misiones originales en Wowhead (juego Classic, en español), incluida la de entrega cuando la tienen."
+- "De dos misiones nuevas de Forever (95599 y 98685) y de la de Tyrisius (81924) no tengo la narración. Bind on Forever solo da el objetivo. El addon la guardará cuando las leas."
+- "Forever puede haber retocado textos antiguos, y aquí no he podido compararlos. Los que vayas leyendo servirán para corregir los resúmenes."
+- "Los niveles de La Masacre varían según la guía. Uso los del buscador de grupos que recoge Bind on Forever: ala este desde el 54; norte y oeste, desde el 56."

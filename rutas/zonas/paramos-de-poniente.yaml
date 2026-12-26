@@ -1,0 +1,218 @@
+# Ruta de lore: Páramos de Poniente y Las Minas de la Muerte (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: paramos-de-poniente
+zona: 40
+faccion: alianza
+sin_jugar: true
+titulo: {es: Páramos de Poniente, en: Westfall}
+
+capitulos:
+
+- id: paramos-granjas
+  titulo: {es: Un carro roto en el camino, en: A broken wagon on the road}
+  resumen:
+    es: >-
+      Los bandidos Defias han vaciado las granjas. Los Cejade esperan junto al camino con el carro roto y su
+      vieja yegua Blanchy; recuperan la escritura de sus tierras y un reloj de su boda, por si un día pueden
+      volver. Los Saldean se quedan, aunque los gólems cosechadores ocupen sus campos. Ozwin Ferropiñón vino
+      de Forjaz a repararlos y acabó escondido en un establo.
+    en: >-
+      Defias bandits have emptied the farms. The Furlbrows wait by the road with a broken wagon and their
+      old horse Blanchy; they get back the deed to their land and a wedding watch, in case they ever return.
+      The Saldeans are staying, even with harvest golems in their fields. Ozwin Ironsprocket came from
+      Ironforge to fix the machines and ended up hiding in a stable.
+  orden: {por: historia, nota: "Los que se marchan, junto a la frontera de Elwynn; luego, los que se quedan en su granja."}
+  confianza: alta
+  fuentes: [narracion, "forever:92909"]
+  misiones:
+  - 64: secundaria  # La reliquia olvidada (12)
+  - 184: {peso: secundaria, nota: "La empieza un documento que sueltan algunos enemigos de la zona."}  # La escritura de Furlbrow (9)
+  - 151: opcional  # La pobre y vieja Blanchy (14)
+  - 36: secundaria  # Estofado de los Páramos de Poniente (10)
+  - 38: opcional  # Estofado de los Páramos de Poniente (13)
+  - 22: opcional  # Pastel de hígado de dentosangre (12)
+  - 9: secundaria  # Campos de la muerte (15)
+  - 92909: {peso: opcional, nota: "Misión nueva de Forever."}  # Cosechar a los cosechadores (15)
+
+- id: paramos-milicias
+  titulo: {es: La Colina del Centinela, en: Sentinel Hill}
+  resumen:
+    es: >-
+      Gryan Mantorrecio volvió de Lordaeron y encontró su tierra en manos de bandidos y abandonada por
+      Ventormenta. Desde la Colina del Centinela dirige las Milicias del Pueblo, formadas por antiguos
+      granjeros como el capitán Danuvin. Combaten a los Defias en granjas, minas y colinas, y a los gnolls
+      que colaboran con ellos. De la capital solo llegan las armaduras que envía Osric Strang en grifo.
+    en: >-
+      Gryan Stoutmantle came home from Lordaeron to find Westfall overrun by bandits and abandoned by
+      Stormwind. From Sentinel Hill he leads the People's Militia, made up of former farmers such as Captain
+      Danuvin. They fight the Defias across farms, mines and hills, along with the gnolls who work with
+      them. All that comes from the capital is the armor Osric Strang sends by gryphon.
+  orden: {por: historia, nota: "La cadena de Gryan da el hilo; los encargos de sus hombres van entre sus pasos."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 109: {peso: secundaria, paso: entra, nota: "El juego la archiva en el Bosque de Elwynn, aunque la da el granjero Saldean."}  # Habla con Gryan Mantorrecio (10)
+  - 12: principal  # Las Milicias del Pueblo (12)
+  - 6181: {peso: opcional, nota: "Solo humanos, como las tres siguientes. Enseña a viajar en grifo."}  # Mensajero a toda prisa (10)
+  - 6281: {peso: opcional, nota: "Se entrega en Ventormenta."}  # Prosigue hasta Ventormenta (10)
+  - 6261: opcional  # Dungar Tragolargo (10)
+  - 6285: opcional  # Regresa con Lewis (10)
+  - 102: secundaria  # En patrulla por Páramos de Poniente (14)
+  - 13: principal  # Las Milicias del Pueblo (14)
+  - 153: opcional  # Pañuelos rojos de cuero (15)
+  - 14: principal  # Las Milicias del Pueblo (17)
+
+- id: paramos-faro
+  titulo: {es: Luces en la costa, en: Lights on the coast}
+  resumen:
+    es: >-
+      El capitán Grisillo murió en las rocas una noche en que el faro estaba apagado: el múrloc Viejo
+      Ojosombrío había ahuyentado a la familia del farero. Volvieron a encenderlo, y los múrlocs los mataron
+      ante el fantasma del capitán, que cuida la llama desde entonces. Ojosombrío muere. Otro ahogado, el
+      capitán Sanders, dejó un rastro de pistas que lleva a su tesoro, en una isla.
+    en: >-
+      Captain Grayson died on the rocks one night when the lighthouse was dark: the murloc Old Murk-Eye had
+      scared the keeper's family away. They returned to light it, and the murlocs killed them in front of
+      the captain's ghost, who now tends the flame. Old Murk-Eye is slain. Another drowned man, Captain
+      Sanders, left a trail of clues to his treasure on an island.
+  orden: {por: historia, nota: "Primero el faro y después el tesoro de otro capitán. La nota quemada, sin relación, cierra el capítulo por ser también una búsqueda de pistas."}
+  confianza: alta
+  fuentes: [narracion, "forever:79008"]
+  misiones:
+  - 103: secundaria  # Guardián de la Llama (16)
+  - 152: secundaria  # Hay moros en la costa (19)
+  - 104: secundaria  # La amenaza costera (20)
+  - 136: {peso: opcional, nota: "La empieza un mapa que se encuentra."}  # El tesoro escondido del capitán Sanders (16)
+  - 138: opcional  # El tesoro escondido del capitán Sanders (16)
+  - 139: opcional  # El tesoro escondido del capitán Sanders (16)
+  - 140: opcional  # El tesoro escondido del capitán Sanders (16)
+  - 79008: {peso: opcional, nota: "Empieza una búsqueda que sigue en Los Baldíos y recorre medio mundo."}  # y la nota que has encontrado... (22)
+
+- id: paramos-pozos
+  titulo: {es: Agua envenenada, en: Poisoned water}
+  resumen:
+    es: >-
+      La elfa Alba Lunajusta busca qué envenena las cosechas. En los pozos hay metales tóxicos; el mar, por
+      ahora, está limpio. Las minas kóbold y gnoll no son la causa, pero en Arroyo de la Luna aparecen
+      suministros de una gran industria oculta bajo el pueblo. En Ventormenta, Duendy Ruedadentada prepara
+      una bomba y Jasper Vil, del IV:7, aporta el detonador en secreto.
+    en: >-
+      The elf Alba Fairmoon is looking for whatever is poisoning the crops. The wells hold toxic metals; the
+      sea, for now, is clean. The mines worked by kobolds and gnolls are not the cause, but supplies found
+      in Moonbrook point to a large industry hidden under the town. In Stormwind, Sprite Jumpsprocket builds
+      a bomb, and Jasper Fel of SI:7 quietly provides the detonator.
+  orden: {por: cadena, nota: "La cadena entera es nueva de Forever y termina en el capítulo de Las Minas de la Muerte."}
+  confianza: alta
+  fuentes: ["forever:92742", "forever:92744", "forever:92745", "forever:92747", "forever:92748", "forever:92749", "forever:92750", "forever:92751", "forever:92752"]
+  misiones:
+  - 92742: {peso: principal, nota: "Misión nueva de Forever, como el resto del capítulo."}  # Probar los pozos (12)
+  - 92744: principal  # Branquias de múrloc (12)
+  - 92745: principal  # El estado de las minas (14)
+  - 92747: principal  # Espionaje en Arroyo de la Luna (15)
+  - 92748: {peso: principal, nota: "Sigue en Ventormenta hasta que se vuelve con Alba."}  # Consultoría explosiva (16)
+  - 92749: principal  # Un plan explosivo (16)
+  - 92750: principal  # Detonación a distancia (16)
+  - 92751: principal  # Detonación a distancia (16)
+  - 92752: principal  # Consultoría explosiva (16)
+
+- id: paramos-defias
+  titulo: {es: Quién manda en los Defias, en: Who leads the Defias}
+  resumen:
+    es: >-
+      Wiley, un pícaro de Villa del Lago, avisa de que los Defias traman algo grande con gnolls, kóbolds y
+      goblins, y menciona a los albañiles. Mathias Shaw, jefe del IV:7, recuerda al maestro del gremio,
+      Edwin VanCleef: reconstruyó Ventormenta tras la Primera Guerra y quedó descontento con el rey. Un
+      mensaje interceptado confirma que dirige la banda. Un ladrón capturado revela dónde está la guarida.
+    en: >-
+      Wiley, a rogue in Lakeshire, warns that the Defias are planning something big with gnolls, kobolds and
+      even goblins, and mentions the Stonemasons. Mathias Shaw, head of SI:7, remembers their master, Edwin
+      VanCleef: he rebuilt Stormwind after the First War and was left unhappy with the king. An intercepted
+      message confirms that he runs the gang. A captured thief gives away the hideout.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 65: {peso: principal, nota: "Se entrega en Villa del Lago, en las Montañas Crestagrana."}  # La hermandad de los Defias (18)
+  - 132: principal  # La hermandad de los Defias (18)
+  - 135: {peso: principal, nota: "Se entrega en Ventormenta."}  # La hermandad de los Defias (18)
+  - 141: principal  # La hermandad de los Defias (18)
+  - 142: principal  # La hermandad de los Defias (18)
+  - 155: principal  # La hermandad de los Defias (18)
+
+- id: paramos-minas-de-la-muerte
+  tipo: mazmorra
+  mazmorra: 1581
+  nivel: [18, 23]
+  titulo: {es: Las Minas de la Muerte, en: The Deadmines}
+  resumen:
+    es: >-
+      En esta mina murieron en un derrumbe muchos compañeros de Wilder Cardortiga, entre ellos su hermano.
+      Ahora es la guarida de los Defias. Edwin VanCleef muere allí, y Gryan Mantorrecio cree que la
+      Hermandad empieza a acabarse. También salta por los aires la forja que envenenaba los campos. Alba
+      Lunajusta comprende con amargura que Ventormenta puso sus planes militares por delante de su gente.
+    en: >-
+      A collapse in this mine killed many of Wilder Thistlenettle's fellow workers, his brother among them.
+      Now it is the Defias hideout. Edwin VanCleef dies there, and Gryan Stoutmantle sees the beginning of
+      the end for the Brotherhood. The forge that was poisoning the fields is blown up too. Alba Fairmoon
+      realizes with dismay that Stormwind put its military plans before its own people.
+  orden: {por: historia, nota: "Primero las que se cogen en Ventormenta y en la Colina del Centinela; al final, los desenlaces de los Defias y de los pozos."}
+  confianza: alta
+  fuentes: [narracion, "forever:92753", "forever:92819", "web:wowhead.com/forever (nivel)"]
+  misiones:
+  - 168: {peso: secundaria, nota: "Se coge en Ventormenta."}  # La recolección de Tarjetas del Sindicato Minero (18)
+  - 167: {peso: secundaria, nota: "Se coge en Ventormenta."}  # Oh, hermano... (20)
+  - 2040: {peso: secundaria, nota: "Se coge en Ventormenta."}  # Asalto subterráneo (20)
+  - 214: {peso: opcional, nota: "Se coge en la Colina del Centinela."}  # Pañuelos rojos de seda (17)
+  - 166: principal  # La hermandad de los Defias (22)
+  - 92753: {peso: principal, nota: "Misión nueva de Forever. Termina a la salida de las minas."}  # Destrucción en las Minas de la Muerte (18)
+  - 92819: {peso: principal, nota: "Misión nueva de Forever. Fuera ya de la mazmorra."}  # Destrucción en las Minas de la Muerte (18)
+
+- id: paramos-tragoamargo
+  titulo: {es: Versos por un trago, en: Verses for a drink}
+  resumen:
+    es: >-
+      Tragoamargo Cebatruenos, un enano de las colinas del sur, pide las cosas en verso. Quiere destilar un
+      licor ámbar, el gran amor de su vida. Necesita agua sagrada, cebada, centeno, maíz, veraplata para el
+      alambique, leña de sicomoro para el carbón y roble quemado para el barril. Con el licor ya filtrado y
+      envejecido, brinda por quien lo ayudó y por sí mismo.
+    en: >-
+      Grimbooze Thunderbrew, a dwarf in the southern hills, makes his requests in verse. He wants to distill
+      an amber liquor, the great love of his life. It takes holy water, barley, rye, corn, truesilver for
+      the still, sycamore wood for charcoal and charred oak for the barrel. Once the drink is filtered and
+      aged, he raises a toast to his helper and to himself.
+  orden: {por: cadena, nota: "Va al final por nivel: la cadena no se puede empezar hasta el 40."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 117: {peso: repetible, nota: "Se puede hacer desde el nivel 10."}  # Cebatruenos (15)
+  - 48: opcional  # Dulce ámbar (44)
+  - 49: opcional  # Dulce ámbar (44)
+  - 50: opcional  # Dulce ámbar (44)
+  - 51: opcional  # Dulce ámbar (44)
+  - 53: opcional  # Dulce ámbar (44)
+
+# No cuentan en el progreso de la zona.
+apartados:
+- id: profesiones
+  titulo: {es: Profesiones, en: Professions}
+  misiones:
+  - 92109: {peso: opcional, nota: "Alquimia. Misión nueva de Forever."}  # Mi primer juego de alquimia (10)
+  - 92110: {peso: opcional, nota: "Alquimia. Misión nueva de Forever."}  # Mi primera poción de verdad (10)
+  - 92910: {peso: opcional, nota: "Ingeniería. Misión nueva de Forever."}  # Cosechar a los cosechadores (15)
+  - 92911: {peso: opcional, nota: "Ingeniería. Misión nueva de Forever."}  # Cosechar a los cosechadores (15)
+
+de_otra_zona:
+- 373: "Ventormenta. La empieza un objeto de Las Minas de la Muerte y sigue en las Mazmorras."
+- 116: "Montañas Crestagrana. Pide la cerveza de Tragoamargo."
+- 143: "Montañas Crestagrana. Un mensaje para Gryan Mantorrecio."
+- 144: "Montañas Crestagrana. La respuesta de Gryan."
+
+excluidas: []
+
+dudas: []
+
+nota_progreso: "No cuentan las repetibles, las de profesión ni los enlaces a otras zonas."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "El nivel recomendado de Las Minas de la Muerte es el de la guía de Forever de Wowhead; otras dan de 16 a 26."

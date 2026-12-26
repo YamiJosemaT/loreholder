@@ -1,0 +1,203 @@
+# Ruta de lore: Frondavil (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: frondavil
+zona: 361
+faccion: alianza
+sin_jugar: true
+titulo: {es: Frondavil, en: Felwood}
+
+capitulos:
+
+- id: frondavil-druidas
+  titulo: {es: Un bosque que curar, en: A forest to heal}
+  resumen:
+    es: >-
+      Durante la última gran guerra cayeron infernales sobre Frondavil, y los cráteres siguen llenos de agua
+      podrida. Taronn Plumarroja esperaba encontrar una sola fuente limpia y no la hay. Arathandris
+      Cielargente no confía a cualquiera lo que sabe: pide antes la savia de unos elementales sin remedio.
+      Con ella y otros restos corruptos prepara un bálsamo que devuelve la salud a las plantas.
+    en: >-
+      During the last great war infernals fell on Felwood, and the craters are still full of foul water.
+      Taronn Redfeather hoped to find a single clean source, and there is none. Arathandris Silversky does not
+      share her knowledge with just anyone: first she asks for the sap of elementals beyond saving. From
+      tainted remains of all kinds she makes a salve that heals sick plants.
+  orden: {por: criterio, nota: "Es la presentación: qué le pasó al bosque y quién intenta curarlo."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 5156: principal  # Investigación acerca de la corrupción (54)
+  - 4101: secundaria  # Limpiar Frondavil (55)
+  - 5882: {peso: relleno, nota: "Primera entrega. Con el bálsamo se curan las plantas del final de este capítulo."}  # Bálsamo por caza (55)
+  - 4103: repetible  # Bálsamo por caza (55)
+  - 5883: {peso: relleno, nota: "Minería."}  # Bálsamo por minería (55)
+  - 4104: {peso: repetible, nota: "Minería."}  # Bálsamo por minería (55)
+  - 5884: {peso: relleno, nota: "Herboristería."}  # Bálsamo por recolección (55)
+  - 4105: {peso: repetible, nota: "Herboristería."}  # Bálsamo por recolección (55)
+  - 5885: {peso: relleno, nota: "Desuello."}  # Bálsamo por desuello (55)
+  - 4106: {peso: repetible, nota: "Desuello."}  # Bálsamo por desuello (55)
+  - 5886: {peso: relleno, nota: "Encantamiento."}  # Bálsamo por desencantamiento (55)
+  - 4107: {peso: repetible, nota: "Encantamiento."}  # Bálsamo por desencantamiento (55)
+  - 996: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Flor del viento corrupta (55)
+  - 998: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Flor del viento corrupta (55)
+  - 1514: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Flor del viento corrupta (55)
+  - 2523: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Melodía corrupta (55)
+  - 2878: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Melodía corrupta (55)
+  - 3363: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Melodía corrupta (55)
+  - 4113: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Melodía corrupta (55)
+  - 4114: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Melodía corrupta (55)
+  - 4115: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Flor del viento corrupta (55)
+  - 4116: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Melodía corrupta (55)
+  - 4117: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Blancoria corrupta (55)
+  - 4118: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Melodía corrupta (55)
+  - 4119: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Dragón nocturno corrupto (55)
+  - 4221: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Flor del viento corrupta (55)
+  - 4222: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Flor del viento corrupta (55)
+  - 4343: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Flor del viento corrupta (55)
+  - 4401: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Melodía corrupta (55)
+  - 4403: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Flor del viento corrupta (55)
+  - 4443: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Blancoria corrupta (55)
+  - 4444: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Blancoria corrupta (55)
+  - 4445: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Blancoria corrupta (55)
+  - 4446: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Blancoria corrupta (55)
+  - 4447: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Dragón nocturno corrupto (55)
+  - 4448: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Dragón nocturno corrupto (55)
+  - 4461: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Blancoria corrupta (55)
+  - 4462: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Dragón nocturno corrupto (55)
+  - 4464: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Melodía corrupta (55)
+  - 4465: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Melodía corrupta (55)
+  - 4466: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Flor del viento corrupta (55)
+  - 4467: {peso: repetible, nota: "Planta que se cura con el bálsamo."}  # Flor del viento corrupta (55)
+
+- id: frondavil-fuego-de-jade
+  titulo: {es: La flauta de madera, en: The wooden flute}
+  resumen:
+    es: >-
+      Los sátiros Fuego de Jade cultivan la corrupción. Xavathras envenenaba una poza de la luna para que
+      Xavaric aprovechara el resultado, y ambos caen. Xavaric llevaba una flauta tallada en un Ancestro, con
+      su espíritu atormentado dentro. Eridan Vientoazul la purifica con agua del Templo de la Luna. Al tocarla
+      en unas ruinas acude Arei, otro espíritu atrapado, que por fin sale de Frondavil.
+    en: >-
+      The Jadefire satyrs cultivate corruption. Xavathras was fouling a moonwell so that Xavaric could enjoy
+      the results, and both are killed. Xavaric carried a flute carved from an ancient, its tormented spirit
+      still bound inside. Eridan Bluewind cleanses it with water from the Temple of the Moon. Played in
+      Irontree Woods it draws Arei, another trapped spirit, who at last leaves Felwood to rest.
+  orden: {por: historia, nota: "Primero las dos contra los Fuego de Jade: el objeto que abre la otra cadena sale de la segunda."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 4421: principal  # La corrupción de los Fuego de Jade (54)
+  - 4906: principal  # Más corrupción (54)
+  - 939: {peso: principal, nota: "Empieza con un objeto que suelta el jefe de la misión anterior."}  # La Flauta de Xavaric (54)
+  - 4441: {peso: principal, nota: "El agua se recoge en Darnassus."}  # Los Ancestros corrompidos (54)
+  - 4442: principal  # ¡Purificada! (54)
+  - 4261: {peso: principal, nota: "Escolta. Se entrega en Canción del Bosque, en Vallefresno."}  # El espíritu de un Ancestro (56)
+
+- id: frondavil-fauces-de-madera
+  titulo: {es: La confianza de los Fauces de Madera, en: The trust of the Timbermaw}
+  resumen:
+    es: >-
+      Los Fauces de Madera se tienen por la única tribu fúrbolg libre de corrupción, pero muchos los matan sin
+      distinguirlos, y por eso recelan de todos. Grazle y Nafien piden ayuda contra los Muertobosque, aunque a
+      Nafien le duele combatir a los de su sangre. Un tótem de esa tribu, que apesta a podredumbre, llega a
+      Kernda, que espera averiguar qué les nubla la mente.
+    en: >-
+      The Timbermaw call themselves the only furbolg tribe free of corruption, yet many kill them without
+      telling them from the rest. So they distrust everyone. Grazle and Nafien ask for help against the
+      Deadwood, and it grieves Nafien to fight his own kin. A totem of that tribe, reeking of decay, goes to
+      Kernda, who hopes to learn what has clouded their minds.
+  orden: {por: historia, nota: "La cadena de Grazle a Salfa manda. Al final, el camino a Cuna del Invierno, que pasa por su bastión."}
+  confianza: alta
+  fuentes: [narracion, "forever:93925"]
+  misiones:
+  - 8460: principal  # Aliado a los Fauces de Madera (48)
+  - 8466: repetible  # Plumas para Grazle (55)
+  - 8462: principal  # Habla con Nafien (55)
+  - 8461: {peso: principal, nota: "Se coge y se hace en el norte de Frondavil, pero el juego la archiva en el Bastión de los Fauces de Madera."}  # Los Muertobosque del Norte (55)
+  - 8467: repetible  # Plumas para Nafien (55)
+  - 8470: {peso: secundaria, nota: "Empieza con un objeto que sueltan los Muertobosque. Se entrega dentro del bastión y exige reputación neutral."}  # El tótem ritual de los Muertobosque (55)
+  - 8465: {peso: secundaria, paso: sale, nota: "Lleva a Cuna del Invierno a través del bastión."}  # Habla con Salfa (55)
+  - 8469: {peso: repetible, nota: "En Cuna del Invierno, con Salfa."}  # Cuentas para Salfa (56)
+  - 93925: {peso: repetible, nota: "Misión nueva de Forever. La pide otra tribu, en el Monte Hyjal."}  # Cuentas para Brerufa (57)
+  - 5249: {peso: opcional, paso: sale, nota: "Lleva a Cuna del Invierno. Excluye la 5250, de Teldrassil, que lleva al mismo sitio."}  # ¡A la Cuna del Invierno! (56)
+
+- id: frondavil-jaedenar
+  titulo: {es: Los blandones de Jaedenar, en: The braziers of Jaedenar}
+  resumen:
+    es: >-
+      En Jaedenar, el Consejo de la Sombra conspira con la Legión Ardiente, oculto tras unos blandones
+      mágicos. Greta Pezuñamusgo quiere saber quién manda. La chamán Islen Vident'aqua pide a los espíritus
+      que limpien agua de la poza corrupta, y con ella se apagan las llamas. Greta descubre a Fel'dan, el que
+      pacta con los demonios. Muere con sus dos súcubos, y el Consejo queda debilitado.
+    en: >-
+      In Jaedenar the Shadow Council plots with the Burning Legion, hidden behind enchanted braziers. Greta
+      Mosshoof wants to know who leads it. The shaman Islen Waterseer asks the spirits to cleanse water from
+      the corrupted moonwell, and with it the flames are put out. Greta then finds Fel'dan, the one making
+      pacts with demons. He dies with his two succubi, and the Council is weakened.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 5155: principal  # Las fuerzas de Jaedenar (51)
+  - 5157: principal  # Una muestra de agua corrupta (52)
+  - 5158: {peso: principal, nota: "Se entrega en la costa de Los Baldíos, al sur de Trinquete."}  # Buscando ayuda espiritual (52)
+  - 5159: principal  # El agua purificada vuelve a Frondavil (54)
+  - 5165: principal  # Sofocar las llamas de protección (55)
+  - 5242: principal  # El golpe final (58)
+
+- id: frondavil-arkonarin
+  titulo: {es: La llave roja, en: The red key}
+  resumen:
+    es: >-
+      Una llave de hueso abre la jaula de Arko'narin, una elfa presa en Jaedenar. Antes de huir recupera la
+      espada de su amigo Trey Forjaluz, caballero de la Mano de Plata, y encuentra su espíritu: murió tras ser
+      torturado. Ella corre a Darnassus a dar la alarma y calla su dolor. Muere la torturadora, Rakaiah, y
+      Jessir Arcolunar recibe los restos de Trey.
+    en: >-
+      A key made of bone opens the cage of Arko'narin, a night elf held in Jaedenar. Before fleeing she
+      recovers the sword of her friend Trey Lightforge, a Knight of the Silver Hand, and meets his spirit: he
+      died after being tortured. She hurries to Darnassus to raise the alarm, hiding her grief. The torturer,
+      Rakaiah, dies, and Jessir Moonbow receives Trey's remains.
+  orden: {por: cadena, nota: "Ocurre en Jaedenar, como el capítulo anterior: se pueden llevar a la vez."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 5202: {peso: secundaria, nota: "Empieza con una llave que sueltan los enemigos de Jaedenar."}  # Una extraña llave roja (55)
+  - 5203: {peso: secundaria, nota: "Escolta."}  # El rescate en Jaedenar (55)
+  - 5204: secundaria  # La reprensión de la Luz (57)
+  - 5385: secundaria  # Restos de Trey Forjaluz (57)
+
+- id: frondavil-hyjal
+  titulo: {es: Lo que baja de la montaña, en: What comes down the mountain}
+  resumen:
+    es: >-
+      El agua que baja del Monte Hyjal trae corrupción a Frondavil. Kelek Guardacielo la halla en los órganos
+      de osos y lobos, que atacan enloquecidos por el dolor. Golhine reconoce una estatua de Malorne, arrojada
+      desde la montaña en la guerra, con un cristal lleno de energía vil. Greta cree que el bosque no sanará
+      antes que Hyjal. El ermitaño Ketharas asiente: harán falta años.
+    en: >-
+      The water running off Mount Hyjal carries corruption into Felwood. Kelek Skykeeper finds it in the
+      organs of bears and wolves, driven to attack by pain. Golhine recognizes a statue of Malorne, thrown
+      from the mountain during the war, bearing a crystal full of fel energy. Greta believes the forest cannot
+      heal before Hyjal does. The hermit Ketharas agrees: it will take many years.
+  orden: {por: criterio, nota: "Son las misiones nuevas de Forever. Van las últimas porque buscan el origen de todo lo anterior y llevan al Monte Hyjal."}
+  confianza: alta
+  fuentes: ["forever:86577", "forever:86611", "forever:91952"]
+  misiones:
+  - 86577: {peso: secundaria, nota: "Misión nueva de Forever."}  # Una muestra de putrescencia (55)
+  - 86611: {peso: secundaria, nota: "Misión nueva de Forever. Empieza en una estatua, en el fondo de un lago."}  # El adorno de señor de los venados (55)
+  - 91952: {peso: principal, paso: sale, nota: "Misión nueva de Forever. Lleva al Monte Hyjal."}  # El origen de la corrupción (55)
+
+de_otra_zona:
+- 5084: "Cuna del Invierno. La cadena de la piroagua pasa por el campamento Muertobosque del norte."
+- 5086: "Cuna del Invierno. Se hace en el Bosque Troncoferro."
+- 5128: "Cuna del Invierno. Se entrega a Kelek Guardacielo."
+
+excluidas: []
+
+dudas: []
+
+nota_progreso: "No cuentan las de relleno, las repetibles ni las plantas corruptas."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever. Las repetibles y las plantas solo tienen textos cortos."
+- "La historia de los Fauces de Madera sigue en su bastión, que es otra zona: aquí queda abierta."

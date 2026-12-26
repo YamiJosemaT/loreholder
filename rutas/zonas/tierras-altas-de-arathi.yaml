@@ -1,0 +1,138 @@
+# Ruta de lore: Tierras Altas de Arathi (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: tierras-altas-de-arathi
+zona: 45
+faccion: alianza
+sin_jugar: true
+titulo: {es: Tierras Altas de Arathi, en: Arathi Highlands}
+
+capitulos:
+
+- id: arathi-stromgarde
+  titulo: {es: La ciudad partida en tres, en: A city split in three}
+  resumen:
+    es: >-
+      Ogros, bandidos y defensores se reparten Stromgarde, y el capitán Nials reconoce que pierde. La
+      Hermandad cortaba los suministros de Costasur y pagaba oro por las insignias de los soldados caídos. Al recuperarlas, sus familias sabrán la verdad. Mueren Marez Cogulla, que trataba con demonios, y Lord Cresta de Halcón, jefe de los bandidos. En la cripta, Alaric sigue honrando a los difuntos.
+    en: >-
+      Ogres, bandits and defenders share Stromgarde, and Captain Nials admits that his side is losing. The
+      Syndicate cut off supplies from Southshore and paid gold for the badges of fallen soldiers. With them recovered, the families will know the truth. Marez Cowl, who dealt with demons, dies, as does Lord
+      Falconcrest, the bandit leader. In the crypt, Alaric still honours the dead.
+  orden: {por: historia, nota: "Primero los suministros, después la ciudad y sus jefes. El aviso para Clarofluvial va al final porque lleva a otra zona."}
+  confianza: alta
+  fuentes: [narracion, "forever:92872", "forever:95315"]
+  misiones:
+  - 634: {peso: opcional, paso: entra, nota: "Trae desde Los Humedales, junto al Puente Thandol."}  # Petición a la Alianza (31)
+  - 681: principal  # Mansión Redilnorte (31)
+  - 682: principal  # Insignias de Stromgarde (37)
+  - 92872: {peso: secundaria, nota: "En la cripta del Castillo de Stromgarde. Misión nueva de Forever."}  # Pasos obedientes (38)
+  - 684: principal  # SE BUSCA: Marez Cogulla (39)
+  - 685: principal  # SE BUSCA: Otto y Lord Cresta de Halcón (40)
+  - 95315: {peso: opcional, paso: sale, nota: "Lleva al Castillo de Farholde, en Clarofluvial. Misión nueva de Forever."}  # El informe de Clarofluvial (38)
+
+- id: arathi-trelane
+  titulo: {es: La torre de Arathor, en: The Tower of Arathor}
+  resumen:
+    es: >-
+      El archimago Trelane defendió la torre de Arathor hasta que tuvo que huir de Stromgarde. Su antiguo alumno Malin envía a Kryten y al enano Skuerto a recuperar lo que dejó. El ogro Kor'gresh ya usa su
+      varita para mandar sobre los suyos. Un ágata encantada activa las defensas de la torre, de donde salen
+      la filacteria, el orbe y el ágata ámbar.
+    en: >-
+      Archmage Trelane defended the Tower of Arathor until he was forced to flee Stromgarde. His former pupil Malin has
+      sent two helpers, Kryten and the dwarf Skuerto, to recover what he left. The ogre Kor'gresh is already using his
+      wand to rule his kin. An enchanted agate wakes the tower's defences, and the phylactery, the orb and the ember
+      agate are carried out.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 690: {peso: opcional, paso: entra, nota: "Trae desde el Barrio de los Magos de Ventormenta."}  # Una petición de Malin (32)
+  - 691: {peso: opcional, nota: "Reactivos de los trols Secacorteza. Abre el resto."}  # Valer su peso en oro (36)
+  - 693: secundaria  # Empuñar la varita (39)
+  - 694: secundaria  # Las defensas de Trelane (39)
+  - 695: secundaria  # Un encantamiento de aprendiz (39)
+  - 696: secundaria  # Ataque a la torre (39)
+  - 697: {peso: secundaria, nota: "Se entrega en Ventormenta."}  # Una petición de Malin (39)
+
+- id: arathi-encuentros
+  titulo: {es: Encuentros en el camino, en: Met along the way}
+  resumen:
+    es: >-
+      Skonk es más pequeño que los demás ogros, que se reían de él. Aprendió a cocinar en vez de pelear, las burlas fueron a más y se marchó. Ahora prepara una receta escrita en su lengua y la comparte con quien le trajo los ingredientes. En un campamento, un desconocido acaba de irse. Su nota dice que esconde su trabajo para protegerlo.
+    en: >-
+      Skonk is smaller than other ogres, and they laughed at him. He learned to cook instead of fighting, the mockery got worse and he left. Now he follows a recipe written in his own language and shares the dish with whoever brought the ingredients. At another camp, a stranger has just gone. His note says he is hiding his work.
+  orden: {por: criterio, nota: "Dos historias sueltas de los caminos de Arathi. La de Skonk, primero, por ser la que está completa."}
+  confianza: media
+  fuentes: ["forever:79624", "forever:79677", "forever:79678", "forever:79976"]
+  misiones:
+  - 79624: {peso: opcional, nota: "Empieza con una receta que se encuentra. El ogro está en Arathi."}  # Cualquiera puede cocinar (40)
+  - 79677: opcional  # Una compra rápida (40)
+  - 79678: opcional  # La cata (40)
+  - 79976: {peso: opcional, sin_confirmar: true, nota: "Es el último paso de un rastro de pistas que pasa antes por otras zonas."}  # Este debe de ser el lugar (32)
+
+- id: arathi-cala-faldir
+  titulo: {es: El tesoro de la Cala de Faldir, en: The treasure of Faldir's Cove}
+  resumen:
+    es: >-
+      Los piratas de O'Breen buscaban un tesoro élfico y perdieron dos de sus tres barcos cuando la marea bajó de golpe. Las nagas mataron a los supervivientes. Dos gnomos cargan unas gafas con la
+      energía de una piedra y encuentran las gemas, que llegan a Bahía del Botín. Las nagas atacan a O'Breen, el único que sabe llevarlos a casa. Sobrevive y espera la marea.
+    en: >-
+      O'Breen's pirates came for an elven treasure and lost two of their three ships when the tide suddenly dropped. Naga killed the survivors. With goggles powered by a stone, two gnomes locate the gems, and a sample reaches Booty Bay. The naga then attack O'Breen, the only one able to sail them home. He survives, and waits for the tide.
+  orden: {por: historia, nota: "La cadena del tesoro manda. 662 y 664 van antes porque cuentan el naufragio."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 663: secundaria  # ¡Tierra a vista! (35)
+  - 662: opcional  # Rescate en alta mar (40)
+  - 664: secundaria  # Ahogar las penas (40)
+  - 665: secundaria  # El tesoro sumergido (40)
+  - 666: secundaria  # El tesoro sumergido (40)
+  - 668: secundaria  # El tesoro sumergido (40)
+  - 669: {peso: secundaria, nota: "Se entrega en Bahía del Botín, en la Vega de Tuercespina."}  # El tesoro sumergido (40)
+  - 670: {peso: secundaria, nota: "Vuelve de Bahía del Botín a Arathi."}  # El tesoro sumergido (40)
+  - 667: secundaria  # La muerte viene de las profundidades (44)
+
+- id: arathi-myzrael
+  titulo: {es: La voz de los cristales, en: The voice in the crystals}
+  resumen:
+    es: >-
+      Desde unos cristales, la princesa Myzrael suplica que la liberen de los gigantes que la encerraron bajo tierra.
+      Se abren las piedras de vínculo, cae su guardián Fozruk y ella promete vengarse. Sus aliados son cultores del
+      Martillo Crepuscular. Theldurin, que huyó de esa orden, comprende el peligro y recompone el pergamino para
+      invocarla. Vencida antes de recobrar fuerzas, Myzrael vuelve a quedar encadenada.
+    en: >-
+      Speaking through crystals, the princess Myzrael begs to be freed from the giants who locked her underground. The
+      binding stones are opened, her guard Fozruk falls, and she swears revenge. Her allies turn out to be Twilight's
+      Hammer cultists. Theldurin, who fled that order, sees the danger and mends the scroll that can summon her. Beaten
+      before her strength returns, Myzrael is chained once more.
+  orden: {por: cadena, nota: "Cierra la zona: es su historia más larga y termina en nivel 50. Pasa por Forjaz y las Tierras Inhóspitas."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 635: {peso: principal, nota: "El fragmento lo suelta un enemigo de la zona."}  # Cristal en las montañas (35)
+  - 642: principal  # La princesa secuestrada (37)
+  - 651: principal  # Piedras de vínculo (38)
+  - 652: principal  # Desbloquear la piedra angular (42)
+  - 653: {peso: principal, nota: "Se entrega en Forjaz."}  # Aliados de Myzrael (40)
+  - 687: {peso: principal, nota: "Lleva a las Tierras Inhóspitas."}  # Theldurin, el perdido (40)
+  - 692: {peso: principal, nota: "Archivada en las Tierras Inhóspitas, donde se hace. Es parte de esta historia."}  # Los fragmentos perdidos (41)
+  - 656: principal  # Invocar a la princesa (50)
+
+de_otra_zona:
+- 659: "Laderas de Trabalomas. La cadena de Phin Odelic se hace en la Granja Go'shek; está en la ruta de Trabalomas."
+- 79975: "Loch Modan. Es la pista anterior a 79976."
+
+excluidas:
+- 636: "QuestieDB no sabe quién la da ni quién la recibe, y no tiene traducción. Repite el comienzo de 635."
+
+dudas:
+- pregunta: "¿Aparece en tu juego «Este debe de ser el lugar»?"
+  detalle: "Es la 79976: un campamento con una cartera, al final de un rastro de pistas que empieza en otras zonas. Está entre los textos de Forever, pero no he confirmado que se pueda hacer."
+- pregunta: "¿Quién da «Theldurin, el perdido» a la Alianza?"
+  detalle: "Es la 687. QuestieDB solo pone a un personaje de la Horda. Por la historia, debería darla Gerrig Agarrahueso, en Forjaz."
+
+nota_progreso: "No cuentan los enlaces a otras zonas ni la que está sin confirmar."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "El juego no dice quién dejó el campamento de 79976 ni en qué trabajaba, así que el resumen tampoco."

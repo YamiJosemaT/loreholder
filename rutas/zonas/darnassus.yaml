@@ -1,0 +1,127 @@
+# Ruta de lore: Darnassus (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: darnassus
+zona: 1657
+faccion: alianza
+sin_jugar: true
+titulo: {es: Darnassus, en: Darnassus}
+
+capitulos:
+
+- id: darnassus-sathrah
+  titulo: {es: Las hilanderas de plata, en: The silver spinnerets}
+  resumen:
+    es: >-
+      La Hermandad de Elune guía a los elfos de la noche desde hace milenios. Ahora le toca un deber triste.
+      Lady Sathrah, una araña amada por Elune, tejía a la luz de la luna y su seda recogía un rocío curativo,
+      pero ha enloquecido. La sacerdotisa A'moora manda poner fin a su sufrimiento y ofrece sus hilanderas en
+      el templo, para que renazca en paz.
+    en: >-
+      The Sisterhood of Elune has guided the night elves for thousands of years. Now a sad duty falls to it.
+      Lady Sathrah, a spider beloved of Elune, spun by moonlight, and her silk gathered a healing dew, but she
+      has lost her mind. Priestess A'moora has her suffering ended and her spinnerets offered in the temple,
+      so that she may be reborn in peace.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion, "forever:98391"]
+  misiones:
+  - 98391: {peso: opcional, nota: "Misión nueva de Forever. Se ofrece en Teldrassil a quien aún no ha empezado la historia de Sathrah."}  # La Hermandad de Elune (10)
+  - 2519: principal  # El templo de la Luna (10)
+  - 2518: {peso: principal, nota: "Se hace en el extremo norte de Teldrassil."}  # Las lagrimas de la Luna (12)
+  - 2520: principal  # El Sacrificio de Sathrah (12)
+
+- id: darnassus-ciudad
+  titulo: {es: La ciudad de los centinelas, en: The sentinels' city}
+  resumen:
+    es: >-
+      Darnassus parece tranquila, pero la centinela Dalia Filosol coloca búhos vigías en el banco, la posada,
+      los túneles y las puertas: cree que algo anda mal en Teldrassil. La tarea forma parte de su devoción a
+      Elune, porque la general Plumaluna quiere que sus centinelas tengan tiempo para rezar. Mientras tanto se
+      crían sables de montar y Raedon Levantapolvo reúne tela para la ciudad.
+    en: >-
+      Darnassus seems calm, but Sentinel Dalia Sunblade posts watchful owls at the bank, the inn, the tunnels
+      and the gates, sensing that something is wrong in Teldrassil. The task is part of her devotion to Elune,
+      for General Feathermoon wants her sentinels to have time for prayer. Meanwhile riding sabers are bred,
+      and Raedon Duskstriker gathers cloth to refill the city's stores.
+  orden: {por: nivel, nota: "Es la vida de la ciudad. Fuera de los búhos, son trámites sin historia."}
+  confianza: alta
+  fuentes: [narracion, "forever:98067", "forever:97074", "forever:95511", "forever:99205", "forever:99214"]
+  misiones:
+  - 98067: {peso: secundaria, nota: "Misión nueva de Forever."}  # Ojos de los centinelas (11)
+  - 6344: {peso: opcional, paso: sale, nota: "Solo elfos de la noche. Lleva a Costa Oscura."}  # Nessa Cantosombrío (10)
+  - 97074: {peso: relleno, nota: "Solo elfos de la noche. Misión nueva de Forever: aprender a montar."}  # Lecciones de monta (40)
+  - 95511: {peso: relleno, nota: "Solo elfos de la noche. Misión nueva de Forever: la primera montura."}  # Tu primer amigo felino (40)
+  - 99205: {peso: relleno, nota: "Solo elfos de la noche. Misión nueva de Forever: aprender a montar, nivel 60."}  # Swift as the Wind (60)
+  - 99214: {peso: relleno, nota: "Solo elfos de la noche. Misión nueva de Forever: la montura de nivel 60."}  # An Epic Ride (60)
+  - 7671: {peso: repetible, nota: "Cambio de una montura antigua."}  # Sustitución de sable de hielo (1)
+  - 7672: {peso: repetible, nota: "Cambio de una montura antigua."}  # Sustitución de sable de la noche (1)
+  - 7792: relleno  # Un donativo de lana (60)
+  - 7798: relleno  # Un donativo de seda (60)
+  - 7799: relleno  # Un donativo de paño mágico (60)
+  - 7800: relleno  # Un donativo de paño rúnico (60)
+  - 7801: repetible  # Un donativo extra de paño rúnico (60)
+
+- id: darnassus-llamadas
+  titulo: {es: Llamadas de lejos, en: Calls from afar}
+  resumen:
+    es: >-
+      Hasta Darnassus llegan problemas de medio mundo. El arqueólogo Mostachogris no sabe nada de su equipo en
+      Costa Oscura, y Ventormenta pide voluntarios contra la Plaga. A Gracina Poderespíritu la inquietan los
+      silítidos, que devoran cuanto encuentran. Creía que su fuerza venía del Cráter de Un'Goro, pero lo
+      aprendido allí la desmiente: hay algo más poderoso en otra parte, y aún no sabe dónde.
+    en: >-
+      Troubles from half the world reach Darnassus. Archaeologist Greywhisker has lost touch with his team in
+      Darkshore, and Stormwind calls for volunteers against the Scourge. Gracina Spiritmight worries about the
+      silithid, which devour everything in their path. She believed their strength came from Un'Goro Crater,
+      but what was learned there proves her wrong: something stronger lies elsewhere, and she does not know
+      where.
+  orden: {por: nivel, nota: "Avisos sueltos que llevan a otras tierras. Los dos de Gracina van seguidos."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 730: {peso: opcional, paso: sale, nota: "Lleva a Costa Oscura."}  # ¿Problemas en Costa Oscura? (14)
+  - 5091: {peso: opcional, paso: sale, nota: "Lleva a las Tierras de la Peste del Oeste. En Ventormenta y Forjaz se ofrece otra igual."}  # Un llamamiento a las armas: las Tierras de la Peste (50)
+  - 4493: {peso: secundaria, paso: sale, nota: "Exige haber acabado «La sublevación de los silítidos», de Tanaris, y vuelve allí."}  # La marcha de los silítidos (53)
+  - 4510: {peso: secundaria, nota: "Cierra la historia de los silítidos de Tanaris y el Cráter de Un'Goro."}  # La calma que precede a la tormenta (54)
+
+- id: darnassus-archidruida
+  titulo: {es: El archidruida Corzocelada, en: Arch Druid Staghelm}
+  resumen:
+    es: >-
+      Fandral Corzocelada trata con desdén a quien le ayuda. Investiga la mañagrana, una hierba que brota en
+      tierra de Un'Goro, sin explicar para qué. Cuando Claro de la Luna pide exploradores, asegura que fue él,
+      y no el Círculo Cenarion, quien salvó a su raza al crear Teldrassil. Mathrengyl lo aclara: Fandral y el
+      guardián Remulos desconfían mutuamente, y el árbol sigue corrompiéndose.
+    en: >-
+      Fandral Staghelm treats his helpers with contempt. He is studying morrowgrain, a herb that sprouts in
+      soil from Un'Goro, without saying why. When Moonglade asks for explorers, he claims that he, not the
+      Cenarion Circle, saved his race by creating Teldrassil. Mathrengyl explains: Fandral and Keeper Remulos
+      suspect each other of trickery, and the tree is still being corrupted.
+  orden: {por: historia, nota: "Primero la investigación, que presenta a Fandral, y después la llamada de Claro de la Luna, que enseña el fondo del asunto."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 3763: {peso: opcional, nota: "En Ventormenta y Forjaz se ofrece otra igual."}  # Ayuda al archidruida Corzocelada (50)
+  - 3764: {peso: secundaria, nota: "La tierra está en el Cráter de Un'Goro."}  # La tierra de Un'Goro (50)
+  - 3781: secundaria  # Investigar la mañagrana (50)
+  - 3785: secundaria  # Investigar la mañagrana (50)
+  - 3803: repetible  # Mañagrana para Darnassus (55)
+  - 1047: {peso: principal, nota: "En Ventormenta y Forjaz se ofrece otra igual."}  # La nueva frontera (55)
+  - 6761: principal  # La nueva frontera (55)
+  - 6762: {peso: principal, paso: sale, nota: "Lleva a Claro de la Luna."}  # Rabine Saturna (55)
+
+de_otra_zona:
+- 940: "Teldrassil. Se entrega a Fandral Corzocelada."
+- 98046: "Teldrassil. «La corona de la Tierra» termina en el Templo de la Luna, igual que 98065."
+- 1037: "Vallefresno. La historia de Velinde Cantoestelar pasa por Darnassus."
+- 4902: "Cuna del Invierno. Se entrega a Fandral Corzocelada, igual que 5253."
+
+excluidas: []
+
+dudas: []
+
+nota_progreso: "No cuentan las de relleno ni las repetibles. Las de montura y la de Nessa son solo para elfos de la noche."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever. Los donativos de tela y los cambios de montura solo tienen un texto corto."
+- "Los textos no explican para qué sirve la investigación de la mañagrana (3785) ni el motivo de la vigilancia (98067), así que los resúmenes tampoco."

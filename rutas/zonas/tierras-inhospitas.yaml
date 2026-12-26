@@ -1,0 +1,219 @@
+# Ruta de lore: Tierras Inhóspitas y Uldaman (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: tierras-inhospitas
+zona: 3
+faccion: alianza
+sin_jugar: true
+titulo: {es: Tierras Inhóspitas, en: Badlands}
+
+capitulos:
+
+- id: inhospitas-campamento
+  titulo: {es: Los que se quedaron fuera, en: Those left outside}
+  resumen:
+    es: >-
+      Los Hierro Negro del clan Forjatiniebla asaltaron la excavación donde trabajaba el prospector Ryedol y mataron
+      a casi todos. Los supervivientes acampan sin comida ni armas, porque los ogros se llevaron los carros. Sigrun
+      Extracero improvisa defensas con chatarra. Más al norte, Dorgaron reúne pruebas de que los yacimientos aún
+      guardan piezas, para que la Liga de Expedicionarios envíe a otro equipo.
+    en: >-
+      Dark Irons of the Shadowforge clan attacked the dig where Prospector Ryedol worked and killed nearly everyone.
+      The survivors are camped with no food or weapons, because ogres took the wagons. Sigrun Ironhew makes defences
+      out of scrap. Farther north, Dorgaron gathers proof that the sites still hold artifacts, so that the Explorers'
+      League will send another crew.
+  orden: {por: historia, nota: "Presenta la zona: el ataque, cómo viven los que escaparon y, al final, los que quieren volver a excavar."}
+  confianza: alta
+  fuentes: [narracion, "forever:97617", "forever:97821"]
+  misiones:
+  - 719: principal  # Un enanos y sus herramientas (35)
+  - 718: secundaria  # Espejismos (38)
+  - 733: secundaria  # ¡A gorronear! (40)
+  - 706: {peso: opcional, nota: "Se hace en el barranco de los dragones negros, al este."}  # Encantamientos de fuego abrasador (45)
+  - 97617: {peso: secundaria, nota: "Misión nueva de Forever."}  # Comprobaciones de seguridad (40)
+  - 97821: {peso: opcional, nota: "Empieza con un objeto que se encuentra. Misión nueva de Forever."}  # Reflejo de espejismo (42)
+
+- id: inhospitas-agmond
+  titulo: {es: El último informe de Agmond, en: Agmond's last report}
+  resumen:
+    es: >-
+      El prospector Vetaferro lleva semanas sin noticias de Agmond, que dirigía una excavación al sur. De él quedan los
+      huesos y una palabra escrita en la piedra: Murdaloc, el trogg que lo mató. Agmond había desenterrado unas urnas
+      antiguas, y Vetaferro sospecha que enfurecen a los troggs igual que los ídolos de Loch Modan. Vengado su
+      compañero, se las lleva para estudiarlas.
+    en: >-
+      Prospector Ironband has heard nothing for weeks from Agmond, who ran a dig in the south. Only bones are left, and
+      a word scratched into the rock: Murdaloc, the trogg who killed him. Agmond had unearthed some ancient urns, and
+      Ironband suspects that they enrage the troggs just as the idols in Loch Modan did. With his colleague avenged, he
+      takes the urns to study.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 707: {peso: opcional, paso: entra, nota: "Trae desde Forjaz hasta Loch Modan, donde se coge la siguiente."}  # ¡Vetaferro te necesita! (37)
+  - 738: {peso: secundaria, nota: "Se coge en Loch Modan."}  # Encontrar a Agmond (38)
+  - 739: {peso: secundaria, nota: "Se entrega en Loch Modan."}  # Murdaloc (42)
+  - 704: {peso: secundaria, nota: "Las urnas están en la excavación de Uldaman. Se entrega en Loch Modan."}  # El sino de Agmond (38)
+
+- id: inhospitas-desierto
+  titulo: {es: Vivir en el desierto, en: Living in the desert}
+  resumen:
+    es: >-
+      Aparejez, un goblin menudo, ahuyenta a las fieras con bombas cegadoras y presume de sus alas de águila ratonera.
+      Un cóndor gigante se tragó la caja negra de una máquina de asedio enana. Un dibujo tosco lleva hasta Hemet Nesingwary, que conoce a Gharrik, la gran ave de la región. Otro
+      grabado muestra una bestia de dos cabezas y apunta a Las Tierras Devastadas.
+    en: >-
+      Rigglefuzz, a small goblin, scares off wild beasts with flash bombs and is proud of his buzzard wings. Inside a
+      giant condor lies the black box of a siege engine from Ironforge. A crude drawing leads to Hemet Nesingwary, who
+      has heard of Gharrik, the great bird of these lands. A different carving shows a two-headed beast and points to
+      the Blasted Lands.
+  orden: {por: nivel, nota: "Es la vida del lugar: encargos y hallazgos sueltos."}
+  confianza: media
+  fuentes: [narracion, "forever:78823", "forever:78830", "forever:81900"]
+  misiones:
+  - 705: {peso: opcional, nota: "Las perlas están en la Vega de Tuercespina."}  # La pesca de perlas (37)
+  - 703: opcional  # Alas de águila ratonera a la parrilla (40)
+  - 708: {peso: repetible, nota: "La caja se encuentra al matar a un cóndor gigante. Se entrega en Forjaz."}  # La caja negra (40)
+  - 78823: {peso: opcional, sin_confirmar: true, nota: "Empieza con un dibujo que se encuentra. Se entrega en la Vega de Tuercespina."}  # El terror de los cielos del desierto (40)
+  - 78830: {peso: opcional, sin_confirmar: true, nota: "Se coge y se entrega en la Vega de Tuercespina."}  # El terror de los cielos del desierto (40)
+  - 81900: {peso: opcional, paso: sale, sin_confirmar: true, nota: "Lleva a Las Tierras Devastadas y abre las misiones de allí."}  # La bestia ardiente (54)
+
+- id: inhospitas-lotwil
+  titulo: {es: Los grilletes de Lotwil, en: Lotwil's shackles}
+  resumen:
+    es: >-
+      Lotwil Veriatus construye unos grilletes para dominar elementales más poderosos que los que cualquier mago ha
+      invocado. Pide piedra, aceite de escarcha y engranajes; su ayudante Lucien, entretanto, se prepara para lo peor con
+      pociones y brazales. Acierta: el primer elemental, Fam'retor, se les escapa con los grilletes puestos. Otros lo
+      derrotan, y Lotwil atribuye el éxito a su propia magia.
+    en: >-
+      Lotwil Veriatus is building shackles to master stronger elementals than any mage has summoned. He asks for stone,
+      frost oil and gears; his assistant Lucien, meanwhile, prepares for the worst with potions and bracers. He is right
+      to: the first elemental, Fam'retor, breaks loose with the shackles still on. Others bring it down, and Lotwil
+      gives the credit to his own magic.
+  orden: {por: historia, nota: "Las dos ramas del experimento se alternan por nivel hasta que el juego las une en 734."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 710: secundaria  # Estudio de los elementos: roca (37)
+  - 713: {peso: secundaria, nota: "El aceite lo hacen los alquimistas."}  # Mantener la cabeza fría (37)
+  - 714: {peso: secundaria, nota: "La pieza la hacen los ingenieros."}  # Un giro... ¿Qué? (37)
+  - 715: {peso: opcional, nota: "Las pociones las hacen los alquimistas."}  # Piedra líquida (37)
+  - 711: secundaria  # Estudio de los elementos: roca (39)
+  - 712: secundaria  # Estudio de los elementos: roca (42)
+  - 716: {peso: opcional, nota: "Los brazales los hacen los herreros."}  # Es mejor la piedra que la tela (42)
+  - 734: secundaria  # Lo tienes crudo (42)
+  - 777: secundaria  # Lo tienes crudo (42)
+  - 778: secundaria  # Lo tienes crudo (45)
+
+- id: inhospitas-dedomaza
+  titulo: {es: Un mensaje escrito con tiza, en: A message in chalk}
+  resumen:
+    es: >-
+      Grez Dedomaza, el jefe de Ryedol, sigue vivo: los Forjatiniebla se lo llevaron a Uldaman para averiguar lo que sabe
+      de los titanes. Pretenden crear gólems mejores. Rescatarlo ya no es posible, pero entrega el amuleto que
+      conduce a unos pergaminos y muere. En Forjaz, Karnik y Belgrum señalan la Fortaleza de Angor, y allí cae el
+      embajador Infernus, enviado por el mismísimo Ragnaros.
+    en: >-
+      Hammertoe Grez, Ryedol's chief, is still alive: the Shadowforge took him to Uldaman to learn what he knows about the
+      titans. They want to build better golems. It is too late to save him, but he hands over the amulet that leads to
+      certain scrolls, and dies. In Ironforge, Karnik and Belgrum point to Angor Fortress, where Ambassador Infernus,
+      sent by Ragnaros himself, is killed.
+  orden: {por: cadena, nota: "Dos pasos, 721 y 722, se hacen ya dentro de Uldaman. El último de la cadena, 1139, está en el capítulo de la mazmorra."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 720: {peso: principal, nota: "Empieza con un mapa arrugado, cerca de la excavación."}  # Un signo de esperanza (35)
+  - 721: {peso: principal, nota: "Dentro de Uldaman."}  # Un signo de esperanza (35)
+  - 722: {peso: principal, nota: "Dentro de Uldaman."}  # El amuleto de los secretos (40)
+  - 723: principal  # Tener fe en el porvenir (40)
+  - 724: {peso: principal, nota: "Se entrega en Forjaz."}  # Tener fe en el porvenir (40)
+  - 725: {peso: principal, nota: "En Forjaz."}  # Avertir de la amenaza (40)
+  - 726: {peso: principal, nota: "En Forjaz."}  # Avertir de la amenaza (40)
+  - 762: {peso: principal, nota: "En la Fortaleza de Angor. Se entrega en Forjaz."}  # Un embajador de mal (44)
+
+- id: inhospitas-uldaman
+  tipo: mazmorra
+  mazmorra: 1337
+  nivel: [41, 51]
+  titulo: {es: Uldaman, en: Uldaman}
+  resumen:
+    es: >-
+      Baelog y su banda quedaron atrapados cuando los troggs tomaron Uldaman; gracias a ellos se halla una cámara oculta. Un collar roto lleva hasta el joyero Talvash, difamado desde que murió su dueño, un paladín. La tablilla de Voluntad que buscaba Dedomaza llega al rey y no a los Hierro Negro. Los Discos de Norgannon cuentan de dónde
+      vienen los enanos: los crearon los titanes.
+    en: >-
+      Baelog and his band were trapped when troggs overran Uldaman; thanks to them the Chamber of Khaz'mul is found. A
+      broken necklace leads to the jeweller Talvash, slandered since a paladin who owned it died. The Tablet of Will that
+      Hammertoe sought reaches the king, not the Dark Irons. The Discs of Norgannon reveal where the
+      dwarves come from: the titans made them.
+  orden: {por: historia, nota: "Primero los enanos perdidos y lo que se coge fuera; al final, la tablilla y los discos, que son el desenlace."}
+  confianza: alta
+  fuentes: [narracion, "web:bindonforever.com/dungeons/uldaman (nivel)"]
+  misiones:
+  - 2398: {peso: secundaria, nota: "Se coge en Forjaz."}  # Los enanos desaparecidos (40)
+  - 2240: {peso: secundaria, nota: "Se coge dentro y se entrega en Forjaz."}  # La cámara oculta (40)
+  - 1360: {peso: opcional, nota: "Se coge en Forjaz."}  # Los tesoros reclamados (43)
+  - 2418: {peso: opcional, nota: "Se coge en las Tierras Inhóspitas."}  # Las piedras de energía (36)
+  - 17: {peso: opcional, nota: "Se coge en Thelsamar, en Loch Modan, tras 2500."}  # Componentes de Uldaman (42)
+  - 2198: {peso: secundaria, nota: "Empieza con un collar que se encuentra dentro. Se entrega en Forjaz."}  # El collar hecho añicos (41)
+  - 2199: {peso: secundaria, nota: "En Forjaz."}  # Esa información tiene un precio (41)
+  - 2200: secundaria  # El regreso a Uldaman (42)
+  - 2201: secundaria  # Encuentra las gemas (43)
+  - 3375: {peso: repetible, nota: "Solo hace falta si se pierde la ampolla."}  # Otra ampolla (42)
+  - 2204: secundaria  # Restaurar el collar (44)
+  - 2361: {peso: secundaria, nota: "En Forjaz."}  # Restaurar el collar (44)
+  - 1139: {peso: principal, nota: "Se coge en Forjaz, al acabar el capítulo anterior."}  # Las tablillas perdidas de Voluntad (45)
+  - 2278: {peso: principal, nota: "Al final de la mazmorra."}  # Los discos de platino (47)
+  - 2279: {peso: principal, nota: "Se entrega en Forjaz, donde la historia continúa."}  # Los discos de platino (47)
+
+- id: inhospitas-theldurin
+  titulo: {es: Las advertencias de Theldurin, en: Theldurin's warnings}
+  resumen:
+    es: >-
+      Theldurin el Perdido huyó de una orden oscura y perdió la razón. Teme a quienes están bajo tierra y no se atreve a nombrarlos. Pide una tablilla de Uldaman y un compendio que solo guardan sus antiguos hermanos;
+      Gerrig Agarrahueso lo entrega engañado. Theldurin recompone también el pergamino para
+      invocar a Myzrael, la princesa presa bajo Arathi, y así volver a encerrarla.
+    en: >-
+      Theldurin the Lost fled a dark order and lost his mind. He fears those below the ground and dares not name them. He asks for a tablet from Uldaman and a digest kept only by his former brothers; Gerrig Bonegrip is tricked into giving it up. Theldurin also mends the scroll that summons Myzrael, the princess held beneath Arathi, to lock her away again.
+  orden: {por: historia, nota: "Va tras Uldaman porque la tablilla está allí. 692 es un paso de la historia de Myzrael, de la ruta de Arathi."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 709: {peso: secundaria, nota: "La tablilla está dentro de Uldaman."}  # La solución a la maldición (40)
+  - 727: {peso: secundaria, nota: "Se entrega en Forjaz."}  # Ir a Forjaz a buscar el "Compendio" de Yagyin (40)
+  - 735: {peso: secundaria, nota: "En Forjaz. Los objetos están en otras zonas."}  # La Estrella, la Mano y el Corazón (44)
+  - 737: secundaria  # El saber prohibido (40)
+  - 692: {peso: principal, nota: "Exige la 687, de las Tierras Altas de Arathi, y sigue allí con la 656."}  # Los fragmentos perdidos (41)
+
+- id: inhospitas-lethlor
+  titulo: {es: El sello del barranco, en: The seal in the ravine}
+  resumen:
+    es: >-
+      Garek viene por orden de Krasus, del Kirin Tor. En un barranco siguen presos Cinchoscura y Hematus, lugartenientes de Alamuerte, pero unos ogros han robado el Signo de la Tierra que los ata y cerca anidan dragones negros. Como la prisión ya no es segura, Garek decide abrirla: el sello se rompe y los gemelos mueren antes de que nadie los libere.
+    en: >-
+      Garek was sent by Krasus of the Kirin Tor. Blacklash and Hematus, two of Deathwing's lieutenants, are
+      still imprisoned in Lethlor Ravine, but ogres have stolen the Sign of the Earth that binds them, and black dragons nest nearby. Since the prison is no longer safe, Garek decides to open it: the seal is broken and the twins are killed.
+  orden: {por: cadena, nota: "Cierra la zona por nivel (50). El juego exige antes 718, del primer capítulo."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 732: principal  # Terremotos (43)
+  - 717: principal  # Terremotos (50)
+  - 779: {peso: repetible, nota: "Es el propio sello, que se usa durante 717."}  # El Sello de la Tierra (50)
+
+de_otra_zona:
+- 687: "Tierras Altas de Arathi. Es la que lleva hasta Theldurin; está en la ruta de Arathi, con 656, el desenlace."
+- 2500: "Loch Modan. Ingredientes de las Tierras Inhóspitas; abre la 17, de Uldaman."
+- 2439: "Forjaz. Continúa la historia de los discos."
+- 81917: "Las Tierras Devastadas. Sigue a 81900."
+
+excluidas: []
+
+dudas:
+- pregunta: "¿Has encontrado «El terror de los cielos del desierto» o «La bestia ardiente»?"
+  detalle: "Son 78823 y 78830 (un dibujo de un ave y Hemet Nesingwary) y 81900 (un grabado). Sus textos están en Forever, pero no he confirmado que se puedan hacer. Hasta entonces no cuentan."
+
+nota_progreso: "No cuentan las repetibles, las que están sin confirmar ni los enlaces a otras zonas."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "El juego no dice quiénes son los que teme Theldurin, así que el resumen tampoco."

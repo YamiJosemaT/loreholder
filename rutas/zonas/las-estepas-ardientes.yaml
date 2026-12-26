@@ -1,0 +1,302 @@
+# Ruta de lore: Las Estepas Ardientes y la montaña Roca Negra (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: las-estepas-ardientes
+zona: 46
+faccion: alianza
+sin_jugar: true
+titulo: {es: Las Estepas Ardientes, en: Burning Steppes}
+
+capitulos:
+
+- id: estepas-penacho
+  titulo: {es: Los sabios del Peñacho Llamarada, en: The scholars of Flame Crest}
+  resumen:
+    es: >-
+      Maxwort Suprandor busca el saber de los Siete, unos enanos antiguos, para hacerse rico, y consigue una copia de su tablilla en las ruinas de Thaurissan. Tinkee Vaporio captura la esencia de crías de dragón y sueña con congelar huevos para un patrón al que teme. Mathredis Fuegostelar acaba por oro los tratados de su maestro y maldice la adicción que lo empuja a hacerlo.
+    en: >-
+      Maxwort Uberglint pursues the knowledge of the Seven, dwarves of old, because he hopes it will make him rich, and has
+      their tablet copied in the ruins of Thaurissan. Tinkee Steamboil captures the essence of dragon whelps and dreams of
+      freezing eggs; all for a patron she fears. Mathredis Firestar finishes his master's librams for gold,
+      and curses the craving that drives him to it.
+  orden: {por: nivel, nota: "Presenta a quienes viven en las estepas por su cuenta. Lo de Tinkee sigue en la Cumbre de Roca Negra."}
+  confianza: alta
+  fuentes: [narracion, "forever:84211"]
+  misiones:
+  - 4296: secundaria  # La tablilla de los Siete (50)
+  - 4726: secundaria  # Esencia de cría (52)
+  - 4808: {peso: secundaria, paso: sale, nota: "Lleva a Cuna del Invierno. Allí siguen 4809 y 4810, que vuelven con Tinkee."}  # Felnok Acerovera (54)
+  - 4463: {peso: repetible, nota: "Pide materiales y oro."}  # Tratado sobre Reflexión (55)
+  - 4481: {peso: repetible, nota: "Pide materiales y oro."}  # Tratado de constitución (55)
+  - 4482: {peso: repetible, nota: "Pide materiales y oro."}  # Tratado de tenacidad (55)
+  - 4483: {peso: repetible, nota: "Pide materiales y oro."}  # Tratado sobre Resistencia (55)
+  - 4484: {peso: repetible, nota: "Pide materiales y oro."}  # Tratado de voracidad (55)
+  - 84211: {peso: opcional, sin_confirmar: true, nota: "Es un paso de una cadena de Cuna del Invierno. Empieza en una bolsa roja."}  # Guarida de furtivos (60)
+
+- id: estepas-oralius
+  titulo: {es: Oralius y el capitán Winky, en: Oralius and Captain Winky}
+  resumen:
+    es: >-
+      Oralius manda ataques contra los ogros Pirontraña, que guardan la Roca Machacamiedo para los orcos Roca Negra. Muere su
+      jefe, Gor'tesh, y su cabeza acaba clavada en una pica en lo alto de la roca. El plan funciona, pero Oralius discute con un tal Winky al que nadie más ve, colecciona orejas de ogro y asegura ser el único cuerdo del campamento.
+    en: >-
+      Oralius orders strikes against the Firegut ogres, who guard Dreadmaul Rock for the Blackrock orcs. Their leader,
+      Gor'tesh, is killed, and his head ends up on a pike at the top of the rock. The plan works, but Oralius shouts at
+      someone called Winky whom no one else can see, collects ogre ears and insists that he is the only sane person in the
+      camp.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 3823: secundaria  # El exterminio de los Ardentrañas (52)
+  - 3824: secundaria  # Gor'tesh, el Señor bruto (53)
+  - 3825: secundaria  # Una cabeza ogro empalada = FIESTA (53)
+  - 4283: opcional  # ¡CINCUENTA! ¡SÍ! (56)
+
+- id: estepas-maestros
+  titulo: {es: Los verdaderos maestros, en: The true masters}
+  resumen:
+    es: >-
+      Helendis Rivacuerno descubre que el Vuelo Negro maneja a los orcos Roca Negra. Salomón, magistrado de Villa del Lago,
+      suplica ayuda a Ventormenta, pero Bolvar pide pruebas y consulta a Lady Prestor. En vez de un ejército envía un ayudante. Las pruebas existían: las reunió el alguacil Windsor antes de caer en una emboscada. John Andrajoso, que huyó, dice que sigue preso.
+    en: >-
+      Helendis Riverhorn discovers that the black dragonflight controls the Blackrock orcs. Solomon, magistrate of
+      Lakeshire, begs Stormwind for help, but Bolvar wants proof and listens to Lady Prestor. Instead of an army he sends a
+      single deputy. The proof did exist: Marshal Windsor had gathered it before he was ambushed. Ragged John, who ran away,
+      says that he is still alive, and a prisoner.
+  orden: {por: cadena, nota: "Es la historia principal de las estepas. Continúa en las Profundidades de Roca Negra con 4241."}
+  confianza: media
+  fuentes: [narracion, "wiki:Reginald Windsor (por el buscador)"]
+  misiones:
+  - 4182: principal  # La amenaza de los dragonantes (54)
+  - 4183: {peso: principal, nota: "Se entrega en Villa del Lago, en las Montañas Crestagrana."}  # Los verdaderos maestros (54)
+  - 4184: {peso: principal, nota: "Se entrega en Ventormenta."}  # Los verdaderos maestros (54)
+  - 4185: {peso: principal, nota: "En Ventormenta."}  # Los verdaderos maestros (54)
+  - 4186: {peso: principal, nota: "Se entrega en Villa del Lago."}  # Los verdaderos maestros (54)
+  - 4223: principal  # Los verdaderos maestros (54)
+  - 4224: principal  # Los verdaderos maestros (54)
+
+- id: estepas-puertas
+  titulo: {es: A las puertas de la montaña, en: At the mountain's gates}
+  resumen:
+    es: >-
+      Los magos de Jalinda Sprig no consiguen entrar en las Profundidades: el elemental Pyron guarda la cantera y los
+      devuelve chamuscados. Al morir pronuncia el nombre de Incendius, un siervo de Ragnaros capaz de levantarlo otra vez de
+      sus cenizas. Mientras tanto, Cyrus Therepentio, del Vuelo Negro, recibe con desprecio a quien trae la escama de
+      Velarok y se digna a encargarle algo.
+    en: >-
+      Jalinda Sprig's mages cannot get into the Depths: the elemental Pyron guards the quarry and sends them back singed. As
+      he dies he speaks the name of Incendius, a servant of Ragnaros able to raise him from his ashes again. Meanwhile Cyrus
+      Therepentous, of the black dragonflight, greets with contempt whoever brings Velarok's scale, and then deigns to set
+      them a task.
+  orden: {por: criterio, nota: "Las dos historias que obligan a entrar en las Profundidades, justo antes de la mazmorra."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 4262: {peso: secundaria, nota: "Sigue con 4263, dentro de la mazmorra."}  # Gran maestro Pyron (52)
+  - 4022: {peso: secundaria, nota: "Para quien hizo la historia de Velarok, en La Garganta de Fuego."}  # Un sabor a llamarada (54)
+  - 4023: {peso: secundaria, nota: "La misma, para quien no la hizo. Solo se puede hacer una de las dos."}  # Un sabor a llamarada (54)
+
+- id: estepas-profundidades
+  tipo: mazmorra
+  mazmorra: 1584
+  nivel: [52, 60]
+  titulo: {es: Profundidades de Roca Negra, en: Blackrock Depths}
+  resumen:
+    es: >-
+      El espectro de Franclorn Forjador da la llave de su ciudad a cambio de recuperar su martillo. Windsor, que había
+      perdido la esperanza, recobra sus pruebas, escapa y parte hacia Ventormenta a enfrentarse con Lady Prestor. Por orden
+      de Magni muere el emperador Thaurissan, a quien culpan de hechizar a la princesa Moira. Ella lo llora: era su marido, y su futuro hijo heredará Forjaz.
+    en: >-
+      The ghost of Franclorn Forgewright gives up the key to his city in return for his hammer. Windsor, who had lost hope,
+      recovers his evidence, escapes and sets off for Stormwind to confront Lady Prestor. On Magni's orders Emperor
+      Thaurissan is killed, blamed for enchanting Princess Moira. She mourns him: he was her husband, and the child she is
+      carrying will inherit Ironforge.
+  orden: {por: historia, nota: "Primero la llave y los encargos que se cogen fuera; después, Windsor; al final, la historia del rey Magni, que es el desenlace."}
+  confianza: alta
+  fuentes: [narracion, "forever:82062", "web:bindonforever.com/dungeons/blackrock-depths (nivel)"]
+  misiones:
+  - 3801: {peso: secundaria, nota: "La da un espectro, en la montaña Roca Negra."}  # El legado de los Hierro Negro (52)
+  - 3802: secundaria  # El legado de los Hierro Negro (52)
+  - 4263: {peso: secundaria, nota: "Se coge en Las Estepas Ardientes."}  # ¡Incendius! (56)
+  - 4324: {peso: opcional, paso: entra, nota: "Trae hasta las estepas, donde está Yuka."}  # Yuka Llavenrosca (53)
+  - 4136: {peso: secundaria, nota: "Se coge en Las Estepas Ardientes."}  # Ribbly Llavenrosca (53)
+  - 4128: {peso: opcional, paso: entra, nota: "Lleva a Kharanos, en Dun Morogh, donde se coge la siguiente."}  # Ragnar Cebatruenos (55)
+  - 4126: {peso: opcional, nota: "Se coge en Kharanos, en Dun Morogh."}  # Hurley Negrálito (55)
+  - 4123: {peso: opcional, nota: "Se coge en Las Estepas Ardientes."}  # El Corazón de la Montaña (55)
+  - 4286: {peso: opcional, nota: "Se coge en Las Estepas Ardientes. Es de Oralius."}  # Buena mercancía (56)
+  - 4201: {peso: opcional, nota: "Se coge dentro. Los ingredientes están en otras zonas."}  # La poción de enamoramiento (54)
+  - 4295: {peso: repetible, nota: "Dentro, en la taberna."}  # La cerveza de Sinrosca (1)
+  - 82062: {peso: opcional, sin_confirmar: true, nota: "La da un viajero que no se presenta."}  # Para siempre (56)
+  - 4024: {peso: secundaria, nota: "Se coge en Las Estepas Ardientes. Es de Cyrus."}  # Un sabor a llamarada (58)
+  - 4241: {peso: principal, nota: "Se coge en Las Estepas Ardientes."}  # El alguacil Windsor (54)
+  - 4242: principal  # Esperanza perdida (54)
+  - 4264: {peso: principal, nota: "Empieza con una nota que suelta un enemigo de dentro."}  # Una nota arrugada (58)
+  - 4282: principal  # Una esperanza hecha trizas (58)
+  - 4322: {peso: principal, nota: "Escolta. Continúa en Ventormenta."}  # La fuga de la prisión (58)
+  - 3702: {peso: secundaria, nota: "Archivada en Forjaz. Abre la historia del rey Magni."}  # Las ruinas humeantes de Thaurissan (54)
+  - 3701: {peso: secundaria, nota: "Archivada en Forjaz, pero se hace en las ruinas de Thaurissan, en las estepas."}  # Las ruinas humeantes de Thaurissan (54)
+  - 4341: {peso: principal, nota: "Se coge en Forjaz."}  # Kharan Martillazo (59)
+  - 4342: principal  # La leyenda de Kharan (59)
+  - 4361: {peso: principal, nota: "Se entrega en Forjaz."}  # Portador de malas noticias (59)
+  - 4362: {peso: principal, nota: "Se coge en Forjaz."}  # El destino del reino (59)
+  - 4363: {peso: principal, nota: "Se entrega en Forjaz."}  # La sorpresa de la princesa (59)
+  - 7604: {peso: opcional, nota: "Empieza con un contrato. Pide un lingote del Núcleo de Magma.", banda: 2717}  # Un contrato vinculante (60)
+  - 9015: {peso: opcional, nota: "Es de la cadena de Lord Valthalak. Viene de La Masacre."}  # El reto (60)
+
+- id: estepas-cumbre
+  tipo: mazmorra
+  mazmorra: 1583
+  nivel: [55, 60]
+  titulo: {es: Cumbre de Roca Negra, en: Blackrock Spire}
+  resumen:
+    es: >-
+      Bijou, una espía de la Horda, confirma a la Alianza que los orcos Roca Negra obedecen a Nefarian, hijo de Alamuerte.
+      Maxwell ordena matar a sus jefes: Voone, Omokk, Vermiothalak y, en lo alto, el general Drakkisath, cuya sangre abre la
+      guarida de Onyxia. Tinkee consigue sus huevos de dragón, pero el Alba Argenta la engaña para que no lleguen a su siniestro amo.
+    en: >-
+      Bijou, a spy for the Horde, confirms to the Alliance that the Blackrock orcs obey Nefarian, son of Deathwing. Maxwell
+      orders the death of their leaders: Voone, Omokk, Wyrmthalak and, at the top, General Drakkisath, whose blood opens
+      Onyxia's lair. Tinkee gets her dragon eggs, but the Argent Dawn tricks her and keeps them from her master, a servant of the Scourge.
+  orden: {por: historia, nota: "Primero los encargos de la parte baja, luego Bijou y Maxwell, los huevos de Tinkee y la parte alta, que es el desenlace."}
+  confianza: alta
+  fuentes: [narracion, "web:bindonforever.com/dungeons/blackrock-spire (nivel)"]
+  misiones:
+  - 4701: {peso: secundaria, nota: "Se coge en Las Estepas Ardientes."}  # Acaba con el origen de la amenaza (59)
+  - 4729: {peso: opcional, nota: "Se coge en Las Estepas Ardientes."}  # Las mascotas exótica de Kibler (59)
+  - 4862: {peso: opcional, nota: "Se coge en Las Estepas Ardientes."}  # Bestia amaestrada (59)
+  - 4866: {peso: opcional, nota: "Se coge en Las Estepas Ardientes."}  # La leche de la madre (60)
+  - 4867: {peso: opcional, nota: "Se coge dentro."}  # Urok Doomhowl (60)
+  - 4766: {peso: opcional, paso: entra, nota: "Trae desde Ventormenta."}  # Mayara Alasol (60)
+  - 4764: {peso: opcional, nota: "Se coge en Las Estepas Ardientes."}  # El Broche de Equipasino (60)
+  - 4765: {peso: opcional, nota: "Se entrega en Ventormenta."}  # Entrega a Crestabuena (60)
+  - 4788: {peso: secundaria, nota: "Se coge en Tanaris. Es de la historia de Yeh'kinya."}  # Las últimas tablillas (58)
+  - 5001: {peso: principal, nota: "Se coge dentro."}  # Las pertenencias de Bijou (59)
+  - 5002: principal  # Un mensaje para Maxwell (59)
+  - 5081: principal  # La misión de Maxwell (60)
+  - 4742: {peso: secundaria, nota: "Se coge dentro. Es la llave de la parte alta."}  # El Sello de ascensión (60)
+  - 4743: {peso: secundaria, nota: "Se hace en el Marjal Revolcafango."}  # El Sello de ascensión (60)
+  - 4907: {peso: opcional, paso: entra, nota: "Trae desde Cuna del Invierno."}  # Tinkee Vaporino (60)
+  - 4734: {peso: secundaria, nota: "Exige los encargos de Cuna del Invierno (4809 y 4810)."}  # Un huevo congelado (60)
+  - 4735: secundaria  # La colecta de huevos (60)
+  - 5522: {peso: secundaria, paso: sale, nota: "Lleva a las Tierras de la Peste del Este y abre misiones allí."}  # Leonid Barthalomew (60)
+  - 5160: {peso: secundaria, paso: sale, nota: "Se coge dentro. Lleva a Cuna del Invierno."}  # El Protectorado de la matrona (60)
+  - 5047: {peso: opcional, nota: "Se coge dentro y se entrega en Cuna del Invierno."}  # ¡Pip Perspicaz, a su servicio! (60)
+  - 5089: {peso: principal, nota: "Empieza con una carta que suelta un enemigo de la parte baja."}  # Orden del general Drakkisath (60)
+  - 5102: principal  # Muerte al general Drakkisath (60)
+  - 6502: {peso: principal, nota: "Se coge en Cuna del Invierno, tras la cadena que sigue a las Profundidades en Ventormenta."}  # Amuleto Pirodraco (60)
+  - 7761: {peso: secundaria, nota: "Empieza con una carta que suelta un enemigo. Es la entrada de la Guarida Alanegra.", banda: 2677}  # La orden de Puño Negro (60)
+
+- id: estepas-valthalak
+  titulo: {es: El amuleto de Lord Valthalak, en: Lord Valthalak's amulet}
+  resumen:
+    es: >-
+      Unos mercenarios robaron el amuleto de Lord Valthalak sin saber que guardaba su espíritu, y se lo repartieron. Desde
+      entonces, asesinos espectrales los persiguen. Bodley, que ya es un fantasma, ayuda a reunir los trozos invocando las
+      almas de sus compañeros muertos. Con el amuleto entero, Valthalak revive, cae de nuevo y recupera lo suyo. A los que
+      quedan los perdona, de momento.
+    en: >-
+      A band of mercenaries stole Lord Valthalak's amulet, not knowing that it held his spirit, and split it among
+      themselves. Spectral assassins have hunted them ever since. Bodley, already a ghost, helps gather the pieces by calling
+      up the souls of his dead companions. With the amulet whole, Valthalak rises, falls again and takes back what is his. He
+      spares the survivors, for now.
+  orden: {por: cadena, nota: "Cada clase hace un par de pasos distintos y se juntan al final. Va tras la Cumbre porque acaba allí, en la sala de La Bestia."}
+  confianza: alta
+  fuentes: [narracion, "forever:84186"]
+  misiones:
+  - 8960: {peso: secundaria, nota: "Se coge en Forjaz, tras una cadena que empieza allí y pasa por La Masacre."}  # El triste destino de Bodley (60)
+  - 8961: {peso: secundaria, nota: "Pasa por las dos mazmorras de la montaña y por Silithus."}  # Tres reyes de Fuego (60)
+  - 8962: {peso: clase, nota: "Guerreros y magos. En Silithus."}  # Componentes importantes (60)
+  - 8963: {peso: clase, nota: "Brujos y druidas. En Cuna del Invierno."}  # Componentes importantes (60)
+  - 8964: {peso: clase, nota: "Cazadores y pícaros. En las Tierras de la Peste del Este."}  # Componentes importantes (60)
+  - 8965: {peso: clase, nota: "Paladines, sacerdotes y chamanes. Junto a la costa de Trabalomas."}  # Componentes importantes (60)
+  - 8966: {peso: clase, nota: "Guerreros y magos. En la Cumbre de Roca Negra."}  # La parte izquierda del amuleto de Lord Valthalak (60)
+  - 8985: {peso: clase, nota: "Guerreros y pícaros. En Cuna del Invierno."}  # Más componentes importantes (60)
+  - 8986: {peso: clase, nota: "Paladines, chamanes y druidas. En Silithus."}  # Más componentes importantes (60)
+  - 8987: {peso: clase, nota: "Sacerdotes y magos. En las Tierras de la Peste del Este."}  # Más componentes importantes (60)
+  - 8988: {peso: clase, nota: "Cazadores y brujos. Junto a la costa de Trabalomas."}  # Más componentes importantes (60)
+  - 8989: {peso: clase, nota: "Paladines, chamanes y druidas. En la Cumbre de Roca Negra."}  # La parte derecha del amuleto de Lord Valthalak (60)
+  - 8994: secundaria  # Últimos preparativos (60)
+  - 8995: {peso: secundaria, nota: "En la Cumbre de Roca Negra, parte alta."}  # Mea Culpa, Lord Valthalak (60)
+  - 8996: secundaria  # Regresa junto a Bodley (60)
+
+- id: estepas-nucleo
+  tipo: banda
+  mazmorra: 2717
+  nivel: [60, 60]
+  titulo: {es: Núcleo de Magma, en: Molten Core}
+  resumen:
+    es: >-
+      Bajo las Profundidades se abre el reino de Ragnaros, el señor del fuego. Lothos Levantagrietas conoce una fisura que
+      lleva hasta él. El duque Hydraxis, de los señores del agua, quiere muertos a sus capitanes, Lucifron, Sulfuron,
+      Gehennas y Shazzrah, y recibe sus manos. Allí aparecen también las gafas que Narain necesita para traducir, perdidas
+      por un ladrón fisgón.
+    en: >-
+      Beneath the Depths opens the realm of Ragnaros, the Firelord. Lothos Riftwaker knows of a rift that leads there. Duke
+      Hydraxis, of the Waterlords, wants its captains dead: Lucifron, Sulfuron, Gehennas and Shazzrah. He is brought their
+      hands. The goggles that Narain needs for his translation turn up there too, lost by a prying thief.
+  orden: {por: criterio, nota: "Primero la entrada; luego los encargos de Hydraxis y Narain. La reputación, al final."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 7848: {peso: principal, nota: "Se coge en la montaña Roca Negra. Abre la entrada directa a la banda."}  # Armonización con el Núcleo (60)
+  - 6822: {peso: secundaria, nota: "Archivada en Azshara, donde se coge."}  # El Núcleo de Magma (60)
+  - 6824: {peso: secundaria, nota: "Archivada en Azshara. Pide reputación con los señores del agua."}  # Las manos de los enemigos (60)
+  - 8578: {peso: secundaria, nota: "Es de la historia del Cetro del Mar de Dunas. Se entrega en Tanaris."}  # ¿Unas gafas? ¡Sin problemas! (60)
+  - 6642: {peso: repetible, nota: "Reputación con la Hermandad del Torio."}  # El favor de la Hermandad, mineral de hierro negro (60)
+  - 6643: {peso: repetible, nota: "Reputación con la Hermandad del Torio."}  # El favor de la Hermandad, núcleos ardientes (60)
+  - 6644: {peso: repetible, nota: "Reputación con la Hermandad del Torio."}  # El favor de la Hermandad, núcleo de lava (60)
+  - 6645: {peso: repetible, nota: "Reputación con la Hermandad del Torio."}  # El favor de la Hermandad, cuero del núcleo (60)
+  - 6646: {peso: repetible, nota: "Reputación con la Hermandad del Torio."}  # El favor de la Hermandad, gota de sangre de la montaña (60)
+
+- id: estepas-alanegra
+  tipo: banda
+  mazmorra: 2677
+  nivel: [60, 60]
+  titulo: {es: Guarida Alanegra, en: Blackwing Lair}
+  resumen:
+    es: >-
+      En la cima manda Nefarian, hijo de Alamuerte. El señor de linaje Capazote le guarda el paso; su cabeza demuestra a Baristolth quién merece la confianza de los dragones de bronce. Vaelastrasz, dragón rojo corrompido y moribundo, avisa de que Nefarian destruirá el fragmento del cetro que él custodiaba. Se recupera a
+      tiempo, y Bolvar celebra la victoria.
+    en: >-
+      At the top of the mountain rules Nefarian, son of Deathwing. Broodlord Lashlayer guards the way to him, and his head shows
+      Baristolth who deserves the trust of the bronze dragons. Vaelastrasz, the red dragon, is corrupted and dying; he warns
+      that Nefarian means to destroy the sceptre shard once in his care. It is recovered in time, and Bolvar celebrates the
+      victory.
+  orden: {por: historia, nota: "El orden de la banda: Capazote, el aviso de Vaelastrasz y Nefarian."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 8288: {peso: secundaria, nota: "Se coge en Silithus. Es de la historia del Cetro del Mar de Dunas."}  # Solo uno puede alzarse (60)
+  - 8730: {peso: principal, nota: "Exige la historia del Cetro del Mar de Dunas. Hay cinco horas para hacerla."}  # La corrupción de Nefarius (60)
+  - 7781: {peso: principal, nota: "Archivada en Ventormenta, donde se entrega. Empieza con un objeto de la banda."}  # Señor de Roca Negra (60)
+  - 7782: {peso: opcional, nota: "En Ventormenta."}  # Señor de Roca Negra (60)
+
+apartados:
+- id: profesiones-estepas
+  titulo: {es: Profesiones, en: Professions}
+  misiones:
+  - 4083: {peso: opcional, nota: "De minería. En las Profundidades de Roca Negra."}  # El cáliz espectral (55)
+  - 5127: {peso: opcional, nota: "De herrería. Se coge en Cuna del Invierno."}  # La forja demoníaca (60)
+
+de_otra_zona:
+- 3481: "La Garganta de Fuego. Es la que abre 4022; está en la ruta de la garganta."
+- 4809: "Cuna del Invierno. Sigue a 4808; después va 4810, que vuelve con Tinkee."
+- 6402: "Ventormenta. Continúa la historia de Windsor tras 4322; siguen 6403 y 6501, que lleva a 6502."
+- 84186: "Forjaz. Una de las misiones de clase con las que Anthion se despide; de ahí sale 8960."
+- 84146: "Cuna del Invierno. Es el paso anterior a 84211."
+
+excluidas: []
+
+dudas:
+- pregunta: "¿Aparece en tu juego «Para siempre», en las Profundidades de Roca Negra?"
+  detalle: "Es la 82062, de un viajero curtido. Su texto está en Forever, pero no he confirmado que se pueda hacer. Hasta entonces no cuenta."
+- pregunta: "¿Y «Guarida de furtivos», en Las Estepas Ardientes?"
+  detalle: "Es la 84211 y empieza en una bolsa roja, en un campamento. Pasa lo mismo: tiene texto, pero está sin confirmar."
+- pregunta: "¿Quién da «El triste destino de Bodley» a la Alianza?"
+  detalle: "Es la 8960. QuestieDB solo pone a un personaje de la Horda. Por la historia, debería darla Deliana, en Forjaz."
+
+nota_progreso: "No cuentan las repetibles, las de clase, las que están sin confirmar ni las de otra zona. Las bandas llevan su propia cuenta."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las dos con número nuevo (82062 y 84211), en loreforeverwow.com, que la toma del cliente de Forever."
+- "John Andrajoso, Kharan y Lady Prestor cuentan parte de la historia en conversaciones que no están en la ficha de la misión. Los resúmenes solo usan lo que confirman los demás textos y Warcraft Wiki."

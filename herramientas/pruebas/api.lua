@@ -26,6 +26,7 @@ function M:Show() self:SetShown(true) end
 function M:Hide() self:SetShown(false) end
 function M:HookScript(e,h) self.g=self.g or {}; self.g[e]=self.g[e] or {}; table.insert(self.g[e],h) end
 function M:SetAttribute(k,v) assert(not COMBATE,"atributo en combate"); self.at=self.at or {}; self.at[k]=v end
+function M:GetStatusBarTexture() self.relleno=self.relleno or NuevoMarco(self); return self.relleno end
 function M:GetStringWidth() return #(self.dicho or "")*6 end
 function M:GetStringHeight() return 12*(1+select(2,(self.dicho or ""):gsub("\n",""))) end
 function M:SetChecked(v) self.marcado=v end
@@ -57,7 +58,7 @@ function M:SetPoint(...) self.puntos[#self.puntos+1]={...} end
 function M:CreateTexture() return NuevoMarco(self) end
 function M:CreateMaskTexture() return NuevoMarco(self) end
 function M:CreateFontString() local t=NuevoMarco(self); self.hijos=self.hijos or {}; table.insert(self.hijos,t); return t end
-function CreateFrame(tipo,nombre,padre,plantilla) local f=NuevoMarco(padre); f.tipo=tipo; f.protegido=plantilla=="SecureActionButtonTemplate"; if plantilla and plantilla:find("ListHeader") then f.CollapseButton=NuevoMarco(f); f.ButtonText=NuevoMarco(f) elseif plantilla=="ScrollFrameTemplate" then f.ScrollBar=NuevoMarco(f) end if nombre then _G[nombre]=f end MARCOS[#MARCOS+1]=f; return f end
+function CreateFrame(tipo,nombre,padre,plantilla) local f=NuevoMarco(padre); f.tipo=tipo; if tipo=="DropdownButton" then f.Text=NuevoMarco(f) end f.protegido=plantilla=="SecureActionButtonTemplate"; if plantilla and plantilla:find("ListHeader") then f.CollapseButton=NuevoMarco(f); f.ButtonText=NuevoMarco(f) elseif plantilla=="ScrollFrameTemplate" then f.ScrollBar=NuevoMarco(f) end if nombre then _G[nombre]=f end MARCOS[#MARCOS+1]=f; return f end
 function EVENTO(e,...) for _,f in ipairs(MARCOS) do if f.ev[e] and f.s.OnEvent then f.s.OnEvent(f,e,...) end end end
 UIParent=NuevoMarco() GameTooltip=NuevoMarco()
 ObjectiveTrackerFrame=NuevoMarco(UIParent)
@@ -92,7 +93,7 @@ C_Map={}
 function C_Map.GetMapInfo(m) if m==0 then return nil end
  if MAPAS[m] then return MAPAS[m] end
  local cont=(m==1414 or m==1415) and 2 or (m==947 and 1)
- return {mapID=m,name="Mapa"..m,mapType=cont or ((m>=1400 and m<2000) and 3 or (m<400 and 4 or 3)),parentMapID=(m>=1400 and 1414 or 0)} end
+ return {mapID=m,name="Mapa"..m,mapType=cont or ((m>=1400 and m<2000) and 3 or (m<400 and 4 or 3)),parentMapID=(m<1400 and 0 or (m>=1416 and m<=1437 or m==1453 or m==1455 or m==1458) and 1415 or 1414)} end
 MAPA_JUGADOR=1413
 function C_Map.GetBestMapForUnit() return MAPA_JUGADOR end
 AREAS={}
@@ -103,7 +104,9 @@ INSTANCIA={"","none",0,"",0,0,false,1}
 function GetInstanceInfo() return unpack(INSTANCIA,1,8) end
 LOG={} HECHAS={} ENMAPA={} SUPER=0 BOLSAS={}
 C_SuperTrack={GetSuperTrackedQuestID=function() return SUPER end}
-C_Item={GetItemCount=function(i) return BOLSAS[i] or 0 end}
+C_Item={GetItemCount=function(i) return BOLSAS[i] or 0 end,GetItemNameByID=function() end,GetItemIconByID=function(i) return i end}
+UISpecialFrames={} tinsert=table.insert NORMAL_FONT_COLOR={r=1,g=.82,b=0} ERRORES={} UIErrorsFrame={AddMessage=function(_,t) ERRORES[#ERRORES+1]=t end}
+function tContains(t,v) for _,x in ipairs(t) do if x==v then return true end end return false end
 C_QuestLog={}
 local function por(q) for _,e in ipairs(LOG) do if e.questID==q then return e end end end
 function C_QuestLog.GetNumQuestLogEntries() local n=0 for _,e in ipairs(LOG) do if not e.isHeader then n=n+1 end end return #LOG,n end
@@ -142,6 +145,7 @@ CLASE={"Druida","DRUID",11} RAZA={"Tauren","Tauren",6} NIVEL=25
 function UnitClassBase() return CLASE[2],CLASE[3] end
 function UnitClass() return unpack(CLASE) end
 function UnitRace() return unpack(RAZA) end
+SEXO=2 function UnitSex() return SEXO end
 function UnitLevel() return NIVEL end
 -- El registro del juego, unido al mapa: lista, ficha y los títulos de las misiones que se ven en ella.
 BACK="Atrás" GRAY_FONT_COLOR={r=.5,g=.5,b=.5} HIGHLIGHT_FONT_COLOR={r=1,g=1,b=1}

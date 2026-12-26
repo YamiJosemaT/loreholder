@@ -1,0 +1,381 @@
+# Mazmorras y bandas de la época clásica. Fuentes "wh" = Wowhead Classic en español; "cdb" = classicdb.ch (texto original en inglés).
+2437:
+  nombre: Sima Ígnea
+  comun:
+    es: |-
+      Bajo la propia Orgrimmar se abre una red de cavernas de lava donde conviven los troggs Furia Ardiente y un enemigo más discreto: la Espada Abrasadora, una secta del Consejo de la Sombra que intenta ganarse en secreto a miembros de la Horda. La dirigen el brujo Jergosh el Invocador y el sátiro Bazzalan, junto al demonio Taragaman el Hambriento.
+
+      Thrall ordena matarlos sin que Neeru Hojafuego sospeche nada: finge ayudar, pero es uno de ellos. Mientras, Varimathras consigue para Sylvanas dos de sus libros de hechizos, y Cima del Trueno recupera la cartera de Maur Tótem Siniestro, muerto por los troggs.
+    en: |-
+      Beneath Orgrimmar itself lies a web of lava caves shared by the Ragefire troggs and a quieter enemy: the Searing Blade, a Shadow Council sect that works in secret to win over members of the Horde. The warlock Jergosh the Invoker and the satyr Bazzalan lead it, alongside the demon Taragaman the Hungerer.
+
+      Thrall wants its leaders dead without alerting Neeru Fireblade, who pretends to help but is one of them. Meanwhile Varimathras secures two of their spellbooks for Sylvanas, and Thunder Bluff recovers the satchel of Maur Grimtotem, killed by the troggs.
+  confianza: alta
+  fuentes: [5724, 5725, 5728, 5761]
+1581:
+  nombre: Las Minas de la Muerte
+  comun:
+    es: |-
+      Edwin VanCleef y su gremio de canteros reconstruyeron Ventormenta, pero la Casa de Nobles no les pagó. De aquella deuda nació la Hermandad Defias, que cambió las herramientas por las armas y se instaló en las viejas minas de los Páramos de Poniente, donde un derrumbe había matado a muchos mineros.
+
+      Al fondo, en una cala oculta, los Defias construyen un barco de guerra con ayuda de goblins como Sneed, del ogro Rhahk'Zor y de la tripulación de Verdetez. VanCleef muere a bordo y Gryan Mantorrecio recibe su cabeza. La Hermandad queda sin jefe, aunque no desaparece: Bazil Thredd sigue en las Mazmorras de Ventormenta.
+    en: |-
+      Edwin VanCleef and his stonemasons rebuilt Stormwind, but the House of Nobles never paid them. Out of that debt grew the Defias Brotherhood, which traded tools for weapons and moved into the old mines of Westfall, where a cave-in had killed many of the miners.
+
+      At the far end, in a hidden cove, the Defias are building a warship with the help of goblins such as Sneed, the ogre Rhahk'Zor and Captain Greenskin's crew. VanCleef dies on board and Gryan Stoutmantle receives his head. The Brotherhood loses its leader but not its last breath: Bazil Thredd is still in the Stormwind Stockade.
+  confianza: alta
+  fuentes: [155, 166, 168, 391, "https://warcraft.wiki.gg/wiki/Stonemasons_Guild (por el buscador)"]
+  dudas: "La 92753 (nueva de Forever: una forja oculta y unos explosivos) no tiene narración en las fuentes; no se menciona."
+718:
+  nombre: Cuevas de los Lamentos
+  comun:
+    es: |-
+      El druida Naralex quiso devolver a Los Baldíos el bosque que fueron. Entró en el Sueño Esmeralda desde estas cuevas, pero el sueño se volvió pesadilla y ya no pudo despertar. Las criaturas se deformaron y parte de sus druidas se convirtió en los Druidas del Colmillo, decididos a moldear la tierra a su antojo.
+
+      Sus cuatro líderes, Lady Anacondra, Lord Cobrahn, Lord Pythas y Lord Serpentis, guardan gemas del sueño y se cuelan en las pesadillas de Nara Bravacrín. Cuando caen, un discípulo fiel puede por fin despertar a Naralex, no sin que antes salga de la pesadilla Mutanus el Devorador.
+    en: |-
+      The druid Naralex wanted to bring back the forest the Barrens once were. He entered the Emerald Dream from these caves, but the dream became a nightmare and he could not wake. The creatures of the caverns grew twisted, and some of the druids who came with him turned into the Druids of the Fang, bent on shaping the land to their own will.
+
+      Their four leaders, Lady Anacondra, Lord Cobrahn, Lord Pythas and Lord Serpentis, hold dream gems and haunt the sleep of Nara Wildmane. Once they fall, a loyal disciple can at last wake Naralex, though not before Mutanus the Devourer crawls out of the nightmare.
+  confianza: alta
+  fuentes: [914, 1487, 6981, "https://warcraft.wiki.gg/wiki/The_Wailing_Caverns (por el buscador)"]
+209:
+  nombre: Castillo de Colmillo Oscuro
+  comun:
+    es: |-
+      Sobre el Bosque de Argénteos se alza el castillo que fue del barón Filargenta, cuyo fantasma todavía ronda sus salas. Lo ocupa el archimago Arugal, que trata a los huargen como a hijos y los ha convertido en su guardia. Fenrus el Devorador vigila el camino a sus aposentos.
+
+      Los Renegados quieren el bosque para Sylvanas. Envían a dos mortacechadores, Adamant y Vincent, y solo el primero sale con vida. Dalar Tejalba recibe por fin la cabeza de Arugal. Al Apothecarium le interesa otra cosa: el Libro de Ur, un mago de Dalaran que estudió otros mundos.
+    en: |-
+      Above Silverpine Forest stands the keep that once belonged to Baron Silverlaine, whose ghost still walks its halls. It is now held by Archmage Arugal, who treats the worgen as his children and has made them his guard. Fenrus the Devourer watches the way to his chambers.
+
+      The Forsaken want the forest for Sylvanas. They send two deathstalkers, Adamant and Vincent, and only the first survives. Dalar Dawnweaver finally receives Arugal's head. The Apothecarium is after something else: the Book of Ur, written by a mage of Dalaran who studied other worlds.
+  confianza: alta
+  fuentes: [1013, 1014, 1098, "https://warcraft.wiki.gg/wiki/Shadowfang_Keep_(original) (por el buscador)"]
+719:
+  nombre: Cavernas de Brazanegra
+  comun:
+    es: |-
+      En la costa de Vallefresno hay un santuario lunar de Elune medio hundido. El Azote del Ocaso, un culto que ansía el regreso de los dioses antiguos, se ha instalado en él junto a los naga de Lady Sarevess. Veneran a Aku'mai, la bestia que surgió de sus aguas, y la aplacan con sacrificios y cristales.
+
+      El guardia Argenta Thaelrid bajó a investigar y quedó malherido; pide que muera el jefe del culto, el Señor Crepuscular Kelris. Caen Kelris y Aku'mai, y también Lorgus Jett, a quien persigue el Anillo de la Tierra. El culto sobrevive en otros lugares.
+    en: |-
+      On the Ashenvale coast lies a half-drowned moonshrine of Elune. The Twilight's Hammer, a cult that longs for the return of the Old Gods, has settled there with Lady Sarevess's naga. They worship Aku'mai, the beast that rose from its waters, and appease it with sacrifices and with crystals full of water spirits.
+
+      Argent Guard Thaelrid went down to investigate and was badly hurt; he asks for the death of the cult's leader, Twilight Lord Kelris. Kelris and Aku'mai both fall, and so does Lorgus Jett, hunted by the Earthen Ring. The cult lives on elsewhere.
+  confianza: alta
+  fuentes: [6564, 6565, 6921, "capítulo brazanegra de rutas/zonas/costa-oscura.yaml (971, 1198, 1200, 1275)"]
+717:
+  nombre: Las Mazmorras
+  comun:
+    es: |-
+      La cárcel de Ventormenta se ha rebelado. El alcaide Thelagua ha perdido el control de las celdas y teme más el escándalo que a los presos. Al frente del motín está Bazil Thredd, hombre de confianza de VanCleef, rodeado de prisioneros Defias.
+
+      Otros vienen a cobrar cuentas que los nobles dejaron sin saldar. Villa Oscura exige la muerte de Dextren Tutor, que vendía cadáveres a Morbent Vil, y los enanos la de Kam Furiahonda, un Hierro Negro que ayudó a planear el ataque al Puente Thandol. Todos mueren en sus celdas. Thelagua confiesa entonces que sabe más de Thredd.
+    en: |-
+      Stormwind's prison has risen up. Warden Thelwater has lost control of the cells and fears the scandal more than the inmates. Leading the riot is Bazil Thredd, one of VanCleef's trusted men, surrounded by Defias prisoners.
+
+      Others come to settle scores the nobles left open. Darkshire demands the death of Dextren Ward, who sold corpses to Morbent Fel, and the dwarves that of Kam Deepfury, a Dark Iron who helped plan the attack on the Thandol Span. They all die in their cells, and only then does Thelwater admit he knows more about Thredd's dealings.
+  confianza: alta
+  fuentes: [377, 378, 387, 391]
+721:
+  nombre: Gnomeregan
+  comun:
+    es: |-
+      Cuando los troggs invadieron la capital de los gnomos, el mekigeniero Termochufe convenció al manitas mayor Mekkatorque de inundarla de radiación. Murieron muchos de los suyos y otros quedaron convertidos en gnomos paria. Mekkatorque llevó a los supervivientes al exilio en Forjaz y Termochufe se proclamó rey de las ruinas.
+
+      Entre máquinas enloquecidas, como el Electrocutor 6000, y troggs deformes, como Grubbis, los exiliados tratan de recuperar sus inventos. Mekkatorque, que confiaba en Termochufe, pide su muerte y la consigue, pero la ciudad sigue sin ser habitable. Los goblins de Orgrimmar solo buscan los planos de su plataforma.
+    en: |-
+      When troggs invaded the gnomish capital, Mekgineer Thermaplugg persuaded High Tinker Mekkatorque to flood it with radiation. Many of their own people died and others became leper gnomes. Mekkatorque led the survivors into exile in Ironforge, and Thermaplugg crowned himself king of the ruins.
+
+      Among maddened machines like the Electrocutioner 6000 and misshapen troggs like Grubbis, the exiles try to salvage their inventions. Mekkatorque, who had trusted Thermaplugg, asks for his death and gets it, but the city is still no place to live. The goblins of Orgrimmar only want the plans for its rig.
+  confianza: alta
+  fuentes: [2841, 2922, 2929, "https://warcraft.wiki.gg/wiki/Sicco_Thermaplugg (por el buscador)"]
+  dudas: "80324 y 80325 (The Mad King) no tienen narración ni título en español; parecen de la Temporada de Descubrimiento y no se han usado."
+491:
+  nombre: Horado Rajacieno
+  comun:
+    es: |-
+      Los jabaespines cuentan que estas zarzas gigantes brotaron de la sangre del semidiós Agamaggan. En su interior, la vieja Charlga Filonavaja ha reunido un ejército que ya expulsó a los tauren de tierras que consideraban sagradas; Auld Picopiedra no quiere morir sin verla caer.
+
+      También los elfos de la noche tienen motivos. Heralath Arroyobarbecho muere allí tras lograr que saliera un aviso, y su colgante vuelve a manos de su esposa, Treshala. Con Charlga muerta aparece un pergamino inquietante: el embajador Malcin le ofrecía en nombre de la Plaga una alianza para dominar Los Baldíos. La respuesta está en la Zahúrda.
+    en: |-
+      The quilboar say these giant brambles grew from the blood of the demigod Agamaggan. Inside them the crone Charlga Razorflank has gathered an army that already drove the tauren off land they held sacred; Auld Stonespire refuses to die before he sees her fall.
+
+      The night elves have their own reasons. Heralath Fallowbrook dies there after getting a warning out, and his pendant goes back to his wife, Treshala. On Charlga's body lies a troubling scroll: Ambassador Malcin, speaking for the Scourge, was offering her an alliance to rule the Barrens. The answer waits in nearby Razorfen Downs.
+  confianza: alta
+  fuentes: [1101, 1102, 1142, "cdb:6522", "https://warcraft.wiki.gg/wiki/Razorfen_Kraul_(Classic) (por el buscador)"]
+796:
+  nombre: Monasterio Escarlata
+  comun:
+    es: |-
+      La Cruzada Escarlata nació para librar Lordaeron de los no-muertos, pero en este monasterio de los Claros de Tirisfal ya ve la peste en cualquiera que no lleve su tabardo. El interrogador Vishas tortura a los prisioneros; el arcanista Doan guarda la biblioteca y Herod, las armas.
+
+      En la catedral mandan la alta inquisidora Melenablanca y el comandante Mograine. Este último esconde un crimen: mató por la espalda a su propio padre, el portador de la espada Crematoria. Los Renegados quieren librarse de unos vecinos peligrosos; Raleigh el Devoto, detener una causa en la que creyó. Ambos lo consiguen.
+    en: |-
+      The Scarlet Crusade was born to rid Lordaeron of the undead, but in this monastery in Tirisfal Glades it now sees the plague in anyone who does not wear its tabard. Interrogator Vishas tortures the prisoners; Arcanist Doan keeps the library and Herod the armory.
+
+      High Inquisitor Whitemane and Commander Mograine rule the cathedral. Mograine hides a crime: he stabbed his own father, the Ashbringer, in the back. The Forsaken want to be rid of dangerous neighbours; Raleigh the Devout, once a crusader himself, wants to stop a cause he used to believe in. Both get the same result.
+  confianza: alta
+  fuentes: [1048, 1051, 1053, "cdb:1049", "https://warcraft.wiki.gg/wiki/Scarlet_Commander_Mograine (por el buscador)"]
+  dudas: "La 96800 (nueva de Forever) no tiene narración."
+722:
+  nombre: Zahúrda Rajacieno
+  comun:
+    es: |-
+      En este otro zarzal la alianza que se ofreció a Charlga ya es un hecho. Los jabaespines Caramuerte han pactado con la Plaga y sus muertos se levantan entre las espinas. Los manda un exánime, Amnennar el Gélido: es el intento de la Plaga de poner un pie en Kalimdor.
+
+      Dentro está preso Belnistrasz, un extraño viajero que, en lugar de huir, apaga el ídolo donde los jabaespines cocinaban a sus víctimas. Al marcharse deja ver quién era en realidad: un dragón rojo. La muerte de Amnennar contenta por una vez a los dos bandos, tanto a Entrañas como al arzobispo Benedictus.
+    en: |-
+      In this second maze of thorns, the alliance once offered to Charlga is already a fact. The Death's Head quilboar have made a pact with the Scourge, and their dead rise among the brambles. A lich commands them, Amnennar the Coldbringer: this is the Scourge's attempt to gain a foothold in Kalimdor.
+
+      Held inside is Belnistrasz, an odd traveller who, instead of fleeing, puts out the idol where the quilboar cooked their victims. As he leaves he shows what he really was: a red dragon. Amnennar's death pleases both sides for once, the Undercity as much as Archbishop Benedictus.
+  confianza: alta
+  fuentes: [3341, 3523, 3636, "cdb:3525", "cdb:6522"]
+  dudas: "La 93604 (nueva de Forever: la sangre de Agamaggan) solo tiene objetivo; no se menciona."
+1337:
+  nombre: Uldaman
+  comun:
+    es: |-
+      Los enanos excavaban en las Tierras Inhóspitas en busca de su origen y dieron con una cámara de los titanes. El clan Forjatiniebla, de los Hierro Negro, se la arrebató: quiere sus secretos para dar vida a gólems mejores. Entre las ruinas agoniza Grez Dedomaza, cuya búsqueda de la tablilla de Voluntad terminan otros.
+
+      Hierraya y Archaedas, guardianes de piedra, protegen lo que hay al fondo: los Discos de Norgannon. En ellos consta que los titanes crearon a unos seres de piedra viva, y también la historia de los troggs y de los enanos. Forjaz tiene por fin una prueba de su origen, y Cima del Trueno guarda otra copia.
+    en: |-
+      The dwarves were digging in the Badlands for their own origins when they broke into a titan vault. The Shadowforge clan of the Dark Irons took it from them, hoping its secrets would bring better golems to life. Hammertoe Grez lies dying in the ruins; others finish his search for the Tablet of Will.
+
+      Ironaya and Archaedas, guardians of stone, protect what lies at the bottom: the Discs of Norgannon. They record how the titans made the earthen, and the history of the troggs and the dwarves. Ironforge finally has proof of where it came from, and Thunder Bluff keeps a copy too.
+  confianza: alta
+  fuentes: ["cdb:709", "cdb:722", "cdb:1139", "cdb:2240", "cdb:2278", "cdb:2279"]
+  dudas: "No se ha encontrado el nombre español oficial de los earthen: en español se describen sin nombrarlos."
+1176:
+  nombre: Zul'Farrak
+  comun:
+    es: |-
+      En el desierto de Tanaris sobrevive la ciudad de los trols de arena Furiarena. El jefe Ukorz Cabellarena sueña con devolver a su tribu la gloria perdida, mientras el médico brujo Zum'rah obliga a los muertos a servirle y la hidromántica Velratha cuida el estanque de Gahz'rilla, la hidra a la que adoran.
+
+      La ciudad guarda saberes que muchos codician: el nombre secreto de la diosa araña de los Secacorteza, en la tumba de Theka el Mártir, y dos tablillas de Mosh'aru sobre cómo contener la esencia de Hakkar. Yeh'kinya las recibe agradecido. Más tarde se sabrá que mentía, y que había otras cuatro.
+    en: |-
+      The city of the Sandfury trolls still stands in the desert of Tanaris. Chief Ukorz Sandscalp dreams of restoring his tribe's lost glory, while Witch Doctor Zum'rah forces the dead to serve him and Hydromancer Velratha tends the pool of Gahz'rilla, the hydra they worship.
+
+      The city holds knowledge that many covet: the secret name of the Witherbark spider goddess, in the tomb of Theka the Martyr, and two tablets of Mosh'aru on how to contain the essence of Hakkar. Yeh'kinya is grateful to receive them. Only later does it come out that he was lying, and that there were four more.
+  confianza: alta
+  fuentes: ["cdb:2770", "cdb:2936", "cdb:2991", "cdb:3527", "cdb:5065", "https://warcraft.wiki.gg/wiki/Farraki_tribe (por el buscador)"]
+  dudas: "96770 y 96775 (nuevas de Forever, sobre Zum'rah) no tienen narración."
+2100:
+  nombre: Maraudon
+  comun:
+    es: |-
+      Zaetar, hijo de Cenarius, se unió a la princesa Theradras, un elemental de tierra. De ellos nacieron los centauros, que mataron a su propio padre. Theradras conserva sus restos en estas cuevas de Desolace, que para los centauros son una tumba sagrada.
+
+      Celebras, sobrino de Zaetar, entró para dar paz a su espíritu y cayó en la corrupción del sátiro Lord Lenguavil y de su criatura, Noxxion. Una vez liberado, rehace el cetro que abre el camino hasta Theradras. Muerta ella, el espíritu de Zaetar decide quedarse: de su cuerpo ha brotado vida. A su hermano Rémulos le envía una semilla.
+    en: |-
+      Zaetar, a son of Cenarius, joined with Princess Theradras, an earth elemental. The centaur were born of them, and they killed their own father. Theradras keeps his remains in these caves in Desolace, which the centaur hold to be a sacred tomb.
+
+      Celebras, Zaetar's nephew, went in to bring peace to his spirit and fell to the corruption of the satyr Lord Vyletongue and his creature, Noxxion. Once freed, he remakes the scepter that opens the way to Theradras. With her dead, Zaetar's spirit chooses to stay: life has sprung from his body. To his brother Remulos he sends a seed.
+  confianza: alta
+  fuentes: ["cdb:7044", "cdb:7046", "cdb:7065", "cdb:7066", "cdb:7067", "https://warcraft.wiki.gg/wiki/Princess_Theradras (por el buscador)"]
+  dudas: "93404 y 96776 (nuevas de Forever) no tienen narración; no se mencionan."
+1477:
+  nombre: El Templo de Atal'Hakkar
+  comun:
+    es: |-
+      Los Atal'ai, sacerdotes trol expulsados por los suyos, levantaron en el Pantano de las Penas un templo para traer de vuelta a Hakkar, el dios de la sangre. Su profeta, Jammal'an, les prometió que a cambio serían inmortales. El Vuelo Verde hundió el templo y dejó a Eranikus como guardián, pero la corrupción del dios acabó también con él.
+
+      Jammal'an cae, y el exiliado que pidió su cabeza ya no tiene pueblo al que volver. Eranikus suplica que purifiquen su esencia y el intento lo encadena a una pesadilla eterna. Yeh'kinya se queda con un huevo que contiene la esencia del avatar de Hakkar.
+    en: |-
+      The Atal'ai, troll priests cast out by their own people, raised a temple in the Swamp of Sorrows to bring back Hakkar, the blood god. Their prophet, Jammal'an, promised them immortality in return. The Green Dragonflight sank the temple and left Eranikus to guard it, but the god's corruption took him as well.
+
+      Jammal'an falls, and the exile who asked for his head realises he has no people left to return to. Eranikus begs to have his essence cleansed, and the attempt chains him to an endless nightmare. Yeh'kinya walks away with an egg holding the essence of Hakkar's avatar.
+  confianza: alta
+  fuentes: ["cdb:1445", "cdb:1446", "cdb:1475", "cdb:3373", "cdb:3528", "cdb:8733", "https://warcraft.wiki.gg/wiki/The_Sunken_Temple (por el buscador)"]
+  dudas: "Las fuentes no coinciden en quién hundió el templo (Ysera o Eranikus): por eso se dice «el Vuelo Verde»."
+1584:
+  nombre: Profundidades de Roca Negra
+  comun:
+    es: |-
+      En el corazón de la montaña Roca Negra está la ciudad de los enanos Hierro Negro. La gobierna el emperador Dagran Thaurissan, siervo de Ragnaros, el señor del fuego. A su puerta espera el fantasma de Franclorn Forjador, el arquitecto que la construyó, dispuesto a dar la llave a quien le devuelva su martillo.
+
+      La princesa Moira Barbabronce desapareció y todos la creen hechizada. Pero cuando matan al emperador, ella llora: era su esposo y espera un hijo suyo, que heredará Forjaz.
+    en: |-
+      In the heart of Blackrock Mountain lies the city of the Dark Iron dwarves. Emperor Dagran Thaurissan rules it in the service of Ragnaros, the Firelord. At its gates waits the ghost of Franclorn Forgewright, the architect who built it, ready to give the key to whoever recovers his hammer.
+
+      Princess Moira Bronzebeard vanished, and everyone believes she is under a spell. But when the emperor is killed, she weeps: he was her husband, and she carries his child, who will inherit Ironforge.
+  alianza:
+    es: |-
+      El rey Magni recibe la noticia hundido en su trono. En las celdas, el alguacil Windsor recupera las pruebas que daba por perdidas, sale luchando y parte hacia Ventormenta para desenmascarar a Lady Prestor.
+    en: |-
+      King Magni takes the news slumped on his throne. In the cells, Marshal Windsor recovers the evidence he had given up for lost, fights his way out and sets off for Stormwind to unmask Lady Prestor.
+  horda:
+    es: |-
+      Thrall había enviado al rescate con la esperanza de acercarse a Forjaz. Recibe en cambio una amenaza: cuando falte Magni, el trono de los enanos podría pasar a un heredero Hierro Negro que odie a la Horda. Reúne a Sylvanas y a Cairne para hablarlo.
+    en: |-
+      Thrall had ordered the rescue hoping to draw closer to Ironforge. What he gets is a threat: once Magni is gone, the dwarven throne could pass to a Dark Iron heir who hates the Horde. He calls Sylvanas and Cairne to discuss it.
+  confianza: alta
+  fuentes: ["cdb:3801", "cdb:4002", "cdb:4003", "cdb:4004", "cdb:4242", "cdb:4263", "cdb:4322", "cdb:4342", "cdb:4361", "cdb:4362", "cdb:4363"]
+  dudas: "82062 y 97197 (nuevas de Forever) no tienen narración."
+1583:
+  nombre: Cumbre de Roca Negra
+  comun:
+    es: |-
+      La parte alta de la montaña pertenece a otra Horda. Desgarro Puño Negro se hace llamar Jefe de Guerra y niega ese título a Thrall, amparado por el Vuelo Negro. Abajo mandan el ogro Omokk, el trol Voone y el señor supremo Vermiothalak.
+
+      Arriba, Desgarro lucha a lomos del dragón Gyth, pero quien decide es el general Drakkisath, al frente de los dragonantes de Nefarian. Al morir ambos, los orcos de Roca Negra vuelven al caos, y la sangre de Drakkisath abre el camino a la guarida de Onyxia. En la sala de La Bestia, el espíritu de Lord Valthalak recupera el amuleto que le robaron.
+    en: |-
+      The upper reaches of the mountain belong to another Horde. Rend Blackhand calls himself Warchief and denies Thrall the title, sheltered by the Black Dragonflight. Below, command falls to the ogre Omokk, the troll Voone and Overlord Wyrmthalak.
+
+      Higher up, Rend fights from the back of the dragon Gyth, but the one who decides is General Drakkisath, at the head of Nefarian's dragonspawn. With both dead, the Blackrock orcs fall back into chaos, and Drakkisath's blood opens the way to Onyxia's lair. In The Beast's chamber, the spirit of Lord Valthalak reclaims the amulet stolen from him.
+  confianza: alta
+  fuentes: ["cdb:4788", "cdb:4903", "cdb:4974", "cdb:5089", "cdb:5102", "cdb:6502", "cdb:7761", "cdb:8995"]
+2557:
+  nombre: La Masacre
+  comun:
+    es: |-
+      En Feralas quedan los muros de Eldre'Thalas, ciudad de altonatos. Para conservar la inmortalidad, el príncipe Tortheldrin encerró al demonio Immol'thar y alimentó con su energía a los suyos, los Shen'dralar. Al cabo de milenios enloqueció. Mueren ambos, y el espíritu que lo pedía puede descansar.
+
+      El resto de la ciudad tiene otros dueños. Al este, la elfa de sangre Lethtendris teje una red que acaba en manos de los druidas. Al norte, los ogros Gordok solo obedecen al más fuerte: muerto su rey, coronan a quien lo ha vencido. En la biblioteca, los últimos eruditos siguen cuidando los libros.
+    en: |-
+      Among the ruins of Feralas stand the walls of Eldre'Thalas, a Highborne city. To keep their immortality, Prince Tortheldrin caged the demon Immol'thar and fed his people, the Shen'dralar, on its energy. After thousands of years he went mad. Demon and prince both die, and the spirit who asked for that ending can rest.
+
+      The rest of the city has other masters. In the east, the blood elf Lethtendris weaves a web that ends up with the druids. In the north, the Gordok ogres obey only the strongest: with their king dead, they crown whoever beat him. In the library, the last scholars still tend the books.
+  confianza: alta
+  fuentes: ["capítulo masacre de rutas/zonas/feralas.yaml (7441, 7461, 7482, 7488, 7703, 7877)", "https://warcraft.wiki.gg/wiki/Lethtendris (por el buscador)"]
+2057:
+  nombre: Scholomance
+  comun:
+    es: |-
+      Los Barov entregaron sus tierras de Castel Darrow a cambio de la inmortalidad, y bajo el castillo la Plaga abrió una escuela de nigromancia que dirige Gandling. El doctor Krastinov, el Carnicero, masacró a la gente del lugar, entre ella a Eva Sarkhoff. Su fantasma pide justicia y la obtiene: mueren Krastinov, Jandice Barov y su amo, Kirtonos.
+
+      Queda Ras Murmuhielo, un mago que se quitó la vida sonriendo para renacer como exánime. Un recuerdo de su vida humana lo vuelve mortal. Los dos últimos hermanos Barov, Alexi, el Renegado, y Weldon, el vivo, solo se disputan las escrituras de la herencia.
+    en: |-
+      The Barovs gave up their lands at Caer Darrow in exchange for immortality, and beneath the castle the Scourge opened a school of necromancy run by Gandling. Doctor Krastinov, the Butcher, butchered the people of the place, Eva Sarkhoff among them. Her ghost asks for justice and gets it: Krastinov, Jandice Barov and their master Kirtonos all die.
+
+      That leaves Ras Frostwhisper, a mage who took his own life with a smile to be reborn as a lich. A keepsake from his human life makes him mortal again, and so he falls. The last two Barov brothers, Alexi the Forsaken and Weldon the living, care only about the deeds to the inheritance.
+  confianza: alta
+  fuentes: ["cdb:5343", "cdb:5384", "cdb:5463", "cdb:5464", "cdb:5466", "cdb:5515", "cdb:5529", "https://warcraft.wiki.gg/wiki/The_Ghosts_of_Caer_Darrow_quest_chain (por el buscador)", "https://warcraft.wiki.gg/wiki/House_of_Barov (por el buscador)"]
+  dudas: "En español el exánime es Ras Murmuhielo en el personaje y Levescarcha en la misión 5466; se usa el del personaje."
+2017:
+  nombre: Stratholme
+  comun:
+    es: |-
+      La ciudad que Arthas mandó exterminar sigue ardiendo, repartida entre dos dueños. Un barrio lo defiende la Cruzada Escarlata; su Gran Cruzado, Dathrohan, resulta ser el demonio Balnazzar, hermano de Varimathras, que dirigía el fanatismo de sus hombres sin que ellos lo supieran.
+
+      En el otro manda el barón Osahendido, en nombre de Kel'Thuzad, con seres como Ramstein el Empachador. El Alba Argenta pide su cabeza. De sus mazmorras sale viva Ysida Harmon, que tarda en saber que su marido, Anthion, ha muerto. Y tras un paisaje pintado aparece el retrato que hace llorar a Tirion Vadín: su familia, antes del destierro.
+    en: |-
+      The city Arthas ordered slaughtered is still burning, split between two masters. The Scarlet Crusade defends one district; its Grand Crusader, Dathrohan, turns out to be the demon Balnazzar, brother of Varimathras, steering his men's fanaticism without their knowledge.
+
+      The other belongs to Baron Rivendare, who rules for Kel'Thuzad with creatures such as Ramstein the Gorger. The Argent Dawn wants his head. Ysida Harmon comes out of his dungeon alive, and is slow to grasp that her husband Anthion is dead. And under a painted landscape lies the portrait that brings Tirion Fordring to tears: his family, before his exile.
+  confianza: alta
+  fuentes: ["cdb:5251", "cdb:5262", "cdb:5263", "cdb:5848", "cdb:6163", "cdb:8945"]
+  dudas: "La matanza de Arthas es historia de Warcraft III, no de estas misiones. No se encontró el texto de las misiones de Aurius (5122 y 5125)."
+2159:
+  nombre: Guarida de Onyxia
+  comun:
+    es: |-
+      En una cueva del Marjal Revolcafango anida Onyxia, hija de Alamuerte y madre de la prole del Vuelo Negro. Durante años llevó otra cara: la de Lady Katrana Prestor, consejera del trono de Ventormenta, desde donde mantuvo al reino distraído de lo que su hermano Nefarian tramaba en Roca Negra. Sus protecciones solo ceden ante un amuleto hecho con sangre de Drakkisath.
+    en: |-
+      In a cave in Dustwallow Marsh nests Onyxia, daughter of Deathwing and broodmother of the Black Dragonflight. For years she wore another face: Lady Katrana Prestor, adviser to the throne of Stormwind, from where she kept the kingdom from noticing what her brother Nefarian was plotting in Blackrock. Her wards yield only to an amulet made with Drakkisath's blood.
+  alianza:
+    es: |-
+      El alguacil Windsor la desenmascara en plena corte y muere a manos de ella. Cuando la cabeza del dragón llega a Ventormenta, Bolvar Fordragon admite que vivió años bajo su mirada, y la ciudad celebra que recupera su honor.
+    en: |-
+      Marshal Windsor exposes her before the whole court and dies at her hands. When the dragon's head reaches Stormwind, Bolvar Fordragon admits he spent years under her gaze, and the city celebrates the return of its honour.
+  horda:
+    es: |-
+      Para la Horda es la misma guerra que empezó en la Cumbre: el Vuelo Negro protegía a Desgarro Puño Negro y sus orcos. Rexxar reúne la sangre de Drakkisath que abre la guarida, y la muerte de Onyxia deja a Nefarian sin su hermana.
+    en: |-
+      For the Horde it is the same war that began in the Spire: the Black Dragonflight sheltered Rend Blackhand and his orcs. Rexxar gathers the blood of Drakkisath that opens the lair, and Onyxia's death leaves Nefarian without his sister.
+  confianza: media
+  fuentes: ["cdb:4974", "cdb:6502", "cdb:7495", "https://warcraft.wiki.gg/wiki/Reginald_Windsor (por el buscador)"]
+  dudas: "La única misión archivada aquí es de clase (7509). La parte de la Horda se apoya en 4974 y en el objetivo de la 6602; no se leyó la cadena completa de Rexxar."
+2717:
+  nombre: Núcleo de Magma
+  comun:
+    es: |-
+      Hace siglos, el hechicero Thaurissan quiso ganar una guerra entre clanes enanos y llamó a un poder que no podía dominar. Ragnaros, el señor del fuego, irrumpió en Azeroth, lo mató y levantó la montaña Roca Negra. Desde entonces reposa en su núcleo, servido por los enanos Hierro Negro.
+
+      Lo protegen sus lugartenientes: Lucifron, Gehennas, Shazzrah, Sulfuron, Garr, el barón Geddon. Los señores elementales del agua, sus viejos enemigos, pagan por verlos muertos. Vencidos todos, el mayordomo Executus despierta a su amo antes de tiempo y Ragnaros es derrotado. Su caída permite además devolver al mundo a Thunderaan, el Hijo del Viento.
+    en: |-
+      Centuries ago the sorcerer Thaurissan tried to win a war between dwarven clans and called on a power he could not control. Ragnaros, the Firelord, burst into Azeroth, killed him and raised Blackrock Mountain. He has rested in its core ever since, served by the Dark Iron dwarves.
+
+      His lieutenants guard him: Lucifron, Gehennas, Shazzrah, Sulfuron, Garr, Baron Geddon. The elemental lords of water, his old enemies, want them dead. With all of them beaten, Majordomo Executus wakes his master too early and Ragnaros is defeated. His fall also makes it possible to bring Thunderaan the Windseeker back into the world.
+  confianza: alta
+  fuentes: ["cdb:6824", "cdb:7786", "cdb:7848", "https://www.engadget.com/2014/11/23/know-your-lore-the-molten-core/ (por el buscador)"]
+2677:
+  nombre: Guarida Alanegra
+  comun:
+    es: |-
+      En la cima de Roca Negra, Nefarian, hijo de Alamuerte, mezcla la sangre de los distintos vuelos para crear dragones cromáticos. Sangrevaja cuida los huevos, el señor de prole Capazote cierra el paso y Chromaggus es la muestra de lo que ya ha conseguido.
+
+      El dragón rojo Vaelastrasz vino a detenerlo y acabó corrompido. Mientras le queda voluntad, avisa de que Nefarian se ha llevado el fragmento rojo del Cetro del Mar de Dunas, la llave de las puertas de Ahn'Qiraj, y quiere destruirlo. Muere sin poder salvarse, pero el fragmento se recupera al caer Nefarian: la mayor victoria en años.
+    en: |-
+      At the peak of Blackrock, Nefarian, son of Deathwing, blends the blood of the different dragonflights to create chromatic dragons. Razorgore tends the eggs, Broodlord Lashlayer bars the way and Chromaggus shows what he has already achieved.
+
+      The red dragon Vaelastrasz came to stop him and was corrupted instead. While he still has a will of his own, he warns that Nefarian has taken the red shard of the Scepter of the Shifting Sands, the key to the gates of Ahn'Qiraj, and means to destroy it. He dies beyond saving, but the shard is recovered when Nefarian falls: the greatest victory in years.
+  confianza: alta
+  fuentes: ["cdb:7781", "cdb:8288", "cdb:8519", "cdb:8730", "https://news.blizzard.com/en-us/article/23302788/ (por el buscador)"]
+1977:
+  nombre: Zul'Gurub
+  comun:
+    es: |-
+      La antigua capital de los trols Gurubashi, en Vega de Tuercespina, vuelve a adorar a Hakkar, el dios de la sangre. Los Atal'ai lograron traerlo al mundo y ahora se alimenta de los demás dioses trol: cinco sumos sacerdotes sometidos, Jeklik, Venoxis, Mar'li, Thekal y Arlokk, desvían hacia él la fuerza del murciélago, la serpiente, la araña, el tigre y la pantera.
+
+      La tribu Zandalar pide ayuda a los extranjeros desde la isla Yojamba. Caen los sacerdotes, el señor sangriento Mandokir y Jin'do el Malhechor, y Hakkar, debilitado, muere. Su corazón sigue ardiendo cuando llega a manos de Molthor.
+    en: |-
+      The old capital of the Gurubashi trolls, in Stranglethorn Vale, worships Hakkar the Soulflayer once more. The Atal'ai managed to bring him into the world, and now he feeds on the other troll gods: five enthralled high priests, Jeklik, Venoxis, Mar'li, Thekal and Arlokk, drain the strength of the bat, the snake, the spider, the tiger and the panther into him.
+
+      From Yojamba Isle the Zandalar tribe turns to outsiders for help. The priests fall, along with Bloodlord Mandokir and Jin'do the Hexxer, and a weakened Hakkar dies. His heart is still burning when it reaches Molthor.
+  confianza: alta
+  fuentes: ["cdb:8183", "cdb:8201", "cdb:8240", "https://warcraft.wiki.gg/wiki/High_Priestess_Jeklik (por el buscador)"]
+  dudas: "Las fuentes no coinciden en si los sumos sacerdotes eran Zandalar enviados o Gurubashi: no se afirma nada."
+3429:
+  nombre: Ruinas de Ahn'Qiraj
+  comun:
+    es: |-
+      Tras el Muro del Escarabajo, en el sur de Silithus, quedan las calles y terrazas de la vieja ciudad de los qiraji. Hace mil años los elfos de la noche y los dragones los encerraron aquí; al abrirse las puertas, los insectos vuelven a la guerra.
+
+      El general Rajaxx manda sus ejércitos. Kurinnaxx, Buru y Ayamiss rondan las ruinas, y Moam, un coloso de obsidiana, aguarda en el estanque. Al fondo está Osirio el Sinmarcas, un anubisath que ya luchó en la primera guerra. Su cabeza llega al comandante Mar'alith, en el Fuerte Cenarion, aunque el amo de los qiraji sigue en el templo.
+    en: |-
+      Behind the Scarab Wall, in the south of Silithus, lie the streets and terraces of the old qiraji city. A thousand years ago the night elves and the dragons sealed them in; once the gates open, the insects return to war.
+
+      General Rajaxx commands their armies. Beasts such as Kurinnaxx, Buru and Ayamiss roam the ruins, and Moam, an obsidian colossus, waits in the reservoir. At the far end stands Ossirian the Unscarred, an anubisath who already fought in the first war. His head goes to Commander Mar'alith at Cenarion Hold, though the true master of the qiraji remains in the temple next door.
+  confianza: media
+  fuentes: ["cdb:8286", "cdb:8519", "cdb:8791", "https://warcraft.wiki.gg/wiki/AQ20 (por el buscador)"]
+  dudas: "Solo hay una misión con narración (8791). El papel de cada jefe sale de resúmenes de la wiki, que advierte de que parte es especulación."
+3428:
+  nombre: Templo de Ahn'Qiraj
+  comun:
+    es: |-
+      Bajo el templo yace C'Thun, un dios antiguo, y su mal se siente en cada muro. Los qiraji viven para servirle: el profeta Skeram predica en su nombre, Sartura manda su guardia y los emperadores gemelos, Vek'lor y Vek'nilash, gobiernan el imperio sin separarse nunca.
+
+      Dentro siguen también tres dragones, presos desde la guerra de hace mil años: Merithra, del Vuelo Verde, Caelestrasz, del Rojo, y Arygos, del Azul. Muerto C'Thun, quedan libres, pero prefieren quedarse hasta asegurarse de que nada sobrevive. El ojo del dios viaja a las Cavernas del Tiempo, donde Anacronos lo guarda para su señor.
+    en: |-
+      Beneath the temple lies C'Thun, an Old God whose evil can be felt in every wall. The qiraji live to serve it: the Prophet Skeram preaches in its name, Sartura leads its guard, and the twin emperors, Vek'lor and Vek'nilash, rule the empire and never leave each other's side.
+
+      Also inside are three dragons, captive since the war a thousand years ago: Merithra of the Green Dragonflight, Caelestrasz of the Red and Arygos of the Blue. With C'Thun dead they are free, but they choose to stay until they are sure nothing survives. The god's eye travels to the Caverns of Time, where Anachronos keeps it for his master.
+  confianza: media
+  fuentes: ["cdb:8519", "cdb:8801", "cdb:8802", "https://warcraft.wiki.gg/wiki/Twin_Emperors (por el buscador)", "https://warcraft.wiki.gg/wiki/Merithra_of_the_Dream (por el buscador)"]
+  dudas: "El cautiverio de los tres dragones y el papel de los jefes salen de resúmenes de la wiki; las misiones solo cuentan el final."
+3456:
+  nombre: Naxxramas
+  comun:
+    es: |-
+      La ciudadela que flota sobre las Tierras de la Peste fue un zigurat nerubiano; la Plaga lo arrancó del suelo para Kel'Thuzad, lugarteniente del rey Exánime. Cada ala guarda un horror: las arañas de Anub'Rekhan y Faerlina, las pestes de Heigan y Loatheb, los monstruos cosidos como Remendejo y los caballeros de la Muerte. Entre los Cuatro Jinetes cabalga el alto señor Mograine, el héroe al que mató su propio hijo.
+
+      El Alba Argenta dirige el asalto desde la Capilla de la Esperanza de la Luz. Caen Sapphiron y Kel'Thuzad, pero queda su filacteria. Nadie la destruye: se entrega en esa Capilla, y su destino es una incógnita.
+    en: |-
+      The citadel floating over the Plaguelands was once a nerubian ziggurat; the Scourge tore it out of the ground for Kel'Thuzad, lieutenant of the Lich King. Each wing holds its own horror: the spiders of Anub'Rekhan and Faerlina, the plagues of Heigan and Loatheb, stitched monsters like Patchwerk, and the death knights. Among the Four Horsemen rides Highlord Mograine, the hero killed by his own son.
+
+      The Argent Dawn leads the assault from Light's Hope Chapel. Sapphiron and Kel'Thuzad fall, but his phylactery remains. Whoever carries it does not destroy it: it is handed over at that same Chapel, and what becomes of it is unknown.
+  confianza: alta
+  fuentes: ["cdb:9033", "cdb:9120", "cdb:9229", "https://warcraft.wiki.gg/wiki/Naxxramas_(Classic) (por el buscador)"]
+  dudas: "No se han leído las misiones de Omarion (9232 y 9233)."
+2257:
+  nombre: Tranvía Subterráneo
+  comun:
+    es: |-
+      El tren que une Forjaz y Ventormenta bajo la montaña tiene un problema de ratas. Monty las captura con una flauta en el andén de Forjaz y manda a su hermano Niblis, en el de Ventormenta, una caja de «carne misteriosa».
+    en: |-
+      The train that links Ironforge and Stormwind beneath the mountains has a rat problem. Monty has them caught with a flute at the Ironforge platform, and sends his brother Nipsy, at the Stormwind end, a carton of "mystery meat".
+  confianza: media
+  fuentes: [6661, 6662]
+  dudas: "Dónde está cada uno sale de la wiki, por el buscador. Solo se ha leído el objetivo de las dos misiones, en el volcado."

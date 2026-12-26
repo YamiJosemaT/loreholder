@@ -1,0 +1,288 @@
+616:
+  nombre: Monte Hyjal
+  continente: kalimdor
+  comun:
+    es: |-
+      Desde la caída de Archimonde, los druidas mantuvieron cerrado el Monte Hyjal durante unos cinco años. Las laderas siguen quemadas y manchadas de magia vil. El druida ermitaño Ketharas intenta curarlas, los brujos del Reino Cinéreo hacen tratos con demonios y los fúrbolgs Pielcorteza resisten la corrupción que ya domina a los Muertobosque.
+
+      La diosa salvaje Velician, una lechuza, muere tras robar un bastón corrupto hecho con una rama del Árbol del Mundo. Su rastro lleva al Pacto Endrino, druidas renegados que culpan a Malfurion de haber perdido la inmortalidad. Su líder, el Rey Salvaje, aprendió de los brujos a encerrar almas y usa ese saber para drenar a los dioses salvajes.
+
+      Jereman el cuervo, Renalard el zorro y otros espíritus ayudan a Ketharas a crear el bastón de la montaña. Con él muere Ve'han Garfamanos, que imitaba a su señor, y Jereman queda libre. El Rey Salvaje conserva la cima.
+
+      En la ladera, la aldea de Saucoancestro reúne a soldados de la Alianza y de la Horda que quedaron aislados al acabar la batalla. Los druidas sabían que estaban allí, pero Fandral Corzocelada prohibió avisarlos.
+    en: |-
+      After Archimonde fell, the druids kept Mount Hyjal closed for about five years. Its slopes are still burned and tainted by fel magic. The hermit druid Ketharas tries to heal them, the warlocks of the Ashen Reign bargain with demons, and the Barkskin furbolgs hold out against the corruption that has already claimed the Deadwood.
+
+      The Wild God Velician, an owl, dies after stealing a corrupted staff made from a branch of the World Tree. The trail leads to the Blackthorne Pact, renegade druids who blame Malfurion for their lost immortality. Their leader, the Wild King, learned from the warlocks how to imprison souls, and he uses that craft to drain the Wild Gods.
+
+      Jereman the crow, Renalard the fox and other spirits help Ketharas make the Staff of the Mountain. It brings down Ve'han Talongrasp, who was copying his master's work, and Jereman is freed. The Wild King still holds the summit.
+
+      On the slopes, the village of Elderwild shelters Alliance and Horde soldiers who were stranded when the battle ended. The druids knew they were there, but Fandral Staghelm forbade anyone to contact them.
+  confianza: alta
+  fuentes: [91770, 90487, 92959, 95316, 95322, 96321, 96131, 93773, 96930, 96931, 96939, 96964, 92317, 92335, 92171, 92500, 92169, 92833, 93521, 99670, 93848, 91697, 93826, 95108, "https://loreforeverwow.com/lore/zone/hyjal", "https://bindonforever.com/articles/wow-forever-mount-hyjal-guide", "https://news.blizzard.com/es-es/article/24315648"]
+  dudas: "Unas 9 misiones de 177 (sobre todo de clase) no tienen página con texto en la fuente usada. Queda abierto si el Pozo de la Eternidad se ha contaminado (96301, 96302) y si el brujo Brashann Penaoscura ha escapado de verdad (96322). Jereman es hembra en el texto inglés y 'dios salvaje' en el cliente español."
+
+16591:
+  nombre: Clarofluvial
+  continente: este
+  comun:
+    es: |-
+      Clarofluvial queda al este de Las Estepas Ardientes. Ventormenta abandonó la región en la Primera Guerra y la Antigua Horda saqueó Clarosol. Ahora ocupa sus ruinas el Martillo Crepuscular, que ha llegado en gran número y excava en busca de algo que nadie ha identificado.
+
+      Los ogros de Bolder'ok, a las órdenes de Puñotorta, servían al culto hasta que se rebelaron. El ogro de dos cabezas Chogg'Zac muere, y también el señor supremo Kilgar, en su fortaleza de Sudario Crepuscular. El culto conserva otro refugio en Krol'dok.
+
+      En la costa, los goblins de Puerto Polvofusil comercian con todos. Su maestro de los muelles, Silbazumbido, se enfrenta a los piratas Estemar, cuyo almirante Lamora acaba muerto, mientras Friz Chispachás saca provecho del contrabando.
+    en: |-
+      Riverglades lies east of the Burning Steppes. Stormwind gave the region up in the First War, and the Old Horde sacked Sunnyglade. Its ruins now belong to the Twilight's Hammer, which has arrived in great numbers and is digging for something no one has identified.
+
+      The ogres of Bolder'ok, led by Clugfist, served the cult until they rebelled. The two-headed ogre Chogg'Zac is killed, and so is Overlord Kilgar, in his stronghold at Twilight's Shroud. The cult still has another refuge at Krol'dok.
+
+      On the coast, the goblins of Powderfuse Port trade with everyone. Wharfmaster Whizzbuzz fights the Eastsea pirates, whose admiral, Lamora, ends up dead, while Friz Frazzlespark profits from smuggling.
+  alianza:
+    es: "En el Castillo de Farholde resiste la Hermandad del Caballo, dirigida por Demar Brant y distanciada de Ventormenta. El culto arrasa la granja de Elbrim y mata a su familia. El mariscal Ryan también muere; Abigail Lawson culpa a Demar, y Bolvar Fordragón niega los refuerzos."
+    en: "The Brotherhood of the Horse holds out at Farholde Keep under Demar Brant, estranged from Stormwind. The cult razes Elbrim's farm and kills his family. Marshal Ryan dies too; Abigail Lawson blames Demar, and Bolvar Fordragon refuses to send reinforcements."
+  horda:
+    es: "Los orcos de Rog'mar siguen a Krom'rosh. Su hermano Da'grosh escapa de una emboscada del culto, libera a sus exploradores cautivos y se venga de Kilgar. La cabeza de Chogg'Zac abre el trato con Puñotorta, cuyos ogros terminan de liberarse al morir el verdugo Morg."
+    en: "The orcs of Rog'mar follow Krom'rosh. His brother Da'grosh frees his captured scouts and takes his revenge on Kilgar. Chogg'Zac's head opens talks with Clugfist, whose ogres complete their break with the cult when the executioner Morg dies."
+  confianza: alta
+  fuentes: [94680, 94727, 94744, 94768, 95278, 95417, 95428, 95431, 95433, 94829, 94858, 94887, 94892, 94893, 94894, 95063, 96084, 96085, "https://loreforeverwow.com/lore/zone/riverglades"]
+  dudas: "Ningún texto dice qué busca el Martillo Crepuscular (94680, 94727). Sin texto localizado: 95181, 96027, 96028 y 98426 (parecen sin terminar)."
+
+16593:
+  nombre: Isla de Zephras
+  continente: ambos
+  comun:
+    es: |-
+      La Isla de Zephras flota en el plano del aire, dominio de Al'Akir. La habitan los cielonatos, descendientes de Altonatos que huyeron de Eldre'Thalas y del príncipe Tortheldrin. Los espíritus del viento han desaparecido y fallan los pilones que mantienen la isla en su sitio.
+
+      El culto Al'Aketh, guiado por la suma sacerdotisa Lorthuna, sirve a Al'Akir y ataca las torres. Tiene espías en Valanaar, y la traición del druida Haalien acaba en una matanza en el cubil. Valennia Puñotormenta logra que la Orden Eminente y los Formavientos, siempre enfrentados, asalten juntos el Santuario de Akir.
+
+      El culto pierde a Lorthuna, pero también caen las protecciones que ocultaban la isla a Al'Akir. Los cielonatos parten hacia Azeroth en busca de ayuda para salvar su hogar.
+    en: |-
+      Zephras Isle floats in the plane of air, the domain of Al'Akir. It is home to the Skyborne, descendants of Highborne who fled Eldre'Thalas and Prince Tortheldrin. The wind spirits have vanished, and the pylons that anchor the isle are failing.
+
+      The Al'Aketh cult, led by High Priestess Lorthuna, serves Al'Akir and attacks the towers. It has spies in Valanaar, and the treachery of the druid Haalien ends in a massacre at the druid den. Valennia Stormfist persuades two old rivals, the High Order and the Windshapers, to storm the Shrine of Akir together.
+
+      The cult loses Lorthuna, but the wards that hid the isle from Al'Akir fall as well. The Skyborne set out for Azeroth to find a way to save their home.
+  alianza:
+    es: "La Orden Eminente, de Elaadrin Vendaval del Atardecer, confía en el estudio y la magia arcana. Ansirem, del Kirin Tor, le explica el peligro que supone Al'Akir. Al final, sus enviados viajan a la Ciudad de Dalaran para pedir el apoyo de los magos."
+    en: "The High Order of Elaadrin Evengale trusts in scholarship and arcane magic. Ansirem of the Kirin Tor explains to her people how dangerous Al'Akir is. In the end its envoys travel to the City of Dalaran to seek the mages' support."
+  horda:
+    es: "Los Formavientos de Ayessa Cantoalba escuchan a los elementos y reciben consejo de Muln Furiatierra, del Anillo de la Tierra. Su disputa con la Orden Eminente le cuesta la vida a Belathaan Deseo Claro, que iba a negociar la paz con el culto. Después viajan a Mulgore."
+    en: "Ayessa Dawnsinger's Windshapers listen to the elements and take counsel from Muln Earthfury of the Earthen Ring. Their feud with the High Order costs the life of Belathaan Brightwish, who was on his way to discuss peace with the cult. Afterwards they travel to Mulgore."
+  confianza: alta
+  fuentes: [93836, 94369, 93735, 93746, 93948, 94488, 94491, 92643, 92644, 94946, 95349, 93161, 97029, "https://loreforeverwow.com/lore/zone/zephras", "https://seramate.com/news/forever/2026/10/02/skyborne-zephras-isle-story-1f1be9fb"]
+  dudas: "Continente dudoso: la isla no está en ninguno, flota en el plano del aire; kalimdor es una propuesta por el origen de su pueblo. El destino exacto de Lorthuna no está en los textos de misión (93836, 94369). 93958 no tiene texto de cierre. El traidor de Valanaar no se identifica (94491). El misterio de las espadas Eluvi'ana y Eluvi'tor queda abierto (93161, 97029)."
+
+16606:
+  nombre: Islas Lanza Negra
+  continente: kalimdor
+  comun:
+    es: |-
+      Las Islas Lanza Negra están frente a la costa del Marjal Revolcafango, a poca distancia de Theramore. Los trols Lanza Negra las consideran tierra sagrada y celebran allí ceremonias en honor de sus loa.
+
+      La Fuerza Expedicionaria de Theramore quiere asentarse en ellas y los Asaltantes Lanza Negra las defienden. Los oficiales de ambos bandos reclutan voluntarios en Kalimdor, en lugares como Fuerte del Norte y la Costa Mercante. Ninguno ha conseguido imponerse. Las islas cambian de manos sin que la guerra se decida, y los trols siguen buscando la bendición de los loa para romper el empate.
+    en: |-
+      The Darkspear Islands lie off the coast of Dustwallow Marsh, not far from Theramore. The Darkspear trolls hold them sacred and perform ceremonies there in honor of their loa.
+
+      The Theramore Expeditionary Force wants a foothold on the islands, and the Darkspear Raiders defend them. Officers on both sides recruit volunteers across Kalimdor, at places such as Northwatch Hold and the Merchant Coast. Neither has managed to prevail. The islands change hands without settling the war, and the trolls keep seeking the blessing of the loa to break the stalemate.
+  confianza: baja
+  fuentes: [98903, 98906, "https://worldofwarcraft.blizzard.com/en-us/news/24307308", "https://loreforeverwow.com/lore/zone/darkspearislands"]
+  dudas: "Es un campo de batalla con muy poca historia. De 98887 a 98919 casi todo son textos de combate y entrega de marcas; 9 de 34 misiones no tienen página con texto. El carácter sagrado de las islas procede de una web de terceros."
+
+16651:
+  nombre: Shen'dralas
+  continente: kalimdor
+  comun:
+    es: |-
+      Shen'dralas es una ruina Altonata a la que se llega desde Desolace por el Valle de los Huesos. Los espíritus de sus antiguos habitantes siguen en el templo gracias a unos pilones de cristal. Los centauros los han dañado, y el archimago Mordent Sombrapar hace que los reparen con el maná que flota entre las ruinas.
+
+      Mithera, uno de los espíritus, quiere recuperar el collar de su hija, robado por los jabaespines. Vuelve a sus manos con la magia agotada. En los jardines cercanos, el fantasma de un antárbol alcanza la paz cuando se apagan las llamas que aún lo quemaban.
+
+      En el valle se combaten los clanes Magram y Gelkis, y en ambos hay quien usa una energía nigromántica de origen desconocido. Quien apoya a los Gelkis libera a sus cautivos y mata al khan Jehn. Quien apoya a los Magram ayuda a Orgrul a levantar un ejército de muertos y a devolver la vida al khan.
+    en: |-
+      Shen'dralas is a Highborne ruin reached from Desolace through the Valley of Bones. Crystal pylons keep the spirits of its former inhabitants in the temple. Centaurs have damaged them, and the archmage Mordent Evenshade has them repaired with the mana drifting among the ruins.
+
+      Mithera, one of the spirits, wants her daughter's necklace back from the quilboar who stole it. It comes back to her with its magic spent. In the gardens nearby, the ghost of a treant finds peace once the flames that still burned him are put out.
+
+      The Magram and Gelkis clans are at war in the valley, and both have members who wield a necromantic energy of unknown origin. Those who side with the Gelkis free their captives and kill Khan Jehn. Those who side with the Magram help Orgrul raise an army of the dead and bring the khan back to life.
+  confianza: media
+  fuentes: [92914, 96010, 96018, 93394, 99257, 99258, 93450, 93404, 93606, 93609, 92844, 92846, 93034, 93041, 93058, 93125, 93128, 92873, 92894, 93188, 93196, "https://loreforeverwow.com/lore/zone/shendralas"]
+  dudas: "Falta el texto de la conversación de 93016 y el diario restaurado de Mordent (93644), que se lee en el juego. Sin texto de cierre: 92841, 93601 y 93604. Nada explica de dónde sale la energía nigromántica."
+
+16842:
+  nombre: Bastión Krol'dok
+  comun:
+    es: |-
+      El Martillo Crepuscular esconde una fortaleza en las montañas al norte de Clarosol, en Clarofluvial. Sus sectarios y ogros capturan a viajeros y exploradores, y sacrifican incluso a sus propios aliados. El Altonato Zalfan Umbraluna les presta sus conocimientos.
+
+      El señor supremo Mugg muere y su ojo sirve de prueba. A Nar'gurk le quitan un escrito protegido con ataduras mágicas y un cifrado de sombras que nadie ha logrado leer aún. Hasta que alguien lo haga, seguirá sin saberse qué busca el culto en la región.
+    en: |-
+      The Twilight's Hammer hides a fortress in the mountains north of Sunnyglade, in Riverglades. Its cultists and ogres seize travelers and scouts, and they sacrifice even their own allies. The Highborne Zalfan Moonshadow lends them his learning.
+
+      Overlord Mugg is killed, and his eye is taken as proof. Nar'gurk loses a tome sealed with magical bindings and written in a shadow cipher that no one has yet managed to read. Until someone does, what the cult wants in the region remains unknown.
+  confianza: media
+  fuentes: [94968, 94972, 94980, 94981, 94982, 94983, 94984, 94997, 94998, 96771]
+  dudas: "Sin texto: 94969 y 95056 (Krol'dok No More!). El contenido del escrito (94972, 94984) no se descifra."
+
+16554:
+  nombre: Bastión Faucenegra
+  comun:
+    es: |-
+      Los fúrbolgs Faucenegra han perdido su hogar en Azshara. Los expulsaron los sátiros Legashi y el demonio Varrox Pezuña Lúgubre, que corrompieron a parte de la tribu. Los refugiados esperan en Ursolan, bajo la guía del portero Gruñefuria.
+
+      Varrox muere y la tribu puede empezar a reconstruir, aunque quedan Legashi en la zona. El tradicionalista Nok recupera los tótems de Ursoc y Ursol, los osos gemelos a los que veneran. Unele recibe el collar de su hija Nama. Bajo el bastión asoman raíces de Nordrassil, el Árbol del Mundo de Hyjal.
+    en: |-
+      The Blackmaw furbolgs have lost their home in Azshara. The Legashi satyrs and the demon Varrox Bleakhoof drove them out and corrupted part of the tribe. The refugees wait in Ursolan under the guidance of Gatekeeper Rageroar.
+
+      Varrox is killed and the tribe can begin to rebuild, although Legashi remain in the area. Lorekeeper Nok recovers the totems of Ursoc and Ursol, the twin bears they revere. Unele receives the necklace of her daughter Nama. Beneath the hold run roots of Nordrassil, the World Tree of Hyjal.
+  confianza: alta
+  fuentes: [86814, 92065, 92066, 92069, 92070, 92343, 92344, 97173, 97198]
+  dudas: "Sin texto localizado: 92067 y 96246."
+
+16550:
+  nombre: La Ciudad Sumergida
+  comun:
+    es: |-
+      Frente a la Vega de Tuercespina ha vuelto a la superficie I'lalai, una ciudad trol perdida bajo el mar. Nadie sabe qué la ha hecho emerger. Se la disputan los nagas Escamasalada de Var'Taka y los piratas Videntesal del capitán Alzapavor, mientras los trols muertos siguen ligados a antiguos ritos de sangre.
+
+      Las tablillas de la ciudad hablan de una loa de las mareas desconocida, representada como una serpiente marina. Krazek quiere las reliquias para el barón Revilgaz. Los ídolos Gurubashi interesan a los magos del Kirin Tor y al trol Mazu'kon, que pide uno a espaldas de sus compañeros.
+    en: |-
+      Off Stranglethorn Vale, a troll city lost beneath the sea has risen again: I'lalai. No one knows what brought it up. Var'Taka's Brinescale naga and Captain Dreadrise's Saltseer pirates fight over it, while its dead trolls remain bound to ancient blood rites.
+
+      The city's tablets speak of an unknown loa of the tides, pictured as a sea serpent. Krazek wants its relics for Baron Revilgaz. The Gurubashi idols interest the mages of the Kirin Tor and the troll Mazu'kon, who asks for one behind his companions' backs.
+  confianza: media
+  fuentes: [95775, 95787, 95788, 95789, 95791, 96774, 97130]
+  dudas: "Ningún texto dice quién o qué hizo emerger la ciudad ni identifica a la loa (95775, 95787, 95788). El jefe final, Min'loth, solo sale en guías y no se menciona en el resumen. Otras webs la llaman La Ciudad Anegada; el cliente usa Ciudad Sumergida."
+
+16544:
+  nombre: Ciudad de Dalaran
+  comun:
+    es: |-
+      Dalaran se reconstruye tras la destrucción que causó Archimonde, cerrada al exterior por sus protecciones. En lo alto de la Ciudadela Violeta algo altera las líneas ley, y los constructos y elementales de los magos se han vuelto contra ellos. El consejo lo oculta. La archimaga Modera, por su cuenta, pide ayuda en secreto a la Alianza y a la Horda.
+
+      La sombra de un archimago custodiaba allí una mota arcana. La archimaga Celindra la recibe inquieta y pide que se olvide el asunto. Bajo la ciudad, el Renegado traidor Atrexis levantaba a los muertos.
+    en: |-
+      Dalaran is being rebuilt after Archimonde destroyed it, shut off from the outside by its wards. At the top of the Violet Citadel something is disrupting the ley lines, and the mages' own constructs and elementals have turned on them. The council keeps it quiet. Archmage Modera, acting alone, secretly asks both the Alliance and the Horde for help.
+
+      The shade of an archmage held an arcane mote there. Archmage Celindra receives it uneasily and asks that the matter be forgotten. Beneath the city, the Forsaken traitor Atrexis was raising the dead.
+  confianza: media
+  fuentes: [92432, 92434, 92458, 92459, 96984, 96986, 97287, 96609]
+  dudas: "Ningún texto dice quién es la sombra del archimago ni qué causó la alteración (92458, 92459, 97287). Las guías proponen nombres sin confirmarlos."
+
+16611:
+  nombre: Ruinas de Lordaeron
+  comun:
+    es: |-
+      Sobre Entrañas quedan las ruinas de la capital de Lordaeron, donde la Plaga aún vaga entre una niebla profana. La levantaba el nigromante Rath'mael, que acaba muerto.
+
+      Edward Tejecorazón murió allí buscando el cuerpo de su hijo. El niño, Jeremy, seguía vivo: lo adoptó Avette Bosquevil y no habla desde la caída de la ciudad.
+    en: |-
+      Above the Undercity stand the ruins of Lordaeron's capital, where the Scourge still wanders in an unholy fog. The necromancer Rath'mael was raising it, and he is killed.
+
+      Edward Heartweaver died there searching for the body of his son. The boy, Jeremy, was alive: Avette Fellwood adopted him, and he has not spoken since the city fell.
+  alianza:
+    es: "Ventormenta quiere recuperar el blasón de Lordaeron y las insignias de sus soldados caídos. Truman todavía monta guardia a la espera de su gran mariscal. La búsqueda termina ante el Barón, una abominación hecha con los restos de ese mismo oficial."
+    en: "Stormwind wants to recover the crest of Lordaeron and the insignias of its fallen soldiers. Truman still stands guard, waiting for his Grand Marshal. The search ends before the Baron, an abomination made from the remains of that same officer."
+  horda:
+    es: "Una cabeza cosida a una abominación resulta ser la de Othmar Garithos, el mariscal al que mató Sylvanas. La han cosido a un cuerpo tras otro como burla. El maestro boticario Faranell vuelve a unirla a un cuerpo para prolongar su tormento."
+    en: "A head stitched to an abomination turns out to be that of Othmar Garithos, the marshal Sylvanas killed. It has been sewn onto one body after another as a joke. Master Apothecary Faranell attaches it once more to prolong his torment."
+  confianza: alta
+  fuentes: [92401, 92415, 95161, 92421, 92422, 95216, 95250, 97288, 97289, 97290, 97292, "https://loreforeverwow.com/lore/zone/ruinsoflordaeron"]
+  dudas: "No se ha leído el texto de 97291, paso intermedio de la historia de la Horda."
+
+16620:
+  nombre: Prisión de Alcaz
+  comun:
+    es: |-
+      En la Isla de Alcaz, frente al Marjal Revolcafango, los Defias mantienen una prisión secreta. Los nagas de la maestra de las mareas Ca'zass la asaltan, y en su interior actúa Zarla, una maga que resulta ser un dragón negro disfrazado.
+
+      Una nota perfumada afirma que el rey Varian Wrynn estuvo preso allí y murió al intentar escapar, poco antes del ataque. Todo indica que el dragón obedecía a alguien más poderoso.
+    en: |-
+      On Alcaz Island, off Dustwallow Marsh, the Defias run a secret prison. The naga of Tidemistress Ca'zass storm it, and inside it works Zarla, a mage who turns out to be a black dragon in disguise.
+
+      A perfumed note claims that King Varian Wrynn was held there and died trying to escape, shortly before the attack. The dragon seems to have answered to someone more powerful.
+  alianza:
+    es: "Sully McCleary, agente del IV:7, investiga la prisión y descubre la nota. Mason Connery sale libre y revela que hay documentos escondidos en los Páramos de Poniente. Renzik ordena guardar silencio sobre la suerte del rey."
+    en: "Sully McCleary, an SI:7 agent, investigates the prison and learns of the note. Mason Connery is freed and reveals that documents are hidden in Westfall. Renzik orders silence about the king's fate."
+  horda:
+    es: "Thrall había enviado al comandante Folkar y a la sargento Ulka, de los Kor'kron, para sacar a Varian con vida. Llegan tarde. El Jefe de Guerra no celebra la noticia, y Nazgrel pide que no salga de Orgrimmar."
+    en: "Thrall had sent the Kor'kron Commander Folkar and Sergeant Ulka to bring Varian out alive. They arrive too late. The Warchief takes no joy in the news, and Nazgrel asks that it go no further."
+  confianza: media
+  fuentes: [95198, 95262, 95263, 95454, 95483, 96334, 96335, 96337, 96369, 96376, 96377, 96772]
+  dudas: "La muerte de Varian solo consta en la nota perfumada (95262, 95263), cuyo texto completo y autor no se han encontrado; los jugadores discuten si es cierta. Tampoco se ha localizado el texto del diario de Zarla (96772)."
+
+16667:
+  nombre: Bancal del Creador
+  comun:
+    es: |-
+      En el norte del Cráter de Un'Goro se ha abierto una instalación de los titanes. La Liga de Expedicionarios envió un equipo y lo perdió: los ravasaurios han invadido el lugar. El comisario Torio reúne las páginas del diario y los mapas que quedan.
+
+      Dentro hay un pilar de asimilación, un vigía desenterrado y un cristal acromático que absorbe la energía de cuanto lo rodea. Mayena Abretierra estudia sus cristales elementales y los boticarios Renegados, un limo que rejuvenece la piel. Nadie ha averiguado para qué servía el complejo.
+    en: |-
+      A titan facility has opened in the north of Un'Goro Crater. The Explorers' League sent a team and lost it: ravasaurs have overrun the site. Curator Thorius gathers what remains of the team's journal and maps.
+
+      Inside are a pillar of assimilation, an unearthed watcher and an achromatic crystal that drains the energy around it. Mayena Earthseeker studies its elemental crystals, and the Forsaken apothecaries a slime that rejuvenates skin. No one has found out what the complex was for.
+  confianza: media
+  fuentes: [95790, 95924, 95925, 95926, 95928, 97049]
+  dudas: "Ningún texto explica la función del lugar ni qué lo abrió. La jefa final, Nanaya, solo aparece en guías y no se menciona en el resumen."
+
+16732:
+  nombre: "Sitio de Excavación: Los Humedales"
+  comun:
+    es: |-
+      Una excavación enana en las tierras altas de Los Humedales ha sacado a la luz un autómata y una reliquia de los titanes que guarda recuerdos del pasado. Rethiel el Guardaverde pide que dejen de cavar, porque de allí mana una energía antigua que corrompe el entorno.
+
+      Ardin Grassman sobrevive y puede volver con su esposa Caitlin. Dorin Filosón, en cambio, pierde a su hermano Daewyn. La reliquia acaba en Forjaz, con Magellas, o en manos de Muln Furiatierra. Cerca de allí, los orcos Faucedraco tratan de ganarse el favor de Rend.
+    en: |-
+      A dwarven dig in the highlands of the Wetlands has uncovered an automaton and a titan relic that holds memories of the past. Rethiel the Greenwarden asks them to stop digging, because an ancient energy is seeping out and corrupting the land.
+
+      Ardin Grassman survives and can return to his wife Caitlin. Dorin Songblade loses his brother Daewyn. The relic ends up in Ironforge with Magellas, or in the hands of Muln Earthfury. Nearby, the Dragonmaw orcs are trying to win Rend's favor.
+  confianza: media
+  fuentes: [95646, 95647, 95809, 95772, 95795, 95810, 98824, 95664, 98823, 95663, 95682, "https://bindonforever.com/es/dungeons/excavation-site"]
+  dudas: "El nombre en español sale de Bind on Forever, no del volcado: hay que comprobarlo en el juego. Los textos no dicen qué recuerdos guarda la reliquia (98823, 98824)."
+
+16871:
+  nombre: Cavernas del Túmulo
+  comun:
+    es: |-
+      Bajo Hyjal se extiende la prisión donde Illidan Tempestira pasó diez mil años. Tiene accesos desde la montaña, Cuna del Invierno y el Bastión Faucenegra. Las celadoras elfas de la noche que la vigilaban han caído en una corrupción que nadie explica, y sus centinelas de piedra sufren los ataques de los presos.
+
+      Fuera, Thera Susurro del Anochecer une fragmentos corruptos en una gema que muestra lo perdidas que están sus hermanas. Con ella se abren las celdas de Vord'anaar. Las celadoras caídas mueren allí, porque ya no se las puede salvar.
+    en: |-
+      Beneath Hyjal lies the prison where Illidan Stormrage spent ten thousand years. It can be reached from the mountain, Winterspring and Blackmaw Hold. The night elf wardens who guarded it have fallen to a corruption no one can explain, and its stone sentinels are under attack by the prisoners.
+
+      Outside, Thera Duskwhisper joins corrupted shards into a gem that shows how far gone her sisters are. Her work opens the prisons of Vord'anaar. The fallen wardens die there, for they can no longer be saved.
+  confianza: media
+  fuentes: [96265, 96266, 97252, 97267, "https://news.blizzard.com/es-es/article/24320506", "https://worldofwarcraft.blizzard.com/en-us/news/24303009", "https://loreforeverwow.com/lore/dungeon/the-barrow-deeps"]
+  dudas: "Los textos (96265, 96266, 97252, 97267) no explican el origen de la corrupción. Las guías citan un jefe oculto, Umbrinoth, sin texto de misión."
+
+16919:
+  nombre: El Salón de los Feudales
+  comun:
+    es: |-
+      El Salón de los Feudales guarda las tumbas de los antiguos señores enanos bajo la Antigua Forjaz. Los Hierro Negro han entrado con máquinas perforadoras y han turbado el descanso de los muertos.
+
+      El comandante Durgen Martillo Funesto muere y su cabeza llega al rey Magni Barbabronce. Las brechas quedan selladas. El espíritu de Faldrim Yunquemar, consumido por un rencor muy antiguo, recupera la calma. El aviso había llegado de Farsen, un Martillo Salvaje amigo de Magni que descifró el mapa de los túneles. El gnomo Thom Filch reúne mientras tanto las reliquias dispersas, con un interés sospechoso.
+    en: |-
+      The Hall of Thanes holds the tombs of the old dwarven lords beneath Old Ironforge. The Dark Irons have broken in with mole machines and disturbed the dead.
+
+      Commander Durgen Dirgehammer is killed, and his head is brought to King Magni Bronzebeard. The breaches are sealed. The spirit of Faldrim Anvilmar, consumed by a very old grudge, finds calm again. The warning came from Farsen, a Wildhammer friend of Magni's who worked out the map of the tunnels. Meanwhile the gnome Thom Filch gathers the scattered heirlooms with suspicious eagerness.
+  confianza: alta
+  fuentes: [96391, 96393, 96394, 96395, 96403, "https://loreforeverwow.com/lore/zone/hallofthanes"]
+  dudas: "Ningún texto dice qué buscaban los Hierro Negro (96391, 96393)."
+
+3606:
+  nombre: Cima Hyjal
+  comun:
+    es: |-
+      Junto a Nordrassil, el Rey Salvaje Endrino y sus druidas renegados han tomado la cima del Monte Hyjal. Quiere recuperar la inmortalidad perdida y para ello drena a los dioses salvajes. Jereman, que ya sufrió su magia, acompaña a quienes suben a detenerlo.
+
+      Gharalis y Stormwraith mueren; Al'aro quizá se recupere. Bajo la montaña, las raíces atan desde hace siglos al dragón verde Nythus, de cuyo poder también se sirve Endrino. El Rey Salvaje cae y los dioses salvajes podrán volver, aunque Jereman presiente que queda algo sin resolver.
+    en: |-
+      Beside Nordrassil, the Wild King Blackthorne and his renegade druids have seized the summit of Mount Hyjal. He wants his lost immortality back, and he drains the Wild Gods to get it. Jereman, who has already suffered his magic, joins those who climb to stop him.
+
+      Gharalis and Stormwraith die; Al'aro may yet recover. Beneath the mountain, roots have bound the green dragon Nythus for ages, and Blackthorne exploits his power too. The Wild King falls and the Wild Gods will be able to return, though Jereman senses that something is still unresolved.
+  confianza: media
+  fuentes: [93314, 99600, 99602, 92169, 93521, 96494, "https://news.blizzard.com/es-es/article/24315648", "https://news.blizzard.com/es-es/article/24320506", "https://loreforeverwow.com/lore/dungeon/hyjal-summit"]
+  dudas: "Blizzard llama Endrino al Rey Salvaje, pero las misiones (99602) no dan su nombre; el nombre de pila Valdrus solo sale en webs de terceros. No se ha leído el relato oficial El camino hacia la eternidad, solo su presentación. 99602 no aclara qué queda pendiente."

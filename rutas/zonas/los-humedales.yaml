@@ -1,0 +1,271 @@
+# Ruta de lore: Los Humedales y su excavación (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona. Los títulos, las notas y las dudas no pueden destripar nada.
+
+id: los-humedales
+zona: 11
+faccion: alianza
+sin_jugar: true
+titulo: {es: Los Humedales, en: Wetlands}
+
+capitulos:
+
+- id: humedales-puerto
+  titulo: {es: El Puerto de Menethil, en: Menethil Harbor}
+  resumen:
+    es: >-
+      Los orcos Faucedraco han llegado a Dun Algaz y amenazan con aislar el Puerto de Menethil.
+      En el puerto, un crocolisco deja sin una pierna al aprendiz del peletero James Halloran. El capitán
+      Bart Mareaqua riñe a distancia con un viejo compañero de póquer. Vincent Hyal lleva tiempo sin
+      noticias de su hermano James, que fue a abrir una posada al otro lado del mar.
+    en: >-
+      Dragonmaw orcs have pushed into Dun Algaz and threaten to cut Loch Modan off from Menethil Harbor. In the
+      harbor, tanner James Halloran's apprentice loses a leg to a crocolisk. Captain Bart
+      Tidewater trades insults from afar with an old poker partner. Vincent Hyal has had no word for a while
+      from his brother James, who went to open an inn overseas.
+  orden: {por: criterio, nota: "Es la llegada por el sur y la vida del puerto. Las historias sueltas van de menor a mayor nivel."}
+  confianza: alta
+  fuentes: [narracion, "forever:98459", "forever:98282", "forever:97171"]
+  misiones:
+  - 468: {peso: opcional, nota: "Se coge en Thelsamar, en Loch Modan."}  # Preséntate ante el montaraz Rockgar (21)
+  - 455: secundaria  # El asedio de Algaz (21)
+  - 98459: {peso: opcional, nota: "Se coge fuera de la zona y trae al puerto. Misión nueva de Forever."}  # Falta de virtud (21)
+  - 469: opcional  # Entrega cotidiana (21)
+  - 484: opcional  # Piel de crocolisco joven (22)
+  - 471: opcional  # Deberes de aprendiz (26)
+  - 98282: {peso: opcional, nota: "Misión nueva de Forever. Presenta a Caitlin, que vuelve a salir en la excavación."}  # Los peligros de la alquimia (22)
+  - 470: opcional  # Abriéndose paso entre los mocos (24)
+  - 1132: {peso: opcional, paso: sale, nota: "Lleva en barco a Theramore y, de allí, a Astranaar."}  # Fiora Orejona (30)
+  - 1302: {peso: opcional, nota: "Se entrega en Theramore, en el Marjal Revolcafango."}  # James Hyal (35)
+  - 97171: {peso: relleno, nota: "Humanos, nivel 40. La primera montura."}  # Tu primer caballo (40)
+
+- id: humedales-estatuilla
+  titulo: {es: El cargamento de la Princesa, en: The Princess's cargo}
+  resumen:
+    es: >-
+      Los múrlocs han levantado aldeas en la costa y atacan a pescadores y mercaderes. Karl Boran paga por la
+      cabeza de Engullidor y por recuperar lo que robaron de un barco: una estatuilla plateada del rey Terenas
+      Menethil. Queda poco que lo recuerde. El capitán Puñorrecio la envía a Bolvar Fordragon, y los paladines
+      de Ventormenta la guardan en su catedral.
+    en: >-
+      Murlocs have built villages along the coast and prey on fishermen and merchants. Karl Boran pays for
+      Gobbler's head and for the return of what was stolen from a ship: a silvery statuette of King Terenas
+      Menethil. Little remains to remember him by. Captain Stoutfist sends it to Bolvar Fordragon, and the
+      paladins of Stormwind keep it in their cathedral.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion, "forever:98189", "forever:98190", "forever:98191"]
+  misiones:
+  - 279: secundaria  # Zarpas de las profundidades (22)
+  - 281: secundaria  # Recuperación de bienes (25)
+  - 284: secundaria  # La búsqueda continúa (25)
+  - 285: secundaria  # Inspecciona más casuchas (25)
+  - 286: secundaria  # Devuelve la Estatuilla (25)
+  - 98189: {peso: secundaria, nota: "Misión nueva de Forever."}  # Devolver la Estatuilla (25)
+  - 98190: {peso: secundaria, nota: "Archivada en Ventormenta, donde termina la historia. Misión nueva de Forever."}  # Un amigo de la familia (25)
+  - 98191: {peso: secundaria, nota: "Archivada en Ventormenta. Misión nueva de Forever."}  # Un amigo de la familia (25)
+
+- id: humedales-guardaverde
+  titulo: {es: El Guardaverde, en: The Greenwarden}
+  resumen:
+    es: >-
+      En el puerto lo tienen por una fiera, pero Rethiel el Guardaverde cuida del pantano, que está
+      enfermo. Los gnolls Pellejomusgo talan demasiado; los trepadores del cubil surgen como llagas, y el
+      jefe de los raptores tajobuche ha enloquecido y aterra a los suyos. Rethiel remedia cada mal
+      y recupera algo de confianza en los demás pueblos. El origen de la enfermedad no se conoce.
+    en: >-
+      The harbor thinks him a beast, but Rethiel the Greenwarden tends the marsh, which is sick.
+      Mosshide gnolls cut down too many trees, Fen Creepers rise like sores, and the alpha of the Razormaw
+      raptors has gone mad and terrorises its own pack. Rethiel has each ill dealt with and regains a little
+      faith in other peoples. The source of the sickness remains unknown.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion, "forever:98283"]
+  misiones:
+  - 463: secundaria  # El Guardaverde (21)
+  - 276: secundaria  # Patas sucias (21)
+  - 277: secundaria  # No al fuego (23)
+  - 275: secundaria  # Ampollas en la tierra (26)
+  - 98283: {peso: secundaria, nota: "Misión nueva de Forever."}  # Carnicería (30)
+
+- id: humedales-whelgar
+  titulo: {es: La piedra de Goaz, en: The Goaz Stone}
+  resumen:
+    es: >-
+      Los raptores arrasaron la excavación: solo quedan Whelgar, Merrin y Ormer. Ormer venga a
+      los muertos con la caída de Sarldente. Whelgar completa la piedra de Goaz, escrita por los titanes, que
+      habla de dioses antiguos encadenados bajo tierra y despierta a los gólems de la región. Sus corazones
+      revelan otra frase, sobre una maldición de la carne. Todo va a Forjaz.
+    en: >-
+      Raptors overran Whelgar's excavation, leaving only him, Merrin and Ormer. Ormer avenges the dead with the
+      fall of Sarltooth. Whelgar completes the Goaz Stone, a titan text that speaks of Old Gods chained beneath
+      the land and wakes the golems of the region. Their hearts reveal another line, about a Curse of Flesh. It
+      is all sent to Ironforge for study.
+  orden: {por: historia, nota: "La búsqueda del equipo, la venganza de Ormer y la piedra son tres cadenas independientes: van de la noticia al hallazgo."}
+  confianza: alta
+  fuentes: [narracion, "forever:98461", "forever:98216", "forever:98310", "forever:98313"]
+  misiones:
+  - 98461: {peso: opcional, nota: "Se coge en Auberdine, en Costa Oscura. Misión nueva de Forever."}  # Amor no correspondido (21)
+  - 305: principal  # La búsqueda del equipo de excavación (24)
+  - 306: principal  # La búsqueda del equipo de excavación (24)
+  - 294: secundaria  # La venganza de Ormer (24)
+  - 295: secundaria  # La venganza de Ormer (27)
+  - 296: secundaria  # La venganza de Ormer (29)
+  - 299: principal  # Desvelando el pasado (27)
+  - 98216: {peso: principal, nota: "Misión nueva de Forever."}  # Comprender el presente (31)
+  - 98310: {peso: principal, nota: "Misión nueva de Forever. Recorre toda la zona."}  # La forja del futuro (32)
+  - 98313: {peso: principal, nota: "Archivada en Forjaz, donde termina la historia. Misión nueva de Forever."}  # Un estudio más exhaustivo (32)
+
+- id: humedales-sitio-excavacion
+  tipo: mazmorra
+  mazmorra: 16732
+  nivel: [26, 33]
+  titulo: {es: "Sitio de Excavación: Los Humedales", en: "Excavation Site: Wetlands"}
+  resumen:
+    es: >-
+      Otra expedición enana excava en las tierras altas y la fauna la ha arrollado. Ardin Grassman sobrevive y
+      vuelve con su esposa Caitlin; a Daewyn, el hermano de Dorin Filosón, lo hallan muerto. Rethiel nota
+      que allí despierta una energía antigua y pide que dejen de cavar. De un autómata de piedra sale una
+      reliquia titánica, que Whelgar examina y Magellas recibe en Forjaz.
+    en: >-
+      Another dwarven expedition is digging in the highlands, and the wildlife has overwhelmed it. Ardin
+      Grassman survives and will return to his wife Caitlin; Daewyn, Dorin Songblade's brother, is found dead.
+      Rethiel senses an ancient energy stirring there and asks for the digging to stop. A stone automaton
+      yields a titan relic, which Whelgar examines and Magellas receives in Ironforge.
+  orden: {por: historia, nota: "Primero lo que se coge fuera; al final, la reliquia, que se encuentra dentro."}
+  confianza: alta
+  fuentes: [narracion, "forever:95646", "forever:95647", "forever:95737", "forever:95772", "forever:95795", "forever:95809", "forever:95810", "forever:98815", "forever:98824", "web:bindonforever.com/es/dungeons/excavation-site (nombre y nivel)"]
+  misiones:
+  - 95737: {peso: opcional, paso: entra, nota: "La da Llana, fuera de la zona, y lleva hasta Caitlin."}  # En busca de Caitlin (31)
+  - 95647: {peso: principal, nota: "Se coge en el Puerto de Menethil."}  # Perdido en la espesura (31)
+  - 95772: {peso: secundaria, nota: "La da Dorin Filosón en Villa del Lago, en las Montañas Crestagrana."}  # En busca de Filosón (31)
+  - 95646: {peso: principal, nota: "La da el Guardaverde, tras «Ampollas en la tierra»."}  # Horrores en las Tierras Altas (31)
+  - 98815: {peso: opcional, nota: "La da el peletero del puerto."}  # Pellejos de las Tierras Altas (28)
+  - 95809: {peso: principal, nota: "Se coge dentro."}  # Tejido en el corazón (31)
+  - 95795: {peso: secundaria, nota: "Se coge dentro."}  # Muerte en el pantano (31)
+  - 95810: {peso: principal, nota: "Empieza con un objeto que se encuentra dentro."}  # Transporte de reliquia perdida (31)
+  - 98824: {peso: principal, nota: "Se entrega en Forjaz."}  # Prisma prehistórico (31)
+
+- id: humedales-tercera-flota
+  titulo: {es: La Tercera Flota, en: The Third Fleet}
+  resumen:
+    es: >-
+      Los dragones rojos que los orcos controlaban hundieron aquí la Tercera Flota de Kul Tiras. Fistimos, el
+      único superviviente, oye en sueños a sus compañeros: un Ojo de Paleth maldito los retiene en los barcos.
+      El arzobispo Benedictus lo purifica. Con la flota viajaba una nave élfica, y de su pecio se rescata
+      Nord'el, una flor de Hyjal que volverá a cultivarse en Darnassus.
+    en: >-
+      Red dragons under orcish control sank the Third Fleet of Kul Tiras here. Fitzsimmons, its only survivor,
+      hears his shipmates in his dreams: a cursed Eye of Paleth holds them in the wrecks. Archbishop Benedictus
+      cleanses it. An elven ship was sailing with the fleet, and from its wreck comes Nord'el, a flower from
+      Hyjal that will be grown again in Darnassus.
+  orden: {por: historia, nota: "Primero la cadena de Fistimos, que explica el naufragio; luego, la del barco élfico que iba con la flota."}
+  confianza: alta
+  fuentes: [narracion, "forever:98208", "forever:98209"]
+  misiones:
+  - 288: secundaria  # La Tercera Flota (27)
+  - 289: secundaria  # La tripulación maldita (29)
+  - 290: secundaria  # Purga de la maldición (30)
+  - 292: secundaria  # El ojo de Paleth (30)
+  - 293: {peso: secundaria, nota: "Se entrega en la Catedral de Ventormenta."}  # Limpieza del ojo (30)
+  - 98208: {peso: secundaria, nota: "Misión nueva de Forever."}  # Flor de los cielos (29)
+  - 98209: {peso: secundaria, nota: "Se entrega en Auberdine, en Costa Oscura. Misión nueva de Forever."}  # Flor de los cielos (29)
+
+- id: humedales-dun-modr
+  titulo: {es: La caída de Dun Modr, en: The fall of Dun Modr}
+  resumen:
+    es: >-
+      Los Hierro Negro volaron uno de los puentes Thandol y tomaron Dun Modr. Largatrenza, que perdió allí a su
+      hermano, resiste fuera con lo que queda del regimiento. Muere Balgaras, el brujo que mandaba a los
+      enemigos, y se destruyen los explosivos destinados al otro puente. La ayuda no llega: el capitán Nials
+      debe antes recuperar Stromgarde, y Largatrenza sigue solo.
+    en: >-
+      The Dark Irons blew up one of the Thandol bridges and took Dun Modr. Longbraid, who lost his brother
+      there, holds on outside with what is left of the regiment. Balgaras, the warlock leading the enemy, is
+      killed, and the explosives meant for the other bridge are destroyed. No help comes: Captain Nials must
+      retake Stromgarde first, and Longbraid is on his own.
+  orden: {por: historia, nota: "La noticia, el contraataque y el puente. La petición de ayuda va al final porque es el cierre."}
+  confianza: alta
+  fuentes: [narracion, "forever:87491", "forever:88756"]
+  misiones:
+  - 472: principal  # La caída de Dun Modr (30)
+  - 303: principal  # La guerra contra los Hierro Negro (30)
+  - 88756: {peso: opcional, nota: "Misión nueva de Forever."}  # Un encargo explosivo (31)
+  - 87491: {peso: opcional, nota: "Misión nueva de Forever."}  # La chispa de la libertad (30)
+  - 647: {peso: opcional, nota: "Se entrega en Costasur, con tiempo límite."}  # Licor de Luna de Mackreel (30)
+  - 304: principal  # Una misión hedionda (34)
+  - 631: principal  # El puente Thandol (31)
+  - 632: principal  # El puente Thandol (31)
+  - 633: {peso: principal, nota: "Se hace al otro lado del puente, en las Tierras Altas de Arathi."}  # El puente Thandol (31)
+  - 634: {peso: principal, nota: "Se entrega en las Tierras Altas de Arathi."}  # Petición a la Alianza (31)
+
+- id: humedales-faucedraco
+  titulo: {es: El clan Faucedraco, en: The Dragonmaw clan}
+  resumen:
+    es: >-
+      Los Faucedraco casi desaparecieron cuando los dragones rojos que esclavizaban se volvieron contra
+      ellos. Los dirige Nek'rosh, hijo del orco que los sometió, y prepara catapultas contra Menethil. Un libro
+      quemado muestra que buscaba recuperar aquel dominio y nombra un Consejo de la Sombra. Las catapultas
+      arden, Nek'rosh muere y el capitán Puñorrecio ordena destruir el libro.
+    en: >-
+      The Dragonmaw were almost wiped out when the red dragons they had enslaved turned on them. Nek'rosh, son
+      of the orc who had tamed the dragons, now leads them and is building catapults against Menethil. A
+      burned book shows he hoped to regain that power, and names a Shadow Council. The catapults burn, Nek'rosh
+      dies, and Captain Stoutfist has the book destroyed.
+  orden: {por: historia, nota: "La cadena manda. Las que solo piden recuperar materiales van donde encajan por nivel."}
+  confianza: alta
+  fuentes: [narracion, "forever:98197", "forever:98221", "forever:98223", "forever:98293"]
+  misiones:
+  - 98197: {peso: opcional, nota: "Misión nueva de Forever. Cuenta el origen del puerto."}  # Botín de guerra (22)
+  - 473: principal  # Preséntate ante el capitán Puñorrecio (28)
+  - 464: principal  # Estandartes de batalla (28)
+  - 98221: {peso: principal, nota: "Misión nueva de Forever."}  # Desde las cenizas (28)
+  - 98293: {peso: opcional, nota: "Misión nueva de Forever. Se coge en Retiro Faucedraco."}  # Desarme forzado (30)
+  - 98223: {peso: principal, nota: "Misión nueva de Forever. Empieza con un libro que se encuentra."}  # Viejas costumbres (31)
+  - 465: principal  # La estrategia de Nek'rosh (31)
+  - 474: principal  # Derrota a Nek'rosh (32)
+
+- id: humedales-howin
+  titulo: {es: Esta era su tierra, en: This was their land}
+  resumen:
+    es: >-
+      Los enanos Martillo Salvaje vivieron en Grim Batol, y Howin Plumamable quiere recuperarla. Prepara para
+      su grifo una armadura de escamas contra el fuego de dragón. Al probarla ve que los Faucedraco intentan
+      esclavizar a un dragauro rojo, y pide matar a los brujos y también al cautivo, para que no sufra más.
+      El rey Magni, avisado, decide preparar la frontera del norte.
+    en: >-
+      The Wildhammer dwarves once lived in Grim Batol, and Howin Kindfeather wants it back. He makes his
+      gryphon a suit of scales against dragonfire. On a test flight he sees the Dragonmaw enslaving a red
+      dragonspawn, and asks for the warlocks to be killed, and the captive too, to end its suffering. King
+      Magni, once warned, resolves to prepare his northern borders.
+  orden: {por: historia, nota: "Cierra la zona: sigue a la caída del plan de los Faucedraco y mira hacia Grim Batol. Las escamas del peletero van antes porque llevan hasta Howin."}
+  confianza: alta
+  fuentes: [narracion, "forever:98072", "forever:98240", "forever:98230", "forever:98245", "forever:98246", "forever:98291", "forever:98297", "forever:98300"]
+  misiones:
+  - 98072: {peso: opcional, nota: "La da el peletero del puerto, tras «Deberes de aprendiz». Misión nueva de Forever."}  # Crocos del cielo (27)
+  - 98240: {peso: opcional, nota: "Misión nueva de Forever."}  # Entrega de caja carmesí (29)
+  - 98230: {peso: principal, nota: "Misión nueva de Forever."}  # Esta era su tierra (29)
+  - 98245: {peso: secundaria, nota: "Misión nueva de Forever."}  # Agujas de tajobuche (29)
+  - 98246: {peso: secundaria, nota: "Misión nueva de Forever."}  # Tiempos difíciles (29)
+  - 98291: {peso: principal, nota: "Misión nueva de Forever."}  # Muerte a los Faucedraco (30)
+  - 98297: {peso: principal, nota: "Misión nueva de Forever."}  # Detener el ciclo (34)
+  - 98300: {peso: principal, nota: "Archivada en Forjaz, donde termina la historia. Misión nueva de Forever."}  # Mensaje a Forjaz (34)
+
+de_otra_zona:
+- 161: "Loch Modan. La cadena de la Presa pasa por Dun Modr."
+- 270: "Bosque del Ocaso. La cadena de Sven pasa por el Puerto de Menethil."
+- 321: "Bosque del Ocaso. Se hace en un naufragio al sur del puerto."
+- 378: "Las Mazmorras. Sigue a «La guerra contra los Hierro Negro»."
+
+excluidas:
+- 98166: "Repite 97171, que es la que tiene nombre en español y texto en el cliente de Forever."
+- 87318: "Sin nombre en español ni narración en los textos de Forever. Por ser de varias clases sueltas, parece de la Temporada de Descubrimiento, pero no está comprobado."
+- 88757: "Igual que 87318: la continúa."
+- 88758: "Igual que 87318: la continúa."
+
+dudas: []
+
+nota_progreso: "No cuentan las de relleno ni los enlaces a otras zonas."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "El nombre en español de la mazmorra y su nivel salen de Bind on Forever: el buscador de grupos la abre en el 26 y la sugiere hasta el 33. Otras guías dan de 24 a 29."
+- "El juego no cuenta qué descubren en Forjaz sobre la piedra de Goaz ni sobre la reliquia, así que los resúmenes tampoco."

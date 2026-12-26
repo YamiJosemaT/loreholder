@@ -1,0 +1,197 @@
+# Ruta de lore: Vallefresno (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: vallefresno
+zona: 331
+faccion: alianza
+titulo: {es: Vallefresno, en: Ashenvale}
+
+capitulos:
+
+- id: ensenada-de-zoram
+  titulo: {es: La ciudad bajo las olas, en: The city beneath the waves}
+  resumen:
+    es: >-
+      Raene Correlobo reúne en Astranaar a quien quiera defender el bosque. En la costa, los naga han vuelto a
+      Zoram, la ciudad élfica que el mar se tragó hace milenios, y las centinelas los
+      devuelven al agua: comparten con ellos una historia que no quieren repetir. Talen recupera la
+      estatuilla y el anillo de Zoram que Ruuzel guardaba, pero no cuenta qué secreto abren.
+    en: >-
+      In Astranaar, Raene Wolfrunner gathers anyone willing to defend the forest. On the coast, naga have
+      returned to Zoram, the elven city drowned in the Sundering, and the Sentinels throw them back into the
+      sea: they share a history with them that they would rather not repeat. Talen recovers the statuette
+      and the Ring of Zoram from Ruuzel, but never says what secret they unlock.
+  orden: {por: criterio, nota: "Es la presentación: la llegada a Astranaar y la costa, que es lo más cercano a Costa Oscura y lo de menor nivel."}
+  confianza: alta
+  fuentes: [narracion, "forever:98027"]
+  misiones:
+  - 990: {peso: secundaria, paso: entra, nota: "Trae desde Costa Oscura, tras la fuga de Volcor."}  # El camino de Vallefresno (19)
+  - 1008: principal  # La Ensenada de Zoram (19)
+  - 1007: secundaria  # La antigua estatuilla (20)
+  - 1009: secundaria  # Ruuzel (25)
+  - 976: {peso: secundaria, nota: "Enlaza con la torre de Althalaxx, de la ruta de Costa Oscura."}  # Suministros a Auberdine (24)
+  - 98027: {peso: relleno, nota: "Misión nueva de Forever. Un colgante perdido en el camino."}  # El collar de media luna resplandeciente (26)
+
+- id: relara
+  titulo: {es: La hija de Pelturas, en: Pelturas's daughter}
+  resumen:
+    es: >-
+      Relara, una niña de Astranaar, se muere de un mal que no es solo del cuerpo. El remedio de Orendil la
+      alivia; la Lágrima de Elune aleja sus pesadillas y el polvo estelar le baja la fiebre. La fuerza se la
+      devuelve una piedra lunar que acaparaba un oráculo Sombramatorral. Buscando la primera hierba aparece
+      además una mala noticia: hay Renegados en las ruinas de Bathran.
+    en: >-
+      Relara, a child of Astranaar, is dying of something that is not only in her body. Orendil's cure eases
+      it, Elune's Tear drives off her nightmares and stardust brings down the fever. Her strength returns with
+      a moonstone hoarded by a Shadethicket oracle. The search for the first herb also brings bad news: there
+      are Forsaken at Bathran's Haunt.
+  orden: {por: cadena}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1010: secundaria  # Cabello de Bathran (20)
+  - 1020: secundaria  # El remedio de Orendil (20)
+  - 1033: secundaria  # Lágrima de Elune (22)
+  - 1034: secundaria  # Las ruinas del Polvo Estelar (23)
+  - 1035: secundaria  # Lago Cielo Estrellado (30)
+
+- id: vara-de-dartol
+  titulo: {es: La vara de Dartol, en: Dartol's rod}
+  resumen:
+    es: >-
+      Teronis murió buscando la vara de un mago que podía frenar a los fúrbolgs. Rehacerla lleva por pozas,
+      arboantes enfermos y druidas muertos. Quien la empuña toma forma de fúrbolg, y así Krolg, uno de los
+      pocos sanos, habla sin miedo: culpa a los elfos de la corrupción de su pueblo, pero no les desea mal a
+      sus hijos. Él mismo pide la muerte de Ran, el más feroz de los suyos.
+    en: >-
+      Teronis died looking for a wizard's rod that could slow the furbolgs. Remaking it leads past moonwells,
+      sick treants and dead druids. Whoever holds it takes a furbolg's shape, and so Krolg, one of the few
+      left untainted, speaks freely: he blames the elves for his people's corruption, yet wishes their
+      children no harm. He himself asks for the death of Ran, the fiercest of his kind.
+  orden: {por: historia, nota: "La cadena manda. 1025 va donde la ofrece Raene, y 1054, contra la otra tribu, justo antes de salir hacia la poza."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 991: principal  # La limpieza de Raene (19)
+  - 1023: principal  # La limpieza de Raene (21)
+  - 1025: secundaria  # Una defensa agresiva (24)
+  - 1054: {peso: secundaria, nota: "La tribu Piel de Cardo, al norte de Astranaar. Es otra que la de la cadena."}  # Matanza selectiva (25)
+  - 1024: principal  # La limpieza de Raene (21)
+  - 1026: principal  # La limpieza de Raene (27)
+  - 1027: principal  # La limpieza de Raene (28)
+  - 1028: principal  # La limpieza de Raene (28)
+  - 1055: principal  # La limpieza de Raene (28)
+  - 1029: principal  # La limpieza de Raene (28)
+  - 1030: {peso: principal, nota: "Aquí se oye la versión de los fúrbolgs."}  # La limpieza de Raene (28)
+  - 1045: principal  # La limpieza de Raene (30)
+  - 1046: {peso: principal, nota: "El juego llama al jefe Ran Sangradientes en la anterior y Ran Dentesangre en esta: es el mismo."}  # La limpieza de Raene (30)
+
+- id: camino-de-sierra-espolon
+  titulo: {es: Miradas hacia Sierra Espolón, en: Eyes on Stonetalon}
+  resumen:
+    es: >-
+      Al sur, tras el túnel, Sierra Espolón también sufre. La paz con la Horda es frágil: asesinos orcos
+      usan en secreto veneno de alaorgullo, y Shindrell ordena acabar con esas criaturas a su pesar. Allí vigila
+      Kaela Lanzasombra, que ha aprendido a fiarse de un gnomo, Gaxim, frente a la Ventura y Cía. Y los
+      espíritus del bosque piden ayuda para el vigilante Albagorm.
+    en: >-
+      South, beyond the tunnel, Stonetalon suffers too. Peace with the Horde is fragile: orc assassins make
+      secret use of pridewing venom, and Shindrell reluctantly orders the creatures killed. Kaela Shadowspear
+      keeps watch there and has learned to trust a gnome, Gaxim, against the Venture Co. And the forest
+      spirits ask for help for Keeper Albagorm.
+  orden: {por: criterio, nota: "Las que llevan a Sierra Espolón, juntas y a mitad de la zona: por nivel, es el momento de alternar las dos."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1134: {peso: secundaria, nota: "Se coge en Astranaar tras 1008. Los alaorgullos están en Sierra Espolón."}  # Alaorgullo del Esploón (21)
+  - 1070: {peso: opcional, paso: sale}  # Estar de guardia en Espolón (21)
+  - 1085: {peso: opcional, paso: sale, nota: "Se coge y se entrega ya en Sierra Espolón, y abre las misiones de Gaxim."}  # Estar de guardia en Espolón (21)
+  - 1056: {peso: opcional, paso: sale, nota: "Abre «La reconquista de La Vega Carbonizada»."}  # Viaje a Cima del Espolón (18)
+
+- id: renegados
+  titulo: {es: El veneno de los Renegados, en: The Forsaken's poison}
+  resumen:
+    es: >-
+      Las pozas y los túmulos del bosque enferman por obra de los no-muertos. Sarilus Fuenteviciosa enviaba
+      elementales corruptos desde Los Baldíos, y paga por ello. Cerca de Dor'danil, los Renegados embotellan
+      enfermedades. Kayneth Ventoleve ve en sueños lo que hicieron allí: envenenaron a los druidas dormidos,
+      cuyos espíritus vagan locos. Darles muerte es lo único que se puede hacer por ellos.
+    en: >-
+      The forest's pools and barrows sicken at the hands of the undead. Sarilus Foulborne had been sending
+      corrupt elementals from the Barrens, and pays for it. Near Dor'danil the Forsaken bottle diseases. In a
+      vision, Kayneth Stillwind sees what they did there: they poisoned the druids, whose spirits now wander
+      mad. Destroying them is the only kindness left to offer.
+  orden: {por: historia, nota: "Primero el mago que ensucia las pozas y después, con el aviso de Shindrell, el origen del veneno en Dor'danil."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1016: secundaria  # Brazales elementales (24)
+  - 1017: {peso: secundaria, nota: "Se hace en Los Baldíos, territorio de la Horda."}  # Mago invocador (25)
+  - 4581: {peso: opcional, nota: "Lleva a Canción del Bosque, donde empieza lo siguiente."}  # Kayneth Ventoleve (29)
+  - 1011: principal  # Los males de los Renegados (29)
+  - 1012: principal  # Druidas dementes (32)
+
+- id: satiros
+  titulo: {es: Los cuernos de Xavian, en: The horns of Xavian}
+  resumen:
+    es: >-
+      Al este, el bosque es un frente de guerra. Los orcos avanzan talando y los sátiros ocupan los viejos
+      templos. La dríade Anilia muere por recuperar la Rama de Cenarius, y su hermana Illiyana descubre la
+      pena y la venganza. Maseara busca a su marido, Kurothel, que persigue a los sátiros con tanta furia que
+      cada noche se parece más a una bestia. Se habla ya de hombres lobo.
+    en: >-
+      In the east, the forest is a war front. Orcs push forward with their axes and satyrs hold the old
+      temples. The dryad Anilia dies trying to recover the Branch of Cenarius, and her sister Illiyana learns
+      grief and revenge. Maseara looks for her husband Kurothel, who hunts the satyrs with such fury that each
+      night he grows more like a beast. There is already talk of wolf-men.
+  orden: {por: historia, nota: "Orcos, dríades y Kurothel son historias sueltas. La de Kurothel va la última porque ya habla de los hombres lobo del capítulo siguiente."}
+  confianza: alta
+  fuentes: [narracion, "forever:86757", "forever:98417", "forever:98418"]
+  misiones:
+  - 86757: {peso: secundaria, nota: "Misión nueva de Forever."}  # Trabas al avance orco (30)
+  - 1021: secundaria  # ¡Vil sátiro! ¡Dríade en peligro! (32)
+  - 1031: secundaria  # La Rama de Cenarius (32)
+  - 1032: secundaria  # ¡Muerte a los sátiros! (32)
+  - 98417: {peso: secundaria, nota: "Misión nueva de Forever."}  # La senda de la venganza (28)
+  - 98418: {peso: secundaria, nota: "Misión nueva de Forever. El juego no llega a contar si Kurothel vuelve."}  # Furia compartida (30)
+
+- id: guadana-de-elune
+  titulo: {es: La Guadaña de Elune, en: The Scythe of Elune}
+  resumen:
+    es: >-
+      Los hombres lobo de La Vega del Aullido llevan hasta Velinde Cantoestelar, la sacerdotisa que guardaba
+      Frondavil y desapareció. Elune le había dado una guadaña que invocaba ferocanis contra los demonios, y
+      dejó de poder dominarlos. Buscando respuestas cruzó el mar hasta el Bosque del Ocaso. Su rastro acaba
+      en una mina llena de ellos. De la guadaña no queda ni señal.
+    en: >-
+      The wolf-men of the Howling Vale lead to Velinde Starsong, the priestess who guarded Felwood and then
+      vanished. Elune had given her a scythe that summoned worgen against the demons, until she could no
+      longer control them. Looking for answers, she crossed the sea to Duskwood. Her trail ends in a mine full
+      of them. Of the scythe there is no sign.
+  orden: {por: cadena, nota: "Cierra la zona: es su historia más larga y la que la une con el resto del mundo."}
+  confianza: alta
+  fuentes: [narracion, "wiki:Velinde Starsong"]
+  misiones:
+  - 1022: principal  # La Vega del Aullido (30)
+  - 1037: {peso: principal, nota: "Continúa en Darnassus."}  # Velinde Cantoestelar (30)
+  - 1038: {peso: principal, nota: "Conviene leer el diario de Velinde: explica casi todo."}  # Las pertenencias de Velinde (30)
+  - 1039: principal  # El puerto de Los Baldíos (30)
+  - 1040: principal  # Pasaje a Bahía del Botín (30)
+  - 1041: principal  # La ruta de la caravana (30)
+  - 1042: principal  # La familia Carevin (30)
+  - 1043: principal  # La Guadaña de Elune (30)
+  - 1044: principal  # La respuesta a las preguntas (30)
+
+de_otra_zona:
+- 970: "Costa Oscura. La cadena de la torre de Althalaxx pasa por Vallefresno."
+- 1200: "Cavernas de Brazanegra. La entrada está en la costa de Vallefresno; su capítulo está en la ruta de Costa Oscura."
+
+excluidas:
+- 79090: "De la batalla por Vallefresno, de la Temporada de Descubrimiento. No está entre los textos del cliente de Forever."
+
+dudas: []
+
+nota_progreso: "No cuentan las de relleno ni los enlaces a otras zonas."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las cuatro nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "El juego no cuenta qué guardaba la estatuilla de Zoram (1009) ni qué fue de Kurothel (98418), así que los resúmenes tampoco."

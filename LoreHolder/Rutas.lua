@@ -12,6 +12,7 @@ local RAZAS = { Alliance = { 1, 3, 4, 7 }, Horde = { 2, 5, 6, 8 } }
 
 local automaticas = {} -- [área] = ruta hecha por orden automático (depende del personaje, no cambia)
 local porZona          -- [área] = { misiones }, de toda la base; las de mazmorra, en su área principal
+local prestadas = {}   -- [área] = { [misión] = true }: bandas cuyas misiones archiva el juego en otra zona
 local sitios           -- [misión] = sitio en las rutas, para ordenar el rastreador
 local entregadas = {}  -- entregadas en esta sesión: el juego puede tardar en darlas por hechas
 
@@ -24,7 +25,7 @@ local function Bit(mascara, n)
     return n ~= nil and math.floor(mascara / 2 ^ (n - 1)) % 2 == 1
 end
 
-local function EsMia(mision)
+function ns.EsMia(mision)
     local Quest = ns.BD().Quest
     local clases, razas = Quest.requiredClasses(mision) or 0, Quest.requiredRaces(mision) or 0
     if clases ~= 0 and not Bit(clases, (select(3, UnitClass("player")))) then
@@ -49,6 +50,8 @@ local function EsMia(mision)
     return true
 end
 
+local EsMia = ns.EsMia
+
 local function Hecha(mision)
     return entregadas[mision] or C_QuestLog.IsQuestFlaggedCompleted(mision)
 end
@@ -58,6 +61,23 @@ function ns.AlEntregarMision(mision)
     if mision and (ns.BD().Quest.specialFlags(mision) or 0) % 2 == 0 then
         entregadas[mision] = true
     end
+end
+
+ns.MisionHecha = Hecha
+
+-- Misiones que están en la base pero no se pueden hacer en el juego: lo sabe Questie, si está instalado.
+local function Imposible(mision)
+    local ocultas = QuestieLoader and QuestieLoader.ImportModule
+        and QuestieLoader:ImportModule("QuestieCorrections").hiddenQuests
+    return ocultas and ocultas[mision] == true or false
+end
+
+-- En una zona sin ruta revisada no hay etiquetas: estas no se exigen para completarla.
+local function NoSeExige(mision)
+    local Quest = ns.BD().Quest
+    local dadores = Quest.startedBy(mision) or {}
+    return Quest.requiredSkill(mision) ~= nil or (Quest.requiredSpecialization(mision) or 0) ~= 0
+        or not (dadores[1] or dadores[2] or dadores[3]) -- no se sabe quién la da
 end
 
 function ns.NombreDeMision(mision)
@@ -76,6 +96,21 @@ local function AlgunaHecha(misiones)
     end
 end
 
+-- A veces la base solo da la previa de otra raza o facción. La nuestra es la que dice que esta va después.
+local equivalentes = {}
+local function PreviaEquivalente(mision)
+    if equivalentes[mision] == nil then
+        equivalentes[mision] = false
+        for antes, despues in pairs(ns.Siguientes()) do
+            if despues[mision] and EsMia(antes) then
+                equivalentes[mision] = antes
+                break
+            end
+        end
+    end
+    return equivalentes[mision] or nil
+end
+
 -- Misión previa que falta, o nil. De `preQuestSingle` basta una; de `preQuestGroup` hacen falta todas,
 -- y vale también la que excluya a otra.
 local function PreviaQueFalta(mision)
@@ -90,12 +125,21 @@ local function PreviaQueFalta(mision)
                 return math.abs(previa)
             end
         end
-        return math.abs(una[1] or select(2, next(una)))
+        local nuestra = PreviaEquivalente(mision)
+        return nuestra and not Hecha(nuestra) and nuestra or nil
     end
     for _, previa in pairs(Quest.preQuestGroup(mision) or {}) do
         local id = math.abs(previa)
         if not Hecha(id) and not AlgunaHecha(Quest.exclusiveTo(id)) then
             return id
+        end
+    end
+end
+
+local function AlgunaEn(misiones, cual)
+    for _, mision in pairs(misiones) do
+        if math.abs(mision) == cual then
+            return true
         end
     end
 end
@@ -106,7 +150,7 @@ end
 --   disponible
 --   espera       aún no. nivel, previa o condicion (profesión o festividad)
 --   cerrada      ya no se puede. otra: la que eligió en su lugar, si es por eso
-local function Estado(mision, enRegistro, apartado)
+function ns.EstadoDeMision(mision, enRegistro, apartado)
     local Quest = ns.BD().Quest
     if Hecha(mision) then
         return { tipo = "hecha" }
@@ -127,10 +171,22 @@ local function Estado(mision, enRegistro, apartado)
     end
     local previa = PreviaQueFalta(mision)
     if previa then
+        -- Si ninguna de sus previas se puede hacer ya, esta tampoco.
+        local una, abierta = Quest.preQuestSingle(mision) or {}, false
+        for _, otra in pairs(una) do
+            otra = math.abs(otra)
+            abierta = abierta or EsMia(otra) and ns.EstadoDeMision(otra, enRegistro).tipo ~= "cerrada"
+        end
+        if una[1] and EsMia(previa) and AlgunaEn(una, previa) and not abierta then
+            return { tipo = "cerrada" }
+        end
         return { tipo = "espera", previa = previa }
     end
     local madre = Quest.parentQuest(mision) or 0
     if madre ~= 0 and not enRegistro[madre] then
+        if Hecha(madre) then
+            return { tipo = "cerrada" } -- era parte de un encargo ya entregado
+        end
         return { tipo = "espera", previa = madre }
     end
     local nivel = Quest.requiredLevel(mision) or 0
@@ -143,13 +199,40 @@ local function Estado(mision, enRegistro, apartado)
     return { tipo = "disponible" }
 end
 
+local Estado = ns.EstadoDeMision
+
+function ns.MisionesDelRegistro()
+    local enRegistro = {}
+    for _, mision in ipairs((ns.LeerRegistro())) do
+        enRegistro[mision.id] = mision
+    end
+    return enRegistro
+end
+
+-- La misión que toca hacer ahora para llegar a otra: ella misma o la previa que falte. Nil si ya está hecha.
+-- Segundo valor: su estado.
+function ns.PasoHacia(mision)
+    local enRegistro = ns.MisionesDelRegistro()
+    for _ = 1, 60 do
+        local estado = Estado(mision, enRegistro)
+        if estado.tipo == "hecha" then
+            return nil
+        elseif not estado.previa then
+            return mision, estado
+        end
+        mision = estado.previa
+    end
+end
+
 -- ---------------------------------------------------------------------------
 -- Rutas y zonas
 -- ---------------------------------------------------------------------------
 
-local function Texto(textos)
+function ns.EnIdioma(textos)
     return GetLocale():sub(1, 2) == "es" and textos.es or textos.en
 end
+
+local Texto = ns.EnIdioma
 
 local function RutaRevisada(area)
     for _, ruta in ipairs(ns.RUTAS) do
@@ -166,9 +249,26 @@ local function PorZona()
         for _, mision in ipairs(Quest.GetAllIds()) do
             local area = Quest.zoneOrSort(mision)
             if area and area > 0 then
-                area = ns.MazmorraDeArea(area) or area
+                area = ns.AreaPropia(area)
                 porZona[area] = porZona[area] or {}
                 table.insert(porZona[area], mision)
+            end
+        end
+        -- El juego archiva en otras zonas parte de las misiones de una banda: se le suman las de su capítulo.
+        for _, ruta in ipairs(ns.RUTAS) do
+            for _, capitulo in ipairs(ruta.capitulos) do
+                if capitulo.banda then
+                    local area, suyas = capitulo.mazmorra, {}
+                    porZona[area] = porZona[area] or {}
+                    for _, linea in ipairs(capitulo) do
+                        local zona = Quest.zoneOrSort(linea[1]) or 0
+                        if linea[2] ~= "relleno" and not linea.sinConfirmar and (zona <= 0 or ns.AreaPropia(zona) ~= area) then
+                            table.insert(porZona[area], linea[1])
+                            suyas[linea[1]] = true
+                        end
+                    end
+                    prestadas[area] = suyas
+                end
             end
         end
     end
@@ -285,54 +385,57 @@ local function RutaAutomatica(area)
         end
     end
     if #sueltas > 0 then
-        sueltas.id, sueltas.nombre = "auto-" .. area .. "-sueltas", L["LORE_LOOSE"]
+        sueltas.id, sueltas.nombre, sueltas.sueltas = "auto-" .. area .. "-sueltas",
+            L[ns.MazmorraDeArea(area) and "LORE_LOOSE_DUNGEON" or "LORE_LOOSE"], not ns.MazmorraDeArea(area)
         capitulos[#capitulos + 1] = sueltas
     end
     automaticas[area] = { automatica = true, zona = area, capitulos = capitulos }
     return automaticas[area]
 end
 
--- Zonas con misiones de la facción del jugador: con ruta revisada y sin ella, por nombre.
+-- Zonas con misiones para el jugador, por nombre: { area, nombre, continente, ruta }. ruta: si está revisada.
 function ns.ZonasDeLore()
-    local con, sin = {}, {}
+    local zonas = {}
     for area, misiones in pairs(PorZona()) do
         local mapa = not ns.MazmorraDeArea(area) and ns.MapaDeZona(area)
         if mapa then
-            local ficha = { area = area, nombre = C_Map.GetAreaInfo(area) or ns.NombreDeMapa(mapa) }
-            if RutaRevisada(area) then
-                con[#con + 1] = ficha
-            else
-                for _, mision in ipairs(misiones) do
-                    if EsMia(mision) then
-                        sin[#sin + 1] = ficha
-                        break
-                    end
+            for _, mision in ipairs(misiones) do
+                if EsMia(mision) then
+                    zonas[#zonas + 1] = {
+                        area = area,
+                        nombre = C_Map.GetAreaInfo(area) or ns.NombreDeMapa(mapa),
+                        continente = ns.ContinenteDeZona(area),
+                        ruta = RutaRevisada(area) ~= nil,
+                    }
+                    break
                 end
             end
         end
     end
-    for _, lista in ipairs({ con, sin }) do
-        table.sort(lista, function(a, b)
-            return a.nombre < b.nombre
-        end)
-    end
-    return con, sin
+    table.sort(zonas, function(a, b)
+        return a.nombre < b.nombre
+    end)
+    return zonas
 end
 
--- Mazmorras y bandas con misiones para el jugador, por nombre.
+-- Mazmorras y bandas abiertas con misiones para el jugador: { area, nombre, banda }. Primero las mazmorras y luego
+-- las bandas, por nombre.
 function ns.MazmorrasDeLore()
     local lista = {}
     for area, misiones in pairs(PorZona()) do
-        if ns.MazmorraDeArea(area) and not ns.EsCampoDeBatalla(area) then
+        if ns.EsMazmorraAbierta(area) then
             for _, mision in ipairs(misiones) do
                 if EsMia(mision) then
-                    lista[#lista + 1] = { area = area, nombre = ns.NombreDeMazmorra(area) }
+                    lista[#lista + 1] = { area = area, nombre = ns.NombreDeMazmorra(area), banda = ns.BANDAS[area] ~= nil }
                     break
                 end
             end
         end
     end
     table.sort(lista, function(a, b)
+        if a.banda ~= b.banda then
+            return b.banda
+        end
         return a.nombre < b.nombre
     end)
     return lista
@@ -372,6 +475,57 @@ function ns.AreaDeLoreActual()
         end
     end
     return mejor or areas[1]
+end
+
+-- Dónde sale una misión: área y capítulo. Se mira primero en `preferida` (la zona a la vista), luego en las
+-- rutas revisadas y al final en su propia zona o mazmorra. Nil si no sale en ninguna (las de clase, por ejemplo).
+function ns.DondeSale(mision, preferida)
+    if not EsMia(mision) then
+        return nil
+    end
+    local areas = { preferida }
+    for _, ruta in ipairs(ns.RUTAS) do
+        if RutaRevisada(ruta.zona) == ruta then
+            areas[#areas + 1] = ruta.zona
+        end
+    end
+    local zona = ns.BD().Quest.zoneOrSort(mision) or 0
+    if zona > 0 then
+        areas[#areas + 1] = ns.AreaPropia(zona)
+    end
+    for _, area in ipairs(areas) do
+        for _, capitulo in ipairs((RutaRevisada(area) or RutaAutomatica(area)).capitulos) do
+            for _, linea in ipairs(capitulo) do
+                if linea[1] == mision and not ns.BandaCerrada(capitulo.mazmorra) then
+                    return area, capitulo.id
+                end
+            end
+        end
+    end
+end
+
+-- Áreas en las que una misión puede contar: la suya y las de las rutas revisadas que la incluyen.
+function ns.AreasDeMision(mision)
+    local areas = {}
+    local zona = ns.BD().Quest.zoneOrSort(mision) or 0
+    if zona > 0 then
+        areas[ns.AreaPropia(zona)] = true
+    end
+    for _, ruta in ipairs(ns.RUTAS) do
+        if RutaRevisada(ruta.zona) == ruta then
+            for _, capitulo in ipairs(ruta.capitulos) do
+                for _, linea in ipairs(capitulo) do
+                    if linea[1] == mision then
+                        areas[ruta.zona] = true
+                        if capitulo.banda then
+                            areas[capitulo.mazmorra] = true
+                        end
+                    end
+                end
+            end
+        end
+    end
+    return areas
 end
 
 -- Sitio de una misión en las rutas, para el orden del rastreador. Nil si no está en ninguna.
@@ -416,14 +570,57 @@ local function Impedimento(fila, capitulo)
 end
 
 -- Todo lo que enseña el panel. `ocultas` es el filtro: [etiqueta] = true.
+-- Título del capítulo del otro bando.
+local function OtroBando(ruta, origen)
+    for _, capitulo in ipairs(ruta.capitulos) do
+        if capitulo.grupo == origen.grupo and capitulo.opcion ~= origen.opcion then
+            return Texto(capitulo.titulo)
+        end
+    end
+end
+
+-- De los capítulos «a elegir» (dos bandos enfrentados) basta con uno. Devuelve la opción con más parte hecha, sumando
+-- todas las zonas, y si el jugador ya ha empezado alguna. Sin empezar, la primera.
+local function OpcionElegida(grupo, enRegistro)
+    local opciones, orden = {}, {}
+    for _, ruta in ipairs(ns.RUTAS) do
+        for _, capitulo in ipairs(ruta.capitulos) do
+            if capitulo.grupo == grupo then
+                local opcion = opciones[capitulo.opcion]
+                if not opcion then
+                    opcion = { vistas = {}, total = 0, hechas = 0 }
+                    opciones[capitulo.opcion] = opcion
+                    orden[#orden + 1] = capitulo.opcion
+                end
+                for _, linea in ipairs(capitulo) do
+                    local mision = linea[1]
+                    if not opcion.vistas[mision] and EsMia(mision) then
+                        opcion.vistas[mision] = true
+                        opcion.total = opcion.total + 1
+                        opcion.hechas = opcion.hechas + (Hecha(mision) and 1 or enRegistro[mision] and 0.5 or 0)
+                    end
+                end
+            end
+        end
+    end
+    local elegida, mejor = orden[1], 0
+    for _, nombre in ipairs(orden) do
+        local parte = opciones[nombre].hechas / math.max(opciones[nombre].total, 1)
+        if parte > mejor then
+            elegida, mejor = nombre, parte
+        end
+    end
+    return elegida, mejor > 0
+end
+
 function ns.VistaDeLore(area, ocultas)
     local ruta = RutaRevisada(area) or RutaAutomatica(area)
     local Quest = ns.BD().Quest
-    local enRegistro = {}
-    for _, mision in ipairs((ns.LeerRegistro())) do
-        enRegistro[mision.id] = mision
-    end
+    local enRegistro = ns.MisionesDelRegistro()
     local propias = { [ruta.zona] = true }
+    for _, subzona in ipairs(ruta.subzonas or {}) do
+        propias[subzona] = true -- el juego les da categoría propia, pero son parte de la zona
+    end
     for _, capitulo in ipairs(ruta.capitulos) do
         if capitulo.mazmorra then
             propias[capitulo.mazmorra] = true
@@ -439,18 +636,39 @@ function ns.VistaDeLore(area, ocultas)
         capitulos = {},
         hechas = 0, total = 0, principales = 0, totalPrincipales = 0, numCapitulos = 0,
     }
-    local contadas = {}
+    local contadas, reserva = {}, nil
     for _, origen in ipairs(ruta.capitulos) do
+        local elegida, empezada
+        if origen.grupo then
+            elegida, empezada = OpcionElegida(origen.grupo, enRegistro)
+        end
         local capitulo = {
             id = origen.id,
             titulo = origen.titulo and Texto(origen.titulo) or origen.nombre,
             apartado = origen.apartado,
             nivel = origen.nivel,
+            -- Las sueltas no son la historia de la zona: llevan su cuenta, pero no suman ni hacen falta para el
+            -- logro. Van las últimas; si la zona no tiene otra cosa, entonces sí. En una mazmorra cuentan siempre.
+            -- Las bandas, tampoco: tienen su propio logro.
+            aparte = origen.banda or origen.sueltas and vista.total > 0 or origen.grupo and origen.opcion ~= elegida,
+            banda = origen.banda,
+            otroBando = origen.grupo and OtroBando(ruta, origen),
             filas = {}, hechas = 0, total = 0,
         }
-        for _, linea in ipairs(origen) do
+        local cerradas = 0
+        for _, linea in ipairs(ns.BandaCerrada(origen.mazmorra) and {} or origen) do
             local mision, peso = linea[1], linea[2]
-            if EsMia(mision) then
+            -- Depende de una banda que aún no está abierta. Si el jugador la tiene, es que ya existe.
+            local cerrada = ns.BandaCerrada(linea.banda) and not enRegistro[mision] and not Hecha(mision)
+            if cerrada and EsMia(mision) and (peso == "principal" or peso == "secundaria") then
+                cerradas = cerradas + 1
+            end
+            if ruta.automatica then
+                peso = (Quest.requiredClasses(mision) or 0) ~= 0 and "clase"
+                    or (Quest.specialFlags(mision) or 0) % 2 == 1 and "repetible" or nil
+            end
+            if EsMia(mision) and not cerrada and not (ruta.automatica and Imposible(mision)
+                and not enRegistro[mision] and not Hecha(mision)) then
                 local nivel, zona = Quest.questLevel(mision) or 0, Quest.zoneOrSort(mision) or 0
                 local fila = {
                     id = mision,
@@ -460,7 +678,7 @@ function ns.VistaDeLore(area, ocultas)
                     nivel = nivel > 0 and nivel or UnitLevel("player"),
                     estado = Estado(mision, enRegistro, origen.apartado),
                     seguida = enRegistro[mision] and enRegistro[mision].seguida,
-                    enlace = not origen.apartado and not propias[ns.MazmorraDeArea(zona) or zona]
+                    enlace = not (prestadas[area] and prestadas[area][mision]) and not origen.apartado and not propias[zona] and not propias[ns.AreaPropia(zona)]
                         and peso ~= "clase",
                     oculta = peso and ocultas[peso] or false,
                 }
@@ -469,8 +687,10 @@ function ns.VistaDeLore(area, ocultas)
                         fila.alternativa = otra
                     end
                 end
-                fila.cuenta = not (origen.apartado or fila.enlace or linea.sinConfirmar
-                    or peso == "repetible" or peso == "clase" or (Quest.specialFlags(mision) or 0) % 2 == 1
+                -- Una banda lleva su propia cuenta: ahí valen también las que el juego archiva en otro sitio.
+                fila.cuenta = not (origen.apartado or fila.enlace and not origen.banda or linea.sinConfirmar
+                    or peso == "relleno" or peso == "repetible" or peso == "clase"
+                    or ruta.automatica and NoSeExige(mision) or (Quest.specialFlags(mision) or 0) % 2 == 1
                     or fila.estado.tipo == "cerrada")
                 for _, otra in pairs(Quest.exclusiveTo(mision) or {}) do
                     fila.cuenta = fila.cuenta and not contadas[otra] -- de dos incompatibles, cuenta una
@@ -479,18 +699,25 @@ function ns.VistaDeLore(area, ocultas)
                     contadas[mision] = true
                     local hecha = fila.estado.tipo == "hecha" and 1 or 0
                     capitulo.total, capitulo.hechas = capitulo.total + 1, capitulo.hechas + hecha
-                    vista.total, vista.hechas = vista.total + 1, vista.hechas + hecha
-                    if peso == "principal" then
-                        vista.totalPrincipales = vista.totalPrincipales + 1
-                        vista.principales = vista.principales + hecha
+                    if capitulo.aparte then
+                        fila.cuenta = false
+                    else
+                        vista.total, vista.hechas = vista.total + 1, vista.hechas + hecha
+                        if peso == "principal" then
+                            vista.totalPrincipales = vista.totalPrincipales + 1
+                            vista.principales = vista.principales + hecha
+                        end
                     end
                 end
                 capitulo.filas[#capitulo.filas + 1] = fila
 
-                if not origen.apartado and not fila.oculta and peso ~= "repetible" and not vista.siguiente
+                if not origen.apartado and not capitulo.aparte and not fila.oculta and peso ~= "relleno" and peso ~= "repetible"
+                    and not vista.siguiente
                     and fila.estado.tipo ~= "hecha" then
                     local impedimento = Impedimento(fila, origen)
-                    if impedimento == nil then
+                    if impedimento == nil and origen.grupo and not empezada then
+                        reserva = reserva or { fila, capitulo.id } -- el bando lo elige el jugador: solo si no queda otra cosa
+                    elseif impedimento == nil then
                         vista.siguiente, vista.capituloSiguiente = fila, capitulo.id
                     elseif impedimento and (not vista.subir or impedimento < vista.subir) then
                         vista.subir, vista.alSubir = impedimento, fila
@@ -498,6 +725,8 @@ function ns.VistaDeLore(area, ocultas)
                 end
             end
         end
+        -- Si falta por abrir la mayor parte de la historia, el resumen contaría lo que aún no se puede jugar.
+        capitulo.incompleto = cerradas > capitulo.total
         if #capitulo.filas > 0 then
             if not capitulo.apartado then
                 vista.numCapitulos = vista.numCapitulos + 1
@@ -505,15 +734,23 @@ function ns.VistaDeLore(area, ocultas)
                 capitulo.terminado = capitulo.hechas == capitulo.total
                 if vista.capituloSiguiente == capitulo.id then
                     vista.numeroActual = capitulo.numero
-                elseif not capitulo.terminado then
+                elseif not capitulo.terminado and not capitulo.aparte then
                     vista.primeroPendiente = vista.primeroPendiente or capitulo.numero
                 end
-                if capitulo.terminado and origen.resumen then
+                if capitulo.terminado and capitulo.total > 0 and origen.resumen and not capitulo.incompleto then
                     capitulo.resumen = Texto(origen.resumen)
                 end
                 capitulo.conResumen = origen.resumen ~= nil
             end
             vista.capitulos[#vista.capitulos + 1] = capitulo
+        end
+    end
+    if reserva and not vista.siguiente then
+        vista.siguiente, vista.capituloSiguiente = reserva[1], reserva[2]
+        for _, capitulo in ipairs(vista.capitulos) do
+            if capitulo.id == reserva[2] then
+                vista.numeroActual = capitulo.numero
+            end
         end
     end
     vista.numeroActual = vista.numeroActual or vista.primeroPendiente or vista.numCapitulos
@@ -524,8 +761,81 @@ end
 -- Quién da y quién recibe una misión
 -- ---------------------------------------------------------------------------
 
--- `de`: «startedBy» o «finishedBy». Devuelve { nombre, objeto, mapa, x, y }: objeto si empieza con uno
--- que se encuentra; sin mapa si no se sabe dónde está.
+local CERCA = 6       -- distancia, en centésimas de mapa, a la que dos apariciones son del mismo grupo
+local MUESTRA = 200   -- con muchas apariciones basta con mirar unas cuantas
+local busquedas = {}  -- [objeto .. ":" .. zona] = dónde buscarlo
+
+-- El punto con más apariciones alrededor: el mejor sitio para empezar a buscar.
+local function DondeHayMas(puntos)
+    local salto = math.max(1, math.ceil(#puntos / MUESTRA))
+    local mejor, mas = puntos[1], 0
+    for i = 1, #puntos, salto do
+        local cerca = 0
+        for j = 1, #puntos, salto do
+            local dx, dy = puntos[i][1] - puntos[j][1], puntos[i][2] - puntos[j][2]
+            if dx * dx + dy * dy <= CERCA * CERCA then
+                cerca = cerca + 1
+            end
+        end
+        if cerca > mas then
+            mejor, mas = puntos[i], cerca
+        end
+    end
+    return mejor
+end
+
+-- De dónde sale un objeto: { como, nombres, mapa, x, y, mazmorra }. como: «DROP» (lo sueltan enemigos), «FOUND» (está en
+-- algún sitio), «SOLD» (lo vende alguien) o «INSIDE» (sale de otro objeto). Nil si la base no lo sabe.
+local function OrigenDeObjeto(item, preferida)
+    local clave = item .. ":" .. (preferida or 0)
+    if busquedas[clave] ~= nil then
+        return busquedas[clave] or nil
+    end
+    local bd = ns.BD()
+    local origen, puntos = nil, {}
+    for _, fuente in ipairs({ { "DROP", "npcDrops", bd.Npc }, { "FOUND", "objectDrops", bd.Object },
+        { "SOLD", "vendors", bd.Npc }, { "INSIDE", "itemDrops", bd.Item } }) do
+        local vistos = {}
+        for _, id in pairs(bd.Item[fuente[2]](item) or {}) do
+            local nombre = fuente[3].name(id)
+            if nombre then
+                local apariciones = fuente[3].spawns and fuente[3].spawns(id) or {}
+                origen = origen or { como = fuente[1], nombres = {} }
+                -- Los de la zona a la vista, los primeros.
+                if not vistos[nombre] then
+                    vistos[nombre] = true
+                    table.insert(origen.nombres, apariciones[preferida] and 1 or #origen.nombres + 1, nombre)
+                end
+                for area, lista in pairs(apariciones) do
+                    puntos[area] = puntos[area] or {}
+                    for _, punto in ipairs(lista) do
+                        table.insert(puntos[area], punto)
+                    end
+                end
+            end
+        end
+        if origen then
+            break
+        end
+    end
+    local area = preferida and puntos[preferida] and preferida
+    if not area then
+        for otra, lista in pairs(puntos) do
+            if not area or #lista > #puntos[area] or #lista == #puntos[area] and otra < area then
+                area = otra
+            end
+        end
+    end
+    if origen and area and #puntos[area] > 0 then
+        origen.mapa, origen.x, origen.y = ns.PuntoDe({ [area] = { DondeHayMas(puntos[area]) } }, area)
+        origen.mazmorra = ns.MazmorraDeArea(area)
+    end
+    busquedas[clave] = origen or false
+    return origen
+end
+
+-- `de`: «startedBy» o «finishedBy». Devuelve { nombre, objeto, origen, mapa, x, y }: objeto si empieza con uno
+-- que se encuentra, y origen, de dónde sale; sin mapa si no se sabe dónde está.
 function ns.PersonaDeMision(mision, de, preferida)
     local bd = ns.BD()
     local datos = bd.Quest[de](mision) or {}
@@ -538,6 +848,10 @@ function ns.PersonaDeMision(mision, de, preferida)
         persona.nombre, apariciones = bd.Object.name(objeto), bd.Object.spawns(objeto)
     elseif item then
         persona.nombre, persona.objeto = bd.Item.name(item), true
+        persona.origen = OrigenDeObjeto(item, preferida)
+        if persona.origen then
+            persona.mapa, persona.x, persona.y = persona.origen.mapa, persona.origen.x, persona.origen.y
+        end
     end
     if apariciones then
         persona.mapa, persona.x, persona.y = ns.PuntoDe(apariciones, preferida)
@@ -545,21 +859,12 @@ function ns.PersonaDeMision(mision, de, preferida)
     return persona
 end
 
--- La narración guardada de una misión ya hecha, con el nombre del personaje en su sitio. De las que
--- faltan no se da nada: sería un spoiler. Segundo valor: si hay algo que leer.
+-- La narración guardada de una misión, con el nombre del personaje en su sitio. La pudo leer otro personaje: quien
+-- la enseñe comprueba antes que este la haya hecho. Segundo valor: si hay algo que leer.
 function ns.TextoDeMision(mision)
-    if not Hecha(mision) then
-        return nil, false
-    end
-    local ficha = (LoreHolderDB.textos[GetLocale()] or {})[mision] or {}
     local partes = {}
     for _, campo in ipairs({ "descripcion", "progreso", "final" }) do
-        local texto = ficha[campo]
-        if texto and texto ~= "" then
-            partes[campo] = (texto:gsub("%$N", function()
-                return UnitName("player")
-            end))
-        end
+        partes[campo] = ns.TextoGuardado(mision, campo)
     end
     return partes, next(partes) ~= nil
 end

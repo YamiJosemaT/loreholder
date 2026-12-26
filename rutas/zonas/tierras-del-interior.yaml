@@ -1,0 +1,128 @@
+# Ruta de lore: Tierras del Interior (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: tierras-del-interior
+zona: 47
+faccion: alianza
+sin_jugar: true
+titulo: {es: Tierras del Interior, en: The Hinterlands}
+
+capitulos:
+
+- id: interior-rapsodio
+  titulo: {es: El jinete que bebía demasiado, en: The rider who drank too much}
+  resumen:
+    es: >-
+      El viejo Brohann Barriliga investiga el templo hundido de Atal'Hakkar y pregunta por el jinete de grifos que lo acompañó. En Pico Nidal cuentan que Rapsodio Machacacanillas era el mejor hasta que la bebida le
+      costó el puesto. A cambio de un cóctel, confiesa que cayó borracho al agua, vio el templo y sus trols y calló.
+      Un trozo de tablilla lo demuestra.
+    en: >-
+      Old Brohann Caskbelly is studying the sunken temple of Atal'Hakkar and asks after the gryphon rider
+      who once flew with him. At Aerie Peak they say Rhapsody Shindigger was the best until drink cost him his post.
+      For a cocktail he admits that he fell drunk into the water, saw the temple's trolls and told no one. A
+      piece of tablet proves it.
+  orden: {por: cadena, nota: "Va la primera porque es la que trae a Pico Nidal y presenta a los Martillo Salvaje."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1449: {peso: opcional, paso: entra, nota: "Trae desde Ventormenta. Antes hay que encontrar el templo, en el Pantano de las Penas."}  # A las Tierras del Interior (43)
+  - 1450: secundaria  # Maestro de grifos Garracha (43)
+  - 1451: secundaria  # Rapsodio Machacacanillas (43)
+  - 1452: {peso: secundaria, nota: "Los ingredientes están en Tanaris y Feralas."}  # El cubata de Kalimdor de Rapsodio (43)
+  - 1469: {peso: secundaria, nota: "Se entrega en Ventormenta y abre las misiones del Templo de Atal'Hakkar."}  # El relato de Rapsodio (43)
+
+- id: interior-martillo-salvaje
+  titulo: {es: El respeto de los Martillo Salvaje, en: The Wildhammers' respect}
+  resumen:
+    es: >-
+      Los Martillo Salvaje no son de la Alianza y juzgan por los hechos. Fraggar Mantrueno pide collares de trol y una
+      Roca Oculta limpia de cienos, porque quiere ocupar lo que abandonó la Horda. Maret Atiendefuego anula los tótems
+      de los Vilrama, que perturban los elementos. Garracha cría los huevos perdidos. La embajadora de Forjaz, Tove
+      Rocarroja, pierde sus papeles y los recupera.
+    en: >-
+      The Wildhammers do not belong to the Alliance and judge people by their deeds. Fraggar Thundermantle asks for
+      troll necklaces and for Skulk Rock to be cleared of oozes, since he wants the ground the Horde abandoned. Maret
+      Firetender breaks the totems of the Vilebranch, who disturb the elements. Talonaxe rears lost eggs.
+      Ironforge's ambassador, Tove Redrock, mislays her papers and gets them back.
+  orden: {por: nivel, nota: "Son encargos sueltos de Pico Nidal, todos sobre cómo ganarse a este clan."}
+  confianza: alta
+  fuentes: [narracion, "forever:86615", "forever:86616", "forever:86620"]
+  misiones:
+  - 2880: secundaria  # Los collares de trols (45)
+  - 2881: {peso: repetible, nota: "La misma, a partir de la segunda vez."}  # Los collares de trols (45)
+  - 2877: opcional  # La limpieza de Roca Oculta (48)
+  - 86616: {peso: secundaria, nota: "Misión nueva de Forever."}  # Tótems reutilizados (48)
+  - 86615: {peso: opcional, nota: "Misión nueva de Forever."}  # Obligaciones del tratado (51)
+  - 86620: {peso: opcional, nota: "Misión nueva de Forever."}  # El rescate de un volantón (51)
+
+- id: interior-forasteros
+  titulo: {es: Encargos de lejos, en: Errands from afar}
+  resumen:
+    es: >-
+      Dos forasteros tienen algo pendiente en estos bosques. Al gnomo Oglethorpe Obnoticus se le estrelló un robot con
+      forma de gallina cerca de Roca Oculta; escoltado hasta la costa, vuela de vuelta a Bahía del Botín. Desde Tanaris,
+      Yeh'kinya busca un huevo de los viejos imperios trol, escondido en lo alto de Jintha'Alor. Asegura que puede
+      encerrar la esencia del dios Hakkar.
+    en: >-
+      Two outsiders have business in these forests. The gnome Oglethorpe Obnoticus lost a chicken-shaped robot in a
+      crash near Skulk Rock; escorted to the coast, it flies back to Booty Bay. From Tanaris, Yeh'kinya is looking for
+      an egg from the old troll empires, hidden at the top of Jintha'Alor. He claims it can hold the essence of the
+      god Hakkar.
+  orden: {por: nivel, nota: "Dos historias sin relación, ambas de alguien de fuera. El huevo es un paso de una cadena más larga, la de Yeh'kinya."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 485: {peso: opcional, nota: "Empieza con un objeto que se encuentra."}  # ¡Encuentra a OOX-09/HL! (48)
+  - 836: {peso: opcional, nota: "Escolta. Se entrega en Bahía del Botín."}  # ¡Rescata a OOX-09/HL! (48)
+  - 4787: {peso: secundaria, nota: "Se coge y se entrega en Tanaris. Sigue en el Templo de Atal'Hakkar."}  # El huevo antiguo (50)
+
+- id: interior-picoafilado
+  titulo: {es: En busca de Picoafilado, en: The search for Sharpbeak}
+  resumen:
+    es: >-
+      Picoafilado, el heredero de los grifos de Pico Nidal, desapareció cazando con sus padres. Garracha lo busca en vano entre los Secacorteza y en el Altar de Zul. El adivino Thadius Sombramacabra lo ve por fin enjaulado en lo alto de Jintha'Alor; la llave la guarda la sacerdotisa vil Hexx. Muerta ella, el joven vuelve con los suyos y el viejo enano se emociona.
+    en: >-
+      Sharpbeak, heir to the gryphons of Aerie Peak, vanished while hunting with his parents. Talonaxe searches for him
+      in vain among the Witherbark and at the Altar of Zul. At last the diviner Thadius Grimshade sees him in a cage at
+      the top of Jintha'Alor, its key held by Vile Priestess Hexx. Hexx dies, he returns to his parents, and the old dwarf is moved.
+  orden: {por: cadena, nota: "Cierra la zona: es su historia principal y acaba en su lugar más difícil."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 2988: principal  # Las jaulas de Secacorteza (45)
+  - 2989: principal  # El Altar de Zul (48)
+  - 2990: {peso: principal, nota: "Lleva al Castillo de Nethergarde, en Las Tierras Devastadas."}  # Thadius Sombramacabra (47)
+  - 2991: {peso: principal, nota: "Es de Zul'Farrak, la mazmorra de Tanaris."}  # Medallón de Nekrum (47)
+  - 2992: {peso: principal, nota: "En Las Tierras Devastadas."}  # El ritual de adivinación (47)
+  - 2993: principal  # Vuelve a las Tierras del Interior (47)
+  - 2994: principal  # Salvar a Picoafilado (51)
+
+de_otra_zona:
+- 1448: "Ventormenta. Es el paso anterior a 1449 y se hace en el Pantano de las Penas."
+- 3527: "Zul'Farrak. Es el paso anterior a 4787."
+
+excluidas:
+- 81786: "Incursión de la Pesadilla, de la Temporada de Descubrimiento. QuestieDB dice que ya no está en el juego."
+- 81787: "Igual que 81786."
+- 81788: "Igual que 81786."
+- 81789: "Igual que 81786."
+- 81817: "Igual que 81786."
+- 81820: "Igual que 81786."
+- 81826: "Igual que 81786."
+- 81830: "Igual que 81786."
+- 81832: "Igual que 81786."
+- 81833: "Igual que 81786."
+- 81834: "Igual que 81786."
+- 81835: "Igual que 81786."
+- 81837: "Igual que 81786."
+- 81838: "Igual que 81786."
+- 81839: "Igual que 81786."
+- 81850: "Igual que 81786."
+- 81851: "Igual que 81786."
+- 81852: "Igual que 81786."
+
+dudas: []
+
+nota_progreso: "No cuentan la repetible ni las que son de otra zona."
+comprobado:
+- "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las tres nuevas, en loreforeverwow.com, que la toma del cliente de Forever."

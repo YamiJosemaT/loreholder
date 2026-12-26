@@ -1,0 +1,128 @@
+# Ruta de lore: Sierra Espolón (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# sin_jugar: los títulos, las notas y las dudas no destripan nada. Quitarlo cuando el usuario termine la zona.
+
+id: sierra-espolon
+zona: 406
+faccion: alianza
+sin_jugar: true
+titulo: {es: Sierra Espolón, en: Stonetalon Mountains}
+
+capitulos:
+
+- id: espolon-fizziks
+  titulo: {es: Rencillas en Ventura y Cía., en: Bad blood in the Venture Co.}
+  resumen:
+    es: >-
+      Ventura y Cía. tala el Risco Cortaviento bajo la dirección de Gerenzo Silbillave, un gnomo que trabajó en
+      Gnomeregan. El goblin Ziz Fizziks, despedido por su culpa, espía ahora para Petardol: consigue los planos de una
+      gran máquina taladora y una muestra del mineral que Gerenzo manda extraer. Minahonda quiere al gnomo
+      fuera de en medio, y su brazo mecánico prueba que ha muerto.
+    en: >-
+      The Venture Company is logging Windshear Crag under Gerenzo Wrenchwhistle, a gnome who once worked in
+      Gnomeregan. The goblin Ziz Fizziks, who lost his job because of him, now spies for Sputtervalve. He obtains the
+      plans of a huge logging machine and a sample of the ore Gerenzo wants mined. Undermine wants the gnome
+      gone, and his mechanical arm proves that he is dead.
+  orden: {por: historia, nota: "La muestra del mineral va entre los planos y el encargo final: así se conoce antes a quien dirige la explotación."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1093: secundaria  # Súper Leñadora 6000 (21)
+  - 1094: {peso: secundaria, nota: "Se entrega en Trinquete, en Los Baldíos."}  # Más instrucciones (21)
+  - 1090: secundaria  # Órdenes de Gerenzo (22)
+  - 1092: secundaria  # Órdenes de Gerenzo (22)
+  - 1095: {peso: secundaria, nota: "Se coge en Trinquete."}  # Más instrucciones (27)
+  - 1096: secundaria  # Gerenzo Silbillave (27)
+
+- id: espolon-gaxim
+  titulo: {es: El plan de Gaxim, en: Gaxim's plan}
+  resumen:
+    es: >-
+      El gnomo Gaxim Silvóxido quiere demostrar a los elfos que magia, alquimia e ingeniería pueden salvar un
+      bosque. Lomac, en Forjaz, le prepara un explosivo muy inestable, y Collin Mauren, en Ventormenta, un hechizo
+      para detonarlo a distancia. Las explosiones distraen a los goblins mientras alguien roba los planos de la
+      serrería y las cartas de la mina. La centinela Kaela Lanzasombra queda convencida.
+    en: >-
+      The gnome Gaxim Rustfizzle wants to prove to the night elves that magic, alchemy and engineering can save a
+      forest. In Ironforge, Lomac brews him a volatile explosive; in Stormwind, Collin Mauren writes a spell
+      to trigger it remotely. The blasts distract the goblins while someone steals plans from the lumber mill and
+      letters from the mine. The Sentinel Kaela Shadowspear is won over.
+  orden: {por: cadena, nota: "El explosivo y el hechizo son dos ramas que se pueden llevar a la vez."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1071: principal  # Una tregua para el gnomo (21)
+  - 1072: {peso: principal, nota: "Continúa en Forjaz."}  # Un viejo colega (21)
+  - 1073: {peso: principal, nota: "En Forjaz."}  # Ineptitud + Productos químicos = Diversión (21)
+  - 1074: principal  # Ineptitud + Productos químicos = Diversión (21)
+  - 1075: {peso: principal, nota: "Continúa en Ventormenta."}  # Un pergamino de Mauren (21)
+  - 1076: {peso: principal, nota: "Se hace en los Páramos de Poniente."}  # Demonios en Páramos de Poniente (21)
+  - 1077: principal  # Entrega especial para Gaxim (21)
+  - 1079: principal  # Operaciones secretas: plan A (22)
+  - 1080: principal  # Operaciones secretas: plan B (22)
+  - 1091: principal  # Noticias para Kaela (22)
+
+- id: espolon-albagorm
+  titulo: {es: La petición de Albagorm, en: Albagorm's plea}
+  resumen:
+    es: >-
+      Una mensajera muere en la sierra bajo las garras de los dracoleones, y sus suministros llegan por fin a la
+      tabernera Faralia. En la Cima del Espolón, el vigilante Albagorm llora otra pérdida: las máquinas quemaron la
+      Vega Carbonizada y las arpías Furia Sangrienta no dejan replantarla. Diezmadas estas, pide ayuda a Falfildel,
+      un druida que sabe llamar a los espíritus del bosque.
+    en: >-
+      A courier dies in the mountains under the claws of wyverns, and her supplies finally reach Innkeeper Faralia.
+      On Stonetalon Peak, Keeper Albagorm mourns another loss: machines burned the Charred Vale, and the
+      Bloodfury harpies let no one replant it. Once their numbers are cut down, he sends for help to Falfindel, a
+      druid who can call on the spirits of the forest.
+  orden: {por: historia, nota: "Primero lo que se encuentra de camino a la Cima del Espolón, de menor nivel; después, la cadena del vigilante. Al final, un rastro secreto que pasa por la sierra y no tiene que ver con la historia."}
+  confianza: alta
+  fuentes: [narracion, "forever:86574"]
+  misiones:
+  - 86574: {peso: opcional, nota: "Misión nueva de Forever."}  # Reparto de suministros al Espolón (24)
+  - 1057: principal  # La reconquista de La Vega Carbonizada (27)
+  - 1059: {peso: principal, nota: "Se entrega en Thalanaar, en el límite entre Las Mil Agujas y Feralas."}  # La reconquista de La Vega Carbonizada (27)
+  - 79980: {peso: relleno, nota: "Parte de un rastro secreto por varias zonas. Viene de Los Baldíos."}  # Revolver (24)
+  - 79974: {peso: relleno, nota: "Sigue a la anterior y continúa en Loch Modan."}  # Un trabajo sucio (32)
+  - 80001: {peso: relleno, nota: "Una hoguera apagada en el mismo campamento."}  # Reavivar (40)
+
+- id: espolon-vega
+  titulo: {es: Lo que quedó en la Vega, en: What was left in the Vale}
+  resumen:
+    es: >-
+      En la Vega Carbonizada, los antárboles ayudaron a expulsar a los goblins, pero el incendio liberó
+      espíritus de fuego y los propios guardianes han enfermado. Gaxim sospecha de las armas de los invasores, y Kaela
+      le consigue metralla de un antárbol para estudiarla. En Astranaar, Thenysil recibe la noticia de que ambos
+      siguen vivos, y Tyrande agradece en persona la ayuda prestada.
+    en: >-
+      In the Charred Vale the treants helped drive the goblins out, but the blaze let loose spirits of fire and the
+      guardians themselves have sickened. Gaxim suspects the invaders' weapons, and Kaela gets him shrapnel from a
+      treant to study. In Astranaar, Thenysil learns that the two of them are still alive, and Tyrande gives her
+      thanks in person for the help they were given.
+  orden: {por: historia, nota: "Cierra la zona: el juego exige las dos misiones de Kaela en la Vega antes de llevar las noticias. El encargo de Mauren se hace allí mismo."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1078: {peso: opcional, nota: "Se coge y se entrega en Ventormenta."}  # Escamas cristalizadas para Mauren (26)
+  - 1083: principal  # Los espíritus enfurecidos (26)
+  - 1084: principal  # Los antárboles corruptos (28)
+  - 1082: {peso: principal, nota: "Se entrega en Astranaar, en Vallefresno."}  # Noticias para Centinela Thenysil (22)
+  - 1081: {peso: principal, nota: "Va de Astranaar a Darnassus."}  # El recibimiento de Tyrande (28)
+
+de_otra_zona:
+- 1070: "Vallefresno. Trae hasta Kaela Lanzasombra."
+- 1085: "Vallefresno. Se coge y se entrega ya en la sierra, y abre las misiones de Gaxim."
+- 1056: "Vallefresno. Trae hasta el vigilante Albagorm."
+- 1134: "Vallefresno. Los alaorgullos que pide están en la sierra."
+- 1483: "Los Baldíos. Trae desde Trinquete hasta Ziz Fizziks."
+- 1069: "Los Baldíos. Los huevos de araña que pide están en la sierra."
+
+excluidas: []
+
+dudas:
+- pregunta: "¿Qué dicen las notas del rastro secreto del saco de dormir?"
+  detalle: "Faltan los textos de 79980, que se coge en la basura de bolsillo del campamento (40.7, 52.6), y de 79974, en el túmulo de barro (39.6, 49.8)."
+
+nota_progreso: "No cuentan los enlaces a otras zonas ni el rastro del saco de dormir."
+comprobado:
+- "He leído en inglés la narración de todas las de los capítulos: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de 86574, en loreforeverwow.com, que la toma del cliente de Forever."
+- "El juego no cuenta qué era el mineral de Gerenzo ni si se cura a los antárboles, así que los resúmenes tampoco."

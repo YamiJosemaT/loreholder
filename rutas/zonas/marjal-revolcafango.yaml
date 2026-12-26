@@ -1,0 +1,198 @@
+# Ruta de lore: Marjal Revolcafango (Alianza), con la Prisión de Alcaz (16620) y la Guarida de Onyxia (2159).
+# El formato se explica al principio de costa-oscura.yaml.
+# sin_jugar: los títulos, las notas y las dudas no destripan nada. Quitarlo cuando el usuario termine la zona.
+
+id: marjal-revolcafango
+zona: 15
+faccion: alianza
+sin_jugar: true
+titulo: {es: Marjal Revolcafango, en: Dustwallow Marsh}
+
+capitulos:
+
+- id: revolcafango-theramore
+  titulo: {es: Theramore en guardia, en: Theramore on guard}
+  resumen:
+    es: >-
+      Theramore vigila un pantano hostil. En la mano cortada de un orco aparece un informe: la Horda tiene espías cerca
+      de la isla, y el capitán Vimes se dispone a leerlo. Fiora Orejona paga bien el veneno de dracoleón. El guardia Jameson perdió la espada al atacar a un cieno tras unas copas y la recupera,
+      maloliente, antes de que su sargento lo note.
+    en: >-
+      Theramore keeps watch over a hostile marsh. A report turns up in the severed hand of an orc: the Horde has spies
+      near the isle, and Captain Vimes sits down to read it. Fiora Longears pays well for wyvern venom. Guard Jameson lost his sword attacking an ooze after a few drinks, and gets it back,
+      stinking, before his sergeant notices.
+  orden: {por: nivel, nota: "Es la vida de la guarnición: encargos sueltos. La última es de nivel 60 y pertenece a otra historia."}
+  confianza: alta
+  fuentes: [narracion, "forever:98233"]
+  misiones:
+  - 1133: {peso: opcional, paso: sale, nota: "Lleva a Astranaar, en Vallefresno. Es de nivel mucho más bajo que el resto."}  # Viaje a Astranaar (20)
+  - 1135: {peso: opcional, nota: "Se hace en Las Mil Agujas."}  # Glándulas de veneno de Nido Alto (30)
+  - 1219: {peso: secundaria, nota: "Empieza en un montón de tierra del pantano."}  # El informe orco (35)
+  - 1220: secundaria  # Capitán Vimes (35)
+  - 98233: {peso: opcional, nota: "Misión nueva de Forever."}  # La espada en el cieno (42)
+  - 8970: {peso: opcional, nota: "Parte de la cadena del amuleto de Lord Valthalak, de Roca Negra. Se hace en la Isla de Alcaz."}  # En tu destino veo la Isla de Alcaz... (60)
+
+- id: revolcafango-posada
+  titulo: {es: Las cenizas de Reposo Umbrío, en: The ashes of the Shady Rest}
+  resumen:
+    es: >-
+      La posada de James Hyal ardió, y el capitán Vimes investiga. Entre los escombros hay huellas de pezuña, un
+      escudo hecho para alguien del tamaño de un tauren y la insignia del teniente Paval Reethe. Vimes lo tiene por
+      un traidor fiel a Daelin. Los desertores dicen haberlo echado por robar a los ogros. Se ordena buscarlo,
+      pero nadie averigua quién prendió el fuego.
+    en: >-
+      James Hyal's inn burned down, and Captain Vimes is investigating. In the rubble lie hoofprints, a shield made for
+      someone the size of a tauren and the badge of Lieutenant Paval Reethe. Vimes takes him for a traitor loyal to
+      Daelin. The deserters say they threw him out for raiding the ogres. A search is ordered, but nobody finds
+      out who set the fire.
+  orden: {por: historia, nota: "Las tres pistas se pueden seguir a la vez. La de la insignia va la última porque es la que llega más lejos."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1282: principal  # Lo llaman Jim Sonrisas (35)
+  - 1284: principal  # Huellas pezuñales sospechosas (35)
+  - 1253: principal  # El escudo negro (35)
+  - 1319: principal  # El escudo negro (35)
+  - 1320: principal  # El escudo negro (35)
+  - 1252: principal  # Teniente Paval Reethe (40)
+  - 1259: principal  # Teniente Paval Reethe (40)
+  - 1285: principal  # Los hombres de Daelin (38)
+  - 1286: principal  # Los desertores (38)
+  - 1287: principal  # Los desertores (38)
+
+- id: revolcafango-cocina
+  titulo: {es: Cocina de pantano, en: Swamp cooking}
+  resumen:
+    es: >-
+      Angus Stern quiere platos de pantano para su taberna de Ventormenta, y su sobrino Morgan los ensaya en Theramore
+      con lenguas de tortuga y patas de cangrejo. Su ayudante Apestoso sale con vida del marjal, y los Stern lo
+      celebran con una fiesta. Más solitario, Ojolodo Jarl se bebe los ojos de las arañas y pide una espada para
+      cortar algo que no quiere nombrar.
+    en: >-
+      Angus Stern wants swamp dishes for his Stormwind tavern, and his nephew Morgan tries them out in Theramore with
+      turtle tongues and crab legs. His helper Stinky makes it out of the marsh alive, and the Sterns throw a
+      party for it. Lonelier by far, Swamp Eye Jarl drinks the eyes of spiders and asks for a blade to cut
+      something he will not name.
+  orden: {por: historia, nota: "Jarl, el ogro hambriento y la familia Stern: tres historias sueltas de comida, por nivel."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 1218: opcional  # Especias calmantes (35)
+  - 1206: opcional  # Jarl necesita ojos (35)
+  - 1203: opcional  # Jarl necesita una espada (35)
+  - 1177: opcional  # ¡Qué hambre! (36)
+  - 1260: {peso: opcional, paso: entra, nota: "Trae desde Ventormenta."}  # Morgan Stern (38)
+  - 1204: opcional  # Sopa de fangorroca con tropezones (38)
+  - 1258: {peso: opcional, nota: "Se hace en el Pantano de las Penas."}  # ... con tropezones (40)
+  - 1222: {peso: opcional, nota: "Escolta."}  # La fuga de Apestoso (37)
+  - 1271: {peso: opcional, nota: "Se coge y se entrega en Ventormenta."}  # ¡Una fiesta en tu honor! (37)
+
+- id: revolcafango-crias
+  titulo: {es: Un puesto entre dragones, en: An outpost among dragons}
+  resumen:
+    es: >-
+      Drazzit Gotera y Gizzix Gluglú quieren levantar un puesto en el pantano, pero las crías de dragón negro los
+      reciben con fuego. Hay que reducirlas y reunir escamas para hacer ropa que no arda. La peor parada es Melly,
+      chamuscada y asustada, que no se mueve del sitio. Gizzix confía en curarla con cola de vermis y seguir con
+      la obra.
+    en: >-
+      Drazzit and his partner Gizzix want to build an outpost in the swamp, but the black dragon whelps greet them with
+      fire. They have to be thinned out, and their scales gathered for clothes that will not burn. Miss Melly has had
+      the worst of it: singed and frightened, she refuses to move. Gizzix hopes wyrmtail will soothe her so work can go on.
+  orden: {por: criterio, nota: "El juego no las encadena. Van en el orden en que lo cuentan: el ataque, la protección y la cura."}
+  confianza: alta
+  fuentes: ["forever:98205", "forever:98215", "forever:98231"]
+  misiones:
+  - 98205: {peso: secundaria, nota: "Misión nueva de Forever."}  # ¡Las crías son lo peor! (44)
+  - 98215: {peso: secundaria, nota: "Misión nueva de Forever."}  # Escamas de dragón y colas chamuscadas (44)
+  - 98231: {peso: secundaria, nota: "Misión nueva de Forever."}  # Ingrediente activo (44)
+
+- id: revolcafango-naufrago
+  titulo: {es: El hombre de la playa, en: The man on the beach}
+  resumen:
+    es: >-
+      El mar deja en Theramore a un hombre que dice ser Varian Wrynn, el rey desaparecido de Ventormenta. Mathias Shaw
+      manda averiguarlo, y el enano Sully McCleary organiza el espionaje de la torre de Jaina. El náufrago no
+      es el rey, pero quizá estuvo preso con él en Alcaz, en una cárcel ligada a los Defias. Jaina prefiere
+      esperar; Sully decide entrar.
+    en: >-
+      The sea leaves a man at Theramore who claims to be Varian Wrynn, the missing king of Stormwind. Mathias Shaw wants the
+      truth, and the dwarf Sully McCleary arranges to spy on Jaina's tower. The castaway is not the king, but may have been held with him on
+      Alcaz, in a prison tied to the Defias. Jaina would rather wait; Sully
+      decides to go in.
+  orden: {por: cadena, nota: "Es la historia nueva de la zona y lleva a la mazmorra."}
+  confianza: alta
+  fuentes: ["forever:95194", "forever:95196", "forever:95198"]
+  misiones:
+  - 95194: {peso: principal, paso: entra, nota: "Misión nueva de Forever. Trae desde Ventormenta."}  # Nuestro hombre en Theramore (53)
+  - 95196: {peso: principal, nota: "Misión nueva de Forever."}  # Ándate con ojo (53)
+  - 95198: {peso: principal, nota: "Misión nueva de Forever."}  # ¿El retorno del rey? (53)
+
+- id: revolcafango-alcaz
+  tipo: mazmorra
+  mazmorra: 16620
+  nivel: [48, 55]
+  titulo: {es: Prisión de Alcaz, en: Alcaz Prison}
+  resumen:
+    es: >-
+      Los naga asaltan Alcaz mientras Sully busca al rey. En la prisión, la maga Zarla resulta ser un dragón negro, y
+      una nota perfumada afirma que Varian murió al intentar escapar. Alguien más poderoso movía los hilos.
+      Mason Connery, un preso liberado, revela dónde escondió documentos con sellos de varios reinos. Renzik
+      los mira con asombro; no se explica qué significan.
+    en: >-
+      Naga storm Alcaz while Sully searches for the king. In the prison, the mage Zarla proves to be a black dragon, and
+      a perfumed note claims that Varian died trying to escape. Someone more powerful was pulling the strings.
+      Mason Connery, a freed prisoner, reveals where he hid documents bearing the seals of several kingdoms.
+      Renzik is astonished by them; their meaning is never explained.
+  orden: {por: historia, nota: "Primero lo que se coge fuera; después, lo que se encuentra al fondo y, por último, el preso y sus papeles."}
+  confianza: media
+  fuentes: ["forever:95262", "forever:95263", "forever:96381", "forever:96335", "forever:96337", "forever:96377", "forever:96772", "web:warcrafttavern.com/forever/guides/dungeons (nivel)"]
+  misiones:
+  - 96381: {peso: secundaria, nota: "Misión nueva de Forever. Se coge fuera."}  # Un poquito de trabajo sucio (53)
+  - 96772: {peso: secundaria, nota: "Misión nueva de Forever. La da el archimago Lan'dalock."}  # El diario del dragón (53)
+  - 95262: {peso: principal, nota: "Misión nueva de Forever. Se coge fuera."}  # La prisión secreta (53)
+  - 95263: {peso: principal, nota: "Misión nueva de Forever."}  # Noticias tristes (53)
+  - 96335: {peso: principal, nota: "Misión nueva de Forever. Se coge dentro, al final."}  # El hombre de las cadenas de hierro (53)
+  - 96337: {peso: principal, nota: "Misión nueva de Forever. Continúa en los Páramos de Poniente. No vendas lo que encuentres."}  # Más valioso que el oro (53)
+  - 96377: {peso: principal, nota: "Misión nueva de Forever. En Ventormenta. Se excluye con la siguiente."}  # Secretos de Estado (53)
+  - 96379: {peso: opcional, nota: "Misión nueva de Forever. En Bahía del Botín. Se excluye con la anterior."}  # Secretos de Estado (53)
+
+- id: revolcafango-onyxia
+  tipo: banda
+  mazmorra: 2159
+  nivel: [60, 60]
+  titulo: {es: Guarida de Onyxia, en: Onyxia's Lair}
+  resumen:
+    es: >-
+      Onyxia, hija de Alamuerte, gobernó Ventormenta en la sombra con el rostro de Lady Prestor, hasta que Reginald
+      Windsor la desenmascaró a costa de su vida. Ha vuelto a su guarida del marjal. Un guerrero que quiera forjar
+      Quel'Serrar debe calentar la hoja con el aliento de la dragona y templarla en su cuerpo. Con ella muerta,
+      Bolvar celebra que el reino recobra su honor.
+    en: >-
+      Onyxia, daughter of Deathwing, ruled Stormwind from the shadows as Lady Prestor until Reginald Windsor exposed her
+      at the cost of his life. She has returned to her lair in the marsh. A warrior who would forge Quel'Serrar must
+      heat the blade in the dragon's breath and temper it in her body. With her dead, Bolvar celebrates that the
+      kingdom has its honour back.
+  orden: {por: historia, nota: "La espada exige que el dragón siga vivo; la cabeza se entrega después."}
+  confianza: alta
+  fuentes: [narracion, "resumen:2159"]
+  misiones:
+  - 7509: {peso: clase, nota: "Guerreros y paladines. Continúa una cadena de La Masacre."}  # Forjar Quel'Serrar (60)
+  - 7495: {peso: principal, nota: "Empieza con un objeto que se consigue dentro y se entrega en Ventormenta."}  # Victoria para la Alianza (60)
+
+de_otra_zona:
+- 1302: "Ciudad de Ventormenta. Otra forma de empezar la investigación de la posada."
+- 7070: "Maraudon. Se coge en Theramore; su capítulo está en la ruta de Desolace."
+- 1187: "Las Mil Agujas. El propulsor que pide está en este pantano."
+
+excluidas:
+- 81570: "Repite 1203 y se excluye con ella. Está sin traducir y sin narración."
+
+dudas:
+- pregunta: "¿Puedes guardar los textos completos de 95198, 95262, 95263 y 96377?"
+  detalle: "Son de la historia nueva de Forever que empieza en Theramore. Los que tengo están cortados o no incluyen las notas y conversaciones que se leen por el camino."
+
+nota_progreso: "No cuentan las bandas, las de clase ni una de las dos entregas de «Secretos de Estado», porque se excluyen."
+comprobado:
+- "He leído en inglés la narración de todas las de la ruta: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "El juego no cuenta en estas misiones quién quemó la posada, qué decía el informe orco ni qué quería cortar Jarl, así que los resúmenes tampoco."

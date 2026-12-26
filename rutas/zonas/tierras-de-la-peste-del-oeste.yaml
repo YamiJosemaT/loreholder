@@ -1,0 +1,275 @@
+# Ruta de lore: Tierras de la Peste del Oeste y Scholomance (Alianza).
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona: títulos, notas y dudas no pueden destripar nada.
+
+id: tierras-de-la-peste-del-oeste
+zona: 28
+faccion: alianza
+sin_jugar: true
+titulo: {es: Tierras de la Peste del Oeste, en: Western Plaguelands}
+
+capitulos:
+
+- id: peste-oeste-calderos
+  titulo: {es: Los calderos de la Plaga, en: The Scourge's cauldrons}
+  resumen:
+    es: >-
+      Cuatro calderos envenenan el aire desde las viejas granjas, y el poder de Kel'Thuzad impide apagarlos.
+      La suma sacerdotisa MacDonnell, del Campamento del Orvallo, propone volverlos contra la Plaga. Mueren
+      sus guardianes, los señores de los calderos, y se toma una muestra de cada uno. Con ellas, el alquimista
+      Arbington prepara mezclas que debilitan a los no-muertos. La Alianza controla ya los cuatro.
+    en: >-
+      Four cauldrons poison the air from the old farms, and Kel'Thuzad's power keeps anyone from shutting
+      them down. High Priestess MacDonnell, at Chillwind Camp, suggests turning them on the Scourge. The
+      cauldron lords guarding them are killed and a sample is drawn from each. Alchemist Arbington uses the
+      samples to devise mixtures that weaken the undead. All four are now open to the Alliance.
+  orden: {por: cadena, nota: "Es la presentación: la llegada al Campamento del Orvallo. Cada caldero va seguido de su misión repetible."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 5092: principal  # Despejando el camino (52)
+  - 5215: principal  # Las calderas de la Plaga (53)
+  - 5216: principal  # Objetivo: Campo de Piedra Mácula (53)
+  - 5217: secundaria  # El regreso al Campamento del Orvallo (53)
+  - 5218: repetible  # El caldero del Campo de Piedra Mácula (53)
+  - 5219: principal  # Objetivo: Llanto de Dalson (55)
+  - 5220: secundaria  # El regreso al Campamento del Orvallo (55)
+  - 5221: repetible  # El caldero del Llanto de Dalson (55)
+  - 5222: principal  # Objetivo: El Tormento (55)
+  - 5223: secundaria  # El regreso al Campamento del Orvallo (55)
+  - 5224: repetible  # El caldero de El Tormento (55)
+  - 5225: principal  # Objetivo: Gangrena de Gahrron (58)
+  - 5226: principal  # El regreso al Campamento del Orvallo (58)
+  - 5227: repetible  # El caldero de la Gangrena de Gahrron (58)
+  - 5237: principal  # ¡Misión cumplida! (58)
+
+- id: peste-oeste-granjas
+  titulo: {es: Voces en las granjas, en: Voices on the farms}
+  resumen:
+    es: >-
+      El fantasma de Janice Piedra Mácula quiere enviar un paquete a su hermana Emma, a quien en Ventormenta
+      toman por loca. Con las dos mitades de su talismán unidas, Janice queda libre. La señora Dalson encerró
+      a su marido, convertido en necrófago, y murió antes de poder huir. El tauren Mulgris Riohondo, vencido
+      por la peste, deja al Círculo Cenarion cuanto averiguó sobre ella.
+    en: >-
+      The ghost of Janice Felstone wants a parcel sent to her sister Emma, whom Stormwind thinks
+      mad. Once the two halves of her charm are joined, Janice is free. Mrs. Dalson locked up her
+      husband after he turned into a ghoul, and died before she could flee. The tauren Mulgris Deepriver,
+      beaten by the plague, leaves the Cenarion Circle everything he learned about it.
+  orden: {por: criterio, nota: "Son tres historias sueltas de quienes se quedaron en las granjas; cada una va seguida, por nivel."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 5021: {peso: principal, nota: "En la casa del Campo de Piedra Mácula."}  # Más vale tarde que nunca (52)
+  - 5022: {peso: principal, nota: "Se entrega en Ventormenta."}  # Más vale tarde que nunca (52)
+  - 5048: {peso: principal, nota: "De Ventormenta."}  # El buen carácter de Emma (52)
+  - 5050: {peso: principal, nota: "Se coge en Ventormenta."}  # Talismán de la buena suerte (52)
+  - 5051: principal  # Dos mitades hacen una (54)
+  - 5058: {peso: secundaria, nota: "Es un diario que se encuentra en el Llanto de Dalson."}  # El diario de la señorita Dalson (55)
+  - 5059: repetible  # Encierro (55)
+  - 5060: secundaria  # Encierro (55)
+  - 4984: secundaria  # La naturaleza también sufre (54)
+  - 4985: secundaria  # La naturaleza también sufre (56)
+  - 4986: {peso: secundaria, nota: "Se entrega en Darnassus."}  # Rama de roble con inscripciones (56)
+
+- id: peste-oeste-campamento
+  titulo: {es: Bajo la bandera del Alba, en: Under the banner of the Dawn}
+  resumen:
+    es: >-
+      El Alba Argenta acepta a cualquiera que combata a la Plaga. Las tropas no-muertas llevan piedras que
+      indican su rango, y la oficial Purocorazón entrega por ellas muestras de valor. Con ellas se
+      consiguen sus mantos contra la magia. Por el Campamento del Orvallo pasa también
+      Flint Sombramás, agente del IS:7, que investiga la desaparición de varios compañeros en el este.
+    en: >-
+      The Argent Dawn takes in anyone who fights the Scourge. Undead troops carry stones that mark their
+      rank, and Officer Pureheart gives valor tokens in return for them. Those who earn the order's respect
+      gain access to its mantles against magic. Chillwind Camp is also home to Flint Shadowmore, an SI:7
+      operative looking into the disappearance of several comrades in the east.
+  orden: {por: nivel, nota: "Es la vida del Campamento del Orvallo: el Alba Argenta y los avisos que llevan a otras zonas."}
+  confianza: alta
+  fuentes: [narracion, "forever:92842"]
+  misiones:
+  - 5401: {peso: opcional, nota: "La ofrece también otro oficial en las Tierras de la Peste del Este: solo se puede hacer una."}  # Comisión del Alba Argenta (55)
+  - 5402: repetible  # Piedras de la Plaga del esbirro (55)
+  - 5403: repetible  # Piedras de la Plaga del invasor (55)
+  - 5404: repetible  # Piedras de la Plaga del corruptor (55)
+  - 92842: {peso: opcional, nota: "Se entrega en el Monte Hyjal. Misión nueva de Forever."}  # Un primo lejano (55)
+  - 5507: {peso: relleno, nota: "Exige ser venerado con el Alba Argenta. Se excluye con la de la Capilla de la Esperanza de la Luz."}  # Mantos del Alba (60)
+  - 5521: {peso: relleno, nota: "Exige ser exaltado con el Alba Argenta. Se excluye con la de la Capilla de la Esperanza de la Luz."}  # Manto del Alba cromático (60)
+  - 6184: {peso: secundaria, paso: entra, nota: "Trae desde Ventormenta. La historia sigue en las Tierras de la Peste del Este."}  # Flint Sombramás (60)
+
+- id: peste-oeste-cruzada
+  titulo: {es: Contra los Escarlata, en: Against the Scarlets}
+  resumen:
+    es: >-
+      Nathaniel Dumah no logra expulsar por la fuerza a la Cruzada Escarlata. Suelta entonces en su
+      serrería unas termitas que ni la peste mató, y siente que su padre puede descansar. Kirsta
+      Sombraprofunda, enviada a medir las defensas de la Vega del Amparo, está agotada. Otros la
+      relevan: mueren el cazador Radley y el hidalgo Durgen, y se cuentan las tropas de la ciudad.
+    en: >-
+      Nathaniel Dumah has failed to drive out the Scarlet Crusade by force. Instead he has termites that even
+      the plague could not kill set loose in its lumber mill, and feels his father can rest. Kirsta
+      Deepshadow, sent to gauge Hearthglen's defences, is worn out. Others finish her work: Huntsman Radley
+      and Cavalier Durgen die, and the troops in the town are counted.
+  orden: {por: historia, nota: "Primero la serrería, a las afueras; después el paso y la propia Vega del Amparo."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 5903: {peso: secundaria, nota: "Las termitas están en las Tierras de la Peste del Este."}  # Una Peste en la Cruzada (55)
+  - 5904: secundaria  # Una Peste en la Cruzada (55)
+  - 6389: secundaria  # Una Peste en la Cruzada (55)
+  - 6004: secundaria  # Negocios inconclusos (56)
+  - 6023: secundaria  # Negocios inconclusos (57)
+  - 6025: secundaria  # Negocios inconclusos (58)
+
+- id: peste-oeste-cromi
+  titulo: {es: La posada fuera del tiempo, en: The inn outside time}
+  resumen:
+    es: >-
+      Alguien ha alterado el tiempo en Andorhal, y Cromi, del Vuelo Bronce, sospecha de la Plaga. Trabaja en
+      una posada de otra línea temporal. Hace limpiar los silos de parásitos y reúne relojes
+      parados a las tres, cuando la peste cayó sobre la ciudad. En un libro encuentra a Joseph Rutagrana,
+      que corrompido traicionó a Villa Darrow, y piensa en cambiar su suerte.
+    en: >-
+      Someone has tampered with time in Andorhal, and Chromie, of the bronze dragonflight, suspects the
+      Scourge. She works from an inn that belongs to another timeline. She has the silos cleared of parasites
+      and gathers watches stopped at three, when the plague struck the city. In a book she finds Joseph
+      Redpath, who was corrupted and betrayed Darrowshire, and considers changing his fate.
+  orden: {por: historia, nota: "Lo que Cromi hace en Andorhal; el libro, al final, porque abre la historia de Villa Darrow."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 4971: principal  # Una cuestión de tiempo (56)
+  - 4972: principal  # Contar el tiempo (56)
+  - 4973: repetible  # Contar el tiempo (56)
+  - 5154: {peso: secundaria, nota: "Parte de la historia de Villa Darrow, que se cuenta entera en la ruta de las Tierras de la Peste del Este."}  # Los Anales de Villa Darrow (56)
+
+- id: peste-oeste-andorhal
+  titulo: {es: El asalto a Andorhal, en: The assault on Andorhal}
+  resumen:
+    es: >-
+      El exánime Araj el Invocador gobierna las ruinas de Andorhal. El comandante Puñovalor hace marcar las
+      cuatro torres de la ciudad y ordena el ataque, y Araj cae. Antes había dirigido Scholomance, y su
+      escarabajo es la pieza que faltaba en la llave de ese lugar. Arbington la termina: está hecha de
+      huesos, con un molde goblin y el calor de un volcán.
+    en: >-
+      The lich Araj the Summoner rules the ruins of Andorhal. Commander Valorfist has the city's four towers
+      marked and orders the attack, and Araj falls. He once led Scholomance, and his scarab is the piece
+      missing from the key to that place. Arbington completes it: it is made of bone, shaped in a goblin mold
+      by the heat of a volcano.
+  orden: {por: historia, nota: "Primero la toma de la ciudad y después la llave, que se remata allí mismo y abre el capítulo de la mazmorra."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 5097: principal  # Todas las torres (56)
+  - 211: principal  # Ah, Andorhal (60)
+  - 5533: principal  # Scholomance (55)
+  - 5537: secundaria  # Fragmentos esqueléticos (57)
+  - 5538: {peso: secundaria, nota: "Se entrega en Gadgetzan, en Tanaris."}  # Molde rima con... ¿oro? (57)
+  - 5801: {peso: secundaria, nota: "De Tanaris. Se hace en el Cráter de Un'Goro."}  # La forja del Penacho en Llamas (57)
+  - 5803: principal  # El escarabajo de Araj (60)
+  - 5505: secundaria  # La llave de Scholomance (60)
+
+- id: peste-oeste-escultor
+  titulo: {es: El Escultor, en: The Sculptor}
+  resumen:
+    es: >-
+      La Montaña Roca Negra protege a Nefarian, y al Vuelo Azul le cuesta actuar contra él. Haleh confía esa
+      lucha a un mortal y lo manda a Andorhal, con Jeziba, llamado el Escultor. Su catálogo describe dos
+      armaduras hechas con restos de dragones cromáticos y sangre de héroes. Jeziba las forja, pero cree que
+      la verdadera fuerza viene de haber sobrevivido a la búsqueda.
+    en: >-
+      Blackrock Mountain shelters Nefarian, and the Blue Flight finds it hard to act against him. Haleh
+      entrusts that fight to a mortal, sent to Andorhal to meet Jeziba, known as the Sculptor. His catalogue
+      describes two pieces of armor made from the remains of chromatic dragons and the blood of heroes.
+      Jeziba forges them, but believes the real strength comes from surviving the search.
+  orden: {por: cadena, nota: "La cadena viene de la Cumbre de Roca Negra y pasa por Cuna del Invierno. Es de nivel 60."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 5161: {peso: secundaria, nota: "De Cuna del Invierno."}  # La cólera del Vuelo Azul (60)
+  - 5162: {peso: secundaria, paso: entra, nota: "Trae desde Cuna del Invierno."}  # La cólera del Vuelo Azul (60)
+  - 5164: secundaria  # Catálogo del Díscolo (60)
+  - 5166: opcional  # Peto del Vuelo Cromático (60)
+  - 5167: opcional  # Quijotes del Desafiante cromático (60)
+
+- id: peste-oeste-scholomance
+  tipo: mazmorra
+  mazmorra: 2057
+  nivel: [58, 60]
+  titulo: {es: Scholomance, en: Scholomance}
+  resumen:
+    es: >-
+      Bajo Castel Darrow, la Plaga practica la nigromancia y cría dragones infestados. El espíritu de Eva
+      Sarkhoff obtiene justicia: mueren el doctor Krastinov, Jandice Barov y Kirtonos. Queda Ras Levescarcha,
+      un mago que se mató para servir al rey Exánime. Un recuerdo de su vida lo hace mortal, y así
+      cae. Weldon Barov recupera las escrituras familiares y encarga la muerte de su hermano Alexi.
+    en: >-
+      Beneath Caer Darrow, the Scourge practises necromancy and breeds plagued dragons. The spirit of Eva
+      Sarkhoff gets justice: Doctor Krastinov, Jandice Barov and Kirtonos die. That leaves Ras Frostwhisper, a
+      mage who killed himself to serve the Lich King. A keepsake from his former life makes him mortal, and
+      he falls. Weldon Barov recovers the family deeds and orders the death of his brother Alexi.
+  orden: {por: historia, nota: "Primero los dragones y la herencia, que se cogen fuera; luego los fantasmas de Castel Darrow, que son el desenlace. Las de clase, al final."}
+  confianza: alta
+  fuentes: [narracion, "web:warcrafttavern.com/wow-classic/guides/dungeons-instances (nivel)"]
+  misiones:
+  - 5529: {peso: secundaria, nota: "Se coge en la Capilla de la Esperanza de la Luz, en las Tierras de la Peste del Este."}  # Crías infestadas (58)
+  - 5582: {peso: repetible, nota: "Empieza con una escama que sueltan las crías."}  # Escama sana de dragón (58)
+  - 5522: {peso: opcional, nota: "De la Cumbre de Roca Negra. Se entrega en las Tierras de la Peste del Este."}  # Leonid Barthalomew (60)
+  - 5531: {peso: secundaria, nota: "Se coge en la Capilla de la Esperanza de la Luz."}  # Betina Bigglezink (60)
+  - 4771: {peso: secundaria, nota: "Se coge en la Capilla de la Esperanza de la Luz."}  # Gambito del Alba (60)
+  - 5343: {peso: secundaria, nota: "Se coge en el Campamento del Orvallo."}  # La fortuna de la familia Barov (60)
+  - 5344: {peso: secundaria, nota: "Se hace en El Baluarte, territorio de la Horda."}  # El último de los Barov (60)
+  - 5382: {peso: principal, nota: "Se coge en Castel Darrow, fuera de la mazmorra."}  # Doctor Theolen Krastinov, el Carnicero (60)
+  - 5515: principal  # Bolsa de los horrores de Krastinov (60)
+  - 5384: principal  # Kirtonos el Heraldo (60)
+  - 5461: {peso: principal, nota: "Se hace en Stromgarde, en las Tierras Altas de Arathi."}  # El humano, Ras Levescarcha (60)
+  - 5462: {peso: principal, nota: "Se entrega en la Capilla de la Esperanza de la Luz."}  # El moribundo, Ras Levescarcha (60)
+  - 5463: {peso: principal, nota: "De Stratholme."}  # El Obsequio de Menethil (60)
+  - 5464: {peso: principal, nota: "De las Tierras de la Peste del Este. Se coge en Stratholme."}  # El Obsequio de Menethil (60)
+  - 5465: {peso: principal, nota: "Se coge en la Capilla de la Esperanza de la Luz."}  # Memorias del Vínculo del Alma (60)
+  - 5466: principal  # El Lich, Ras Levescarcha (60)
+  - 8969: {peso: clase, nota: "Sacerdotes, paladines y chamanes. Parte de la cadena del amuleto de Lord Valthalak, de Roca Negra."}  # La parte izquierda del amuleto de Lord Valthalak (60)
+  - 8992: {peso: clase, nota: "Cazadores y brujos. La misma cadena."}  # La parte derecha del amuleto de Lord Valthalak (60)
+
+- id: peste-oeste-vadin
+  titulo: {es: El señor de la Vega del Amparo, en: The lord of Hearthglen}
+  resumen:
+    es: >-
+      Tirión Vadín, desterrado hace años, quiere recuperar a su hijo Taelan, que manda en la Vega del Amparo
+      para la Cruzada Escarlata. Un disfraz creado por su vieja amiga Myranda permite llevarle objetos de su
+      pasado. Taelan comprende el engaño y sale en busca de su padre, pero el gran inquisidor Isillien lo
+      mata. Tirión proclama una nueva Orden de la Mano de Plata.
+    en: >-
+      Tirion Fordring, exiled years ago, wants to win back his son Taelan, who holds Hearthglen for the
+      Scarlet Crusade. A disguise made by his old friend Myranda allows keepsakes from his past to reach
+      him. Taelan sees that he was deceived and sets out to find his father, but Grand Inquisitor Isillien
+      kills him. Tirion proclaims a new Order of the Silver Hand.
+  orden: {por: cadena, nota: "Es el desenlace de una historia que empieza en las Tierras de la Peste del Este; por eso cierra la zona."}
+  confianza: alta
+  fuentes: [narracion, "wiki:In Dreams"]
+  misiones:
+  - 5861: {peso: principal, paso: entra, nota: "Trae desde las Tierras de la Peste del Este. Exige antes toda la historia de Tirión, incluida una parte en Stratholme."}  # Encuentra a Myranda (60)
+  - 5862: principal  # La Ilusión Escarlata (60)
+  - 5944: {peso: principal, nota: "Escolta. Se entrega en las Tierras de la Peste del Este."}  # En sueños (60)
+
+de_otra_zona:
+- 5542: "Tierras de la Peste del Este. Aquí empieza la historia de Tirión, que acaba en la Vega del Amparo."
+- 5846: "Tierras de la Peste del Este. Se entrega en Castel Darrow."
+- 5153: "Tierras de la Peste del Este. Lleva hasta Cromi, en Andorhal."
+- 5168: "Tierras de la Peste del Este. Se hace en la Vega del Amparo y en la Gangrena de Gahrron."
+- 5721: "Tierras de la Peste del Este. La da Cromi, en Andorhal."
+
+excluidas:
+- 5405: "Repite 5401, con el mismo texto, en boca de otro oficial, en los Claros de Tirisfal (Horda). Se excluye con ella."
+- 5406: "Repite 5404 con otro oficial."
+- 5407: "Repite 5403 con otro oficial."
+- 5408: "Repite 5402 con otro oficial."
+
+dudas: []
+
+nota_progreso: "No cuentan las de relleno, las repetibles, las de clase ni los enlaces a otras zonas."
+comprobado:
+- "He leído la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), en inglés, y la de la nueva, en loreforeverwow.com, que la toma del cliente de Forever."
+- "En 5237 esa base de datos repite el discurso de la Horda, así que el resumen no lo usa. Quién interviene en el final de 5944 sale de la wiki, porque la misión no lo nombra."
+- "Las misiones en español dicen Ras Levescarcha; el personaje se llama Ras Murmuhielo. Es el mismo."

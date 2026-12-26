@@ -1,0 +1,186 @@
+# Ruta de lore: Montañas Crestagrana (Alianza). El formato se explica al principio de costa-oscura.yaml.
+# Los nombres del final de cada línea los pone «rutas.py --nombres».
+
+id: montanas-crestagrana
+zona: 44
+faccion: alianza
+sin_jugar: true
+titulo: {es: Montañas Crestagrana, en: Redridge Mountains}
+
+capitulos:
+
+- id: crestagrana-villa
+  titulo: {es: La vida junto al lago, en: Life by the lake}
+  resumen:
+    es: >-
+      Aun asediada, Villa del Lago sigue con su vida. Darcy manda comida al guardia Parker, y él le envía
+      narcisos de Martie Jainrose, a la que ella no soporta. La pequeña Hilary recobra el collar que cayó al
+      lago, y el posadero Daniels repone sus licores. Los múrlocs esquilman la pesca; Baren sospecha que
+      huyen de algo. Muere Panzallena, un jabalí que arrasaba jardines.
+    en: >-
+      Even under siege, life goes on in Lakeshire. Darcy sends lunch to Guard Parker, and he sends back
+      daffodils from Martie Jainrose, whom she cannot stand. Little Hilary gets back the necklace she lost
+      in the lake, and Barkeep Daniels restocks his bar. Murlocs are overfishing the lake; Baren suspects
+      they are running from something. Bellygrub, the boar that kept ruining Martie's garden, is killed.
+  orden: {por: historia, nota: "Presenta a la gente de Villa del Lago antes de los problemas mayores."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 129: opcional  # Una comida gratis (15)
+  - 130: opcional  # Una visita al herborista (15)
+  - 131: opcional  # Un ramo de narcisos (15)
+  - 3741: opcional  # El collar de Hilary (15)
+  - 116: {peso: opcional, nota: "Las cuatro bebidas se compran en Elwynn, Ventormenta, los Páramos de Poniente y el Bosque del Ocaso."}  # Tiempos de sequía (15)
+  - 92: opcional  # Estofado de Crestagrana (18)
+  - 150: opcional  # Cazadores furtivos (20)
+  - 127: opcional  # Pescado a la venta (21)
+  - 34: opcional  # Una visita poco grata (24)
+
+- id: crestagrana-puente
+  titulo: {es: Falta hierro, en: Short of iron}
+  resumen:
+    es: >-
+      El puente de Villa del Lago está destruido. Los orcos hundieron la barca que traía las herramientas
+      del supervisor Olento y los gnolls robaron el material; ambas cosas se recuperan, pero el Molino de
+      Alther, su aserradero, está infestado de tarántulas. Verner Bonmete gasta el hierro en equipar a la
+      guardia y encarga herraduras al herrero Argus. Paga con escamas de crías de dragón negro.
+    en: >-
+      Lakeshire's bridge is wrecked. Orcs sank the boat carrying Foreman Oslow's tools, and gnolls stole his
+      building materials; both are recovered, but his lumber mill, Alther's Mill, is infested with
+      tarantulas. Verner Osgood uses up his iron equipping the guards and has to order horseshoes from Smith
+      Argus. He pays for them with scales from black dragon whelps.
+  orden: {por: historia, nota: "Dos historias con el mismo origen, la escasez: la del puente y la de las herraduras."}
+  confianza: alta
+  fuentes: [narracion, "forever:98386"]
+  misiones:
+  - 125: secundaria  # Las herramientas perdidas (16)
+  - 89: secundaria  # La reconstrucción del puente (20)
+  - 98386: {peso: secundaria, nota: "Misión nueva de Forever."}  # El Molino de Alther (21)
+  - 118: {peso: opcional, nota: "Se entrega en Villadorada, en el Bosque de Elwynn."}  # El precio de unas herraduras (18)
+  - 119: opcional  # Vuelve con Verner (18)
+  - 122: opcional  # Escamas de barriga (18)
+
+- id: crestagrana-gnolls
+  titulo: {es: Aullidos en las colinas, en: Howls in the hills}
+  resumen:
+    es: >-
+      El guardia Parker descubre campamentos de gnolls a un paso de Elwynn. El ayudante Feldon no tiene
+      hombres que enviar, así que pide un recuento y las colleras de los más feroces, porque los gnolls solo
+      respetan la fuerza. Siguen siendo muchos, aunque Feldon confía en que no avancen más. Al norte, otra
+      manada roba los caballos de Verner Bonmete; su jefe, Ululante, muere.
+    en: >-
+      Guard Parker spots gnoll camps a short way from Elwynn. Deputy Feldon has no men to send, so he asks
+      for a count of their numbers and for the collars of the fiercest, since gnolls respect only strength.
+      There are still many, but Feldon trusts they will push no further. To the north, another pack takes
+      Verner Osgood's horses; its leader, Yowler, is killed.
+  orden: {por: historia, nota: "Primero los gnolls del sur, junto a Elwynn; después, los del norte, de más nivel."}
+  confianza: alta
+  fuentes: [narracion, "forever:98407"]
+  misiones:
+  - 244: principal  # Gnolls invasores (16)
+  - 246: principal  # Evaluar la amenaza (17)
+  - 98407: {peso: secundaria, nota: "Misión nueva de Forever."}  # Demostración de fuerza (17)
+  - 124: secundaria  # El aullido de los gnolls (20)
+  - 126: secundaria  # El aullido de las colinas (25)
+
+- id: crestagrana-cartas
+  titulo: {es: Las cartas del magistrado, en: "The magistrate's letters"}
+  resumen:
+    es: >-
+      El magistrado Salomón pide socorro por carta. En Ventormenta, el general Marcus Jonathan promete
+      refuerzos cuando el rey dé la orden, pero no llegan. Gryan Mantorrecio responde que el ejército
+      también abandonó los Páramos de Poniente; Lord Ello Cerranegro, que sin la Guardia Nocturna Villa
+      Oscura caería. Salomón se queda sin ayuda y convencido de que hay una traición en el reino, que piensa
+      investigar.
+    en: >-
+      Magistrate Solomon writes letters asking for help. In Stormwind, General Marcus Jonathan promises
+      reinforcements once the king gives the word, but none come. Gryan Stoutmantle answers that the army
+      abandoned Westfall as well; Lord Ello Ebonlocke, that Darkshire would fall without its Night Watch.
+      Solomon is left without help and convinced there is treachery in the kingdom, which he means to
+      investigate.
+  orden: {por: cadena, nota: "Las dos últimas cartas piden nivel 18."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 120: {peso: principal, nota: "Se entrega en Ventormenta."}  # Mensajero a Páramos de Poniente (14)
+  - 121: principal  # Mensajero a Páramos de Poniente (14)
+  - 143: {peso: principal, nota: "Se entrega en los Páramos de Poniente."}  # Mensajero a Páramos de Poniente (14)
+  - 144: principal  # Mensajero a Villa Oscura (14)
+  - 145: {peso: principal, nota: "Se entrega en Villa Oscura, en el Bosque del Ocaso."}  # Mensajero a Villa Oscura (18)
+  - 146: principal  # Mensajero a Villa Oscura (18)
+
+- id: crestagrana-ilgalar
+  titulo: {es: La Torre de Ilgalar, en: The Tower of Ilgalar}
+  resumen:
+    es: >-
+      Desde la Torre de Ilgalar, el mago Morganth aterroriza la comarca. Le sirven los gnolls Pellejo Negro,
+      que se comunican con él mediante colgantes y cuyo teniente, Fangore, muere por orden del magistrado.
+      Su rival Theocritus lo espía desde Elwynn con glifos ocultos y descubre que busca la Guadaña de Elune.
+      Morganth muere, y no se sabe si la había encontrado.
+    en: >-
+      From the Tower of Ilgalar, the mage Morganth spreads terror through the region. He is served by the
+      Shadowhide gnolls, who speak with him through pendants and whose lieutenant, Fangore, is killed on the
+      magistrate's orders. His rival Theocritus spies on him from Elwynn through hidden glyphs and learns
+      that he seeks the Scythe of Elune. Morganth dies; whether he had found it is unknown.
+  orden: {por: historia, nota: "Primero los gnolls al servicio de la torre y después la cadena de Theocritus."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 91: secundaria  # Ley de Salomón (23)
+  - 178: {peso: secundaria, nota: "La empieza un objeto que se encuentra. Se entrega en la Torre de Azora, en Elwynn."}  # Theocritus recupera el colgante (23)
+  - 180: secundaria  # SE BUSCA: Teniente Fangore (26)
+  - 94: {peso: secundaria, nota: "Se coge en la Torre de Azora, en Elwynn."}  # Un ojo vigilante (21)
+  - 248: secundaria  # Ver más allá (22)
+  - 249: {peso: secundaria, nota: "Se coge y se entrega en la Torre de Azora, en Elwynn."}  # Morganth (27)
+
+- id: crestagrana-roca-negra
+  titulo: {es: El Fuerte de Petravista, en: Stonewatch Keep}
+  resumen:
+    es: >-
+      Los orcos Roca Negra vinieron de las Estepas Ardientes, tomaron el Fuerte de Petravista y tienen
+      encerrado al pueblo. El alguacil Marris les quita armas, suministros y los orbes demoníacos de sus
+      brujos. El cabo Keeshan, capturado al caer su regimiento, vuelve vivo. Mueren Tharil'zun, el
+      incinerador Gar'im y Gath'Ilzogg, que dirigía los ataques. El fuerte sigue en manos orcas, pero hay
+      esperanzas de recuperarlo.
+    en: >-
+      The Blackrock orcs came from the Burning Steppes, seized Stonewatch Keep and have the town penned in.
+      Marshal Marris deprives them of weapons, supplies and their shadowcasters' demonic orbs. Corporal
+      Keeshan, captured when most of his regiment was killed, returns alive. Tharil'zun, Incinerator Gar'im
+      and Gath'Ilzogg, who led the attacks, all die. The orcs still hold the keep, but there is hope of
+      retaking it.
+  orden: {por: historia, nota: "Es el conflicto que explica todos los demás, así que cierra la zona. De los exploradores a sus jefes."}
+  confianza: alta
+  fuentes: [narracion, "forever:98387", "forever:95999"]
+  misiones:
+  - 20: principal  # La amenaza de los Roca Negra (21)
+  - 98387: {peso: principal, nota: "Misión nueva de Forever."}  # Bloqueo Roca Negra (21)
+  - 115: secundaria  # Magia de las Sombras (23)
+  - 19: principal  # Tharil'zun (25)
+  - 128: opcional  # La recompensa de Roca Negra (25)
+  - 219: {peso: principal, nota: "Se coge en una cueva de los orcos: hay que escoltar a alguien."}  # Desaparecido en combate (25)
+  - 95999: {peso: secundaria, nota: "Misión nueva de Forever."}  # SE BUSCA: Incinerador Gar'im (25)
+  - 169: principal  # SE BUSCA: Gath'Ilzogg (26)
+
+# No cuentan en el progreso de la zona.
+apartados:
+- id: comercio
+  titulo: {es: Autoridad Comercial de Azeroth, en: Azeroth Commerce Authority}
+  misiones:
+  - 98247: {peso: relleno, nota: "Reparto de cajas. Misión nueva de Forever, como las otras tres."}  # Etiqueta de envíos (60)
+  - 100360: relleno  # ¡Te contrato! (60)
+  - 100362: relleno  # Entregas especiales (60)
+  - 95816: relleno  # Sign Me Up! (60)
+
+excluidas: []
+
+de_otra_zona:
+- 65: "Páramos de Poniente. Se entrega en la posada de Villa del Lago."
+- 132: "Páramos de Poniente. Se coge en la posada de Villa del Lago."
+
+dudas: []
+
+nota_progreso: "No cuentan las de la Autoridad Comercial de Azeroth ni los enlaces a otras zonas."
+comprobado:
+- "He leído en inglés la narración de todas las que cuentan: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "Solo falta el texto de «Sign Me Up!» (95816), una solicitud de la Autoridad Comercial que no afecta a ningún resumen."
+- "El juego no aclara por qué se enfrentan la torre y los orcos (248), así que el resumen tampoco."

@@ -1,0 +1,147 @@
+# Ruta de lore: Pantano de las Penas y El Templo de Atal'Hakkar (Alianza).
+# El formato y las etiquetas se explican al principio de costa-oscura.yaml.
+# sin_jugar: el usuario aún no ha jugado la zona: títulos, notas y dudas no pueden destripar nada.
+
+id: pantano-de-las-penas
+zona: 8
+faccion: alianza
+sin_jugar: true
+titulo: {es: Pantano de las Penas, en: Swamp of Sorrows}
+
+capitulos:
+
+- id: pantano-caravana
+  titulo: {es: La caravana de Biggs, en: Biggs's caravan}
+  resumen:
+    es: >-
+      Los Perdidos asaltaron una caravana que cruzaba el pantano hacia el este. El vigilante Biggs, único
+      superviviente, protege de las fieras lo que queda. En el Retiro Fangoso aparece el cofre con los
+      componentes que esperan los magos del Castillo de Nethergarde, dedicados a estudiar el Portal Oscuro.
+      Mientras Biggs repara el carro, otros llevan la carga más urgente a Nethergarde y a Farholde.
+    en: >-
+      The Lost Ones attacked a caravan crossing the swamp on its way east. Watcher Biggs, the only survivor,
+      guards what is left from wild beasts. The chest of reagents awaited by the wizards of Nethergarde Keep,
+      whose work concerns the Dark Portal, turns up in the Fallow Sanctuary. While Biggs mends his wagon,
+      others carry the most urgent goods to Nethergarde and to Farholde.
+  orden: {por: cadena, nota: "Es lo primero que se encuentra al llegar desde el oeste y presenta a los Perdidos."}
+  confianza: alta
+  fuentes: [narracion, "forever:94929"]
+  misiones:
+  - 1396: secundaria  # Contra la fauna feroz (37)
+  - 1421: secundaria  # La caravana perdida (35)
+  - 1398: secundaria  # Madera a la deriva (42)
+  - 1425: {peso: secundaria, nota: "Se entrega en el Castillo de Nethergarde, en Las Tierras Devastadas."}  # Entregar el primer envío (42)
+  - 94929: {peso: opcional, nota: "Se entrega en Clarofluvial. Misión nueva de Forever."}  # Entrega del segundo envío (38)
+  - 1423: {peso: repetible, nota: "Empieza con un barril que se encuentra. Se entrega en el Castillo de Nethergarde."}  # Los suministros perdidos (40)
+
+- id: pantano-draenei
+  titulo: {es: Los draenei del Puerto, en: The draenei of the Harborage}
+  resumen:
+    es: >-
+      En el Puerto viven unos draenei que el viaje a Azeroth no enloqueció. Otros de su raza, los Perdidos,
+      solo saben matar, y Karana pide acabar con su sufrimiento. La draenetista los mantiene cuerdos, y Magtoor,
+      su líder, quiere entenderla. Las notas de un mago de Desolace hablan de una esfera pura. Una visión del
+      anciano Onku muestra que otro draenei también la busca.
+    en: >-
+      The Harborage shelters draenei who were not driven mad by the journey to Azeroth. Others of their race,
+      the Lost Ones, know only how to kill, and Karana asks for their suffering to be ended. Draenethyst keeps
+      her people sane, and Magtoor, their leader, wants to understand it. A Desolace mage's notes mention a
+      pure sphere. The elder Onku's vision shows another draenei seeking it.
+  orden: {por: historia, nota: "Primero la llegada y la amenaza de los Perdidos; luego, los cristales. El último paso es de nivel 55 y sigue en Las Tierras Devastadas."}
+  confianza: alta
+  fuentes: [narracion, "forever:93585", "forever:93429", "forever:93430", "forever:93464", "forever:93679"]
+  misiones:
+  - 93585: {peso: principal, nota: "Misión nueva de Forever."}  # Esta es mi Luz (34)
+  - 93429: {peso: principal, nota: "Misión nueva de Forever."}  # Sangre de mi sangre (35)
+  - 93430: {peso: opcional, nota: "Misión nueva de Forever."}  # Recuperar el cebo (35)
+  - 1392: {peso: secundaria, nota: "Empieza con un objeto que lleva uno de los Perdidos."}  # Noboru el Garrote (39)
+  - 1389: principal  # Cristales draenetistas (35)
+  - 93464: {peso: principal, nota: "Se entrega en Desolace. Misión nueva de Forever."}  # El mago visitante (38)
+  - 93465: {peso: principal, nota: "De Desolace. Misión nueva de Forever."}  # Notas sobre la draenetista (40)
+  - 93678: {peso: principal, nota: "De Desolace. Trae de vuelta al Puerto. Misión nueva de Forever."}  # Notas resumidas sobre la draenetista (40)
+  - 93679: {peso: principal, nota: "Continúa en Las Tierras Devastadas. Misión nueva de Forever."}  # Visiones de otro (55)
+
+- id: pantano-vida
+  titulo: {es: Vidas del pantano, en: Swamp lives}
+  resumen:
+    es: >-
+      Galen Bonguarda, preso de unas criaturas que piensan comérselo, promete un tesoro a quien lo libere; la
+      cerradura de su caja está cegada a propósito y se abre por un resorte oculto. Amaryllis, una no-muerta,
+      cría insectos y arañas, y contagia su afición. Krazek, desde Bahía del Botín, cambia información por
+      polvo de sueño de las crías de dragón, que mezcla con su tabaco.
+    en: >-
+      Galen Goodward, held by creatures that mean to eat him, promises treasure to whoever frees him; the
+      keyhole of his strongbox is blocked with resin, and it opens by a hidden latch. Amaryllis, one of the
+      undead, keeps insects and spiders and shares her hobby with visitors. Krazek, over in Booty Bay, trades
+      information for dream dust from dragon whelps, which goes into his snuff.
+  orden: {por: nivel, nota: "Son encuentros sueltos, sin relación entre ellos."}
+  confianza: alta
+  fuentes: [narracion, "forever:93176"]
+  misiones:
+  - 93176: {peso: opcional, nota: "Misión nueva de Forever."}  # Amiguitos por doquier (35)
+  - 1116: {peso: opcional, nota: "Parte de una historia de Las Mil Agujas. Se coge y se entrega en Bahía del Botín."}  # Polvo de sueño en el pantano (36)
+  - 1393: opcional  # La huida de Galen (38)
+
+- id: pantano-templo
+  tipo: mazmorra
+  mazmorra: 1477
+  nivel: [50, 60]
+  titulo: {es: El Templo de Atal'Hakkar, en: The Temple of Atal'Hakkar}
+  resumen:
+    es: >-
+      Bajo la Charca de Lágrimas, los trols Atal'ai quieren devolver al mundo a Hakkar: su profeta, Jammal'an,
+      les prometió la inmortalidad. Un exiliado pide su cabeza y, al tenerla, sabe que ya no le queda pueblo.
+      Yeh'kinya guarda en un huevo la esencia del avatar del dios. El dragón verde Eranikus, guardián del
+      templo, suplica que lo purifiquen, pero la fuente también está corrupta.
+    en: >-
+      Beneath the Pool of Tears, the Atal'ai trolls mean to bring back Hakkar: their prophet,
+      Jammal'an, promised them immortality. An exile asks for his head and, once he has it, knows he has no
+      people left. Yeh'kinya keeps the essence of the god's avatar in an egg. The green dragon Eranikus,
+      warden of the temple, begs to be cleansed, but the font is tainted too.
+  orden: {por: historia, nota: "Primero el encargo que explica qué es el templo; después, las estatuas, el profeta, el dios y el guardián. La de nivel 60 es de otra historia y va al final."}
+  confianza: alta
+  fuentes: [narracion, "web:mobalytics.gg (nivel)", "web:icy-veins.com (nivel)"]
+  misiones:
+  - 1475: {peso: secundaria, nota: "Se coge en Ventormenta. Antes hay que hacer una cadena de Tierras del Interior."}  # En El Templo de Atal'Hakkar (50)
+  - 3446: {peso: opcional, nota: "Se coge en Tanaris, con Marvon."}  # En las profundidades (51)
+  - 3447: {peso: opcional, nota: "Se coge en Tanaris, con Marvon."}  # El secreto del círculo (51)
+  - 1446: {peso: principal, nota: "Se coge en Tierras del Interior."}  # El profeta Jammal'an (53)
+  - 3528: {peso: principal, nota: "Se coge en Puerto Bonvapor, en Tanaris."}  # El dios Hakkar (53)
+  - 3373: {peso: principal, nota: "Empieza con un objeto del último jefe."}  # Esencia de Eranikus (55)
+  - 8733: {peso: opcional, nota: "Se entrega junto a Darnassus. Parte de la cadena larga del cetro, que empieza en Silithus.", banda: 3428}  # Eranikus, el Tirano del Sueño (60)
+
+- id: pantano-itharius
+  titulo: {es: El juramento de Itharius, en: Itharius's oath}
+  resumen:
+    es: >-
+      Itharius, del Vuelo de Ysera, pide mediante una piedra de juramento la gema que encierra lo que queda
+      libre del alma de Eranikus. Cree que su hermano de Vuelo aún puede salvarse, aunque está atrapado entre
+      el sueño y la muerte. Para hablar con él recurre a Umbranse, un médium de Cuna del Invierno. El anciano
+      acepta, pero antes necesita recobrar un instrumento robado.
+    en: >-
+      Itharius, of Ysera's Dragonflight, uses an oathstone to ask for the gem holding what is still free of
+      Eranikus's soul. He believes the other dragon can be saved, though he is caught between sleep and death.
+      To speak with him he turns to Umbranse, a medium in Winterspring. The old man agrees, but first he needs
+      to recover an instrument that was stolen from him.
+  orden: {por: cadena, nota: "Sigue a lo que ocurre en el templo. Continúa en Cuna del Invierno."}
+  confianza: alta
+  fuentes: [narracion]
+  misiones:
+  - 3374: {peso: principal, nota: "Empieza con un objeto que se recibe al acabar «Esencia de Eranikus», en el templo."}  # La esencia de Eranikus (55)
+  - 3512: {peso: principal, paso: sale, nota: "Lleva a Cuna del Invierno."}  # Como diría  Eranikus… (55)
+
+de_otra_zona:
+- 1469: "Tierras del Interior. Lleva a Ventormenta y abre la primera misión del templo."
+- 3444: "Tanaris. Abre las dos misiones de Marvon en el templo."
+- 624: "Vega de Tuercespina. Su enigma se resuelve en el pantano."
+- 93684: "Las Tierras Devastadas. Continúa la historia de los draenei; se coge en el Puerto."
+
+excluidas: []
+
+dudas: []
+
+nota_progreso: "No cuentan las repetibles ni los enlaces a otras zonas."
+comprobado:
+- "He leído la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), en inglés, y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever."
+- "El nivel del Templo de Atal'Hakkar es el que dan las guías de Forever de Mobalytics e Icy Veins."
+- "La visión de Onku (93679) se ve en el juego y no está en el texto: el resumen solo usa lo que Magtoor dice al acabar."

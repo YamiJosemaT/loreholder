@@ -5,11 +5,19 @@
 ## Notes-esMX: Sigue solo las misiones de tu zona actual, de una zona del registro o de una mazmorra.
 ## IconTexture: Interface\Icons\INV_Misc_Map_01
 ## Author: YamiJosemaT
-## Version: 0.6.1
+## Version: 0.9.4
 ## Dependencies: QuestieDB
 ## OptionalDeps: Questie
 ## SavedVariables: LoreHolderDB
 ## SavedVariablesPerCharacter: LoreHolderCharDB
+## AddonCompartmentFunc: LoreHolder_AlPulsarCompartimento
+## AddonCompartmentFuncOnEnter: LoreHolder_AlEntrarCompartimento
+## AddonCompartmentFuncOnLeave: LoreHolder_AlSalirCompartimento
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.xml
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\lib.xml
 
 Locales\enUS.lua
 Locales\esES.lua
@@ -21,7 +29,11 @@ Cambios.lua
 Textos.lua
 RutasGeneradas.lua
 Rutas.lua
+LogrosGenerados.lua
+Logros.lua
 PanelLore.lua
+VentanaLogros.lua
+Minimapa.lua
 Opciones.lua
 Botones.lua
 Core.lua

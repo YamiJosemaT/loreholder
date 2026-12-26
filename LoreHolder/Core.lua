@@ -239,7 +239,7 @@ local function Ayuda()
     ns.Imprimir(L["HELP_TITLE"])
     for _, clave in ipairs({
         "HELP_ZONE", "HELP_LOG", "HELP_DUNGEON", "HELP_PREVIOUS", "HELP_ENTRANCES", "HELP_OPTIONS",
-        "HELP_TEXTS", "HELP_REPORT",
+        "HELP_ACHIEVEMENTS", "HELP_TEXTS", "HELP_REPORT",
     }) do
         DEFAULT_CHAT_FRAME:AddMessage("  " .. L[clave])
     end
@@ -308,6 +308,9 @@ local ORDENES = {
     opciones = function()
         ns.AbrirOpciones()
     end,
+    logros = function()
+        ns.AlternarLogros()
+    end,
     textos = function()
         ns.ContarTextos()
     end,
@@ -319,7 +322,7 @@ local ORDENES = {
 }
 ORDENES.zone, ORDENES.log, ORDENES.dungeon = ORDENES.zona, ORDENES.registro, ORDENES.mazmorra
 ORDENES.previous, ORDENES.entrances, ORDENES.report = ORDENES.anterior, ORDENES.entradas, ORDENES.informe
-ORDENES.options, ORDENES.texts = ORDENES.opciones, ORDENES.textos
+ORDENES.options, ORDENES.texts, ORDENES.achievements = ORDENES.opciones, ORDENES.textos, ORDENES.logros
 
 SLASH_LOREHOLDER1 = "/loreholder"
 SlashCmdList["LOREHOLDER"] = function(texto)
@@ -349,6 +352,7 @@ function EVENTOS.ADDON_LOADED(marco, cargado)
     LoreHolderDB.textos = LoreHolderDB.textos or {}
     ns.PrepararOpciones()
     LoreHolderCharDB = LoreHolderCharDB or {}
+    LoreHolderCharDB.logros = LoreHolderCharDB.logros or {} -- [área] = fecha, o true si no se sabe
     ns.PrepararLore()
     ns.Imprimir(L["LOADED"]:format(version))
 end
@@ -357,6 +361,7 @@ function EVENTOS.PLAYER_LOGIN()
     ns.CrearBotones()
     ns.CrearLore()
     ns.CrearOpciones()
+    ns.CrearIconoMinimapa()
     ns.PedirTextos()
 end
 
@@ -382,8 +387,12 @@ end
 function EVENTOS.QUEST_TURNED_IN(_, mision)
     if ns.BD() then
         ns.AlEntregarMision(mision)
+        if mision then
+            ns.RevisarLogros(mision)
+        end
     end
     ns.RefrescarLore()
+    ns.RefrescarLogros()
 end
 
 -- Avanza un objetivo, se abandona una misión, se despliega una cabecera…
