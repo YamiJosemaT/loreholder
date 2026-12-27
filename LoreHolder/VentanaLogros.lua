@@ -21,6 +21,7 @@ local ICONOS = {
     curiosidad = "Interface\\Icons\\INV_Misc_Gem_Pearl_04",
     secreto = "Interface\\Icons\\INV_Misc_Key_14",
 }
+ns.ICONOS_DE_LOGROS = ICONOS
 local CATEGORIAS = { "kalimdor", "este", "mazmorras" }
 
 local ventana

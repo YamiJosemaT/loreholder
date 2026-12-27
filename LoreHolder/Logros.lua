@@ -1,6 +1,6 @@
 -- Logros: el progreso de misiones de cada zona y mazmorra, y del mundo entero. Una zona se completa al hacer todas
 -- las misiones que cuentan en ella; entonces se abre el resumen de su historia. También, los tesoros y secretos.
--- Los textos vienen de LogrosGenerados.lua; la ventana está en VentanaLogros.lua.
+-- Los textos vienen de LogrosGenerados.lua; la ventana está en VentanaLogros.lua, y el aviso, en Aviso.lua.
 local _, ns = ...
 local L = ns.L
 
@@ -69,6 +69,18 @@ function ns.LogroDeZona(area)
     return logro ~= nil, type(logro) == "string" and logro or nil
 end
 
+function ns.NombreDeLogro(area)
+    return ns.MazmorraDeArea(area) and ns.NombreDeMazmorra(area) or C_Map.GetAreaInfo(area) or "?"
+end
+
+-- La categoría de la ventana en la que sale una zona. Si está en los dos continentes, la primera.
+function ns.CategoriaDeZona(area)
+    if ns.MazmorraDeArea(area) then
+        return "mazmorras"
+    end
+    return ns.ContinenteDeZona(area) == "este" and "este" or "kalimdor"
+end
+
 -- Las zonas de una categoría: «kalimdor», «este» o «mazmorras».
 function ns.ZonasDeCategoria(cual)
     if cual == "mazmorras" then
@@ -110,11 +122,8 @@ function ns.RevisarLogros(mision)
             -- Tiene que contar en ella: una repetible no completa nada.
             if progreso.misiones[mision] ~= nil and ns.LogroDeZona(area) then
                 LoreHolderCharDB.logros[area] = date("%Y-%m-%d")
-                local nombre = ns.MazmorraDeArea(area) and ns.NombreDeMazmorra(area) or C_Map.GetAreaInfo(area) or "?"
-                local texto = L["LOGROS_DONE"]:format(nombre)
-                UIErrorsFrame:AddMessage(texto, 1, 0.82, 0)
-                ns.Imprimir(texto .. " " .. L["LOGROS_DONE_HINT"])
-                PlaySound(SOUNDKIT.IG_QUEST_LIST_COMPLETE)
+                ns.Imprimir(L["LOGROS_DONE"]:format(ns.NombreDeLogro(area)) .. " " .. L["LOGROS_DONE_HINT"])
+                ns.AvisarLogro(area)
             end
         end
     end

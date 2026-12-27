@@ -11,7 +11,7 @@ al cambiar de zona. En el registro de misiones, la casilla *Lore* muestra las mi
 el orden de su historia.
 
 > **Descarga:** [LoreHolder en CurseForge](https://www.curseforge.com/wow/addons/loreholder).
-> Este repositorio contiene la versión 0.9.4, todavía en pruebas. La de CurseForge puede ser anterior
+> Este repositorio contiene la versión 0.9.5, todavía en pruebas. La de CurseForge puede ser anterior
 > y no incluir todo lo que se describe aquí, como las rutas de lore y los logros.
 
 ## Funciones
@@ -54,6 +54,7 @@ el orden de su historia.
   continente, y en las mazmorras y bandas.
 - Al completar las misiones de una zona consigues su logro, y con él un resumen corto de su historia. Hasta
   entonces, el resumen no se enseña.
+- Al conseguirlo sale un aviso como el de los logros del juego; al pulsarlo se abre la ventana.
 - No se exigen las misiones sueltas de las zonas, las de relleno, de clase, de profesión ni repetibles, ni las que Questie marca como imposibles de
   hacer.
 - **Tesoros:** mascotas, monturas, juguetes y objetos curiosos que se consiguen con misiones, y algunos

@@ -56,17 +56,20 @@ function M:GetTop() return self:IsVisible() and 800 or nil end
 function M:ClearAllPoints() self.puntos={} end
 function M:SetPoint(...) self.puntos[#self.puntos+1]={...} end
 function M:CreateTexture() return NuevoMarco(self) end
+function M:CreateAnimationGroup() return NuevoMarco(self) end
+function M:CreateAnimation() return NuevoMarco(self) end
 function M:CreateMaskTexture() return NuevoMarco(self) end
 function M:CreateFontString() local t=NuevoMarco(self); self.hijos=self.hijos or {}; table.insert(self.hijos,t); return t end
 function CreateFrame(tipo,nombre,padre,plantilla) local f=NuevoMarco(padre); f.tipo=tipo; if tipo=="DropdownButton" then f.Text=NuevoMarco(f) end f.protegido=plantilla=="SecureActionButtonTemplate"; if plantilla and plantilla:find("ListHeader") then f.CollapseButton=NuevoMarco(f); f.ButtonText=NuevoMarco(f) elseif plantilla=="ScrollFrameTemplate" then f.ScrollBar=NuevoMarco(f) end if nombre then _G[nombre]=f end MARCOS[#MARCOS+1]=f; return f end
 function EVENTO(e,...) for _,f in ipairs(MARCOS) do if f.ev[e] and f.s.OnEvent then f.s.OnEvent(f,e,...) end end end
 UIParent=NuevoMarco() GameTooltip=NuevoMarco()
 ObjectiveTrackerFrame=NuevoMarco(UIParent)
+AlertFrame=NuevoMarco(UIParent); AlertFrame.alertFrameSubSystems={}; AlertFrame.baseAnchorFrame=AlertFrame
 ObjectiveTrackerFrame.Header=NuevoMarco(ObjectiveTrackerFrame)
 ObjectiveTrackerFrame.Header.MinimizeButton=NuevoMarco(ObjectiveTrackerFrame.Header)
 ObjectiveTrackerFrame.Header.FilterButton=NuevoMarco(ObjectiveTrackerFrame.Header); ObjectiveTrackerFrame.Header.FilterButton:Hide()
 C_Timer.NewTicker=function(_,f) RELOJ=f end
-SOUNDKIT={} function PlaySound() end
+SOUNDKIT={} SONIDOS={} function PlaySound(s) SONIDOS[#SONIDOS+1]=s or 0; return true end
 COMBATE=false function InCombatLockdown() return COMBATE end
 -- Menú: apunta las entradas para poder pulsarlas.
 MenuUtil={CreateContextMenu=function(dueno,generador)

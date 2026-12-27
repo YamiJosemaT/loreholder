@@ -25,11 +25,20 @@ QuestieLoader={ImportModule=function() return {hiddenQuests={[una]="HIDE_ON_MAP"
 -- Conseguirlo jugando: la última que falta
 limpiar(); local ultima; for q in pairs(p.misiones) do if not next(Q.exclusiveTo(q) or {}) then ultima=q end end
 completar(AREA,ultima); completar(AREA,ultima); limpiar(); p=ns.ProgresoDeZona(AREA); debe(p.hechas==p.total-1 and not ns.LogroDeZona(AREA),"falta una")
-EVENTO("QUEST_TURNED_IN",ultima); local si,fecha=ns.LogroDeZona(AREA)
-debe(si and fecha and fecha:match("^%d%d%d%d%-%d%d%-%d%d$") and #ERRORES==1 and #CHAT==1,"al entregarla: logro con fecha y un solo aviso: "..tostring(ERRORES[1]))
-EVENTO("QUEST_TURNED_IN",ultima); debe(#ERRORES==1,"no se repite")
+SONIDOS={}; EVENTO("QUEST_TURNED_IN",ultima); local si,fecha=ns.LogroDeZona(AREA)
+debe(si and fecha and fecha:match("^%d%d%d%d%-%d%d%-%d%d$") and LoreHolderAviso:IsShown() and #SONIDOS==1 and SONIDOS[1]==12891 and #CHAT==1 and #ERRORES==0,"al entregarla: logro con fecha, un solo aviso y su sonido: "..tostring(LoreHolderAviso.nombre.dicho))
+EVENTO("QUEST_TURNED_IN",ultima); debe(#SONIDOS==1,"no se repite"); LoreHolderAviso.salida.s.OnFinished(); debe(not LoreHolderAviso:IsShown(),"y se va solo")
 HECHAS={}; limpiar(); debe(ns.LogroDeZona(AREA),"no se pierde si luego hay más misiones")
-LoreHolderCharDB.logros={}; completar(38); completar(38); limpiar(); ns.ProgresoDeZona(38); si,fecha=ns.LogroDeZona(38); debe(si and not fecha and #ERRORES==1,"completa desde antes: logro sin fecha y sin aviso")
+LoreHolderCharDB.logros={}; completar(38); completar(38); limpiar(); ns.ProgresoDeZona(38); si,fecha=ns.LogroDeZona(38); debe(si and not fecha and #SONIDOS==1,"completa desde antes: logro sin fecha y sin aviso")
+-- El aviso: por turnos, encima de los del juego, y con los dos clics
+do SONIDOS={}; SlashCmdList.LOREHOLDER("aviso"); local v=LoreHolderAviso
+debe(v:IsShown() and #SONIDOS==1 and v.categoria=="kalimdor" and v.icono.textura:find("Kalimdor") and next(LoreHolderCharDB.logros)==38,"aviso de prueba, con su icono y sin apuntar logros")
+debe(v.puntos[1][2]==AlertFrame and v.puntos[1][3]=="BOTTOM","sin otros avisos, en el sitio del juego")
+local otro=NuevoMarco(UIParent); AlertFrame.alertFrameSubSystems={{alertFramePool={EnumerateActive=function() return pairs{[otro]=true} end}}}
+CUADRO(); debe(#v.puntos==1 and v.puntos[1][2]==otro and v.puntos[1][3]=="TOP","si sale uno del juego, encima de él")
+otro:Hide(); CUADRO(); debe(v.puntos[1][2]==AlertFrame,"y al irse, baja"); AlertFrame.alertFrameSubSystems={}
+v:Pulsar("RightButton"); debe(v:IsShown() and v.categoria=="mazmorras" and #SONIDOS==2,"clic derecho: se cierra y sale el siguiente")
+COMBATE=true; v:Pulsar(); debe(not v:IsShown() and LoreHolderLogros:IsShown(),"clic: abre la ventana, también en combate"); COMBATE=false; ns.AbrirLogros("mundo"); LoreHolderLogros:Hide() end
 -- Una zona con ruta: la misión de su mazmorra cuenta en las dos, y en la suma una sola vez
 HECHAS={}; LoreHolderCharDB.logros={}; limpiar(); local a=ns.AreasDeMision(971); debe(a[148] and a[719],"la de Brazanegra cuenta en la mazmorra y en Costa Oscura")
 local s=ns.ProgresoTotal{{area=148},{area=719}}; debe(s.total<ns.ProgresoDeZona(148).total+ns.ProgresoDeZona(719).total,"en la suma, una vez: "..s.total)
