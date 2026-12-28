@@ -134,7 +134,7 @@ capitulos:
   - 99194: {peso: relleno, nota: "Donativo de tela, tras los otros tres. Misión nueva de Forever."}  # A Donation of Runecloth (60)
   - 99195: {peso: repetible, nota: "El mismo donativo, a partir de la segunda vez."}  # Additional Runecloth (60)
   - 8249: {peso: repetible, nota: "En la Mansión Ravenholdt. Cajas que consiguen los pícaros."}  # Se necesitan cajas de trastos (60)
-  - 98529: {peso: clase, nota: "Pícaros. En la Mansión Ravenholdt. Misión nueva de Forever."}  # Junkboxes Needed (60)
+  - 98529: {peso: clase, nota: "Pícaros. En la Mansión Ravenholdt. Misión nueva de Forever."}  # Se necesitan cajas de trastos (60)
 
 de_otra_zona:
 - 564: "Laderas de Trabalomas. Se hace en estas montañas; está en la ruta de Trabalomas."

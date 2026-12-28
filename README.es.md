@@ -11,7 +11,7 @@ al cambiar de zona. En el registro de misiones, la casilla *Lore* muestra las mi
 el orden de su historia.
 
 > **Descarga:** [LoreHolder en CurseForge](https://www.curseforge.com/wow/addons/loreholder).
-> Este repositorio contiene la versión 0.9.6, todavía en pruebas. La de CurseForge puede ser anterior
+> Este repositorio contiene la versión 0.9.8, todavía en pruebas. La de CurseForge puede ser anterior
 > y no incluir todo lo que se describe aquí, como las rutas de lore y los logros.
 
 ## Funciones
@@ -47,6 +47,8 @@ el orden de su historia.
   jugando; las demás, en pruebas. Las zonas de la Horda y los personajes de la Horda ven un orden automático, por
   cadenas y nivel, con el aviso de que está sin revisar.
 - Las bandas llevan su propia cuenta: no hacen falta para completar la zona.
+- **Las rutas siguen a QuestieDB.** Si una actualización suya cambia misiones de zona, añade o quita alguna, las rutas y su
+  cuenta se adaptan solas, sin tener que actualizar LoreHolder. Las nuevas salen, pero no se exigen para el logro.
 
 ### Logros de historia
 

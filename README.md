@@ -11,7 +11,7 @@ itself when you change zone. In the quest log, the *Lore* checkbox shows the que
 order of its story.
 
 > **Download:** [LoreHolder on CurseForge](https://www.curseforge.com/wow/addons/loreholder).
-> This repository holds version 0.9.6, still being tested. The version on CurseForge may be older
+> This repository holds version 0.9.8, still being tested. The version on CurseForge may be older
 > and not include everything described here, such as the lore routes and the achievements.
 
 ## Features
@@ -47,6 +47,8 @@ order of its story.
   others are being tested. Horde zones, and Horde characters, get an automatic order, by chain and level, marked as
   not reviewed.
 - Raids keep their own count: you do not need them to complete the zone.
+- **Routes follow QuestieDB.** If a QuestieDB update moves quests to another zone, adds or removes them, the routes and
+  their count adapt by themselves, with no need to update LoreHolder. New quests are shown but not required for the achievement.
 
 ### Story achievements
 

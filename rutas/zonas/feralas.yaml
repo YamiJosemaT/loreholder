@@ -185,7 +185,7 @@ capitulos:
   - 5525: {peso: opcional, nota: "Ala norte."}  # ¡Libera a Knot! (60)
   - 7429: {peso: repetible, nota: "La misma, a partir de la segunda vez."}  # ¡Libera a Knot! (60)
   - 5518: {peso: opcional, nota: "Ala norte."}  # El traje de orgo Gordok (60)
-  - 5519: {peso: repetible, nota: "La misma, a partir de la segunda vez."}  # El disfraz de ogro Gordok (60)
+  - 5519: {peso: repetible, nota: "La misma, a partir de la segunda vez."}  # El traje de orgo Gordok (60)
   - 5528: {peso: opcional, nota: "Ala norte."}  # La cata de los Gordok (60)
   - 99233: {peso: relleno, nota: "Combates de la arena de La Masacre. Misión nueva de Forever."}  # Brawl at the Maul (60)
   - 97271: {peso: relleno, nota: "Continúa los combates de la arena. Misión nueva de Forever."}  # Maul or Nothing! (60)

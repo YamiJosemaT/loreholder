@@ -218,7 +218,7 @@ capitulos:
   - 8989: {peso: clase, nota: "Paladines, chamanes y druidas. En la Cumbre de Roca Negra."}  # La parte derecha del amuleto de Lord Valthalak (60)
   - 8994: secundaria  # Últimos preparativos (60)
   - 8995: {peso: secundaria, nota: "En la Cumbre de Roca Negra, parte alta."}  # Mea Culpa, Lord Valthalak (60)
-  - 8996: secundaria  # Regresa junto a Bodley (60)
+  - 8996: secundaria  # Vuelve con Bodley (60)
 
 - id: estepas-nucleo
   tipo: banda

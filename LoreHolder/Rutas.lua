@@ -52,6 +52,20 @@ end
 
 local EsMia = ns.EsMia
 
+-- ¿Puede hacerla alguien de la facción del jugador, sea de la raza o la clase que sea?
+function ns.EsDeFaccion(mision)
+    local razas = ns.BD().Quest.requiredRaces(mision) or 0
+    if razas == 0 then
+        return true
+    end
+    for _, raza in ipairs(RAZAS[UnitFactionGroup("player")] or {}) do
+        if Bit(razas, raza) then
+            return true
+        end
+    end
+    return false
+end
+
 local function Hecha(mision)
     return entregadas[mision] or C_QuestLog.IsQuestFlaggedCompleted(mision)
 end
@@ -220,7 +234,7 @@ end
 local Texto = ns.EnIdioma
 
 local function RutaRevisada(area)
-    for _, ruta in ipairs(ns.RUTAS) do
+    for _, ruta in ipairs(ns.Rutas()) do
         if ruta.zona == area and ruta.faccion == FACCIONES[UnitFactionGroup("player")] then
             return ruta
         end
@@ -259,6 +273,8 @@ local function PorZona()
     end
     return porZona
 end
+
+ns.MisionesPorZona = PorZona
 
 -- Añade a un conjunto de misiones las previas que llevan a ellas, estén en la zona que estén.
 local function AnadirPrevias(mias)
@@ -428,7 +444,7 @@ end
 
 -- Zona cuya ruta revisada incluye una mazmorra, y su capítulo. Nil si ninguna.
 function ns.RutaConMazmorra(mazmorra)
-    for _, ruta in ipairs(ns.RUTAS) do
+    for _, ruta in ipairs(ns.Rutas()) do
         if RutaRevisada(ruta.zona) == ruta then
             for _, capitulo in ipairs(ruta.capitulos) do
                 if capitulo.mazmorra == mazmorra then
@@ -469,7 +485,7 @@ function ns.DondeSale(mision, preferida)
         return nil
     end
     local areas = { preferida }
-    for _, ruta in ipairs(ns.RUTAS) do
+    for _, ruta in ipairs(ns.Rutas()) do
         if RutaRevisada(ruta.zona) == ruta then
             areas[#areas + 1] = ruta.zona
         end
@@ -496,7 +512,7 @@ function ns.AreasDeMision(mision)
     if zona > 0 then
         areas[ns.AreaPropia(zona)] = true
     end
-    for _, ruta in ipairs(ns.RUTAS) do
+    for _, ruta in ipairs(ns.Rutas()) do
         if RutaRevisada(ruta.zona) == ruta then
             for _, capitulo in ipairs(ruta.capitulos) do
                 for _, linea in ipairs(capitulo) do
@@ -518,7 +534,7 @@ function ns.SitioEnRutas(mision)
     if not sitios then
         sitios = {}
         local cuenta = 0
-        for _, ruta in ipairs(ns.RUTAS) do
+        for _, ruta in ipairs(ns.Rutas()) do
             for _, capitulo in ipairs(ruta.capitulos) do
                 for _, linea in ipairs(capitulo) do
                     cuenta = cuenta + 1
@@ -568,7 +584,7 @@ end
 -- todas las zonas, y si el jugador ya ha empezado alguna. Sin empezar, la primera.
 local function OpcionElegida(grupo, enRegistro)
     local opciones, orden = {}, {}
-    for _, ruta in ipairs(ns.RUTAS) do
+    for _, ruta in ipairs(ns.Rutas()) do
         for _, capitulo in ipairs(ruta.capitulos) do
             if capitulo.grupo == grupo then
                 local opcion = opciones[capitulo.opcion]
@@ -652,7 +668,7 @@ function ns.VistaDeLore(area, ocultas)
                 peso = (Quest.requiredClasses(mision) or 0) ~= 0 and "clase"
                     or (Quest.specialFlags(mision) or 0) % 2 == 1 and "repetible" or nil
             end
-            if EsMia(mision) and not cerrada and not (ruta.automatica and Imposible(mision)
+            if EsMia(mision) and not cerrada and not ((ruta.automatica or linea.nueva) and Imposible(mision)
                 and not enRegistro[mision] and not Hecha(mision)) then
                 local nivel, zona = Quest.questLevel(mision) or 0, Quest.zoneOrSort(mision) or 0
                 local fila = {
@@ -675,7 +691,7 @@ function ns.VistaDeLore(area, ocultas)
                 -- Una banda lleva su propia cuenta: ahí valen también las que el juego archiva en otro sitio.
                 fila.cuenta = not (origen.apartado or fila.enlace and not origen.banda or linea.sinConfirmar
                     or peso == "relleno" or peso == "repetible" or peso == "clase"
-                    or ruta.automatica and NoSeExige(mision) or (Quest.specialFlags(mision) or 0) % 2 == 1
+                    or (ruta.automatica or linea.nueva) and NoSeExige(mision) or (Quest.specialFlags(mision) or 0) % 2 == 1
                     or fila.estado.tipo == "cerrada")
                 for _, otra in pairs(Quest.exclusiveTo(mision) or {}) do
                     fila.cuenta = fila.cuenta and not contadas[otra] -- de dos incompatibles, cuenta una

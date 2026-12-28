@@ -93,7 +93,7 @@ capitulos:
   - 91907: {peso: repetible, nota: "Otro cajón sellado."}  # Un cajón sellado (60)
   - 93862: {peso: repetible, nota: "Devolución del cajón vacío."}  # Devolución de cajón (60)
   - 9267: {peso: repetible, nota: "Para recuperar la reputación con Trinquete."}  # Curar viejas heridas (60)
-  - 96339: {peso: relleno, nota: "Recompensa de legado de Forever."}  # Legacy Reward: Replica Ironforge Air Rifle (60)
+  - 96339: {peso: relleno, nota: "Recompensa de legado de Forever."}  # Recompensa clásica: réplica de rifle de aire comprimido de Forjaz (60)
   - 96383: {peso: clase, nota: "Guerreros, paladines y cazadores. Recompensa de legado de Forever."}  # Legacy Reward: Spectral Bear Cub (60)
 
 - id: baldios-lamentos

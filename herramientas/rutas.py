@@ -76,9 +76,13 @@ def lineas(misiones):
         yield q, (dict(v) if isinstance(v, dict) else {"peso": v})
 
 
+def zonas_de(ruta):
+    return {ruta["zona"], *(ruta.get("subzonas") or {})} | {c["mazmorra"] for c in ruta["capitulos"] if c.get("tipo") in INSTANCIAS}
+
+
 def validar(ruta, base):
     err, avisos = [], []
-    zonas = {ruta["zona"], *(ruta.get("subzonas") or {})} | {c["mazmorra"] for c in ruta["capitulos"] if c.get("tipo") in INSTANCIAS}
+    zonas = zonas_de(ruta)
     faccion = ruta["faccion"]
 
     def textos(d, donde):
@@ -236,16 +240,18 @@ def lua_idiomas(d):
     return "{ es = " + lua_texto(d["es"]) + ", en = " + lua_texto(d["en"]) + " }"
 
 
-def generar_lua(rutas, cuentas):
+def generar_lua(rutas, cuentas, base):
     """El Lua que lee el addon: solo números, etiquetas y nuestros textos. Las notas se quedan en el YAML.
+    «fuera» marca las que ya son de otra zona: así Adaptar.lua sabe qué ha movido QuestieDB después.
     Los comentarios PRUEBA llevan los totales (elfo druida y humano brujo), para comprobar que el addon cuenta igual."""
     sal = ["-- GENERADO por herramientas/rutas.py a partir de rutas/zonas/*.yaml. No editar: se sobrescribe.",
            "local _, ns = ...", "", "-- Las bandas, y si ya están abiertas en Forever (rutas/bandas.yaml).",
            "ns.BANDAS = { " + ", ".join(f"[{n}] = {str(a).lower()}" for n, a in BANDAS.items()) + " }", "", "ns.RUTAS = {"]
 
-    def misiones(ms):
+    def misiones(ms, zonas):
         for q, m in lineas(ms):
             extra = "".join([f', paso = "{m["paso"]}"' if m.get("paso") else "",
+                             ", fuera = true" if suya(base[q]) not in zonas else "",
                              ", sinConfirmar = true" if m.get("sin_confirmar") else "",
                              f", banda = {m['banda']}" if m.get("banda") else ""])
             sal.append(f'        {{ {q}, "{m["peso"]}"{extra} }},')
@@ -256,18 +262,21 @@ def generar_lua(rutas, cuentas):
         sal.append(f'  {{ id = "{r["id"]}", zona = {r["zona"]}, faccion = "{r["faccion"]}", titulo = {lua_idiomas(r["titulo"])},')
         if r.get("subzonas"):
             sal.append(f'    subzonas = {{ {", ".join(str(z) for z in r["subzonas"])} }},')
+        if r.get("excluidas"):
+            sal.append(f'    excluidas = {{ {", ".join(str(next(iter(x))) for x in r["excluidas"])} }},')
         sal.append("    capitulos = {")
+        zonas = zonas_de(r)
         for c in r["capitulos"]:
             maz = f', mazmorra = {c["mazmorra"]}, nivel = {{ {c["nivel"][0]}, {c["nivel"][1]} }}' if c.get("tipo") in INSTANCIAS else ""
             maz += ", banda = true" if c.get("tipo") == "banda" else ""
             maz += f', grupo = "{c["eleccion"]["grupo"]}", opcion = "{c["eleccion"]["opcion"]}"' if c.get("eleccion") else ""
             sal.append(f'      {{ id = "{c["id"]}"{maz}, titulo = {lua_idiomas(c["titulo"])},')
             sal.append(f'        resumen = {lua_idiomas(c["resumen"])},')
-            misiones(c["misiones"])
+            misiones(c["misiones"], zonas)
             sal.append("      },")
         for a in r.get("apartados") or []:
             sal.append(f'      {{ id = "{a["id"]}", apartado = true, titulo = {lua_idiomas(a["titulo"])},')
-            misiones(a["misiones"])
+            misiones(a["misiones"], zonas)
             sal.append("      },")
         sal += ["    },", "  },"]
     sal += ["}", ""]
@@ -384,7 +393,7 @@ def main():
     # Por el nivel de su misión mediana: el orden «por lore» del rastreador recorre las zonas así.
     por_nivel = sorted(buenas, key=lambda x: (sorted(base[q].get("questLevel", 0) for c in x[1]["capitulos"] if not c.get("tipo")
                                                      for q, m in lineas(c["misiones"])) or [99])[sum(len(c["misiones"]) for c in x[1]["capitulos"] if not c.get("tipo")) // 2])
-    GENERADO.write_text(generar_lua([x[1] for x in por_nivel], {x[1]["id"]: x[3] for x in buenas}), encoding="utf-8", newline="\n")
+    GENERADO.write_text(generar_lua([x[1] for x in por_nivel], {x[1]["id"]: x[3] for x in buenas}, base), encoding="utf-8", newline="\n")
     logros.GENERADO.write_text(lua_logros, encoding="utf-8", newline="\n")
     fallos = pruebas()
     if fallos:

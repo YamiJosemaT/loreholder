@@ -125,6 +125,8 @@ capitulos:
   - 96075: {peso: repetible, nota: "Objetos de las mazmorras de Roca Negra. Misión nueva de Forever."}  # Se buscan registros legales de Roca Negra (60)
   - 96076: {peso: repetible, nota: "Objetos de La Masacre. Misión nueva de Forever."}  # In Demand - Ancient Elven Curiosities (60)
   - 96088: {peso: repetible, nota: "Objetos de tres mazmorras. Misión nueva de Forever."}  # Se buscan reliquias titánicas (60)
+  - 96087: {peso: repetible, nota: "Misión nueva de Forever."}  # In Demand - Plague Records (60)
+  - 96919: {peso: clase, nota: "Paladines, cazadores, pícaros, magos y druidas. Duelos contra otros jugadores. Misión nueva de Forever."}  # Field of Honor: Week 8 (60)
 
 - id: tuercespina-kurzen
   titulo: {es: El misterio de Kurzen, en: Kurzen's mystery}

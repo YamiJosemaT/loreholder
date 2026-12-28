@@ -1,11 +1,11 @@
 ## Interface: 16001
 ## Title: LoreHolder
-## Notes: Track only the quests of your current zone, a quest log zone or a dungeon.
-## Notes-esES: Sigue solo las misiones de tu zona actual, de una zona del registro o de una mazmorra.
-## Notes-esMX: Sigue solo las misiones de tu zona actual, de una zona del registro o de una mazmorra.
+## Notes: Follow the story of each zone in order, and track only the quests that matter where you are.
+## Notes-esES: Sigue la historia de cada zona en orden y ten en seguimiento solo las misiones que importan donde estás.
+## Notes-esMX: Sigue la historia de cada zona en orden y ten en seguimiento solo las misiones que importan donde estás.
 ## IconTexture: Interface\Icons\INV_Misc_Map_01
 ## Author: YamiJosemaT
-## Version: 0.9.6
+## Version: 0.9.8
 ## Dependencies: QuestieDB
 ## OptionalDeps: Questie
 ## SavedVariables: LoreHolderDB
@@ -28,6 +28,7 @@ Seguimiento.lua
 Cambios.lua
 Textos.lua
 RutasGeneradas.lua
+Adaptar.lua
 Rutas.lua
 LogrosGenerados.lua
 Logros.lua

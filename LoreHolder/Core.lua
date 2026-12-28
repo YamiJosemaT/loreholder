@@ -239,7 +239,7 @@ local function Ayuda()
     ns.Imprimir(L["HELP_TITLE"])
     for _, clave in ipairs({
         "HELP_ZONE", "HELP_LOG", "HELP_DUNGEON", "HELP_PREVIOUS", "HELP_ENTRANCES", "HELP_OPTIONS",
-        "HELP_ACHIEVEMENTS", "HELP_ALERT", "HELP_TEXTS", "HELP_REPORT",
+        "HELP_ACHIEVEMENTS", "HELP_TEXTS", "HELP_REPORT",
     }) do
         DEFAULT_CHAT_FRAME:AddMessage("  " .. L[clave])
     end

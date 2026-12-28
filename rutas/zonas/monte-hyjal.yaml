@@ -354,7 +354,7 @@ capitulos:
   confianza: alta
   fuentes: ["forever:97267", "forever:96265", "https://news.blizzard.com/es-es/article/24320506"]
   misiones:
-  - 97267: {peso: secundaria, nota: "Empieza con un objeto que se encuentra dentro y se entrega en Cuna del Invierno."}  # Unsullied Owl Statuette (60)
+  - 97267: {peso: secundaria, nota: "Empieza con un objeto que se encuentra dentro y se entrega en Cuna del Invierno."}  # Estatuilla de búho inmaculada (60)
 
 - id: monte-hyjal-cima
   tipo: banda
@@ -376,8 +376,8 @@ capitulos:
   confianza: alta
   fuentes: ["forever:93314", "forever:99600", "forever:99602", "https://news.blizzard.com/es-es/article/24320506"]
   misiones:
-  - 93314: principal  # The Gods of the Summit (60)
-  - 99600: principal  # The Darkness Below (60)
+  - 93314: principal  # Los dioses de la Cima (60)
+  - 99600: principal  # La oscuridad de las profundidades (60)
   - 99602: principal  # The Wild King Must Die (60)
 
 apartados:
@@ -392,8 +392,8 @@ de_otra_zona:
 - 92020: "Cráter de Un'Goro. Trae un libro a la cima."
 - 91877: "Azshara. Trae hasta Maerion Thaelemaches."
 - 93925: "Frondavil. Es repetible y la da Brerufa, de los Pielcorteza."
-- 96265: "Cuna del Invierno. De clase; tiene que ver con las Cavernas del Túmulo."
-- 96266: "Cuna del Invierno. De clase; sigue a la anterior."
+- 96265: "Cuna del Invierno. Tiene que ver con las Cavernas del Túmulo."
+- 96266: "Cuna del Invierno. Sigue a la anterior."
 
 excluidas: []
 

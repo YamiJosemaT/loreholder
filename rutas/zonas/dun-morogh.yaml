@@ -196,7 +196,7 @@ apartados:
   - 97046: {peso: relleno, nota: "Solo gnomos."}  # Tu primer mecazancudo (40)
   - 99209: {peso: relleno, nota: "Solo enanos."}  # Swift as the Wind (60)
   - 99210: {peso: relleno, nota: "Solo enanos."}  # An Epic Ride (60)
-  - 99207: {peso: relleno, nota: "Solo gnomos."}  # Swift as the Wind (60)
+  - 99207: {peso: relleno, nota: "Solo gnomos."}  # Veloz como el viento (60)
   - 99212: {peso: relleno, nota: "Solo gnomos."}  # An Epic Ride (60)
   - 7673: repetible  # Intercambio de carnero de escarcha (1)
   - 7674: repetible  # Intercambio de carnero negro (1)

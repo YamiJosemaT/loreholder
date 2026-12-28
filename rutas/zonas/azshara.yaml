@@ -120,7 +120,7 @@ capitulos:
       mace of the Deadwood chieftain Bloodmaw. Together they defeat Prince Halanox.
   orden: {por: cadena, nota: "La fuga de Graal se coge en el bastión Legashi, mientras se ayuda a Korsa."}
   confianza: alta
-  fuentes: ["forever:86746", "forever:86752", "forever:86791", "forever:86777", "forever:86792", "forever:86796", "forever:86797", "forever:86798", "forever:87346", "forever:86814"]
+  fuentes: ["forever:86746", "forever:86752", "forever:86791", "forever:86777", "forever:86792", "forever:86796", "forever:86797", "forever:86798", "forever:87346", "forever:86814", narracion]
   misiones:
   - 86746: {peso: principal, nota: "Misión nueva de Forever."}  # La amenaza Legashi (53)
   - 86747: {peso: repetible, nota: "Misión nueva de Forever."}  # Cuernos Legashi (53)
@@ -130,9 +130,10 @@ capitulos:
   - 86792: {peso: principal, nota: "Misión nueva de Forever."}  # Diezmar sus filas (54)
   - 86796: {peso: secundaria, nota: "Misión nueva de Forever."}  # Me doy el piro, sátiro (54)
   - 86797: {peso: principal, nota: "Misión nueva de Forever."}  # Volver con Gruñefuria (53)
-  - 86798: {peso: principal, nota: "Lleva al Bastión Fauces de Madera. Misión nueva de Forever."}  # Los refuerzos Fauces de Madera (55)
+  - 86798: {peso: principal, nota: "Lleva al Bastión Fauces de Madera, que es de Frondavil. Misión nueva de Forever."}  # Los refuerzos Fauces de Madera (55)
   - 87346: {peso: principal, nota: "Se hace en Frondavil. Misión nueva de Forever."}  # El jefe Sangrefauce (55)
   - 86814: {peso: principal, nota: "Misión nueva de Forever."}  # Contraataque Faucenegra (55)
+  - 6031: {peso: opcional, nota: "Dentro del Bastión Fauces de Madera."}  # Paño rúnico (55)
 
 - id: azshara-panacea
   titulo: {es: El remedio de Parterrama, en: Bramblesnap's remedy}
@@ -189,29 +190,6 @@ capitulos:
   - 92344: {peso: secundaria, nota: "Se coge en Darnassus. Misión nueva de Forever."}  # La raíz de todo (55)
   - 97173: {peso: opcional, nota: "La da el archimago Tiemporeja, fuera de Azshara. Misión nueva de Forever."}  # Magia Faucenegra (59)
   - 92067: {peso: repetible, nota: "La pide una planta carnívora de dentro. Misión nueva de Forever."}  # ¡Hora de comer! (55)
-
-- id: azshara-fauces-de-madera
-  titulo: {es: El bastión de los Fauces de Madera, en: Timbermaw Hold}
-  resumen:
-    es: >-
-      Entre Azshara, Frondavil y Cuna del Invierno, los Fauces de Madera combaten a dos tribus hermanas
-      dominadas por la corrupción: los Muertobosque y los Nevada. Nafien y Salfa lo lamentan, pero no ven otra
-      salida. Gorn Monóculo da con el demonio que esclaviza a los Nevada, Xandivious, y su muerte les abre una
-      esperanza. En agradecimiento, la tribu ofrece la paz al rey Magni.
-    en: >-
-      Between Azshara, Felwood and Winterspring, the Timbermaw fight two sister tribes in the grip of
-      corruption, the Deadwood and the Winterfall. Nafien and Salfa regret it but see no other way. Gorn One
-      Eye finds a way to draw out Xandivious, the demon enslaving the Winterfall, and its death gives them
-      hope. In gratitude, the tribe offers peace to King Magni.
-  orden: {por: historia, nota: "El juego archiva aquí las misiones de su bastión, aunque se hacen en Frondavil y Cuna del Invierno. Las dos últimas exigen mucha reputación con la tribu."}
-  confianza: alta
-  fuentes: [narracion]
-  misiones:
-  - 8461: {peso: secundaria, nota: "Se coge y se hace en el norte de Frondavil."}  # Los Muertobosque del Norte (55)
-  - 8464: {peso: secundaria, nota: "Se coge y se hace en Cuna del Invierno."}  # Actividad de los Nevada (58)
-  - 6031: {peso: opcional, nota: "Dentro del bastión."}  # Paño rúnico (55)
-  - 8481: {peso: secundaria, nota: "Se coge en el bastión y se hace en Cuna del Invierno."}  # La raíz de todos los males (60)
-  - 8484: {peso: secundaria, nota: "Se entrega en Forjaz."}  # Negociar la paz (60)
 
 - id: azshara-loramus
   titulo: {es: El cazador de demonios, en: The demon hunter}

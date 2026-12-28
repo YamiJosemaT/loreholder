@@ -37,7 +37,7 @@ local function CrearBotonAviso(textura, AlPulsar)
 end
 
 local function CrearAviso()
-    aviso = CreateFrame("Frame", "LoreHolderAviso", UIParent, "BackdropTemplate")
+    aviso = CreateFrame("Frame", "LoreHolderPregunta", UIParent, "BackdropTemplate")
     aviso:SetSize(ANCHO, ALTO)
     aviso:EnableMouse(true)
     aviso:SetBackdrop({

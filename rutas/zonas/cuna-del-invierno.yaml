@@ -68,8 +68,8 @@ capitulos:
   - 4807: repetible  # E'ko de lechúcico (60)
   - 5063: {peso: repetible, nota: "Encargo de armadura. Exige una misión de la Cumbre de Roca Negra."}  # Almete del Sabio Escarlata (60)
   - 5067: {peso: repetible, nota: "Encargo de armadura. Exige una misión de la Cumbre de Roca Negra."}  # Leotardos de Arcana (60)
-  - 5068: {peso: repetible, nota: "Encargo de armadura. Exige una misión de la Cumbre de Roca Negra."}  # Coraza Sed de Sangre (60)
-  - 5124: {peso: relleno, nota: "Herrería."}  # Guanteletes de placas ígneas (60)
+  - 5068: {peso: repetible, nota: "Encargo de armadura. Exige una misión de la Cumbre de Roca Negra."}  # Peto Sed de Sangre (60)
+  - 5124: {peso: relleno, nota: "Herrería."}  # Guanteletes abrasadores de placas (60)
   - 9266: {peso: repetible, nota: "Para recuperar la reputación con los goblins."}  # Enmendar los errores (60)
 
 - id: cuna-del-invierno-nevada
@@ -192,23 +192,28 @@ capitulos:
   confianza: alta
   fuentes: ["forever:96265", "forever:96266", "forever:97267", "forever:97235"]
   misiones:
-  - 97267: {peso: opcional, nota: "De las Cavernas del Túmulo. Empieza con un objeto de dentro y se entrega aquí. Misión nueva de Forever."}  # Unsullied Owl Statuette (60)
-  - 96265: {peso: clase, nota: "Guerreros, paladines, pícaros, chamanes y druidas. Misión nueva de Forever."}  # Secret of the Barrow Deeps (60)
-  - 96266: {peso: clase, nota: "Guerreros, paladines, cazadores, pícaros, chamanes y druidas. Misión nueva de Forever."}  # Secret of the Barrow Deeps (60)
+  - 97267: {peso: opcional, nota: "De las Cavernas del Túmulo. Empieza con un objeto de dentro y se entrega aquí. Misión nueva de Forever."}  # Estatuilla de búho inmaculada (60)
+  - 96265: {peso: secundaria, sin_confirmar: true, nota: "Misión nueva de Forever."}  # El secreto de las Cavernas del Túmulo (60)
+  - 96266: {peso: secundaria, sin_confirmar: true, nota: "Misión nueva de Forever."}  # El secreto de las Cavernas del Túmulo (60)
   - 97235: {peso: opcional, nota: "Misión nueva de Forever."}  # Un anillo de gemas (60)
+  - 97266: {peso: opcional, sin_confirmar: true, nota: "Misión nueva de Forever."}  # La primera es gratis (60)
 
 de_otra_zona:
 - 978: "Teldrassil. Las plumas se recogen aquí."
 - 979: "Teldrassil. Trae hasta Ranshalla."
 - 5249: "Frondavil. Trae hasta la Aldea Estrella Fugaz, igual que 5250, de Teldrassil."
 - 8465: "Frondavil. Trae hasta Salfa, a las puertas del Bastión de los Fauces de Madera."
-- 8464: "Bastión de los Fauces de Madera. Se hace en el Poblado Nevada."
+- 8464: "Frondavil, por el Bastión de los Fauces de Madera. Se hace en el Poblado Nevada."
 
 excluidas: []
 
-dudas: []
+dudas:
+- pregunta: "¿Pide alguna clase «El secreto de las Cavernas del Túmulo» (96265 y 96266)?"
+  detalle: "QuestieDB decía que sí hasta la 1.1.17 y ya no; Bind on Forever da otras clases distintas. Hasta saberlo, no cuentan."
+- pregunta: "¿Qué cuenta «La primera es gratis» (97266)?"
+  detalle: "La da Nelanna Ojoagudo después de «Un anillo de gemas». No he encontrado su texto. Hasta leerlo, no cuenta."
 
-nota_progreso: "No cuentan las de relleno, las repetibles, las de clase ni las que son de otras zonas."
+nota_progreso: "No cuentan las de relleno, las repetibles, las de clase, las que están sin confirmar ni las que son de otras zonas."
 comprobado:
 - "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever. Las repetibles solo tienen textos cortos."
 - "Los textos dejan sin responder lo que plantean 5128 y 96265, así que los resúmenes tampoco lo cuentan."

@@ -141,7 +141,7 @@ INSTANCIA={"","none",0,"",0,0,false,1}
 pulsar(1,"RightButton"); local radios={} for _,e in ipairs(MENU) do if e.tipo=="radio" then radios[#radios+1]=e end end
 radios[2].b(); debe(#radios==10 and radios[2].a() and not radios[3].a() and radios[4].a() and AJUSTES.LOREHOLDER_MODOZONA.lee()=="preguntar","clic derecho: cambia la zona y no la mazmorra, y las opciones lo ven")
 entrada(L.MENU_OPTIONS).a(); debe(ABIERTA==77,"clic derecho: abre las opciones"); ABIERTA=nil; COMBATE=true; cmd("opciones"); debe(not ABIERTA,"en combate no las abre"); COMBATE=false; cmd("options"); debe(ABIERTA==77,"comando de opciones")
-ir(1500); ir(1413); local A=LoreHolderAviso
+ir(1500); ir(1413); local A=LoreHolderPregunta
 debe(A and A:IsShown() and son(1007) and A.texto.dicho==L.ASK:format("Los Baldíos",2),"preguntar: sale el recuadro y no cambia nada")
 debe(A.puntos[1][2]==ObjectiveTrackerFrame.Header,"en la cabecera del rastreador")
 ObjectiveTrackerFrame:Hide(); RELOJ(); debe(A.puntos[1][2]==LoreHolderBarra,"si el rastreador se esconde, va con la barra"); ObjectiveTrackerFrame:Show(); RELOJ()

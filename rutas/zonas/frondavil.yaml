@@ -113,13 +113,35 @@ capitulos:
   - 8460: principal  # Aliado a los Fauces de Madera (48)
   - 8466: repetible  # Plumas para Grazle (55)
   - 8462: principal  # Habla con Nafien (55)
-  - 8461: {peso: principal, nota: "Se coge y se hace en el norte de Frondavil, pero el juego la archiva en el Bastión de los Fauces de Madera."}  # Los Muertobosque del Norte (55)
+  - 8461: {peso: principal, nota: "Se coge y se hace en el norte de Frondavil."}  # Los Muertobosque del Norte (55)
   - 8467: repetible  # Plumas para Nafien (55)
   - 8470: {peso: secundaria, nota: "Empieza con un objeto que sueltan los Muertobosque. Se entrega dentro del bastión y exige reputación neutral."}  # El tótem ritual de los Muertobosque (55)
   - 8465: {peso: secundaria, paso: sale, nota: "Lleva a Cuna del Invierno a través del bastión."}  # Habla con Salfa (55)
-  - 8469: {peso: repetible, nota: "En Cuna del Invierno, con Salfa."}  # Cuentas para Salfa (56)
   - 93925: {peso: repetible, nota: "Misión nueva de Forever. La pide otra tribu, en el Monte Hyjal."}  # Cuentas para Brerufa (57)
   - 5249: {peso: opcional, paso: sale, nota: "Lleva a Cuna del Invierno. Excluye la 5250, de Teldrassil, que lleva al mismo sitio."}  # ¡A la Cuna del Invierno! (56)
+
+- id: frondavil-bastion
+  titulo: {es: El bastión de los Fauces de Madera, en: Timbermaw Hold}
+  resumen:
+    es: >-
+      Entre Azshara, Frondavil y Cuna del Invierno, los Fauces de Madera combaten a dos tribus hermanas
+      dominadas por la corrupción: los Muertobosque y los Nevada. Nafien y Salfa lo lamentan, pero no ven otra
+      salida. Gorn Monóculo da con el demonio que esclaviza a los Nevada, Xandivious, y su muerte les abre una
+      esperanza. En agradecimiento, la tribu ofrece la paz al rey Magni.
+    en: >-
+      Between Azshara, Felwood and Winterspring, the Timbermaw fight two sister tribes in the grip of
+      corruption, the Deadwood and the Winterfall. Nafien and Salfa regret it but see no other way. Gorn One
+      Eye finds a way to draw out Xandivious, the demon enslaving the Winterfall, and its death gives them
+      hope. In gratitude, the tribe offers peace to King Magni.
+  orden: {por: historia, nota: "Sigue al capítulo anterior: Salfa espera al otro lado del bastión. Las dos últimas exigen mucha reputación con la tribu."}
+  confianza: alta
+  fuentes: [narracion, "forever:86798"]
+  misiones:
+  - 86798: {peso: secundaria, paso: entra, nota: "Viene de Azshara y trae hasta el bastión. Misión nueva de Forever."}  # Los refuerzos Fauces de Madera (55)
+  - 8464: {peso: secundaria, nota: "Se coge y se hace en Cuna del Invierno."}  # Actividad de los Nevada (58)
+  - 8469: {peso: repetible, nota: "En Cuna del Invierno, con Salfa."}  # Cuentas para Salfa (56)
+  - 8481: {peso: secundaria, nota: "Se coge en el bastión y se hace en Cuna del Invierno."}  # La raíz de todos los males (60)
+  - 8484: {peso: secundaria, nota: "Se entrega en Forjaz."}  # Negociar la paz (60)
 
 - id: frondavil-jaedenar
   titulo: {es: Los blandones de Jaedenar, en: The braziers of Jaedenar}
@@ -199,5 +221,5 @@ dudas: []
 
 nota_progreso: "No cuentan las de relleno, las repetibles ni las plantas corruptas."
 comprobado:
+- "El Bastión de los Fauces de Madera cuenta como parte de Frondavil: así lo sitúa QuestieDB desde la 1.1.18."
 - "He leído en inglés la narración de todas: la de las originales, en la base de datos de CMaNGOS (juego clásico 1.12), y la de las nuevas, en loreforeverwow.com, que la toma del cliente de Forever. Las repetibles y las plantas solo tienen textos cortos."
-- "La historia de los Fauces de Madera sigue en su bastión, que es otra zona: aquí queda abierta."
