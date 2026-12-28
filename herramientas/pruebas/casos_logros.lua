@@ -1,4 +1,4 @@
--- Logros: qué cuenta en cada zona, cuándo se consigue, la ventana, los resúmenes y los tesoros.
+-- Logros: qué cuenta en cada zona, cuándo se consigue, la ventana y los resúmenes.
 local ns,Q=LH,QuestDB
 local L=ns.L
 local fallos=0
@@ -72,20 +72,9 @@ ABIERTO=nil; QuestMapFrame:Show(); w:Pulsar(); CUADROS(3); debe(ABIERTO==1436 an
 completar(AREA); completar(AREA); LoreHolderLogros:Hide(); LoreHolderLogros:Show(); CUADROS(); w=tarjeta(AREA); debe(w.datos.hecho and w.marca:IsShown() and w.datos.largo and not w.texto.dicho:find("Bando A",1,true) and not w.texto.dicho:find("Side A",1,true),"completa: marcada, plegada")
 w:Pulsar(); CUADROS(3); w=tarjeta(AREA); debe(w.texto.dicho==ns.ResumenDeZona(AREA) and w.arriba:IsShown() and not w.fondo:IsShown(),"clic: se lee el resumen"); w.s.OnEnter(w); w:Pulsar(); CUADROS(3); debe(tarjeta(AREA).fondo:IsShown(),"otro clic: se pliega")
 ns.RESUMENES[AREA]=antes
-for _,tipo in ipairs(ns.TIPOS_DE_TESORO) do ns.AbrirLogros(tipo); CUADROS(3); debe(#tarjetas()>0,"tesoros, "..tipo..": "..#tarjetas()); for _,x in ipairs(tarjetas()) do x.s.OnEnter(x); if x.datos.largo then x:Pulsar(); CUADROS(3) end end end
+do local n=0 for _ in pairs(LoreHolderLogros.categorias) do n=n+1 end debe(n==4 and ns.TESOROS==nil,"solo logros de misiones: el mundo y sus tres categorías") end
 ns.AlternarLogros(); debe(not LoreHolderLogros:IsShown(),"se cierra"); LoreHolder_AlPulsarCompartimento(nil,"LeftButton"); debe(LoreHolderLogros:IsShown(),"y se abre desde el menú de addons"); LoreHolderLogros:Hide()
 
--- Tesoros
-print("\n== tesoros")
-local reales=ns.TESOROS; HECHAS={}; BOLSAS={}
-ns.TESOROS={{id="a",tipo="mascota",nombre={es="Huevo",en="Egg"},objeto=11474,zona=357,misiones={4298},nota={es="x",en="x"}},{id="b",tipo="mascota",faccion="horda",nombre={es="y",en="y"},nota={es="y",en="y"}},
- {id="c",tipo="secreto",nombre={es="z",en="z"},punto={148,40,50},nota={es="z",en="z"}}}
-local l=ns.TesorosDeTipo("mascota"); debe(#l==1 and l[1].mision==4298 and not l[1].hecho,"solo los de tu facción")
-local paso=ns.PasoHacia(4298); debe(paso and paso~=4298,"la cadena: ahora toca "..tostring(paso and Q.name(paso))); MARCA=nil; ns.MarcarTesoro(l[1]); debe(MARCA,"y se marca quién la da")
-HECHAS[4298]=true; debe(ns.TesorosDeTipo("mascota")[1].hecho and ns.PasoHacia(4298)==nil,"hecha: conseguido"); HECHAS={}; BOLSAS[11474]=1; debe(ns.TesorosDeTipo("mascota")[1].hecho,"o si lo llevas encima"); BOLSAS={}
-MARCA=nil; ns.MarcarTesoro(ns.TesorosDeTipo("secreto")[1]); debe(MARCA and MARCA.uiMapID==1439 and MARCA.position.x==0.4,"un secreto con sitio exacto se marca en él")
-ns.TESOROS=reales
-local sin={} for _,t in ipairs(reales) do for _,q in ipairs(t.misiones or {}) do local ok=pcall(ns.PasoHacia,q); if not ok then sin[#sin+1]=t.id end end end debe(#sin==0,"todos los tesoros: su cadena se sigue sin errores "..table.concat(sin,", "))
 -- Icono del minimapa
 debe(AJUSTES.LOREHOLDER_ICONOMINIMAPA.lee()==true,"icono del minimapa: activado de serie"); AJUSTES.LOREHOLDER_ICONOMINIMAPA.pon(false); AJUSTES.LOREHOLDER_ICONOMINIMAPA.pon(true)
 print("\nFALLOS:",fallos)

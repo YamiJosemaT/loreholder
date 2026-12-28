@@ -209,21 +209,6 @@ function ns.MisionesDelRegistro()
     return enRegistro
 end
 
--- La misión que toca hacer ahora para llegar a otra: ella misma o la previa que falte. Nil si ya está hecha.
--- Segundo valor: su estado.
-function ns.PasoHacia(mision)
-    local enRegistro = ns.MisionesDelRegistro()
-    for _ = 1, 60 do
-        local estado = Estado(mision, enRegistro)
-        if estado.tipo == "hecha" then
-            return nil
-        elseif not estado.previa then
-            return mision, estado
-        end
-        mision = estado.previa
-    end
-end
-
 -- ---------------------------------------------------------------------------
 -- Rutas y zonas
 -- ---------------------------------------------------------------------------

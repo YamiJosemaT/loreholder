@@ -1,5 +1,5 @@
 -- Logros: el progreso de misiones de cada zona y mazmorra, y del mundo entero. Una zona se completa al hacer todas
--- las misiones que cuentan en ella; entonces se abre el resumen de su historia. También, los tesoros y secretos.
+-- las misiones que cuentan en ella; entonces se abre el resumen de su historia.
 -- Los textos vienen de LogrosGenerados.lua; la ventana está en VentanaLogros.lua, y el aviso, en Aviso.lua.
 local _, ns = ...
 local L = ns.L
@@ -126,66 +126,5 @@ function ns.RevisarLogros(mision)
                 ns.AvisarLogro(area)
             end
         end
-    end
-end
-
--- ---------------------------------------------------------------------------
--- Tesoros y secretos
--- ---------------------------------------------------------------------------
-
-ns.TIPOS_DE_TESORO = { "mascota", "montura", "juguete", "curiosidad", "secreto" }
-
--- La misión del tesoro que puede hacer este personaje; nil si no hay ninguna.
-local function MisionDe(tesoro)
-    for _, mision in ipairs(tesoro.misiones or {}) do
-        if ns.BD().Quest.name(mision) and ns.EsMia(mision) then
-            return mision
-        end
-    end
-end
-
--- Los de un tipo que puede conseguir el personaje: { tesoro, mision, hecho }.
-function ns.TesorosDeTipo(tipo)
-    local lista = {}
-    local clase, raza = select(2, UnitClass("player")), select(2, UnitRace("player"))
-    for _, tesoro in ipairs(ns.TESOROS) do
-        if tesoro.tipo == tipo and (not tesoro.faccion or tesoro.faccion == Bando())
-            and (not tesoro.clase or tesoro.clase[clase]) and (not tesoro.raza or tesoro.raza[raza]) then
-            local mision = MisionDe(tesoro)
-            if mision or not tesoro.misiones then
-                local hecho = false
-                -- noBasta: la misión no da el objeto por sí sola (premio a elegir, reputación…)
-                for _, una in ipairs(not tesoro.noBasta and tesoro.misiones or {}) do
-                    hecho = hecho or ns.MisionHecha(una)
-                end
-                if not hecho and tesoro.objeto then
-                    hecho = C_Item.GetItemCount(tesoro.objeto, true) > 0
-                        or PlayerHasToy ~= nil and PlayerHasToy(tesoro.objeto)
-                end
-                lista[#lista + 1] = { tesoro = tesoro, mision = mision, hecho = hecho or false }
-            end
-        end
-    end
-    return lista
-end
-
-function ns.NombreDeTesoro(tesoro)
-    return tesoro.objeto and C_Item.GetItemNameByID(tesoro.objeto) or ns.EnIdioma(tesoro.nombre)
-end
-
--- Marca en el mapa por dónde seguir: quien da la misión que toca de su cadena o, si no hay, el sitio exacto.
-function ns.MarcarTesoro(ficha)
-    local tesoro, marcado = ficha.tesoro, false
-    if ficha.mision and not ficha.hecho then
-        local mision, estado = ns.PasoHacia(ficha.mision)
-        if mision then
-            marcado = ns.MarcarMision(mision, tesoro.zona, estado.lista and "finishedBy" or "startedBy")
-        end
-    end
-    if not marcado and tesoro.punto then
-        marcado = ns.MarcarPunto(ns.MapaExacto(tesoro.punto[1]), tesoro.punto[2], tesoro.punto[3])
-    end
-    if not marcado then
-        ns.Imprimir(L["TREASURE_NO_PLACE"])
     end
 end

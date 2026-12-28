@@ -11,7 +11,7 @@ al cambiar de zona. En el registro de misiones, la casilla *Lore* muestra las mi
 el orden de su historia.
 
 > **Descarga:** [LoreHolder en CurseForge](https://www.curseforge.com/wow/addons/loreholder).
-> Este repositorio contiene la versión 0.9.5, todavía en pruebas. La de CurseForge puede ser anterior
+> Este repositorio contiene la versión 0.9.6, todavía en pruebas. La de CurseForge puede ser anterior
 > y no incluir todo lo que se describe aquí, como las rutas de lore y los logros.
 
 ## Funciones
@@ -57,8 +57,6 @@ el orden de su historia.
 - Al conseguirlo sale un aviso como el de los logros del juego; al pulsarlo se abre la ventana.
 - No se exigen las misiones sueltas de las zonas, las de relleno, de clase, de profesión ni repetibles, ni las que Questie marca como imposibles de
   hacer.
-- **Tesoros:** mascotas, monturas, juguetes y objetos curiosos que se consiguen con misiones, y algunos
-  secretos, con el sitio donde empiezan.
 - El botón del minimapa se puede quitar en las opciones.
 
 ### Textos de las misiones
@@ -117,7 +115,7 @@ marcas en el mapa. No acepta, completa ni abandona misiones, y no automatiza nad
 
 - `LoreHolder/`: el addon (Lua). Es la carpeta que se publica.
 - `rutas/zonas/`: fuente de las rutas de lore, un archivo YAML por zona.
-- `rutas/resumenes/` y `rutas/tesoros.yaml`: fuente de los resúmenes de las zonas y de los tesoros.
+- `rutas/resumenes/`: fuente de los resúmenes de las zonas.
 - `herramientas/rutas.py` (o `Generar rutas.bat`): comprueba las rutas con QuestieDB, genera
   `LoreHolder/RutasGeneradas.lua` y `LoreHolder/LogrosGenerados.lua` (no se editan a mano) y pasa las pruebas.
 - `herramientas/pruebas/probar.py`: ejecuta el addon fuera del juego con el QuestieDB instalado.

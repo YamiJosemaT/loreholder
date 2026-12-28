@@ -1,7 +1,7 @@
 """Prueba el addon fuera del juego, con los datos reales del QuestieDB instalado.
 
 Imita lo justo de la API de WoW (api.lua), carga QuestieDB y LoreHolder con Lua 5.1 y ejecuta
-casos.lua, casos_lore.lua (rutas de lore), casos_logros.lua (logros y tesoros) y casos_rutas.lua (todas las
+casos.lua, casos_lore.lua (rutas de lore), casos_logros.lua (logros) y casos_rutas.lua (todas las
 rutas; las demás pruebas solo ven las dos primeras, para no depender de las que se vayan añadiendo). No sustituye a probarlo en el juego: el registro y los mapas son inventados.
 
 Uso (una vez: py -m venv .venv ; .venv\\Scripts\\python -m pip install lupa cbor2):

@@ -217,7 +217,7 @@ local function QuitarMarca()
     marca = nil
 end
 
--- Pone la marca del mapa y, fuera de combate, lo abre. `mision`: la que la quita al aceptarla, si es de una.
+-- Pone la marca del mapa y, fuera de combate, lo abre. `mision`: la que la quita al aceptarla.
 function ns.MarcarPunto(mapa, x, y, mision)
     QuitarMarca()
     if not mapa then
@@ -233,9 +233,9 @@ function ns.MarcarPunto(mapa, x, y, mision)
     return true
 end
 
--- Marca quién da una misión (o quién la recibe, con de = «finishedBy»). Devuelve si se sabe dónde está.
-function ns.MarcarMision(mision, area, de)
-    local persona = ns.PersonaDeMision(mision, de or "startedBy", area)
+-- Marca quién da una misión. Devuelve si se sabe dónde está.
+function ns.MarcarMision(mision, area)
+    local persona = ns.PersonaDeMision(mision, "startedBy", area)
     return ns.MarcarPunto(persona.mapa, persona.x, persona.y, mision)
 end
 

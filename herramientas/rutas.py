@@ -5,8 +5,8 @@
 2. Pone los nombres al final de cada línea del YAML y crea las páginas de revisión en Doc, con un índice.
 3. Genera LoreHolder/RutasGeneradas.lua (no se edita nunca) y pasa las pruebas en los dos idiomas.
    Si algo falla, deja el archivo anterior.
-   Antes pone al día la biblioteca de textos (herramientas/textos.py), y genera también los resúmenes de zona y
-   los tesoros (herramientas/logros.py).
+   Antes pone al día la biblioteca de textos (herramientas/textos.py), y genera también los resúmenes de zona
+   (herramientas/logros.py).
 4. Enseña qué ha cambiado desde la vez anterior, en las rutas y en QuestieDB (rutas/ultima_vez.json).
 
 Uso (una vez: .venv\\Scripts\\python -m pip install pyyaml):
@@ -373,7 +373,7 @@ def main():
 
     import logros
     import textos
-    errores, lua_logros = logros.preparar(base)
+    errores, lua_logros = logros.preparar()
     if errores:
         print("\n".join("  ERROR: " + e for e in errores))
         print("ERRORES:", len(errores), "· no se ha generado nada")

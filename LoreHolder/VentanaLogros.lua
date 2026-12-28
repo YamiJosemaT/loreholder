@@ -15,11 +15,6 @@ local ICONOS = {
     kalimdor = "Interface\\Icons\\Achievement_Zone_Kalimdor_01",
     este = "Interface\\Icons\\Achievement_Zone_EasternKingdoms_01",
     mazmorras = "Interface\\Icons\\INV_Misc_Head_Dragon_01",
-    mascota = "Interface\\Icons\\INV_Box_PetCarrier_01",
-    montura = "Interface\\Icons\\Ability_Mount_RidingHorse",
-    juguete = "Interface\\Icons\\INV_Misc_Toy_10",
-    curiosidad = "Interface\\Icons\\INV_Misc_Gem_Pearl_04",
-    secreto = "Interface\\Icons\\INV_Misc_Key_14",
 }
 ns.ICONOS_DE_LOGROS = ICONOS
 local CATEGORIAS = { "kalimdor", "este", "mazmorras" }
@@ -77,11 +72,7 @@ end
 local function Ayuda(tarjeta)
     local datos = tarjeta.datos
     GameTooltip:SetOwner(tarjeta, "ANCHOR_RIGHT", 24, 0)
-    if datos.objeto then
-        GameTooltip:SetItemByID(datos.objeto)
-    else
-        GameTooltip:SetText(datos.titulo)
-    end
+    GameTooltip:SetText(datos.titulo)
     if datos.largo then
         GameTooltip:AddLine(L[abiertas[datos.clave] and "LOGROS_TIP_CLOSE" or "LOGROS_TIP_OPEN"], 0.5, 0.5, 0.5, true)
     end
@@ -258,59 +249,6 @@ local function PintarMundo()
     end
 end
 
--- Lo que falta para conseguir un tesoro con misión.
-local function PasoDeTesoro(ficha)
-    local mision, estado = ns.PasoHacia(ficha.mision)
-    if not mision then
-        return nil
-    end
-    local texto = L[estado.tipo == "registro" and "TREASURE_HELD" or "TREASURE_NEXT"]:format(ns.NombreDeMision(mision))
-    if estado.nivel then
-        texto = texto .. " " .. L["TREASURE_LEVEL"]:format(estado.nivel)
-    end
-    return texto
-end
-
-local function PintarTesoros(tipo)
-    local lista = ns.TesorosDeTipo(tipo)
-    if #lista == 0 then
-        return PonerTarjeta({ clave = tipo, titulo = L["TREASURE_" .. tipo], icono = ICONOS[tipo], texto = L["TREASURE_NONE"] })
-    end
-    for _, ficha in ipairs(lista) do
-        local tesoro = ficha.tesoro
-        local lineas = { ns.EnIdioma(tesoro.nota) }
-        local lugar = tesoro.zona and (C_Map.GetAreaInfo(tesoro.zona) or nil)
-        if lugar then
-            lineas[#lineas + 1] = "|cffffd100" .. L["TREASURE_WHERE"]:format(lugar) .. "|r"
-        end
-        if ficha.mision and not ficha.hecho then
-            lineas[#lineas + 1] = PasoDeTesoro(ficha)
-        end
-        local texto, largo = table.concat(lineas, "\n"), nil
-        if tesoro.pasos then
-            local pasos = { texto, "" }
-            for numero, paso in ipairs(tesoro.pasos) do
-                pasos[#pasos + 1] = numero .. ". " .. ns.EnIdioma(paso)
-            end
-            largo = table.concat(pasos, "\n")
-        end
-        PonerTarjeta({
-            clave = tesoro.id,
-            titulo = ns.NombreDeTesoro(tesoro),
-            icono = tesoro.objeto and C_Item.GetItemIconByID(tesoro.objeto) or ICONOS[tipo],
-            texto = texto,
-            largo = largo,
-            hecho = ficha.hecho,
-            enColor = true,
-            objeto = tesoro.objeto,
-            ayuda = "TREASURE_MARK",
-            Accion = (tesoro.punto or ficha.mision and not ficha.hecho) and function()
-                ns.MarcarTesoro(ficha)
-            end or nil,
-        })
-    end
-end
-
 -- ---------------------------------------------------------------------------
 -- La columna de categorías
 -- ---------------------------------------------------------------------------
@@ -358,15 +296,10 @@ local function PintarCategorias(total)
         local hechos, cuantos = 0, 0
         if cual == "mundo" then
             hechos, cuantos = total.logros, total.zonas
-        elseif tContains(CATEGORIAS, cual) then
+        else
             for _, zona in ipairs(ns.ZonasDeCategoria(cual)) do
                 cuantos = cuantos + 1
                 hechos = hechos + (ns.LogroDeZona(zona.area) and 1 or 0)
-            end
-        else
-            for _, ficha in ipairs(ns.TesorosDeTipo(cual)) do
-                cuantos = cuantos + 1
-                hechos = hechos + (ficha.hecho and 1 or 0)
             end
         end
         boton.cuenta:SetText(("%d/%d"):format(hechos, cuantos))
@@ -418,10 +351,8 @@ local function Pintar()
     PintarCategorias(total)
     if elegida == "mundo" then
         PintarMundo()
-    elseif tContains(CATEGORIAS, elegida) then
-        PintarZonas(elegida)
     else
-        PintarTesoros(elegida)
+        PintarZonas(elegida)
     end
     for indice = usadas + 1, #tarjetas do
         tarjetas[indice]:Hide()
@@ -467,13 +398,6 @@ local function CrearVentana()
     for _, cual in ipairs(CATEGORIAS) do
         y = y - 28
         CrearCategoria(cual, L["LORE_MENU_" .. cual], y)
-    end
-    y = y - 44
-    CrearRotulo(L["LOGROS_TREASURES"], y)
-    y = y + 6
-    for _, tipo in ipairs(ns.TIPOS_DE_TESORO) do
-        y = y - 28
-        CrearCategoria(tipo, L["TREASURE_" .. tipo], y)
     end
 
     local lista = CreateFrame("ScrollFrame", nil, pagina, "ScrollFrameTemplate")

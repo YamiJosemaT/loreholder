@@ -11,7 +11,7 @@ itself when you change zone. In the quest log, the *Lore* checkbox shows the que
 order of its story.
 
 > **Download:** [LoreHolder on CurseForge](https://www.curseforge.com/wow/addons/loreholder).
-> This repository holds version 0.9.5, still being tested. The version on CurseForge may be older
+> This repository holds version 0.9.6, still being tested. The version on CurseForge may be older
 > and not include everything described here, such as the lore routes and the achievements.
 
 ## Features
@@ -57,8 +57,6 @@ order of its story.
 - A banner in the style of the game's own achievement alert tells you when you complete one; click it to open the window.
 - Single quests of a zone, and filler, class, profession and repeatable quests are not required, nor are the ones Questie marks as impossible to
   do.
-- **Treasures:** pets, mounts, toys and curious items that come from quests, and a few secrets, with the place
-  where each one starts.
 - The minimap button can be turned off in the options.
 
 ### Quest texts
@@ -117,7 +115,7 @@ gameplay.
 
 - `LoreHolder/`: the addon itself (Lua). This is the folder that gets published.
 - `rutas/zonas/`: source of the lore routes, one YAML file per zone.
-- `rutas/resumenes/` and `rutas/tesoros.yaml`: source of the zone summaries and the treasures.
+- `rutas/resumenes/`: source of the zone summaries.
 - `herramientas/rutas.py` (or `Generar rutas.bat`): checks the routes against QuestieDB, generates
   `LoreHolder/RutasGeneradas.lua` and `LoreHolder/LogrosGenerados.lua` (don't edit them by hand) and runs the tests.
 - `herramientas/pruebas/probar.py`: runs the addon outside the game with the installed QuestieDB.

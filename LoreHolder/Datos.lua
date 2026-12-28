@@ -298,12 +298,6 @@ function ns.EnContinente(zona, cual)
     return zona.continente == cual or zona.continente == "ambos"
 end
 
--- El mapa exacto de un área, sin subir a su zona: para las marcas.
-function ns.MapaExacto(area)
-    local mapa = areaAMapa[area]
-    return mapa ~= 0 and mapa or nil
-end
-
 -- Entrada de una mazmorra: mapa, x, y (de 0 a 100). Nil si no se sabe.
 function ns.EntradaDeMazmorra(area)
     for _, entrada in pairs((mazmorras[area] or {})[4] or {}) do
